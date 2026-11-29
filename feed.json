@@ -2,6 +2,104 @@
  "items": [
   {
    "ai": {
+    "amount": "5$",
+    "deadline": null,
+    "start": "2026-11-29 00:00",
+    "urgent": false,
+    "value": 40,
+    "vendor": "daNew ai"
+   },
+   "d": "11-29 16:04",
+   "link": "https://linux.do/t/topic/3267878",
+   "t": "2026-11-29 14:43:45",
+   "title": "【富可敌国】daNew ai 上线daNew中转，gpt、claude、gemini一应俱全，评论区回复ID，即可送5$，gpt最低0.06"
+  },
+  {
+   "ai": {
+    "amount": "10,000+刀",
+    "deadline": null,
+    "start": "2026-11-29 00:00",
+    "urgent": false,
+    "value": 35,
+    "vendor": "Crab AI"
+   },
+   "d": "11-29 16:59",
+   "link": "https://linux.do/t/topic/3268153",
+   "t": "2026-11-29 14:43:45",
+   "title": "【Crab AI 福利第6弹】再送 10,000+ 刀 OpenAI 官渠- standard渠道额度｜🥚鸡蛋不烧心｜回帖留 UID 领 5 刀，新用户入群至高 10 刀｜Plus 代充低至 115 元/月｜全渠道稳定运营"
+  },
+  {
+   "ai": {
+    "amount": "$3",
+    "deadline": null,
+    "start": "2026-11-29 00:00",
+    "urgent": false,
+    "value": 30,
+    "vendor": "FastAI"
+   },
+   "d": "11-29 17:00",
+   "link": "https://linux.do/t/topic/3268166",
+   "t": "2026-11-29 14:43:45",
+   "title": "【FastAI】AI中转老品牌，B端企业客户长期信赖，合同开票清单支持，C端后台自助开票 | 做全网最稳Claude ccmax | L站注册自动送3$，评论再送3$ |国模Deepsekk/GLM/Kimi/Doubao/Qwen/Hy包满血低价 | 视频生图圈模型（第一主贴）"
+  },
+  {
+   "ai": {
+    "amount": "$1",
+    "deadline": null,
+    "start": "2026-11-29 00:00",
+    "urgent": false,
+    "value": 25,
+    "vendor": "fun123.ai"
+   },
+   "d": "11-29 19:08",
+   "link": "https://linux.do/t/topic/3268768",
+   "t": "2026-11-29 14:43:45",
+   "title": "[富可敌国] fun123.ai：Claude Opus 5.5 最低 1.4 折、Codex 最低 0.7 折，注册送 $1、进群再送 $1、首充满 ¥30 再送 $1"
+  },
+  {
+   "ai": {
+    "amount": "3个月",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "Gemini Pro"
+   },
+   "d": "11-29 20:41",
+   "link": "https://linux.do/t/topic/3269182",
+   "t": "2026-11-29 14:43:45",
+   "title": "【门槛有点高，用处不大】【coursera】免费领 3 个月 Gemini Pro"
+  },
+  {
+   "ai": {
+    "amount": "2～20元/天",
+    "deadline": null,
+    "start": "2026-11-29 00:00",
+    "urgent": false,
+    "value": 15,
+    "vendor": "RunToken"
+   },
+   "d": "11-29 19:13",
+   "link": "https://linux.do/t/topic/3268791",
+   "t": "2026-11-29 14:43:45",
+   "title": "送1000000刀为止，原 FoxCode 已焕新 RunToken，每天签到领 2～20 元，评论领10元"
+  },
+  {
+   "ai": {
+    "amount": "3元",
+    "deadline": null,
+    "start": "2026-11-29 00:00",
+    "urgent": false,
+    "value": 10,
+    "vendor": "Gemini"
+   },
+   "d": "11-29 22:01",
+   "link": "https://linux.do/t/topic/3269525",
+   "t": "2026-11-29 14:43:45",
+   "title": "【富可敌国】【LLMlux】11/29｜Gemini 4 Neon、Gemini 3.8 Flash等上新，留 ID 送 3 元"
+  },
+  {
+   "ai": {
     "amount": "free AI Resources",
     "deadline": null,
     "start": null,
@@ -741,104 +839,6 @@
    "link": "https://www.ithome.com/1/028/253.htm",
    "t": "2026-11-17 07:04:50",
    "title": "华为 MateBook 鸿蒙电脑“鸿蒙有礼”权益上新，可免费领三个月标准版小艺 AI 会员"
-  },
-  {
-   "ai": {
-    "amount": "5万个学术名额",
-    "deadline": null,
-    "start": "2026-11-23 00:00",
-    "urgent": true,
-    "value": 80,
-    "vendor": "OpenAI"
-   },
-   "d": "11-17 07:18",
-   "link": "https://www.ithome.com/1/028/027.htm",
-   "t": "2026-11-16 23:54:51",
-   "title": "OpenAI 扩大 ChatGPT 学术研究免费计划：11 月 23 日再开放 5 万个名额，从抽签改为先到先得"
-  },
-  {
-   "ai": {
-    "amount": "200积分",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "华为小艺"
-   },
-   "d": "11-16 09:53",
-   "link": "https://www.ithome.com/1/027/506.htm",
-   "t": "2026-11-16 04:38:02",
-   "title": "华为小艺 AI 会员正式上线：体验版赠送 200 积分、49 元起含 1000 积分，Work 订阅用户可 0 元升级"
-  },
-  {
-   "ai": {
-    "amount": "null",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "轻舟文件"
-   },
-   "d": "11-16 08:40",
-   "link": "https://meta.appinn.net/t/topic/96016",
-   "t": "2026-11-16 04:38:02",
-   "title": "【开发者自荐】轻舟文件：免费 Mac 文件管理器，支持图片文件夹封面和双栏"
-  },
-  {
-   "ai": {
-    "amount": "几个账号",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Muse"
-   },
-   "d": "11-16 03:57",
-   "link": "https://linux.do/t/topic/3182017",
-   "t": "2026-11-15 20:00:09",
-   "title": "跟风送几个muse号"
-  },
-  {
-   "ai": {
-    "amount": "大会员",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 10,
-    "vendor": "b站"
-   },
-   "d": "11-16 00:51",
-   "link": "https://linux.do/t/topic/3181817",
-   "t": "2026-11-15 19:02:18",
-   "title": "b站免费大会员限时领取"
-  },
-  {
-   "ai": {
-    "amount": "大会员",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 10,
-    "vendor": "b站"
-   },
-   "d": "11-15 14:05",
-   "link": "https://linux.do/t/topic/3179442",
-   "t": "2026-11-15 19:02:18",
-   "title": "BLG夺冠，B站送大会员啦"
-  },
-  {
-   "ai": {
-    "amount": "5 刀",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 5,
-    "vendor": "MoonUp API"
-   },
-   "d": "11-15 20:40",
-   "link": "https://linux.do/t/topic/3180912",
-   "t": "2026-11-15 19:02:18",
-   "title": "【MoonUp API】 AZ GPT 分组 6.2 模型已同步上线, 倍率0.8x。进群回帖送 5 刀，反馈再送 3 刀"
   }
  ]
 }
