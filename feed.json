@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "GLM Coding Plan 体验卡x3",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "linux.do"
+   },
+   "d": "11-30 04:04",
+   "link": "https://linux.do/t/topic/3270470",
+   "t": "2026-11-29 21:53:21",
+   "title": "送三张glm的 **GLM Coding Plan 体验卡**"
+  },
+  {
+   "ai": {
     "amount": "免费调用付费服务",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3193276",
    "t": "2026-11-17 16:21:12",
    "title": "免费试用Canva可画高级版45天"
-  },
-  {
-   "ai": {
-    "amount": "免费使用权限",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 75,
-    "vendor": "GPT"
-   },
-   "d": "11-17 09:43",
-   "link": "https://linux.do/t/topic/3188455",
-   "t": "2026-11-17 16:21:12",
-   "title": "GPT又有新羊毛？研究人员计划有免费使用权限"
   }
  ]
 }

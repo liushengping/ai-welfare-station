@@ -190,10 +190,40 @@
    "id": "linux.do-福利羊毛板块:aba115bf13e6",
    "link": "https://linux.do/t/topic/3270447",
    "title": "GLM编程计划似乎可以免费调用付费服务了？"
+  },
+  {
+   "_age": 0.07556242960648148,
+   "ai": {
+    "amount": "GLM Coding Plan 体验卡x3",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "linux.do"
+   },
+   "date": "Sun, 29 Nov 2026 20:04:21 +0000",
+   "date_str": "11-30 04:04",
+   "id": "linux.do-福利羊毛板块:540c17821635",
+   "link": "https://linux.do/t/topic/3270470",
+   "title": "送三张glm的 **GLM Coding Plan 体验卡**"
   }
  ],
  "digest_date": "2026-11-29",
  "feed": [
+  {
+   "ai": {
+    "amount": "GLM Coding Plan 体验卡x3",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "linux.do"
+   },
+   "d": "11-30 04:04",
+   "link": "https://linux.do/t/topic/3270470",
+   "t": "2026-11-29 21:53:21",
+   "title": "送三张glm的 **GLM Coding Plan 体验卡**"
+  },
   {
    "ai": {
     "amount": "免费调用付费服务",
@@ -1019,20 +1049,6 @@
    "link": "https://linux.do/t/topic/3193276",
    "t": "2026-11-17 16:21:12",
    "title": "免费试用Canva可画高级版45天"
-  },
-  {
-   "ai": {
-    "amount": "免费使用权限",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 75,
-    "vendor": "GPT"
-   },
-   "d": "11-17 09:43",
-   "link": "https://linux.do/t/topic/3188455",
-   "t": "2026-11-17 16:21:12",
-   "title": "GPT又有新羊毛？研究人员计划有免费使用权限"
   }
  ],
  "links": {
@@ -1363,6 +1379,7 @@
   "https://linux.do/t/topic/3270066": "1",
   "https://linux.do/t/topic/3270200": "1",
   "https://linux.do/t/topic/3270447": "1",
+  "https://linux.do/t/topic/3270470": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3241,6 +3258,7 @@
   "linux.do-福利羊毛板块:533047283d91": "新人入站一个月 来给前辈们送几个纯公益emby服注册",
   "linux.do-福利羊毛板块:537382862c12": "白嫖咪咕会员1年方法",
   "linux.do-福利羊毛板块:53e78c48f437": "阿里云的11月定制杯垫还有库存可领取",
+  "linux.do-福利羊毛板块:540c17821635": "送三张glm的 **GLM Coding Plan 体验卡**",
   "linux.do-福利羊毛板块:555ab84d5732": "腾子的另一个版本workbuddy，模型全部免费还有k3",
   "linux.do-福利羊毛板块:570b55784818": "Google AI Pro 又有免费领取渠道了",
   "linux.do-福利羊毛板块:584a6a8dcc17": "白嫖cursor搞定！上图！用的被佬友唾弃的edu",
