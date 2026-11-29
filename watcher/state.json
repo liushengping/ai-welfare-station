@@ -142,10 +142,40 @@
    "id": "linux.do-福利羊毛板块:325c6fdf2183",
    "link": "https://linux.do/t/topic/3269741",
    "title": "华硕咕咕嘎嘎领取成功"
+  },
+  {
+   "_age": 0.013101742905092592,
+   "ai": {
+    "amount": "免费开源",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Pymss Studio"
+   },
+   "date": "Sun, 29 Nov 2026 15:08:28 +0000",
+   "date_str": "11-29 23:08",
+   "id": "linux.do-最新:b402283833ac",
+   "link": "https://linux.do/t/topic/3269845",
+   "title": "【开源推广】Pymss Studio：免费开源、跨平台的本地 AI 音乐分轨与混音工具"
   }
  ],
  "digest_date": "2026-11-29",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费开源",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Pymss Studio"
+   },
+   "d": "11-29 23:08",
+   "link": "https://linux.do/t/topic/3269845",
+   "t": "2026-11-29 15:28:18",
+   "title": "【开源推广】Pymss Studio：免费开源、跨平台的本地 AI 音乐分轨与混音工具"
+  },
   {
    "ai": {
     "amount": "咕咕嘎嘎",
@@ -971,20 +1001,6 @@
    "link": "https://linux.do/t/topic/3188376",
    "t": "2026-11-17 16:21:12",
    "title": "【Vomni】分享免费抠图，无水印不限次｜上新Claude Fable 5.2、Gemini 4 Carbon｜留 ID 送人民币3.5元额度"
-  },
-  {
-   "ai": {
-    "amount": "3元",
-    "deadline": null,
-    "start": "2026-11-17 00:00",
-    "urgent": true,
-    "value": 60,
-    "vendor": "流光AI"
-   },
-   "d": "11-17 22:25",
-   "link": "https://linux.do/t/topic/3193089",
-   "t": "2026-11-17 16:21:12",
-   "title": "【富可敌国】【流光AI】11/17｜混元 Hy4 Flash 上新，留 ID 送 3 元"
   }
  ],
  "links": {
@@ -1310,6 +1326,8 @@
   "https://linux.do/t/topic/3269608": "1",
   "https://linux.do/t/topic/3269694": "1",
   "https://linux.do/t/topic/3269741": "1",
+  "https://linux.do/t/topic/3269809": "1",
+  "https://linux.do/t/topic/3269845": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3081,6 +3099,7 @@
   "linux.do-最新:adbb1b4d4ca4": "视频模型中，除了MUSE还有什么能薅羊毛的吗？",
   "linux.do-最新:afbee150a6d8": "智谱的coding plan免费送【7天体验卡】",
   "linux.do-最新:b362af3f36cc": "怎么确定自己claude是否会封 一个免费的用到现在还正常 是不是冲pro就很大概率被封？（普通梯子环境）",
+  "linux.do-最新:b402283833ac": "【开源推广】Pymss Studio：免费开源、跨平台的本地 AI 音乐分轨与混音工具",
   "linux.do-最新:b5711baa72a3": "claude setup-token登录也可以看到限额了",
   "linux.do-最新:b5b29b5141b9": "现在个人用的token订阅, api管理啥的, 是不是magpie最好了",
   "linux.do-最新:b74adbe7668d": "Taotoken coding plan的这个DS 4.1是真的慢啊",
@@ -3248,6 +3267,7 @@
   "linux.do-福利羊毛板块:aa6b1310a404": "zcode刚刚突然推送周末3亿token，大家收到的可以领一波",
   "linux.do-福利羊毛板块:ac05c4182847": "【富可敌国】【OpenLux】11/22｜Qwen4-Max、Seedance 2.5 Flash等上新，留 ID 送 3.5 元",
   "linux.do-福利羊毛板块:addb658eb2a0": "gpt退款流羊毛",
+  "linux.do-福利羊毛板块:ae94c67be360": "已失效 免费1个月vps",
   "linux.do-福利羊毛板块:af854df84f52": "【RelayFor】6Luna不限量，不降汁免费压测",
   "linux.do-福利羊毛板块:b02bf935dcd2": "【RelayFor】我免费辣",
   "linux.do-福利羊毛板块:b7ebe5ef9d90": "【富可敌国】CUN.AI 【限量200份｜首充低至3.55折】实充 $119 拿下 GPT‑6 / Claude Fable 5.1 的 $335 额度！新用户注册就送5.8刀！内附300张兑换码",

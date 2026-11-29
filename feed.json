@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费开源",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Pymss Studio"
+   },
+   "d": "11-29 23:08",
+   "link": "https://linux.do/t/topic/3269845",
+   "t": "2026-11-29 15:28:18",
+   "title": "【开源推广】Pymss Studio：免费开源、跨平台的本地 AI 音乐分轨与混音工具"
+  },
+  {
+   "ai": {
     "amount": "咕咕嘎嘎",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3188376",
    "t": "2026-11-17 16:21:12",
    "title": "【Vomni】分享免费抠图，无水印不限次｜上新Claude Fable 5.2、Gemini 4 Carbon｜留 ID 送人民币3.5元额度"
-  },
-  {
-   "ai": {
-    "amount": "3元",
-    "deadline": null,
-    "start": "2026-11-17 00:00",
-    "urgent": true,
-    "value": 60,
-    "vendor": "流光AI"
-   },
-   "d": "11-17 22:25",
-   "link": "https://linux.do/t/topic/3193089",
-   "t": "2026-11-17 16:21:12",
-   "title": "【富可敌国】【流光AI】11/17｜混元 Hy4 Flash 上新，留 ID 送 3 元"
   }
  ]
 }
