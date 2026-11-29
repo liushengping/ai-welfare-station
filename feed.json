@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费工具",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "SaidSpark"
+   },
+   "d": "11-29 11:14",
+   "link": "https://meta.appinn.net/t/topic/97186",
+   "t": "2026-11-29 03:27:07",
+   "title": "SaidSpark：可以查阅出处的免费名言、格言与谚语检索工具"
+  },
+  {
+   "ai": {
     "amount": "null",
     "deadline": null,
     "start": "2026-12-11 00:00",
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3179397",
    "t": "2026-11-15 19:02:18",
    "title": "vercel提供免费deepseek search与fetch"
-  },
-  {
-   "ai": {
-    "amount": "7天大会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "B站"
-   },
-   "d": "11-15 11:07",
-   "link": "https://www.ithome.com/1/027/289.htm",
-   "t": "2026-11-15 04:25:18",
-   "title": "B站“BLG 夺冠时刻”赠送大会员活动细则公布：可领 7 天、每位用户限领一次"
   }
  ]
 }
