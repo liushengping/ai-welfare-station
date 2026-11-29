@@ -158,10 +158,40 @@
    "id": "linux.do-最新:b402283833ac",
    "link": "https://linux.do/t/topic/3269845",
    "title": "【开源推广】Pymss Studio：免费开源、跨平台的本地 AI 音乐分轨与混音工具"
+  },
+  {
+   "_age": 0.0036901914236111113,
+   "ai": {
+    "amount": "未知",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "kiro"
+   },
+   "date": "Sun, 29 Nov 2026 15:51:20 +0000",
+   "date_str": "11-29 23:51",
+   "id": "linux.do-最新:f750eaf08fc6",
+   "link": "https://linux.do/t/topic/3270066",
+   "title": "感谢佬友，薅到kiro的羊毛了"
   }
  ],
  "digest_date": "2026-11-29",
  "feed": [
+  {
+   "ai": {
+    "amount": "未知",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "kiro"
+   },
+   "d": "11-29 23:51",
+   "link": "https://linux.do/t/topic/3270066",
+   "t": "2026-11-29 15:57:09",
+   "title": "感谢佬友，薅到kiro的羊毛了"
+  },
   {
    "ai": {
     "amount": "免费开源",
@@ -987,20 +1017,6 @@
    "link": "https://linux.do/t/topic/3193251",
    "t": "2026-11-17 16:21:12",
    "title": "免费一级域名一年"
-  },
-  {
-   "ai": {
-    "amount": "3.5元额度",
-    "deadline": null,
-    "start": "2026-11-18 00:00",
-    "urgent": true,
-    "value": 65,
-    "vendor": "Vomni"
-   },
-   "d": "11-17 09:32",
-   "link": "https://linux.do/t/topic/3188376",
-   "t": "2026-11-17 16:21:12",
-   "title": "【Vomni】分享免费抠图，无水印不限次｜上新Claude Fable 5.2、Gemini 4 Carbon｜留 ID 送人民币3.5元额度"
   }
  ],
  "links": {
@@ -1328,6 +1344,7 @@
   "https://linux.do/t/topic/3269741": "1",
   "https://linux.do/t/topic/3269809": "1",
   "https://linux.do/t/topic/3269845": "1",
+  "https://linux.do/t/topic/3270066": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3139,6 +3156,7 @@
   "linux.do-最新:f4f9a749b59d": "11.13 Codex又送重置了?",
   "linux.do-最新:f5e9eb8f6a7a": "1024的活动OrcaTerm免费Pro会员到账了",
   "linux.do-最新:f6b0ddd3eeb9": "Google AI Ultra的额度这么多吗？",
+  "linux.do-最新:f750eaf08fc6": "感谢佬友，薅到kiro的羊毛了",
   "linux.do-最新:f93193fc47a9": "WorkBuddy 美团优惠券是不是额度变低了",
   "linux.do-最新:fb9593863353": "谷歌员工回应白嫖Gemini Ultra事件",
   "linux.do-最新:feea6761b2ba": "codex没使用额度消失？",
