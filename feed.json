@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "free AI Resources",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "AI Leak"
+   },
+   "d": "",
+   "link": "https://aileak.zip/free",
+   "t": "2026-11-29 05:06:29",
+   "title": "AI Leak — Free AI Resources"
+  },
+  {
+   "ai": {
     "amount": "免费工具",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3180912",
    "t": "2026-11-15 19:02:18",
    "title": "【MoonUp API】 AZ GPT 分组 6.2 模型已同步上线, 倍率0.8x。进群回帖送 5 刀，反馈再送 3 刀"
-  },
-  {
-   "ai": {
-    "amount": "deepseek search与fetch",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 5,
-    "vendor": "vercel"
-   },
-   "d": "11-15 13:47",
-   "link": "https://linux.do/t/topic/3179397",
-   "t": "2026-11-15 19:02:18",
-   "title": "vercel提供免费deepseek search与fetch"
   }
  ]
 }
