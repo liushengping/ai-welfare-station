@@ -212,6 +212,34 @@
  "feed": [
   {
    "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
+   "d": "11-30 07:16",
+   "link": "https://linux.do/t/topic/3270558",
+   "t": "2026-11-29 23:20:03",
+   "title": "【公益API】MengMa AI：注册送 100 余额，每天随机加赠保底 30"
+  },
+  {
+   "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
+   "d": "11-30 07:13",
+   "link": "https://linux.do/t/topic/3270553",
+   "t": "2026-11-29 23:20:03",
+   "title": "token用不完又马上要到期你们会怎么办"
+  },
+  {
+   "ai": {
     "amount": "GLM Coding Plan 体验卡x3",
     "deadline": null,
     "start": null,
@@ -1021,34 +1049,6 @@
    "link": "https://linux.do/t/topic/3192752",
    "t": "2026-11-17 16:21:12",
    "title": "Google给Scientist送了6个月Antigravity Ultra"
-  },
-  {
-   "ai": {
-    "amount": "1亿token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 85,
-    "vendor": "哔哩公益站"
-   },
-   "d": "11-17 19:25",
-   "link": "https://linux.do/t/topic/3192214",
-   "t": "2026-11-17 16:21:12",
-   "title": "【哔哩公益站】（试运行）快来挖哔哩的矿，总1亿token"
-  },
-  {
-   "ai": {
-    "amount": "45天",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Canva可画"
-   },
-   "d": "11-17 22:58",
-   "link": "https://linux.do/t/topic/3193276",
-   "t": "2026-11-17 16:21:12",
-   "title": "免费试用Canva可画高级版45天"
   }
  ],
  "links": {
@@ -1382,6 +1382,8 @@
   "https://linux.do/t/topic/3270470": "1",
   "https://linux.do/t/topic/3270527": "1",
   "https://linux.do/t/topic/3270531": "1",
+  "https://linux.do/t/topic/3270553": "1",
+  "https://linux.do/t/topic/3270558": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3122,6 +3124,7 @@
   "linux.do-最新:6dc0f2e3208a": "gpt plus好像把聊天合并额度了",
   "linux.do-最新:6e2fc8880b69": "codex剩余额度在没使用情况下突然从33%降到12%",
   "linux.do-最新:6ee59502bd7e": "请教一下，自己购买的 API 免费分享给佬友算违规推广吗？",
+  "linux.do-最新:6fa713a48954": "token用不完又马上要到期你们会怎么办",
   "linux.do-最新:730a24dbb84d": "免费GPU和服务器焚决，提示词直接给muse即可薅",
   "linux.do-最新:73f01fdf121b": "Gemini任务模式额度更多？",
   "linux.do-最新:7511842ee678": "Openai正在向部分plus和所有team用户推送Dots",
@@ -3300,6 +3303,7 @@
   "linux.do-福利羊毛板块:8252198ce764": "【富可敌国】PQH｜CCMAX 0注入现签 1.75x，可蒸馏、可溯源、能给管理｜支持 Fable 5.2｜新用户留 ID 送 $3",
   "linux.do-福利羊毛板块:826bc7cba948": "佬友们平时更习惯怎么付款？支付方式征集｜Linux.do 新用户注册送 $10 Token",
   "linux.do-福利羊毛板块:82cf160c7843": "联通云 免费云桌面4C8G（1个月）、ECS 2C4G 50G 3M ¥11.11 6个月",
+  "linux.do-福利羊毛板块:839c91f98b48": "【公益API】MengMa AI：注册送 100 余额，每天随机加赠保底 30",
   "linux.do-福利羊毛板块:859131f4a9c4": "众安银行lv2拼团， anonaddy.com 域名群组认证免费领实体卡",
   "linux.do-福利羊毛板块:86a4039773ef": "numes.ai多个模型限时免费（超级慢，分享给有能者用）",
   "linux.do-福利羊毛板块:88471d57ed72": "numes.ai多个模型限时免费（很慢很慢经常503）",
