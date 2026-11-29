@@ -174,10 +174,40 @@
    "id": "linux.do-最新:f750eaf08fc6",
    "link": "https://linux.do/t/topic/3270066",
    "title": "感谢佬友，薅到kiro的羊毛了"
+  },
+  {
+   "_age": 0.0049158142245370375,
+   "ai": {
+    "amount": "免费调用付费服务",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "GLM"
+   },
+   "date": "Sun, 29 Nov 2026 19:23:33 +0000",
+   "date_str": "11-30 03:23",
+   "id": "linux.do-福利羊毛板块:aba115bf13e6",
+   "link": "https://linux.do/t/topic/3270447",
+   "title": "GLM编程计划似乎可以免费调用付费服务了？"
   }
  ],
  "digest_date": "2026-11-29",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费调用付费服务",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "GLM"
+   },
+   "d": "11-30 03:23",
+   "link": "https://linux.do/t/topic/3270447",
+   "t": "2026-11-29 19:30:51",
+   "title": "GLM编程计划似乎可以免费调用付费服务了？"
+  },
   {
    "ai": {
     "amount": "未知",
@@ -1003,20 +1033,6 @@
    "link": "https://linux.do/t/topic/3188455",
    "t": "2026-11-17 16:21:12",
    "title": "GPT又有新羊毛？研究人员计划有免费使用权限"
-  },
-  {
-   "ai": {
-    "amount": "一级域名一年",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": ""
-   },
-   "d": "11-17 22:55",
-   "link": "https://linux.do/t/topic/3193251",
-   "t": "2026-11-17 16:21:12",
-   "title": "免费一级域名一年"
   }
  ],
  "links": {
@@ -1346,6 +1362,7 @@
   "https://linux.do/t/topic/3269845": "1",
   "https://linux.do/t/topic/3270066": "1",
   "https://linux.do/t/topic/3270200": "1",
+  "https://linux.do/t/topic/3270447": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3285,6 +3302,7 @@
   "linux.do-福利羊毛板块:a674d3055444": "【哔哩公益站】（试运行）快来挖哔哩的矿，总1亿token",
   "linux.do-福利羊毛板块:a9d9406c4301": "【哔哩公益站】快来挖哔哩的矿，100M永久额度",
   "linux.do-福利羊毛板块:aa6b1310a404": "zcode刚刚突然推送周末3亿token，大家收到的可以领一波",
+  "linux.do-福利羊毛板块:aba115bf13e6": "GLM编程计划似乎可以免费调用付费服务了？",
   "linux.do-福利羊毛板块:ac05c4182847": "【富可敌国】【OpenLux】11/22｜Qwen4-Max、Seedance 2.5 Flash等上新，留 ID 送 3.5 元",
   "linux.do-福利羊毛板块:addb658eb2a0": "gpt退款流羊毛",
   "linux.do-福利羊毛板块:ae94c67be360": "已失效 免费1个月vps",

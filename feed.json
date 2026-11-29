@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费调用付费服务",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "GLM"
+   },
+   "d": "11-30 03:23",
+   "link": "https://linux.do/t/topic/3270447",
+   "t": "2026-11-29 19:30:51",
+   "title": "GLM编程计划似乎可以免费调用付费服务了？"
+  },
+  {
+   "ai": {
     "amount": "未知",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3188455",
    "t": "2026-11-17 16:21:12",
    "title": "GPT又有新羊毛？研究人员计划有免费使用权限"
-  },
-  {
-   "ai": {
-    "amount": "一级域名一年",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": ""
-   },
-   "d": "11-17 22:55",
-   "link": "https://linux.do/t/topic/3193251",
-   "t": "2026-11-17 16:21:12",
-   "title": "免费一级域名一年"
   }
  ]
 }
