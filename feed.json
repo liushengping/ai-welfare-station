@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "咕咕嘎嘎",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "华硕"
+   },
+   "d": "11-29 22:46",
+   "link": "https://linux.do/t/topic/3269741",
+   "t": "2026-11-29 14:58:05",
+   "title": "华硕咕咕嘎嘎领取成功"
+  },
+  {
+   "ai": {
     "amount": "5$",
     "deadline": null,
     "start": "2026-11-29 00:00",
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3193089",
    "t": "2026-11-17 16:21:12",
    "title": "【富可敌国】【流光AI】11/17｜混元 Hy4 Flash 上新，留 ID 送 3 元"
-  },
-  {
-   "ai": {
-    "amount": "三个月小艺AI会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "华为"
-   },
-   "d": "11-17 14:50",
-   "link": "https://www.ithome.com/1/028/253.htm",
-   "t": "2026-11-17 07:04:50",
-   "title": "华为 MateBook 鸿蒙电脑“鸿蒙有礼”权益上新，可免费领三个月标准版小艺 AI 会员"
   }
  ]
 }

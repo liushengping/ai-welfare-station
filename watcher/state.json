@@ -126,10 +126,40 @@
    "id": "linux.do-福利羊毛板块:440f1f0e2dab",
    "link": "https://linux.do/t/topic/3269525",
    "title": "【富可敌国】【LLMlux】11/29｜Gemini 4 Neon、Gemini 3.8 Flash等上新，留 ID 送 3 元"
+  },
+  {
+   "_age": 0.007701514502314814,
+   "ai": {
+    "amount": "咕咕嘎嘎",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "华硕"
+   },
+   "date": "Sun, 29 Nov 2026 14:46:43 +0000",
+   "date_str": "11-29 22:46",
+   "id": "linux.do-福利羊毛板块:325c6fdf2183",
+   "link": "https://linux.do/t/topic/3269741",
+   "title": "华硕咕咕嘎嘎领取成功"
   }
  ],
  "digest_date": "2026-11-29",
  "feed": [
+  {
+   "ai": {
+    "amount": "咕咕嘎嘎",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "华硕"
+   },
+   "d": "11-29 22:46",
+   "link": "https://linux.do/t/topic/3269741",
+   "t": "2026-11-29 14:58:05",
+   "title": "华硕咕咕嘎嘎领取成功"
+  },
   {
    "ai": {
     "amount": "5$",
@@ -955,20 +985,6 @@
    "link": "https://linux.do/t/topic/3193089",
    "t": "2026-11-17 16:21:12",
    "title": "【富可敌国】【流光AI】11/17｜混元 Hy4 Flash 上新，留 ID 送 3 元"
-  },
-  {
-   "ai": {
-    "amount": "三个月小艺AI会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "华为"
-   },
-   "d": "11-17 14:50",
-   "link": "https://www.ithome.com/1/028/253.htm",
-   "t": "2026-11-17 07:04:50",
-   "title": "华为 MateBook 鸿蒙电脑“鸿蒙有礼”权益上新，可免费领三个月标准版小艺 AI 会员"
   }
  ],
  "links": {
@@ -1293,6 +1309,7 @@
   "https://linux.do/t/topic/3269544": "1",
   "https://linux.do/t/topic/3269608": "1",
   "https://linux.do/t/topic/3269694": "1",
+  "https://linux.do/t/topic/3269741": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3142,6 +3159,7 @@
   "linux.do-福利羊毛板块:2f66010774c9": "请问哪里有免费的千问大模型的 API 或者公益站呢？",
   "linux.do-福利羊毛板块:2f7f640d3264": "【LV中转】周五了，福利接着送：充值 8.8 折，10 元免费额度别漏领！周末快乐！",
   "linux.do-福利羊毛板块:3096a0074620": "【MoonUp API】 AZ GPT 分组 6.2 模型已同步上线, 倍率0.8x。进群回帖送 5 刀，反馈再送 3 刀",
+  "linux.do-福利羊毛板块:325c6fdf2183": "华硕咕咕嘎嘎领取成功",
   "linux.do-福利羊毛板块:33033c6f31f8": "免费试用Canva可画高级版45天",
   "linux.do-福利羊毛板块:352ca9e28b30": "deepseek api176元额度发不出来(已结束)",
   "linux.do-福利羊毛板块:35c5d97c75c0": "假如blg夺冠，b站138送一年大会员年卡",
