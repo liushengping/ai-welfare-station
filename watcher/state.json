@@ -1,215 +1,21 @@
 {
- "digest": [
-  {
-   "_age": null,
-   "ai": {
-    "amount": "free AI Resources",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "AI Leak"
-   },
-   "date_str": "",
-   "id": "TG-白嫖分享社:529489aef1a3",
-   "link": "https://aileak.zip/free",
-   "title": "AI Leak — Free AI Resources"
-  },
-  {
-   "_age": 0.27636801247685183,
-   "ai": {
-    "amount": "5$",
-    "deadline": null,
-    "start": "2026-11-29 00:00",
-    "urgent": false,
-    "value": 40,
-    "vendor": "daNew ai"
-   },
-   "date": "Sun, 29 Nov 2026 08:04:28 +0000",
-   "date_str": "11-29 16:04",
-   "id": "linux.do-福利羊毛板块:9ecda7f2a25d",
-   "link": "https://linux.do/t/topic/3267878",
-   "title": "【富可敌国】daNew ai 上线daNew中转，gpt、claude、gemini一应俱全，评论区回复ID，即可送5$，gpt最低0.06"
-  },
-  {
-   "_age": 0.2382661603125,
-   "ai": {
-    "amount": "10,000+刀",
-    "deadline": null,
-    "start": "2026-11-29 00:00",
-    "urgent": false,
-    "value": 35,
-    "vendor": "Crab AI"
-   },
-   "date": "Sun, 29 Nov 2026 08:59:20 +0000",
-   "date_str": "11-29 16:59",
-   "id": "linux.do-福利羊毛板块:078d7ed8cd46",
-   "link": "https://linux.do/t/topic/3268153",
-   "title": "【Crab AI 福利第6弹】再送 10,000+ 刀 OpenAI 官渠- standard渠道额度｜🥚鸡蛋不烧心｜回帖留 UID 领 5 刀，新用户入群至高 10 刀｜Plus 代充低至 115 元/月｜全渠道稳定运营"
-  },
-  {
-   "_age": 0.2373055120949074,
-   "ai": {
-    "amount": "$3",
-    "deadline": null,
-    "start": "2026-11-29 00:00",
-    "urgent": false,
-    "value": 30,
-    "vendor": "FastAI"
-   },
-   "date": "Sun, 29 Nov 2026 09:00:43 +0000",
-   "date_str": "11-29 17:00",
-   "id": "linux.do-福利羊毛板块:14e292b3577d",
-   "link": "https://linux.do/t/topic/3268166",
-   "title": "【FastAI】AI中转老品牌，B端企业客户长期信赖，合同开票清单支持，C端后台自助开票 | 做全网最稳Claude ccmax | L站注册自动送3$，评论再送3$ |国模Deepsekk/GLM/Kimi/Doubao/Qwen/Hy包满血低价 | 视频生图圈模型（第一主贴）"
-  },
-  {
-   "_age": 0.14889116005787037,
-   "ai": {
-    "amount": "$1",
-    "deadline": null,
-    "start": "2026-11-29 00:00",
-    "urgent": false,
-    "value": 25,
-    "vendor": "fun123.ai"
-   },
-   "date": "Sun, 29 Nov 2026 11:08:02 +0000",
-   "date_str": "11-29 19:08",
-   "id": "linux.do-福利羊毛板块:897534453bf9",
-   "link": "https://linux.do/t/topic/3268768",
-   "title": "[富可敌国] fun123.ai：Claude Opus 5.5 最低 1.4 折、Codex 最低 0.7 折，注册送 $1、进群再送 $1、首充满 ¥30 再送 $1"
-  },
-  {
-   "_age": 0.08387958560185185,
-   "ai": {
-    "amount": "3个月",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 20,
-    "vendor": "Gemini Pro"
-   },
-   "date": "Sun, 29 Nov 2026 12:41:39 +0000",
-   "date_str": "11-29 20:41",
-   "id": "linux.do-福利羊毛板块:50f247ddd3f4",
-   "link": "https://linux.do/t/topic/3269182",
-   "title": "【门槛有点高，用处不大】【coursera】免费领 3 个月 Gemini Pro"
-  },
-  {
-   "_age": 0.14508328961805556,
-   "ai": {
-    "amount": "2～20元/天",
-    "deadline": null,
-    "start": "2026-11-29 00:00",
-    "urgent": false,
-    "value": 15,
-    "vendor": "RunToken"
-   },
-   "date": "Sun, 29 Nov 2026 11:13:31 +0000",
-   "date_str": "11-29 19:13",
-   "id": "linux.do-福利羊毛板块:cf58b06f4811",
-   "link": "https://linux.do/t/topic/3268791",
-   "title": "送1000000刀为止，原 FoxCode 已焕新 RunToken，每天签到领 2～20 元，评论领10元"
-  },
-  {
-   "_age": 0.028694400266203703,
-   "ai": {
-    "amount": "3元",
-    "deadline": null,
-    "start": "2026-11-29 00:00",
-    "urgent": false,
-    "value": 10,
-    "vendor": "Gemini"
-   },
-   "date": "Sun, 29 Nov 2026 14:01:07 +0000",
-   "date_str": "11-29 22:01",
-   "id": "linux.do-福利羊毛板块:440f1f0e2dab",
-   "link": "https://linux.do/t/topic/3269525",
-   "title": "【富可敌国】【LLMlux】11/29｜Gemini 4 Neon、Gemini 3.8 Flash等上新，留 ID 送 3 元"
-  },
-  {
-   "_age": 0.007701514502314814,
-   "ai": {
-    "amount": "咕咕嘎嘎",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "华硕"
-   },
-   "date": "Sun, 29 Nov 2026 14:46:43 +0000",
-   "date_str": "11-29 22:46",
-   "id": "linux.do-福利羊毛板块:325c6fdf2183",
-   "link": "https://linux.do/t/topic/3269741",
-   "title": "华硕咕咕嘎嘎领取成功"
-  },
-  {
-   "_age": 0.013101742905092592,
-   "ai": {
-    "amount": "免费开源",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Pymss Studio"
-   },
-   "date": "Sun, 29 Nov 2026 15:08:28 +0000",
-   "date_str": "11-29 23:08",
-   "id": "linux.do-最新:b402283833ac",
-   "link": "https://linux.do/t/topic/3269845",
-   "title": "【开源推广】Pymss Studio：免费开源、跨平台的本地 AI 音乐分轨与混音工具"
-  },
-  {
-   "_age": 0.0036901914236111113,
-   "ai": {
-    "amount": "未知",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "kiro"
-   },
-   "date": "Sun, 29 Nov 2026 15:51:20 +0000",
-   "date_str": "11-29 23:51",
-   "id": "linux.do-最新:f750eaf08fc6",
-   "link": "https://linux.do/t/topic/3270066",
-   "title": "感谢佬友，薅到kiro的羊毛了"
-  },
-  {
-   "_age": 0.0049158142245370375,
-   "ai": {
-    "amount": "免费调用付费服务",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "GLM"
-   },
-   "date": "Sun, 29 Nov 2026 19:23:33 +0000",
-   "date_str": "11-30 03:23",
-   "id": "linux.do-福利羊毛板块:aba115bf13e6",
-   "link": "https://linux.do/t/topic/3270447",
-   "title": "GLM编程计划似乎可以免费调用付费服务了？"
-  },
-  {
-   "_age": 0.07556242960648148,
-   "ai": {
-    "amount": "GLM Coding Plan 体验卡x3",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "linux.do"
-   },
-   "date": "Sun, 29 Nov 2026 20:04:21 +0000",
-   "date_str": "11-30 04:04",
-   "id": "linux.do-福利羊毛板块:540c17821635",
-   "link": "https://linux.do/t/topic/3270470",
-   "title": "送三张glm的 **GLM Coding Plan 体验卡**"
-  }
- ],
- "digest_date": "2026-11-29",
+ "digest": [],
+ "digest_date": "2026-11-30",
  "feed": [
+  {
+   "ai": {
+    "amount": "5000",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 1950,
+    "vendor": "Gemini GPT"
+   },
+   "d": "11-30 08:55",
+   "link": "https://linux.do/t/topic/3270758",
+   "t": "2026-11-30 01:01:49",
+   "title": "《公益推广》Gemini GPT key额度5000"
+  },
   {
    "ai": {
     "amount": null,
@@ -1035,20 +841,6 @@
    "link": "https://linux.do/t/topic/3189419",
    "t": "2026-11-17 16:21:12",
    "title": "杀疯了！满血GPT低至0.06倍率，缓存90%+，ClaudeCode / Codex稳定通道，新人送6刀额度！"
-  },
-  {
-   "ai": {
-    "amount": "6个月Antigravity Ultra",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "Google"
-   },
-   "d": "11-17 21:19",
-   "link": "https://linux.do/t/topic/3192752",
-   "t": "2026-11-17 16:21:12",
-   "title": "Google给Scientist送了6个月Antigravity Ultra"
   }
  ],
  "links": {
@@ -1386,6 +1178,8 @@
   "https://linux.do/t/topic/3270558": "1",
   "https://linux.do/t/topic/3270567": "1",
   "https://linux.do/t/topic/3270568": "1",
+  "https://linux.do/t/topic/3270706": "1",
+  "https://linux.do/t/topic/3270758": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2308,6 +2102,7 @@
   "https://www.ithome.com/1/034/206.htm": "1",
   "https://www.ithome.com/1/034/273.htm": "1",
   "https://www.ithome.com/1/034/276.htm": "1",
+  "https://www.ithome.com/1/034/278.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2663,6 +2458,7 @@
   "IT之家:727cdfa43671": "小米 Civi 4 Pro、REDMI K70 手机新增电池升级服务，限时 8 折 151.2 元",
   "IT之家:72f73e30a1bb": "被禁四年多后《Free Fire》印度本地化版本回归上线，加入游戏时长限制与消费上限",
   "IT之家:7319a6626483": "沃尔沃把人形机器人送进工厂：先学干活，明年年中正式上岗",
+  "IT之家:735a9dfd6540": "价值 1950 美元，英特尔将送出一台《乐高蝙蝠侠：黑暗骑士之遗》定制游戏 PC",
   "IT之家:73eb6c35f209": "百灵大模型 Ling 3.2 Flash 发布：蚂蚁自测超越 Claude Opus 5，前两周限时免费",
   "IT之家:741f18fb03a6": "豆包再次面向用户推出免费额度活动：累计签到 30 天可得 8800 额度、新用户免费领一个月订阅",
   "IT之家:74e7cd16ee28": "网传“新疆禾木景区野生猴群下山抢手机”，官方回应“系 AI 生成，当地不存在猴群栖息活动”",
@@ -3228,6 +3024,7 @@
   "linux.do-福利羊毛板块:134cafb0776d": "【结束等下次】刚才没加公益推广，重新发布一下，公益免费爽蹬GPT",
   "linux.do-福利羊毛板块:14b716f4d9db": "免费麦当劳琵琶腿",
   "linux.do-福利羊毛板块:14e292b3577d": "【FastAI】AI中转老品牌，B端企业客户长期信赖，合同开票清单支持，C端后台自助开票 | 做全网最稳Claude ccmax | L站注册自动送3$，评论再送3$ |国模Deepsekk/GLM/Kimi/Doubao/Qwen/Hy包满血低价 | 视频生图圈模型（第一主贴）",
+  "linux.do-福利羊毛板块:169c9d298d11": "【富可敌国】【崇澈ChongChe Api 】｜100+ 模型 · 倍率 0.1x起 L站佬们最高获$10额度 【可对公，可开票】",
   "linux.do-福利羊毛板块:16f641eca4ad": "OpenCode又能免费玩长猫2.5了!",
   "linux.do-福利羊毛板块:1720a57d1629": "【PM公益站】抽10个10＄额度兑换码",
   "linux.do-福利羊毛板块:188ca2ce929f": "【富可敌国】白嫖 $1.5 先测！spiderai Claude 全部分组 24h 可用率 100%，首字 1.5 秒起｜Gemini新货 已上架",
@@ -3303,6 +3100,7 @@
   "linux.do-福利羊毛板块:762928512c48": "2G 内存免费容器 Uppcoder，不绑卡，常驻不休眠",
   "linux.do-福利羊毛板块:7868924c5513": "【Vomni】分享免费抠图，无水印不限次｜上新Claude Fable 5.2、Gemini 4 Carbon｜留 ID 送人民币3.5元额度",
   "linux.do-福利羊毛板块:78a7fec258e5": "zcode周末撒福利了",
+  "linux.do-福利羊毛板块:79f745f66c7e": "《公益推广》Gemini GPT key额度5000",
   "linux.do-福利羊毛板块:7ba509712085": "【富可敌国】VelaMost双十一活动层层加码！佬友专属评论ID送$5，注册自动到账$2，加qq群再送$2！充100送100！快来薅羊毛！",
   "linux.do-福利羊毛板块:7bd07492a5a8": "浙江中行手机银行小羊毛",
   "linux.do-福利羊毛板块:7c3ea048f3b9": "Epic 喜加二：《天空奇兵》《星界战士》游戏免费领取",

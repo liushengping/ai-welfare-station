@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "5000",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 1950,
+    "vendor": "Gemini GPT"
+   },
+   "d": "11-30 08:55",
+   "link": "https://linux.do/t/topic/3270758",
+   "t": "2026-11-30 01:01:49",
+   "title": "《公益推广》Gemini GPT key额度5000"
+  },
+  {
+   "ai": {
     "amount": null,
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3189419",
    "t": "2026-11-17 16:21:12",
    "title": "杀疯了！满血GPT低至0.06倍率，缓存90%+，ClaudeCode / Codex稳定通道，新人送6刀额度！"
-  },
-  {
-   "ai": {
-    "amount": "6个月Antigravity Ultra",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "Google"
-   },
-   "d": "11-17 21:19",
-   "link": "https://linux.do/t/topic/3192752",
-   "t": "2026-11-17 16:21:12",
-   "title": "Google给Scientist送了6个月Antigravity Ultra"
   }
  ]
 }
