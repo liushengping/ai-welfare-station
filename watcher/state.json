@@ -63,10 +63,40 @@
    "id": "linux.do-福利羊毛板块:cc009f3b7243",
    "link": "https://linux.do/t/topic/3271189",
    "title": "【富可敌国】Gemini 4 Argon / Carbon / Hydrogen / Neon 稳定调用，GPT / Claude / Grok 等也能用，支持企业开票，新用户评论送 ¥3"
+  },
+  {
+   "_age": 0.00808252181712963,
+   "ai": {
+    "amount": "3.3元",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Vomni"
+   },
+   "date": "Mon, 30 Nov 2026 03:02:47 +0000",
+   "date_str": "11-30 11:02",
+   "id": "linux.do-福利羊毛板块:7e45309730f7",
+   "link": "https://linux.do/t/topic/3271747",
+   "title": "【Vomni】留 ID 领 3.3 元｜一只猫变 6 格连贯分镜，预设点选即可，不用手写提示词，抠图免费不限次"
   }
  ],
  "digest_date": "2026-11-30",
  "feed": [
+  {
+   "ai": {
+    "amount": "3.3元",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Vomni"
+   },
+   "d": "11-30 11:02",
+   "link": "https://linux.do/t/topic/3271747",
+   "t": "2026-11-30 03:15:30",
+   "title": "【Vomni】留 ID 领 3.3 元｜一只猫变 6 格连贯分镜，预设点选即可，不用手写提示词，抠图免费不限次"
+  },
   {
    "ai": {
     "amount": "1000额度",
@@ -892,20 +922,6 @@
    "link": "https://meta.appinn.net/t/topic/96226",
    "t": "2026-11-18 05:35:14",
    "title": "〖开发者自荐〗Bazi Diff 免费八字排盘，征集试用反馈"
-  },
-  {
-   "ai": {
-    "amount": "200刀",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "OpenCode Go"
-   },
-   "d": "11-18 04:39",
-   "link": "https://linux.do/t/topic/3194142",
-   "t": "2026-11-17 20:41:32",
-   "title": "opencode go 10刀的GLM5.3额度提升到 200刀, 和 glm coding plan lite 哪个更香"
   }
  ],
  "links": {
@@ -1263,6 +1279,10 @@
   "https://linux.do/t/topic/3271667": "1",
   "https://linux.do/t/topic/3271711": "1",
   "https://linux.do/t/topic/3271713": "1",
+  "https://linux.do/t/topic/3271747": "1",
+  "https://linux.do/t/topic/3271838": "1",
+  "https://linux.do/t/topic/3271849": "1",
+  "https://linux.do/t/topic/3271853": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2996,6 +3016,8 @@
   "linux.do-最新:359f3616b6f6": "这个额度感觉我这24X才刚好够用",
   "linux.do-最新:36a401da96cf": "aistudio 可以免费使用 Gemini 4 Hydrogen 了",
   "linux.do-最新:36b6959c60f7": "甲骨文的新加坡免费主机有移动用户在用吗？",
+  "linux.do-最新:376f7f907549": "关于workbuddy推送信息给WX的问题",
+  "linux.do-最新:3832d7504a28": "Gemini和Antigravity的额度是分开的吗？",
   "linux.do-最新:3e5f959a8e65": "11.11 刚入手了小米A75寸电视, 马上到货，佬们有没有推荐的应用可以免费用的，也可以帮我看下买贵了吗，带安装和挂件",
   "linux.do-最新:3f2bff9646d1": "【求助】老马送的 grok bot 网速很快，能用来给我当节点刷刷网页视频吗",
   "linux.do-最新:41854aa7724c": "刚配置了两个账号到cpa,还没开始用，额度就没了。",
@@ -3010,6 +3032,7 @@
   "linux.do-最新:5942e8d8c6ca": "谷歌5x和20x的差距好大啊 5x的额度消耗非常快 20x的用不完",
   "linux.do-最新:5b65ae5e936c": "还有福利站可以去吗",
   "linux.do-最新:5b70166f818b": "券商万一免五开户！【联名】[Sidrune AI中转站]低至0.13/刀，评论留id送额度！新老用户都送！",
+  "linux.do-最新:5cd3602f5587": "magpie不显示agy额度了，大家现在用的啥？",
   "linux.do-最新:5ec21ed1ede3": "微软发布的token消耗优化插件TokenEconomizer有佬体验过吗",
   "linux.do-最新:5f90a3e97b40": "为什么我的Codex有2000多美刀的额度？",
   "linux.do-最新:60de5b35ff5c": "悲，workbuddy的hy3&4结束免费了",
@@ -3205,6 +3228,7 @@
   "linux.do-福利羊毛板块:7bd07492a5a8": "浙江中行手机银行小羊毛",
   "linux.do-福利羊毛板块:7c3ea048f3b9": "Epic 喜加二：《天空奇兵》《星界战士》游戏免费领取",
   "linux.do-福利羊毛板块:7ccf1847852b": "找的哈基米的渠道，目前额度无限制",
+  "linux.do-福利羊毛板块:7e45309730f7": "【Vomni】留 ID 领 3.3 元｜一只猫变 6 格连贯分镜，预设点选即可，不用手写提示词，抠图免费不限次",
   "linux.do-福利羊毛板块:8012c5aa1860": "cursor又送羊毛了？",
   "linux.do-福利羊毛板块:80cdd35bfb73": "快讯，智谱又发3亿token",
   "linux.do-福利羊毛板块:8252198ce764": "【富可敌国】PQH｜CCMAX 0注入现签 1.75x，可蒸馏、可溯源、能给管理｜支持 Fable 5.2｜新用户留 ID 送 $3",

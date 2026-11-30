@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "3.3元",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Vomni"
+   },
+   "d": "11-30 11:02",
+   "link": "https://linux.do/t/topic/3271747",
+   "t": "2026-11-30 03:15:30",
+   "title": "【Vomni】留 ID 领 3.3 元｜一只猫变 6 格连贯分镜，预设点选即可，不用手写提示词，抠图免费不限次"
+  },
+  {
+   "ai": {
     "amount": "1000额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://meta.appinn.net/t/topic/96226",
    "t": "2026-11-18 05:35:14",
    "title": "〖开发者自荐〗Bazi Diff 免费八字排盘，征集试用反馈"
-  },
-  {
-   "ai": {
-    "amount": "200刀",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "OpenCode Go"
-   },
-   "d": "11-18 04:39",
-   "link": "https://linux.do/t/topic/3194142",
-   "t": "2026-11-17 20:41:32",
-   "title": "opencode go 10刀的GLM5.3额度提升到 200刀, 和 glm coding plan lite 哪个更香"
   }
  ]
 }
