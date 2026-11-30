@@ -15,10 +15,100 @@
    "id": "linux.do-最新:5b70166f818b",
    "link": "https://linux.do/t/topic/3270802",
    "title": "券商万一免五开户！【联名】[Sidrune AI中转站]低至0.13/刀，评论留id送额度！新老用户都送！"
+  },
+  {
+   "_age": 0.020508720798611112,
+   "ai": {
+    "amount": "1000额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "豆包工作"
+   },
+   "date": "Mon, 30 Nov 2026 01:30:58 +0000",
+   "date_str": "11-30 09:30",
+   "id": "linux.do-福利羊毛板块:826039819478",
+   "link": "https://linux.do/t/topic/3270956",
+   "title": "豆包工作入职礼——1000额度（直接领）+瑞幸咖啡券（需拉新）"
+  },
+  {
+   "_age": 0.00418978886574074,
+   "ai": {
+    "amount": "额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 15,
+    "vendor": "Sidrune AI"
+   },
+   "date": "Mon, 30 Nov 2026 01:54:28 +0000",
+   "date_str": "11-30 09:54",
+   "id": "linux.do-最新:1c501ec93bda",
+   "link": "https://linux.do/t/topic/3271150",
+   "title": "证券万一免五开户！【联名】[Sidrune AI中转站]低至0.13/刀，评论留id送额度！新老用户都送！"
+  },
+  {
+   "_age": 0.0010642756597222223,
+   "ai": {
+    "amount": "¥3",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Gemini"
+   },
+   "date": "Mon, 30 Nov 2026 01:58:58 +0000",
+   "date_str": "11-30 09:58",
+   "id": "linux.do-福利羊毛板块:cc009f3b7243",
+   "link": "https://linux.do/t/topic/3271189",
+   "title": "【富可敌国】Gemini 4 Argon / Carbon / Hydrogen / Neon 稳定调用，GPT / Claude / Grok 等也能用，支持企业开票，新用户评论送 ¥3"
   }
  ],
  "digest_date": "2026-11-30",
  "feed": [
+  {
+   "ai": {
+    "amount": "1000额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "豆包工作"
+   },
+   "d": "11-30 09:30",
+   "link": "https://linux.do/t/topic/3270956",
+   "t": "2026-11-30 02:02:23",
+   "title": "豆包工作入职礼——1000额度（直接领）+瑞幸咖啡券（需拉新）"
+  },
+  {
+   "ai": {
+    "amount": "额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 15,
+    "vendor": "Sidrune AI"
+   },
+   "d": "11-30 09:54",
+   "link": "https://linux.do/t/topic/3271150",
+   "t": "2026-11-30 02:02:23",
+   "title": "证券万一免五开户！【联名】[Sidrune AI中转站]低至0.13/刀，评论留id送额度！新老用户都送！"
+  },
+  {
+   "ai": {
+    "amount": "¥3",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Gemini"
+   },
+   "d": "11-30 09:58",
+   "link": "https://linux.do/t/topic/3271189",
+   "t": "2026-11-30 02:02:23",
+   "title": "【富可敌国】Gemini 4 Argon / Carbon / Hydrogen / Neon 稳定调用，GPT / Claude / Grok 等也能用，支持企业开票，新用户评论送 ¥3"
+  },
   {
    "ai": {
     "amount": "额度",
@@ -816,48 +906,6 @@
    "link": "https://linux.do/t/topic/3194142",
    "t": "2026-11-17 20:41:32",
    "title": "opencode go 10刀的GLM5.3额度提升到 200刀, 和 glm coding plan lite 哪个更香"
-  },
-  {
-   "ai": {
-    "amount": "1个月免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Google"
-   },
-   "d": "11-18 03:57",
-   "link": "https://linux.do/t/topic/3194123",
-   "t": "2026-11-17 20:12:56",
-   "title": "佬 ，白嫖 Google Ultra 1个月 需要用什么卡呢？"
-  },
-  {
-   "ai": {
-    "amount": "Gemini Ultra 0元试用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Google"
-   },
-   "d": "11-18 01:03",
-   "link": "https://linux.do/t/topic/3193809",
-   "t": "2026-11-17 17:05:19",
-   "title": "Gemini Ultra 0元羊毛这波，如果放在国内互联网会如何处罚涉事部门？"
-  },
-  {
-   "ai": {
-    "amount": "100刀",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 95,
-    "vendor": "GPT"
-   },
-   "d": "11-18 00:36",
-   "link": "https://linux.do/t/topic/3193716",
-   "t": "2026-11-17 16:50:29",
-   "title": "gpt发放100刀的api额度"
   }
  ],
  "links": {
@@ -1199,8 +1247,16 @@
   "https://linux.do/t/topic/3270758": "1",
   "https://linux.do/t/topic/3270802": "1",
   "https://linux.do/t/topic/3270824": "1",
+  "https://linux.do/t/topic/3270956": "1",
   "https://linux.do/t/topic/3271023": "1",
   "https://linux.do/t/topic/3271024": "1",
+  "https://linux.do/t/topic/3271080": "1",
+  "https://linux.do/t/topic/3271119": "1",
+  "https://linux.do/t/topic/3271131": "1",
+  "https://linux.do/t/topic/3271150": "1",
+  "https://linux.do/t/topic/3271161": "1",
+  "https://linux.do/t/topic/3271189": "1",
+  "https://linux.do/t/topic/3271194": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2913,9 +2969,11 @@
   "linux.do-最新:1445222cb62c": "临睡觉看到佬们发 token，一下子熬到现在，洗澡睡觉",
   "linux.do-最新:14689c1f7b84": "关于gemini ultra家庭组，这个额度是谁抢到的多就用的多吗？",
   "linux.do-最新:155870625fcc": "佬 ，白嫖 Google Ultra 1个月 需要用什么卡呢？",
+  "linux.do-最新:15dcf96b8f42": "周末实测 Gemini：一天把 Windows 本地 AI 会议翻译工具移植到了安卓端（免费开源）",
   "linux.do-最新:1a6f2f9bde64": "问下各位佬gpt订阅到期了里面的credit还能用高级模型吗？",
   "linux.do-最新:1ba6d47a1daa": "gpt plus、claude pro、gemimi pro 谁的额度最多",
   "linux.do-最新:1bc62b96147c": "[Adal AI] Adal AI Agent 试运营，自研 AI Agent，注册就送 2$",
+  "linux.do-最新:1c501ec93bda": "证券万一免五开户！【联名】[Sidrune AI中转站]低至0.13/刀，评论留id送额度！新老用户都送！",
   "linux.do-最新:1fa600f4a8bf": "cline-pass 一个月额度蹬完，汇报一下用量给大家参考",
   "linux.do-最新:270bc5f51f28": "gpt发放100刀的api额度",
   "linux.do-最新:2a9b57ee5968": "现在还有什么白嫖token的渠道呢",
@@ -3015,6 +3073,7 @@
   "linux.do-最新:dc2bbfb2492f": "天杀的claude，连free号都不放过，ip纯净，时区都正常",
   "linux.do-最新:ddd2bf705cdb": "Claude Desktop MCP占用token巨大？",
   "linux.do-最新:e0124891dc68": "听说Devin里面的Claude额度是除了Claude官方以外最多的？",
+  "linux.do-最新:e2c59d662756": "求问：学生认证被杀了后只给 Plus 免费一年，Pro 要 $8.99/月，还有更便宜的路子吗？",
   "linux.do-最新:e307f69f5157": "PLUS 和 TEAM已经推送6.2 都来测测耐用不",
   "linux.do-最新:e836ac2ab37b": "666 opencode的deepseek额度涨上去了",
   "linux.do-最新:e95566c41af1": "用Gemini 4 Hydrogen周额度消耗好快啊",
@@ -3022,8 +3081,10 @@
   "linux.do-最新:f027f204d3e5": "原来我一个月也用百亿token!",
   "linux.do-最新:f0990e959445": "【顶级阳谋】谷歌Ultra免费试用之后留下了什么？",
   "linux.do-最新:f1788d1ec90a": "这几天谷歌羊毛一个没上车成功",
+  "linux.do-最新:f17a1c3f1194": "gemini的ultra和Pro,除了额度区别之外,模型的能力和智力也有区别?",
   "linux.do-最新:f3f7661d85c5": "Gemini 20x活动结束了？下个月拼车时候可以涨价吗？哈哈哈",
   "linux.do-最新:f4f9a749b59d": "11.13 Codex又送重置了?",
+  "linux.do-最新:f597c9073afb": "gemini砍额度",
   "linux.do-最新:f5e9eb8f6a7a": "1024的活动OrcaTerm免费Pro会员到账了",
   "linux.do-最新:f6b0ddd3eeb9": "Google AI Ultra的额度这么多吗？",
   "linux.do-最新:f750eaf08fc6": "感谢佬友，薅到kiro的羊毛了",
@@ -3047,6 +3108,7 @@
   "linux.do-福利羊毛板块:134cafb0776d": "【结束等下次】刚才没加公益推广，重新发布一下，公益免费爽蹬GPT",
   "linux.do-福利羊毛板块:14b716f4d9db": "免费麦当劳琵琶腿",
   "linux.do-福利羊毛板块:14e292b3577d": "【FastAI】AI中转老品牌，B端企业客户长期信赖，合同开票清单支持，C端后台自助开票 | 做全网最稳Claude ccmax | L站注册自动送3$，评论再送3$ |国模Deepsekk/GLM/Kimi/Doubao/Qwen/Hy包满血低价 | 视频生图圈模型（第一主贴）",
+  "linux.do-福利羊毛板块:1502b244e97d": "基元律动的羊毛到了",
   "linux.do-福利羊毛板块:169c9d298d11": "【富可敌国】【崇澈ChongChe Api 】｜100+ 模型 · 倍率 0.1x起 L站佬们最高获$10额度 【可对公，可开票】",
   "linux.do-福利羊毛板块:16f641eca4ad": "OpenCode又能免费玩长猫2.5了!",
   "linux.do-福利羊毛板块:1720a57d1629": "【PM公益站】抽10个10＄额度兑换码",
@@ -3131,6 +3193,7 @@
   "linux.do-福利羊毛板块:8012c5aa1860": "cursor又送羊毛了？",
   "linux.do-福利羊毛板块:80cdd35bfb73": "快讯，智谱又发3亿token",
   "linux.do-福利羊毛板块:8252198ce764": "【富可敌国】PQH｜CCMAX 0注入现签 1.75x，可蒸馏、可溯源、能给管理｜支持 Fable 5.2｜新用户留 ID 送 $3",
+  "linux.do-福利羊毛板块:826039819478": "豆包工作入职礼——1000额度（直接领）+瑞幸咖啡券（需拉新）",
   "linux.do-福利羊毛板块:826bc7cba948": "佬友们平时更习惯怎么付款？支付方式征集｜Linux.do 新用户注册送 $10 Token",
   "linux.do-福利羊毛板块:82cf160c7843": "联通云 免费云桌面4C8G（1个月）、ECS 2C4G 50G 3M ¥11.11 6个月",
   "linux.do-福利羊毛板块:839c91f98b48": "【公益API】MengMa AI：注册送 100 余额，每天随机加赠保底 30",
@@ -3175,6 +3238,7 @@
   "linux.do-福利羊毛板块:c5ca2bd098cb": "【FastAIToken】双十一活动：GPT 低至 0.06 倍率 / 混元 5 折 / 充值加赠 双十一福利整理：GPT 0.06 倍率、混元 ¥0.15/M，顺便抽 10 个 ¥158 订阅 佬友们，FastAIToken 双十一活动细则都在这一帖，跑量的可以来看看",
   "linux.do-福利羊毛板块:c960d143e0a6": "bing rewards 有抽奖活动,大家可以试一试",
   "linux.do-福利羊毛板块:caaf379498d5": "【富可敌国 | 抽奖】 Adal AI 试运营，纯血官渠，注册就送 $2，福利抽奖，1 * $200，2 * $100，3 * $20",
+  "linux.do-福利羊毛板块:cc009f3b7243": "【富可敌国】Gemini 4 Argon / Carbon / Hydrogen / Neon 稳定调用，GPT / Claude / Grok 等也能用，支持企业开票，新用户评论送 ¥3",
   "linux.do-福利羊毛板块:cf58b06f4811": "送1000000刀为止，原 FoxCode 已焕新 RunToken，每天签到领 2～20 元，评论领10元",
   "linux.do-福利羊毛板块:cfbe49ebd3d6": "hub站免费6.1 sol",
   "linux.do-福利羊毛板块:d0404aadeeae": "移动羊毛福利",

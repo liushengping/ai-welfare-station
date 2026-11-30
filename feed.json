@@ -2,6 +2,48 @@
  "items": [
   {
    "ai": {
+    "amount": "1000额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "豆包工作"
+   },
+   "d": "11-30 09:30",
+   "link": "https://linux.do/t/topic/3270956",
+   "t": "2026-11-30 02:02:23",
+   "title": "豆包工作入职礼——1000额度（直接领）+瑞幸咖啡券（需拉新）"
+  },
+  {
+   "ai": {
+    "amount": "额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 15,
+    "vendor": "Sidrune AI"
+   },
+   "d": "11-30 09:54",
+   "link": "https://linux.do/t/topic/3271150",
+   "t": "2026-11-30 02:02:23",
+   "title": "证券万一免五开户！【联名】[Sidrune AI中转站]低至0.13/刀，评论留id送额度！新老用户都送！"
+  },
+  {
+   "ai": {
+    "amount": "¥3",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Gemini"
+   },
+   "d": "11-30 09:58",
+   "link": "https://linux.do/t/topic/3271189",
+   "t": "2026-11-30 02:02:23",
+   "title": "【富可敌国】Gemini 4 Argon / Carbon / Hydrogen / Neon 稳定调用，GPT / Claude / Grok 等也能用，支持企业开票，新用户评论送 ¥3"
+  },
+  {
+   "ai": {
     "amount": "额度",
     "deadline": null,
     "start": null,
@@ -797,48 +839,6 @@
    "link": "https://linux.do/t/topic/3194142",
    "t": "2026-11-17 20:41:32",
    "title": "opencode go 10刀的GLM5.3额度提升到 200刀, 和 glm coding plan lite 哪个更香"
-  },
-  {
-   "ai": {
-    "amount": "1个月免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Google"
-   },
-   "d": "11-18 03:57",
-   "link": "https://linux.do/t/topic/3194123",
-   "t": "2026-11-17 20:12:56",
-   "title": "佬 ，白嫖 Google Ultra 1个月 需要用什么卡呢？"
-  },
-  {
-   "ai": {
-    "amount": "Gemini Ultra 0元试用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Google"
-   },
-   "d": "11-18 01:03",
-   "link": "https://linux.do/t/topic/3193809",
-   "t": "2026-11-17 17:05:19",
-   "title": "Gemini Ultra 0元羊毛这波，如果放在国内互联网会如何处罚涉事部门？"
-  },
-  {
-   "ai": {
-    "amount": "100刀",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 95,
-    "vendor": "GPT"
-   },
-   "d": "11-18 00:36",
-   "link": "https://linux.do/t/topic/3193716",
-   "t": "2026-11-17 16:50:29",
-   "title": "gpt发放100刀的api额度"
   }
  ]
 }
