@@ -79,10 +79,40 @@
    "id": "linux.do-福利羊毛板块:7e45309730f7",
    "link": "https://linux.do/t/topic/3271747",
    "title": "【Vomni】留 ID 领 3.3 元｜一只猫变 6 格连贯分镜，预设点选即可，不用手写提示词，抠图免费不限次"
+  },
+  {
+   "_age": 0.026690695358796295,
+   "ai": {
+    "amount": "一个月免费会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "阿里千问"
+   },
+   "date": "Mon, 30 Nov 2026 07:00:12 GMT",
+   "date_str": "11-30 15:00",
+   "id": "IT之家:a787a126c77e",
+   "link": "https://www.ithome.com/1/034/433.htm",
+   "title": "阿里千问办公送全国电商人一个月免费会员，淘宝、拼多多、京东、抖音、小红书从业者都能领"
   }
  ],
  "digest_date": "2026-11-30",
  "feed": [
+  {
+   "ai": {
+    "amount": "一个月免费会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "阿里千问"
+   },
+   "d": "11-30 15:00",
+   "link": "https://www.ithome.com/1/034/433.htm",
+   "t": "2026-11-30 07:38:58",
+   "title": "阿里千问办公送全国电商人一个月免费会员，淘宝、拼多多、京东、抖音、小红书从业者都能领"
+  },
   {
    "ai": {
     "amount": "3.3元",
@@ -908,20 +938,6 @@
    "link": "https://www.ithome.com/1/028/689.htm",
    "t": "2026-11-18 05:35:14",
    "title": "“童话大王”郑渊洁停更 2 年后发声：用 AI 手搓动画短片开放免费观看，祝贺 00 后赶上知识平权好时代"
-  },
-  {
-   "ai": {
-    "amount": "null",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Bazi Diff"
-   },
-   "d": "11-18 07:27",
-   "link": "https://meta.appinn.net/t/topic/96226",
-   "t": "2026-11-18 05:35:14",
-   "title": "〖开发者自荐〗Bazi Diff 免费八字排盘，征集试用反馈"
   }
  ],
  "links": {
@@ -2210,6 +2226,7 @@
   "https://www.ithome.com/1/034/313.htm": "1",
   "https://www.ithome.com/1/034/361.htm": "1",
   "https://www.ithome.com/1/034/365.htm": "1",
+  "https://www.ithome.com/1/034/433.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2720,6 +2737,7 @@
   "IT之家:a728d8c827cd": "谷歌确认原生“应用锁”功能无法通过 Google Play 推送至旧版安卓设备，需升级至安卓 17 QPR3",
   "IT之家:a72c00ee8a47": "大众安徽与众 08 猎影版 SUV 开启交付，限时权益价 21.99 万起",
   "IT之家:a73fc874ddd0": "华为 × 澳门电讯联合发布 Wi-Fi 感知服务，支持动态感知并识别家庭成员活动状态",
+  "IT之家:a787a126c77e": "阿里千问办公送全国电商人一个月免费会员，淘宝、拼多多、京东、抖音、小红书从业者都能领",
   "IT之家:a7c3101dd48d": "微软 XBOX 面向内测频道推送主页动态背景轮播等测试功能",
   "IT之家:a8090fea05cc": "IT早报 1002：5999 元起华为 Mate 90 系列旗舰手机发布；2026 年 9 月车企销量交付汇总；华为与赛力斯达成新五年合作；曝苹果 HomeHub 宣传物料已送往苹果门店...",
   "IT之家:a8098a81fa84": "联力宣布限量活动：Edge V2 电源用户可免费领取短款主板、12V-2×6 供电线",
