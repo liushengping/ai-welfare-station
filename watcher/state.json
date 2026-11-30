@@ -1,7 +1,38 @@
 {
- "digest": [],
+ "digest": [
+  {
+   "_age": 0.017280375787037037,
+   "ai": {
+    "amount": "额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Sidrune AI"
+   },
+   "date": "Mon, 30 Nov 2026 01:05:34 +0000",
+   "date_str": "11-30 09:05",
+   "id": "linux.do-最新:5b70166f818b",
+   "link": "https://linux.do/t/topic/3270802",
+   "title": "券商万一免五开户！【联名】[Sidrune AI中转站]低至0.13/刀，评论留id送额度！新老用户都送！"
+  }
+ ],
  "digest_date": "2026-11-30",
  "feed": [
+  {
+   "ai": {
+    "amount": "额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Sidrune AI"
+   },
+   "d": "11-30 09:05",
+   "link": "https://linux.do/t/topic/3270802",
+   "t": "2026-11-30 01:31:26",
+   "title": "券商万一免五开户！【联名】[Sidrune AI中转站]低至0.13/刀，评论留id送额度！新老用户都送！"
+  },
   {
    "ai": {
     "amount": "5000",
@@ -827,20 +858,6 @@
    "link": "https://linux.do/t/topic/3193716",
    "t": "2026-11-17 16:50:29",
    "title": "gpt发放100刀的api额度"
-  },
-  {
-   "ai": {
-    "amount": "新人送6刀额度",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 95,
-    "vendor": "GPT/ClaudeCode/Codex"
-   },
-   "d": "11-17 11:40",
-   "link": "https://linux.do/t/topic/3189419",
-   "t": "2026-11-17 16:21:12",
-   "title": "杀疯了！满血GPT低至0.06倍率，缓存90%+，ClaudeCode / Codex稳定通道，新人送6刀额度！"
   }
  ],
  "links": {
@@ -1180,6 +1197,8 @@
   "https://linux.do/t/topic/3270568": "1",
   "https://linux.do/t/topic/3270706": "1",
   "https://linux.do/t/topic/3270758": "1",
+  "https://linux.do/t/topic/3270802": "1",
+  "https://linux.do/t/topic/3270824": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2900,6 +2919,7 @@
   "linux.do-最新:2a9b57ee5968": "现在还有什么白嫖token的渠道呢",
   "linux.do-最新:2bd21a58d836": "小红书 300块 包3000万token",
   "linux.do-最新:2c5fd93fbdb6": "Claude applepay 成功续费 额度没变",
+  "linux.do-最新:318810399ccf": "土区plus开了免费的team后回到plus还是原价吗？",
   "linux.do-最新:32ca268c4f71": "类似于今天的ultra羊毛bug，佬们这种大薅羊的处罚是什么呀",
   "linux.do-最新:34cffa805b36": "Gemini 20x 前三个月100刀的活动还在嘛？？？",
   "linux.do-最新:359f3616b6f6": "这个额度感觉我这24X才刚好够用",
@@ -2918,6 +2938,7 @@
   "linux.do-最新:563869e96121": "佬们觉得GPT6.2Sol/Astra哪个推理等级用起来最舒服？额度消耗快吗？",
   "linux.do-最新:5942e8d8c6ca": "谷歌5x和20x的差距好大啊 5x的额度消耗非常快 20x的用不完",
   "linux.do-最新:5b65ae5e936c": "还有福利站可以去吗",
+  "linux.do-最新:5b70166f818b": "券商万一免五开户！【联名】[Sidrune AI中转站]低至0.13/刀，评论留id送额度！新老用户都送！",
   "linux.do-最新:5ec21ed1ede3": "微软发布的token消耗优化插件TokenEconomizer有佬体验过吗",
   "linux.do-最新:5f90a3e97b40": "为什么我的Codex有2000多美刀的额度？",
   "linux.do-最新:60de5b35ff5c": "悲，workbuddy的hy3&4结束免费了",

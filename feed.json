@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Sidrune AI"
+   },
+   "d": "11-30 09:05",
+   "link": "https://linux.do/t/topic/3270802",
+   "t": "2026-11-30 01:31:26",
+   "title": "券商万一免五开户！【联名】[Sidrune AI中转站]低至0.13/刀，评论留id送额度！新老用户都送！"
+  },
+  {
+   "ai": {
     "amount": "5000",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3193716",
    "t": "2026-11-17 16:50:29",
    "title": "gpt发放100刀的api额度"
-  },
-  {
-   "ai": {
-    "amount": "新人送6刀额度",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 95,
-    "vendor": "GPT/ClaudeCode/Codex"
-   },
-   "d": "11-17 11:40",
-   "link": "https://linux.do/t/topic/3189419",
-   "t": "2026-11-17 16:21:12",
-   "title": "杀疯了！满血GPT低至0.06倍率，缓存90%+，ClaudeCode / Codex稳定通道，新人送6刀额度！"
   }
  ]
 }
