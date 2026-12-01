@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "免费跨平台桌面端UI原型构建器",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "LiorUI"
+   },
+   "d": "12-01 18:44",
+   "link": "https://meta.appinn.net/t/topic/97434",
+   "t": "2026-12-01 14:01:01",
+   "title": "【开发者自荐】LiorUI 一款AI驱动的免费跨平台桌面端 UI原型构建器"
+  },
+  {
+   "ai": {
+    "amount": "6个月会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "豆包工作"
+   },
+   "d": "12-01 20:43",
+   "link": "https://www.ithome.com/1/035/316.htm",
+   "t": "2026-12-01 14:01:01",
+   "title": "豆包工作官宣给医护工作人员免费送会员：面向全国医生、护士群体发放 6 个月体验套餐"
+  },
+  {
+   "ai": {
     "amount": "一个月免费会员",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3203119",
    "t": "2026-11-19 22:44:44",
    "title": "首字全绿 不要命了啊？注册送2 评论id送5 进群再送2！"
-  },
-  {
-   "ai": {
-    "amount": "搜索/抓取免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "DeepSeek"
-   },
-   "d": "11-18 20:33",
-   "link": "https://www.ithome.com/1/029/058.htm",
-   "t": "2026-11-18 14:57:46",
-   "title": "DeepSeek API 定价调整：调用模型时触发服务端搜索、网页抓取不再计费，仅按模型 Token 用量计费"
-  },
-  {
-   "ai": {
-    "amount": "null",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "AI 手搓动画短片"
-   },
-   "d": "11-18 11:19",
-   "link": "https://www.ithome.com/1/028/689.htm",
-   "t": "2026-11-18 05:35:14",
-   "title": "“童话大王”郑渊洁停更 2 年后发声：用 AI 手搓动画短片开放免费观看，祝贺 00 后赶上知识平权好时代"
   }
  ]
 }

@@ -1,104 +1,35 @@
 {
- "digest": [
+ "digest": [],
+ "digest_date": "2026-12-01",
+ "feed": [
   {
-   "_age": 0.017280375787037037,
    "ai": {
-    "amount": "额度",
+    "amount": "免费跨平台桌面端UI原型构建器",
     "deadline": null,
     "start": null,
     "urgent": false,
-    "value": 10,
-    "vendor": "Sidrune AI"
+    "value": 90,
+    "vendor": "LiorUI"
    },
-   "date": "Mon, 30 Nov 2026 01:05:34 +0000",
-   "date_str": "11-30 09:05",
-   "id": "linux.do-最新:5b70166f818b",
-   "link": "https://linux.do/t/topic/3270802",
-   "title": "券商万一免五开户！【联名】[Sidrune AI中转站]低至0.13/刀，评论留id送额度！新老用户都送！"
+   "d": "12-01 18:44",
+   "link": "https://meta.appinn.net/t/topic/97434",
+   "t": "2026-12-01 14:01:01",
+   "title": "【开发者自荐】LiorUI 一款AI驱动的免费跨平台桌面端 UI原型构建器"
   },
   {
-   "_age": 0.020508720798611112,
    "ai": {
-    "amount": "1000额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 20,
-    "vendor": "豆包工作"
-   },
-   "date": "Mon, 30 Nov 2026 01:30:58 +0000",
-   "date_str": "11-30 09:30",
-   "id": "linux.do-福利羊毛板块:826039819478",
-   "link": "https://linux.do/t/topic/3270956",
-   "title": "豆包工作入职礼——1000额度（直接领）+瑞幸咖啡券（需拉新）"
-  },
-  {
-   "_age": 0.00418978886574074,
-   "ai": {
-    "amount": "额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 15,
-    "vendor": "Sidrune AI"
-   },
-   "date": "Mon, 30 Nov 2026 01:54:28 +0000",
-   "date_str": "11-30 09:54",
-   "id": "linux.do-最新:1c501ec93bda",
-   "link": "https://linux.do/t/topic/3271150",
-   "title": "证券万一免五开户！【联名】[Sidrune AI中转站]低至0.13/刀，评论留id送额度！新老用户都送！"
-  },
-  {
-   "_age": 0.0010642756597222223,
-   "ai": {
-    "amount": "¥3",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "Gemini"
-   },
-   "date": "Mon, 30 Nov 2026 01:58:58 +0000",
-   "date_str": "11-30 09:58",
-   "id": "linux.do-福利羊毛板块:cc009f3b7243",
-   "link": "https://linux.do/t/topic/3271189",
-   "title": "【富可敌国】Gemini 4 Argon / Carbon / Hydrogen / Neon 稳定调用，GPT / Claude / Grok 等也能用，支持企业开票，新用户评论送 ¥3"
-  },
-  {
-   "_age": 0.00808252181712963,
-   "ai": {
-    "amount": "3.3元",
+    "amount": "6个月会员",
     "deadline": null,
     "start": null,
     "urgent": false,
     "value": 80,
-    "vendor": "Vomni"
+    "vendor": "豆包工作"
    },
-   "date": "Mon, 30 Nov 2026 03:02:47 +0000",
-   "date_str": "11-30 11:02",
-   "id": "linux.do-福利羊毛板块:7e45309730f7",
-   "link": "https://linux.do/t/topic/3271747",
-   "title": "【Vomni】留 ID 领 3.3 元｜一只猫变 6 格连贯分镜，预设点选即可，不用手写提示词，抠图免费不限次"
+   "d": "12-01 20:43",
+   "link": "https://www.ithome.com/1/035/316.htm",
+   "t": "2026-12-01 14:01:01",
+   "title": "豆包工作官宣给医护工作人员免费送会员：面向全国医生、护士群体发放 6 个月体验套餐"
   },
-  {
-   "_age": 0.026690695358796295,
-   "ai": {
-    "amount": "一个月免费会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "阿里千问"
-   },
-   "date": "Mon, 30 Nov 2026 07:00:12 GMT",
-   "date_str": "11-30 15:00",
-   "id": "IT之家:a787a126c77e",
-   "link": "https://www.ithome.com/1/034/433.htm",
-   "title": "阿里千问办公送全国电商人一个月免费会员，淘宝、拼多多、京东、抖音、小红书从业者都能领"
-  }
- ],
- "digest_date": "2026-11-30",
- "feed": [
   {
    "ai": {
     "amount": "一个月免费会员",
@@ -910,34 +841,6 @@
    "link": "https://linux.do/t/topic/3203119",
    "t": "2026-11-19 22:44:44",
    "title": "首字全绿 不要命了啊？注册送2 评论id送5 进群再送2！"
-  },
-  {
-   "ai": {
-    "amount": "搜索/抓取免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "DeepSeek"
-   },
-   "d": "11-18 20:33",
-   "link": "https://www.ithome.com/1/029/058.htm",
-   "t": "2026-11-18 14:57:46",
-   "title": "DeepSeek API 定价调整：调用模型时触发服务端搜索、网页抓取不再计费，仅按模型 Token 用量计费"
-  },
-  {
-   "ai": {
-    "amount": "null",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "AI 手搓动画短片"
-   },
-   "d": "11-18 11:19",
-   "link": "https://www.ithome.com/1/028/689.htm",
-   "t": "2026-11-18 05:35:14",
-   "title": "“童话大王”郑渊洁停更 2 年后发声：用 AI 手搓动画短片开放免费观看，祝贺 00 后赶上知识平权好时代"
   }
  ],
  "links": {
@@ -1472,6 +1375,10 @@
   "https://meta.appinn.net/t/topic/97198": "1",
   "https://meta.appinn.net/t/topic/97261": "1",
   "https://meta.appinn.net/t/topic/97295": "1",
+  "https://meta.appinn.net/t/topic/97371": "1",
+  "https://meta.appinn.net/t/topic/97408": "1",
+  "https://meta.appinn.net/t/topic/97434": "1",
+  "https://meta.appinn.net/t/topic/97438": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
   "https://openai.com/index/ai-effect-on-freelance-work": "1",
@@ -2236,6 +2143,8 @@
   "https://www.ithome.com/1/034/656.htm": "1",
   "https://www.ithome.com/1/034/660.htm": "1",
   "https://www.ithome.com/1/034/701.htm": "1",
+  "https://www.ithome.com/1/035/195.htm": "1",
+  "https://www.ithome.com/1/035/316.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2281,6 +2190,7 @@
   "IT之家:052531510a6f": "Epic 喜加一：重型机械模拟游戏《Contractor：The Clean Up Part II》免费领",
   "IT之家:065d2d8920bc": "蔚来乐道 L90“星瀚金辉设计套装”发售，限时惊喜价 6000 元",
   "IT之家:06977de99ffb": "小米澎程 OTA 1.20 开启全量推送：新增 iPhone 数字钥匙功能，城区领航辅助解锁门槛降至 100 公里",
+  "IT之家:06b7e34af2e0": "豆包工作官宣给医护工作人员免费送会员：面向全国医生、护士群体发放 6 个月体验套餐",
   "IT之家:06f0bb67ef8c": "微信打击传销、诈骗等违法活动组织者及推广者，违规将处以封群、封号等",
   "IT之家:0713fedac787": "MINI PAUL SMITH 设计师款燃油版上市，限时礼遇价 27.78 万元起",
   "IT之家:0744e2b09153": "已修复：微软承认 Outlook 误拦正常邮件，被拒邮件需重新发送",
@@ -2902,6 +2812,7 @@
   "IT之家:de38974cac65": "网易 UU 远程悄悄更新免费版权益，新增支持不限分辨率、防窥模式功能",
   "IT之家:dedfbcac1674": "不法分子冒名推送虚假召回信息，斯巴鲁中国发布声明提醒车主提高警惕",
   "IT之家:df266a2afb8d": "原生 3DoF 防抖不易晕：雷鸟 AR 眼镜 GT 京东 1239 元新低，配镜后也支持 7 天免费试用",
+  "IT之家:df6e6e0bb8d7": "小岛秀夫称其恐怖游戏新作《OD》会让玩家“吓到失禁”，考虑特别版游戏附送尿布",
   "IT之家:dfc698945eba": "华为通报 WATCH 5 系列 HarmonyOS 7 花粉 Beta 版本升级进展：待充分测试验证后，将尽快分批推送",
   "IT之家:e0afaab17401": "全新深蓝 S07 AI 激光版上市，限时权益价 14.99 万元起",
   "IT之家:e0df59983740": "小米智能 4G 摄像机 3 开启众筹：500 万像素、免费流量，首发价 199 元",
@@ -3375,6 +3286,7 @@
   "小众软件论坛:1b0f8ecdeae7": "【开发者自荐】致富模拟器：免费的A股K线训练工具，支持离线回放与模拟交易",
   "小众软件论坛:1b980a93af8f": "NodeWarden - 不用服务器，在 Cloudflare 上免费自建密码管理器【续】",
   "小众软件论坛:1ee8a478b9ea": "观辰阁：八字排盘、古籍研习网站，招募10位免费内测用户",
+  "小众软件论坛:1f067523121b": "Magpie Pulse：把 Claude、Codex 等 AI 额度贴在屏幕边上",
   "小众软件论坛:1fbe6a73f4db": "〖开发者自荐〗Online Video Editor：免费在线剪辑，本地视频无需上传",
   "小众软件论坛:20499a4fd1a4": "【开发者自荐】SilkPlayer,一款免费的macOS本地视频播放器。",
   "小众软件论坛:204bd523313d": "【开发者自荐】汉堡压缩：免费的图片与视频批量压缩工具",
@@ -3409,6 +3321,7 @@
   "小众软件论坛:3ea4eb6c307f": "宝塔那个免费防火墙我真的建议你们删了吧，作者就没打算让你安全",
   "小众软件论坛:3f754c8b0505": "DeepSeek为上午的宕机，补偿了7天的token",
   "小众软件论坛:3f9ac1480f84": "【开发者自荐】FloatNote+：悬浮在任意窗口上方的 Windows 便签，完全免费",
+  "小众软件论坛:4a9dbec3a219": "【开发者自荐】LiorUI 一款AI驱动的免费跨平台桌面端 UI原型构建器",
   "小众软件论坛:4b0fe3131faf": "【开发者自荐】一款网易云&QQ音乐会员领取网站来啦！",
   "小众软件论坛:4cdae3e1ee8f": "【开源自荐】FreeView 格式支持丰富，鼠标与快捷键可自定义的轻量看图工具",
   "小众软件论坛:4d463aea9013": "SaidSpark：可以查阅出处的免费名言、格言与谚语检索工具",
@@ -3480,6 +3393,7 @@
   "小众软件论坛:b55d21a49705": "扫描全能王、夸克扫描王的免费平替：文拍扫描打印",
   "小众软件论坛:b726e02150b6": "YzwPDFView大雁PDF查看小工具（小巧、简介、快速、免费）",
   "小众软件论坛:b7e0679f021d": "对号：免费编号核对工具，想请大家看看有没有前景",
+  "小众软件论坛:ba4cba96e8c9": "下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元",
   "小众软件论坛:bb032e75cecc": "【开发者自荐】Echo：Mac 智能剪贴板，丝滑，免费，开源，智能",
   "小众软件论坛:bd2e5a4025b8": "开发者自荐：让 Windows 和 Mac 上的 AI 接力干活，DualTransfer 免费试用",
   "小众软件论坛:bf028520e780": "Epic 免费游戏 2026-10-23",
@@ -3531,6 +3445,7 @@
   "小众软件论坛:f8ff860bd708": "〖开发者自荐〗Kites：支持全程本地运行的免费漫画翻译扩展",
   "小众软件论坛:fba3b1dc71b3": "盒易包装工具箱 [Web] - 免注册、100% 浏览器本地运算的 70+ 包装工程与 3D 装柜免费计算器",
   "小众软件论坛:fdec5022efd8": "【软件自荐】MyShell：Mac 上免费的终端和 SSH 客户端，支持 JumpServer 堡垒机，AI 助手可复用已登录的连接",
+  "小众软件论坛:ffe3b9d73080": "123 云盘免费用户已无法上传、下载文件，取回自己的文件也要付费",
   "智谱BigModel-活动文档:0316c040575a": "智谱AI开放文档 home page",
   "智谱BigModel-活动文档:0bb44598a7e4": "API Key",
   "智谱BigModel-活动文档:57ae01972077": "「拼好模」活动",
