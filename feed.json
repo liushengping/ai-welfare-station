@@ -2,6 +2,62 @@
  "items": [
   {
    "ai": {
+    "amount": "35张",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "椒图AI"
+   },
+   "d": "12-02 15:04",
+   "link": "https://meta.appinn.net/t/topic/97521",
+   "t": "2026-12-02 12:11:18",
+   "title": "椒图AI - 发现一个 AI 生图宝藏网站，新用户直接白嫖35张，每天再送 15 张"
+  },
+  {
+   "ai": {
+    "amount": "免费工具箱",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "技艺宝盒"
+   },
+   "d": "12-02 11:13",
+   "link": "https://meta.appinn.net/t/topic/97491",
+   "t": "2026-12-02 12:11:18",
+   "title": "【开发者自荐】技艺宝盒 V2 - 免费的 Unity / UE 本地游戏开发工具箱：导入体检、一键修粉与报错排查"
+  },
+  {
+   "ai": {
+    "amount": "免费生成器",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "CopyCraft"
+   },
+   "d": "12-02 10:03",
+   "link": "https://meta.appinn.net/t/topic/97483",
+   "t": "2026-12-02 12:11:18",
+   "title": "【开发者自荐】CopyCraft 字帖工坊：免费开源的本地字帖生成器，支持 Web / macOS / Windows / Linux"
+  },
+  {
+   "ai": {
+    "amount": "12款小工具",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "TAPATCH"
+   },
+   "d": "12-02 09:04",
+   "link": "https://meta.appinn.net/t/topic/97477",
+   "t": "2026-12-02 12:11:18",
+   "title": "【开发者自荐】TAPATCH：用 AI 写的 12 款免费 Windows 小工具"
+  },
+  {
+   "ai": {
     "amount": "免费跨平台桌面端UI原型构建器",
     "deadline": null,
     "start": null,
@@ -783,62 +839,6 @@
    "link": "https://linux.do/t/topic/3204368",
    "t": "2026-11-19 22:44:44",
    "title": "Envato 官方限免活动，免费账号也可以参加，活动期间开放 MiniMax H3 视频生成，不需要购买 Envato 订阅。"
-  },
-  {
-   "ai": {
-    "amount": "1个月max会员",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 85,
-    "vendor": "Devin"
-   },
-   "d": "11-19 16:03",
-   "link": "https://linux.do/t/topic/3203672",
-   "t": "2026-11-19 22:44:44",
-   "title": "Devin max 轮椅攻略，按顺序来就可以领取到1个月max会员"
-  },
-  {
-   "ai": {
-    "amount": "2000刀key",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "linux.do"
-   },
-   "d": "11-20 02:46",
-   "link": "https://linux.do/t/topic/3207004",
-   "t": "2026-11-19 22:44:44",
-   "title": "深夜福利2000刀key，可以用模型gpt"
-  },
-  {
-   "ai": {
-    "amount": "$3",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 75,
-    "vendor": "PQH"
-   },
-   "d": "11-19 15:17",
-   "link": "https://linux.do/t/topic/3203287",
-   "t": "2026-11-19 22:44:44",
-   "title": "【富可敌国】PQH｜CCMAX 0注入现签 1.75x，可蒸馏、可溯源、能给管理｜Gemini 4 Hydrogen、Neon 上新｜新用户留 ID 送 $3"
-  },
-  {
-   "ai": {
-    "amount": "注册送2 评论id送5 进群再送2",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 70,
-    "vendor": "linux.do"
-   },
-   "d": "11-19 15:01",
-   "link": "https://linux.do/t/topic/3203119",
-   "t": "2026-11-19 22:44:44",
-   "title": "首字全绿 不要命了啊？注册送2 评论id送5 进群再送2！"
   }
  ]
 }
