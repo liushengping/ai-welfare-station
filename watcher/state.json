@@ -1,7 +1,21 @@
 {
  "digest": [],
- "digest_date": "2026-12-02",
+ "digest_date": "2026-12-04",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费开源",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "ClipLeaf"
+   },
+   "d": "12-04 16:40",
+   "link": "https://meta.appinn.net/t/topic/97712",
+   "t": "2026-12-04 08:46:08",
+   "title": "【开发者自荐】ClipLeaf：免费开源的本地剪贴板，粘进 Word / PPT 一键去格式"
+  },
   {
    "ai": {
     "amount": "35张",
@@ -827,20 +841,6 @@
    "link": "https://linux.do/t/topic/3207183",
    "t": "2026-11-20 00:11:09",
    "title": "muse邮箱目前三个字母的还不少，免费用户可开"
-  },
-  {
-   "ai": {
-    "amount": "MiniMax H3 视频生成",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "Envato"
-   },
-   "d": "11-19 17:24",
-   "link": "https://linux.do/t/topic/3204368",
-   "t": "2026-11-19 22:44:44",
-   "title": "Envato 官方限免活动，免费账号也可以参加，活动期间开放 MiniMax H3 视频生成，不需要购买 Envato 订阅。"
   }
  ],
  "links": {
@@ -1387,6 +1387,8 @@
   "https://meta.appinn.net/t/topic/97554": "1",
   "https://meta.appinn.net/t/topic/97558": "1",
   "https://meta.appinn.net/t/topic/97584": "1",
+  "https://meta.appinn.net/t/topic/97688": "1",
+  "https://meta.appinn.net/t/topic/97712": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
   "https://openai.com/index/ai-effect-on-freelance-work": "1",
@@ -2161,6 +2163,8 @@
   "https://www.ithome.com/1/036/582.htm": "1",
   "https://www.ithome.com/1/036/599.htm": "1",
   "https://www.ithome.com/1/036/671.htm": "1",
+  "https://www.ithome.com/1/036/921.htm": "1",
+  "https://www.ithome.com/1/037/075.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2191,6 +2195,7 @@
   "HuggingFace-博客:afa572b39099": "Real-Time AI Sound Generation on Arm: A Personal Tool for Creative Freedom",
   "HuggingFace-博客:d8438412db05": "Welcome Falcon Mamba: The first strong attention-free 7B model",
   "HuggingFace-博客:e55e02c2188c": "Thinking of ACE? We Can Do It with Fewer Tokens",
+  "IT之家:0021f538a966": "方程豹方程 S / S GT 首次 OTA 开启推送，新增比亚迪超级 AI 智能体迪迪虾",
   "IT之家:0044231e5b08": "B站“BLG 夺冠时刻”赠送 7 天大会员活动被挤爆，多名用户反馈仍抢不到",
   "IT之家:0048652c0e82": "荣耀 Magic6 系列手机「AI 随心握」功能推送，升级至 110 版本可体验",
   "IT之家:005c53a22239": "武汉通回应苹果免费开卡、安卓端收费 15 元：安卓系统手机品牌众多，接入适配成本更高",
@@ -2545,6 +2550,7 @@
   "IT之家:79158893dd58": "广汽埃安 Ray 7 开启首批车主交付：搭载华为 DriveONE 多合一电驱，限时价 11.47 万元起",
   "IT之家:791fa03acc92": "1 至 8 月全国铁路发送旅客 33.2 亿人次：同比增长 3.9%，创历史同期新高",
   "IT之家:7999c61d4eff": "英伟达发起《NBA 2K27》DLSS 5 截图挑战，将送出 4 张 RTX 5090 显卡",
+  "IT之家:79b663a98433": "云、算力、Token 等新兴业务快速演进，工信部规范互联网数据中心业务计费管理工作",
   "IT之家:7a008f2f0b1b": "Epic 喜加二：《心灵警探》《将军对决》游戏免费领",
   "IT之家:7a7403587586": "科乐美《恶魔城》系列 IP 迎 40 周年，FC 初代游戏移动平台移植版限时免费喜加一",
   "IT之家:7b3d3ea52594": "Steam 喜加一：原价 33 元休闲游戏《Fireside Feelings》免费领",
@@ -3442,6 +3448,7 @@
   "小众软件论坛:d414b179ead2": "全国老师都能领：腾讯送出一年 AI 助手，备课、做 PPT 都能用",
   "小众软件论坛:d672db9105b1": "赛博领鸡蛋：AgentScope 免费 AI Agnet，4G内存，30G硬盘",
   "小众软件论坛:d7687cd1fb7a": "Filee：按住按键拖动文件，丢到环形菜单上即可转换 180 种格式（Windows，开源免费）",
+  "小众软件论坛:d7fe508e40cd": "【开发者自荐】ClipLeaf：免费开源的本地剪贴板，粘进 Word / PPT 一键去格式",
   "小众软件论坛:d924ee50bba7": "【开源自荐】芯语伴 SprechMate，和 AI 练口语纠音，可自部署，填 API 接近免费用",
   "小众软件论坛:d991a533e377": "【开发者自荐】My Desktop Dwarf：你打字，任务栏上的矮人打铁，Steam 免费体验版",
   "小众软件论坛:d9d1fa50eccb": "波波小红书原图和视频下载：免费的一键批量下载扩展",
@@ -3470,6 +3477,7 @@
   "小众软件论坛:ee747547a9d1": "【开发者自荐】账号星图 Atlas：记清每个邮箱、手机号注册和绑定了哪些 App，网页 + iOS + 安卓三端开源免费",
   "小众软件论坛:eeec40dda402": "福利｜复旦「学术版 Codex」双十一积分翻倍！",
   "小众软件论坛:ef185c68b100": "IResume-一款美观免费的简历制作工具",
+  "小众软件论坛:ef437480ef5c": "Epic 免费游戏 2026-12-4",
   "小众软件论坛:f51addfbadb1": "【截图录屏】Shotnix：开源免费的 Mac 截图录屏工具，停止录制时视频已经剪好",
   "小众软件论坛:f669e2f33fbc": "【开源自荐】FreeType 可能是最好用的 Win 端本地输入法",
   "小众软件论坛:f873ac329701": "用AI写的库存管理软件免费的",

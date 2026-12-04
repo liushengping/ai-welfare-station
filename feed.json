@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费开源",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "ClipLeaf"
+   },
+   "d": "12-04 16:40",
+   "link": "https://meta.appinn.net/t/topic/97712",
+   "t": "2026-12-04 08:46:08",
+   "title": "【开发者自荐】ClipLeaf：免费开源的本地剪贴板，粘进 Word / PPT 一键去格式"
+  },
+  {
+   "ai": {
     "amount": "35张",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3207183",
    "t": "2026-11-20 00:11:09",
    "title": "muse邮箱目前三个字母的还不少，免费用户可开"
-  },
-  {
-   "ai": {
-    "amount": "MiniMax H3 视频生成",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "Envato"
-   },
-   "d": "11-19 17:24",
-   "link": "https://linux.do/t/topic/3204368",
-   "t": "2026-11-19 22:44:44",
-   "title": "Envato 官方限免活动，免费账号也可以参加，活动期间开放 MiniMax H3 视频生成，不需要购买 Envato 订阅。"
   }
  ]
 }
