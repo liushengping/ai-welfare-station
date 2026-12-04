@@ -1,7 +1,38 @@
 {
- "digest": [],
+ "digest": [
+  {
+   "_age": 0.0068533968634259266,
+   "ai": {
+    "amount": "免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "DigiFlowery"
+   },
+   "date": "Fri, 04 Dec 2026 09:33:05 +0000",
+   "date_str": "12-04 17:33",
+   "id": "小众软件论坛:323bb3a21fe5",
+   "link": "https://meta.appinn.net/t/topic/97719",
+   "title": "【开发者自荐】DigiFlowery：免费在线送数字花束，做成链接发给对方"
+  }
+ ],
  "digest_date": "2026-12-04",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "DigiFlowery"
+   },
+   "d": "12-04 17:33",
+   "link": "https://meta.appinn.net/t/topic/97719",
+   "t": "2026-12-04 09:43:23",
+   "title": "【开发者自荐】DigiFlowery：免费在线送数字花束，做成链接发给对方"
+  },
   {
    "ai": {
     "amount": "免费开源",
@@ -827,20 +858,6 @@
    "link": "https://linux.do/t/topic/3207260",
    "t": "2026-11-20 00:54:39",
    "title": "Openai正在向部分plus和所有team用户推送Dots"
-  },
-  {
-   "ai": {
-    "amount": "3字母邮箱",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "linux.do"
-   },
-   "d": "11-20 08:07",
-   "link": "https://linux.do/t/topic/3207183",
-   "t": "2026-11-20 00:11:09",
-   "title": "muse邮箱目前三个字母的还不少，免费用户可开"
   }
  ],
  "links": {
@@ -1389,6 +1406,7 @@
   "https://meta.appinn.net/t/topic/97584": "1",
   "https://meta.appinn.net/t/topic/97688": "1",
   "https://meta.appinn.net/t/topic/97712": "1",
+  "https://meta.appinn.net/t/topic/97719": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
   "https://openai.com/index/ai-effect-on-freelance-work": "1",
@@ -2165,6 +2183,7 @@
   "https://www.ithome.com/1/036/671.htm": "1",
   "https://www.ithome.com/1/036/921.htm": "1",
   "https://www.ithome.com/1/037/075.htm": "1",
+  "https://www.ithome.com/1/037/116.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2522,6 +2541,7 @@
   "IT之家:7008a43be165": "《剑星》任天堂 Switch 2 免费试玩版已上线，正式版将加入帧生成开关",
   "IT之家:70348396de07": "Epic 喜加二：《斯盖尔仪式》《归家》游戏免费领",
   "IT之家:7069e2e346da": "单个会员 1 年仅需 69 元：WPS + QQ 音乐联合会员 11.11 限时加补",
+  "IT之家:70f6dd849e44": "MINI COOPER 开场白限定配色上市，限时礼遇价 20.98 万元起",
   "IT之家:712d7f9f3261": "特斯拉推送 2026.26.200.11 软件更新：为更多车型上线豆包大模型语音助手",
   "IT之家:7174da0299db": "2027 款广汽埃安 i60 上市首月订单突破 20181 台，限时焕新价 10.68 万元起",
   "IT之家:71da6101fef6": "Epic 喜加一：中世纪冷兵器格斗游戏《Gladiator：Blades of Fury》免费领",
@@ -3342,6 +3362,7 @@
   "小众软件论坛:2f865d7217dc": "Opencode非订阅用户免费模型额度耗尽怎么续命？",
   "小众软件论坛:318a15ae791f": "【语言学习】卡娜日语 / 卡娜英语：浏览器免费练五十音与英语词汇",
   "小众软件论坛:321fb14be2b6": "【开发者自荐】涟漪：免费的安卓自律和管孩子手机工具，有严格模式、防卸载、可设 0 分钟",
+  "小众软件论坛:323bb3a21fe5": "【开发者自荐】DigiFlowery：免费在线送数字花束，做成链接发给对方",
   "小众软件论坛:32c541f0e9fd": "AutoPrinter – 按当前窗口自动切换默认打印机的超小巧后台工具（Windows·免费）",
   "小众软件论坛:33d0f82457ea": "VideoProc Converter AI V7.8 周年庆限时赠送！AI 视频增强、图片修复与 4K/10K 放大工具免费领",
   "小众软件论坛:35343c4dd946": "Ant Clean Mac：支持查看扫描明细的免费 Mac 清理工具",
