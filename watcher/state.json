@@ -4,6 +4,20 @@
  "feed": [
   {
    "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
+   "d": "12-05 17:51",
+   "link": "https://www.ithome.com/1/037/503.htm",
+   "t": "2026-12-05 09:58:05",
+   "title": "阿里千问 AI 眼镜 N1 系列 OTA 1.8.0 版本推送，新增通话 / 媒体录音等"
+  },
+  {
+   "ai": {
     "amount": "免费",
     "deadline": null,
     "start": null,
@@ -827,20 +841,6 @@
    "link": "https://linux.do/t/topic/3207373",
    "t": "2026-11-20 01:09:50",
    "title": "【顶级阳谋】谷歌Ultra免费试用之后留下了什么？"
-  },
-  {
-   "ai": {
-    "amount": "Dots积分",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "OpenAI"
-   },
-   "d": "11-20 08:43",
-   "link": "https://linux.do/t/topic/3207260",
-   "t": "2026-11-20 00:54:39",
-   "title": "Openai正在向部分plus和所有team用户推送Dots"
   }
  ],
  "links": {
@@ -2177,6 +2177,7 @@
   "https://www.ithome.com/1/037/322.htm": "1",
   "https://www.ithome.com/1/037/336.htm": "1",
   "https://www.ithome.com/1/037/364.htm": "1",
+  "https://www.ithome.com/1/037/503.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2813,6 +2814,7 @@
   "IT之家:cce8a97f25ba": "AMD CES 2027 发布活动定档当地时间 1 月 5 日 10:00",
   "IT之家:ce025dcd2e08": "荣耀与中国移动联合首发 Token 套餐：169 元 / 月起，能用话费支付",
   "IT之家:ce2907cfcc73": "特斯拉 10 月 1 日举办全新活动，展示新一代 Roadster 超跑",
+  "IT之家:ce8f32d9d9ca": "阿里千问 AI 眼镜 N1 系列 OTA 1.8.0 版本推送，新增通话 / 媒体录音等",
   "IT之家:cf1ed17c5693": "苹果 Apple Music 宣布免费直播 Head Trip 音乐节",
   "IT之家:cf9e5719ab56": "Epic 喜加一：《浮游世界》游戏免费领取",
   "IT之家:d0ab195d3ed8": "豆包工作个人版取消 5 小时额度限制",
