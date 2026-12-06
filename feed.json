@@ -9,6 +9,20 @@
     "value": null,
     "vendor": null
    },
+   "d": "12-06 14:52",
+   "link": "https://www.ithome.com/1/037/679.htm",
+   "t": "2026-12-06 07:03:47",
+   "title": "谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度"
+  },
+  {
+   "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
    "d": "12-05 17:51",
    "link": "https://www.ithome.com/1/037/503.htm",
    "t": "2026-12-05 09:58:05",
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3207457",
    "t": "2026-11-20 01:25:13",
    "title": "截至今天21点免费使用MinxMaxH3，最高6秒，可以玩一下"
-  },
-  {
-   "ai": {
-    "amount": "免费试用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "谷歌"
-   },
-   "d": "11-20 09:03",
-   "link": "https://linux.do/t/topic/3207373",
-   "t": "2026-11-20 01:09:50",
-   "title": "【顶级阳谋】谷歌Ultra免费试用之后留下了什么？"
   }
  ]
 }

@@ -11,6 +11,20 @@
     "value": null,
     "vendor": null
    },
+   "d": "12-06 14:52",
+   "link": "https://www.ithome.com/1/037/679.htm",
+   "t": "2026-12-06 07:03:47",
+   "title": "谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度"
+  },
+  {
+   "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
    "d": "12-05 17:51",
    "link": "https://www.ithome.com/1/037/503.htm",
    "t": "2026-12-05 09:58:05",
@@ -827,20 +841,6 @@
    "link": "https://linux.do/t/topic/3207457",
    "t": "2026-11-20 01:25:13",
    "title": "截至今天21点免费使用MinxMaxH3，最高6秒，可以玩一下"
-  },
-  {
-   "ai": {
-    "amount": "免费试用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "谷歌"
-   },
-   "d": "11-20 09:03",
-   "link": "https://linux.do/t/topic/3207373",
-   "t": "2026-11-20 01:09:50",
-   "title": "【顶级阳谋】谷歌Ultra免费试用之后留下了什么？"
   }
  ],
  "links": {
@@ -2183,6 +2183,7 @@
   "https://www.ithome.com/1/037/601.htm": "1",
   "https://www.ithome.com/1/037/622.htm": "1",
   "https://www.ithome.com/1/037/667.htm": "1",
+  "https://www.ithome.com/1/037/679.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2494,6 +2495,7 @@
   "IT之家:5e11d575c488": "支付宝服务升级：失效银行卡可一键换绑或解绑，内测亲情卡额度提现功能",
   "IT之家:5e190e4c9ad1": "广汽埃安 Ray 7 车型上市：华为 192 线激光雷达、搭文远知行 L4 级 Robotaxi 同源大模型，限时价 11.47 万元起",
   "IT之家:5e366cf669f5": "苹果推送 watchOS 27.2 第二个候选版更新，正式版预估下周到来",
+  "IT之家:5e5ade5fafdb": "谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度",
   "IT之家:5ec4e8bbf0f8": "Linux 7.4 将默认启用 HDMI 2.1 FRL，支持 AMD FreeSync、VRR 与 ALLM",
   "IT之家:5eda91d18977": "微软推送 Win11 26H1 九月可选更新：任务栏可四边贴靠 / 开始菜单支持“小”尺寸",
   "IT之家:5f037c6c4505": "数据中心反对声浪席卷欧洲各地，抗议活动接连不断",
