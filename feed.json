@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "生成式AI免费使用权",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "韩国政府"
+   },
+   "d": "12-06 21:57",
+   "link": "https://www.ithome.com/1/037/778.htm",
+   "t": "2026-12-06 14:36:53",
+   "title": "韩国将向大学生提供生成式 AI 付费服务的免费使用权"
+  },
+  {
+   "ai": {
     "amount": null,
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3207526",
    "t": "2026-11-20 01:39:40",
    "title": "我搞到了一个免费白嫖三个月的gemini的机器人"
-  },
-  {
-   "ai": {
-    "amount": "最高6秒",
-    "deadline": "2026-11-20 21:00",
-    "start": null,
-    "urgent": true,
-    "value": 60,
-    "vendor": "MinxMax"
-   },
-   "d": "11-20 09:20",
-   "link": "https://linux.do/t/topic/3207457",
-   "t": "2026-11-20 01:25:13",
-   "title": "截至今天21点免费使用MinxMaxH3，最高6秒，可以玩一下"
   }
  ]
 }

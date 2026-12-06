@@ -1,7 +1,21 @@
 {
  "digest": [],
- "digest_date": "2026-12-05",
+ "digest_date": "2026-12-06",
  "feed": [
+  {
+   "ai": {
+    "amount": "生成式AI免费使用权",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "韩国政府"
+   },
+   "d": "12-06 21:57",
+   "link": "https://www.ithome.com/1/037/778.htm",
+   "t": "2026-12-06 14:36:53",
+   "title": "韩国将向大学生提供生成式 AI 付费服务的免费使用权"
+  },
   {
    "ai": {
     "amount": null,
@@ -827,20 +841,6 @@
    "link": "https://linux.do/t/topic/3207526",
    "t": "2026-11-20 01:39:40",
    "title": "我搞到了一个免费白嫖三个月的gemini的机器人"
-  },
-  {
-   "ai": {
-    "amount": "最高6秒",
-    "deadline": "2026-11-20 21:00",
-    "start": null,
-    "urgent": true,
-    "value": 60,
-    "vendor": "MinxMax"
-   },
-   "d": "11-20 09:20",
-   "link": "https://linux.do/t/topic/3207457",
-   "t": "2026-11-20 01:25:13",
-   "title": "截至今天21点免费使用MinxMaxH3，最高6秒，可以玩一下"
   }
  ],
  "links": {
@@ -2185,6 +2185,8 @@
   "https://www.ithome.com/1/037/622.htm": "1",
   "https://www.ithome.com/1/037/667.htm": "1",
   "https://www.ithome.com/1/037/679.htm": "1",
+  "https://www.ithome.com/1/037/774.htm": "1",
+  "https://www.ithome.com/1/037/778.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2228,6 +2230,7 @@
   "IT之家:02b5f7189ef1": "2026 京东双 11 活动全流程公布：数万家门店同步参与，10 月 20 日超级秒杀日",
   "IT之家:02c3c0344281": "中秋假期最后一天，全国铁路预计发送旅客 1686 万人次",
   "IT之家:02f1f57d51c0": "小米 REDMI K100 手机发布：骁龙 8 至尊版旗舰芯，限时特惠价 2999 元起",
+  "IT之家:0302fa5e9923": "韩国将向大学生提供生成式 AI 付费服务的免费使用权",
   "IT之家:036d5b3b9e38": "阿里 Qoder 平台 Qwen3.8-Flash 限时免费活动延期，10 月之后继续用",
   "IT之家:03b2d9cc5736": "6.4 万元特斯拉 FSD 辅助驾驶面向中国大陆车主分批推送：支持辅助变道与岔道选择，EAP 官网购买入口已下架",
   "IT之家:03c0ac3050ad": "TGA 2026 颁奖典礼将演奏《GTA 6》原声音乐，《Flower In A Hurricane》等热曲有望放送",
@@ -2375,6 +2378,7 @@
   "IT之家:3594c1755783": "岚图汽车推出限时购车权益：2026 款梦想家系列部分车型可享专属置换补贴",
   "IT之家:35d33f62b9f5": "iOS 27.3 首个开发者预览版推送，国行 iPhone 苹果 Apple 智能将至",
   "IT之家:35d4fcf8ee45": "阿里发布 Qwen3.8-Omni-Flash 全模态模型：音视频能力提升，百万 Token 图文音视频输入 0.8 元",
+  "IT之家:35dae880e5a6": "美国纽约州 High NA EUV 光刻中心正式启动研发活动",
   "IT之家:35f91f26d786": "吉利星瑞 L PLUS i-HEV 启动预售：定位宽体旗舰智混家轿，限时 11.57 万-14.57 万元",
   "IT之家:361c9d44ba66": "三部门组织开展 2026 年“孝老爱老购物季”活动，引导电商平台搭建线上适老产品虚拟展厅、加快智能护理机器人迭代升级",
   "IT之家:363bf139ed2a": "努比亚星云 AIOS 3.0 版本升级计划公布，12 月推送 Z80 Ultra 手机",
