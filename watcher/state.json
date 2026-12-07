@@ -1,7 +1,21 @@
 {
  "digest": [],
- "digest_date": "2026-12-06",
+ "digest_date": "2026-12-07",
  "feed": [
+  {
+   "ai": {
+    "amount": "null",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "ImageTools"
+   },
+   "d": "12-07 13:05",
+   "link": "https://meta.appinn.net/t/topic/97932",
+   "t": "2026-12-07 05:47:11",
+   "title": "【开发者自荐】ImageTools - 浏览器本地运行的免费在线图片压缩、格式转换与 AI 抠图工具"
+  },
   {
    "ai": {
     "amount": "生成式AI免费使用权",
@@ -827,20 +841,6 @@
    "link": "https://linux.do/t/topic/3207949",
    "t": "2026-11-20 02:38:31",
    "title": "【富可敌国】【NewCodex】又来拉新了~注册+评论回复ID赠送3刀，加群再增3刀~新增GPT-6.2系列模型，欢迎体验~~"
-  },
-  {
-   "ai": {
-    "amount": "3个月",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "Google/Gemini"
-   },
-   "d": "11-20 09:32",
-   "link": "https://linux.do/t/topic/3207526",
-   "t": "2026-11-20 01:39:40",
-   "title": "我搞到了一个免费白嫖三个月的gemini的机器人"
   }
  ],
  "links": {
@@ -1394,6 +1394,8 @@
   "https://meta.appinn.net/t/topic/97719": "1",
   "https://meta.appinn.net/t/topic/97782": "1",
   "https://meta.appinn.net/t/topic/97878": "1",
+  "https://meta.appinn.net/t/topic/97931": "1",
+  "https://meta.appinn.net/t/topic/97932": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
   "https://openai.com/index/ai-effect-on-freelance-work": "1",
@@ -2191,6 +2193,7 @@
   "https://www.ithome.com/1/037/823.htm": "1",
   "https://www.ithome.com/1/037/824.htm": "1",
   "https://www.ithome.com/1/037/873.htm": "1",
+  "https://www.ithome.com/1/037/936.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2481,6 +2484,7 @@
   "IT之家:543810006667": "华为小艺 AI 会员正式上线：体验版赠送 200 积分、49 元起含 1000 积分，Work 订阅用户可 0 元升级",
   "IT之家:54c97a8db418": "全国铁路今天预计发送旅客 1976 万人次、加开列车 2053 列",
   "IT之家:551a6708f4f9": "确认延期：华为鸿蒙 HarmonyOS 7 小艺 AI 快捷栏功能预计 11 月初分批推送",
+  "IT之家:552b2ca25150": "LG 电子官宣 CES 2027 举行 \"The Preview\" 活动，展示电视、音频、IT 设备",
   "IT之家:5580766395a6": "Epic 喜加二：《熊视眈眈》《愿景之城》游戏免费领取",
   "IT之家:55d6c8af5c84": "荣耀 Magic9、WIN2 系列手机获 MagicOS 11 新版本推送：新增双卡信号图标堆叠，跨品牌一碰传",
   "IT之家:56ec5d8279ab": "索尼 Xperia 10 VIII/10 VII 手机推送 Android 17 更新，无缘安卓 iOS 文件互传功能",
@@ -3400,6 +3404,7 @@
   "小众软件论坛:3827c8d73652": "【开发者自荐】TAPATCH：用 AI 写的 12 款免费 Windows 小工具",
   "小众软件论坛:389a66677600": "智盾 APK 加固：代码保护、防篡改与运行防护，目前免费",
   "小众软件论坛:39df64f8cf2f": "测测TA的烧心指数：8道日常相处题的免费网页问答",
+  "小众软件论坛:3bfe6f244c2e": "【开发者自荐】TextTools.pro - 浏览器本地运行的免费在线字数统计、JSON 格式化与文本工具箱",
   "小众软件论坛:3cb1e32cd1ba": "用户分享：PatchX Freenote Agent，把已同步记录接入 AI",
   "小众软件论坛:3ea4eb6c307f": "宝塔那个免费防火墙我真的建议你们删了吧，作者就没打算让你安全",
   "小众软件论坛:3f754c8b0505": "DeepSeek为上午的宕机，补偿了7天的token",
@@ -3530,6 +3535,7 @@
   "小众软件论坛:eeec40dda402": "福利｜复旦「学术版 Codex」双十一积分翻倍！",
   "小众软件论坛:ef185c68b100": "IResume-一款美观免费的简历制作工具",
   "小众软件论坛:ef437480ef5c": "Epic 免费游戏 2026-12-4",
+  "小众软件论坛:ef6b8af6a464": "【开发者自荐】ImageTools - 浏览器本地运行的免费在线图片压缩、格式转换与 AI 抠图工具",
   "小众软件论坛:f51addfbadb1": "【截图录屏】Shotnix：开源免费的 Mac 截图录屏工具，停止录制时视频已经剪好",
   "小众软件论坛:f669e2f33fbc": "【开源自荐】FreeType 可能是最好用的 Win 端本地输入法",
   "小众软件论坛:f873ac329701": "用AI写的库存管理软件免费的",
