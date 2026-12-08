@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
+   "d": "12-08 21:13",
+   "link": "https://www.ithome.com/1/038/901.htm",
+   "t": "2026-12-08 13:30:18",
+   "title": "Epic 喜加一：科幻沙盒射击游戏《Julai》免费领"
+  },
+  {
+   "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
+   "d": "12-08 21:10",
+   "link": "https://www.ithome.com/1/038/899.htm",
+   "t": "2026-12-08 13:30:18",
+   "title": "IT之家对话 AMD 高管蒂库：云端 AI 算力不是唯一答案，本地能分担四成 Token，本地跑大模型拼的不只是带宽"
+  },
+  {
+   "ai": {
     "amount": "null",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3208275",
    "t": "2026-11-20 03:09:15",
    "title": "hub站免费6.1 sol"
-  },
-  {
-   "ai": {
-    "amount": "聊天合并额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "OpenAI"
-   },
-   "d": "11-20 10:47",
-   "link": "https://linux.do/t/topic/3208151",
-   "t": "2026-11-20 02:53:30",
-   "title": "gpt plus好像把聊天合并额度了"
-  },
-  {
-   "ai": {
-    "amount": "6刀",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "NewCodex"
-   },
-   "d": "11-20 10:26",
-   "link": "https://linux.do/t/topic/3207949",
-   "t": "2026-11-20 02:38:31",
-   "title": "【富可敌国】【NewCodex】又来拉新了~注册+评论回复ID赠送3刀，加群再增3刀~新增GPT-6.2系列模型，欢迎体验~~"
   }
  ]
 }
