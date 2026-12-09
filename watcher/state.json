@@ -1,7 +1,49 @@
 {
  "digest": [],
- "digest_date": "2026-12-07",
+ "digest_date": "2026-12-09",
  "feed": [
+  {
+   "ai": {
+    "amount": "10 万亿 Token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "中国科大"
+   },
+   "d": "12-09 14:04",
+   "link": "https://www.ithome.com/1/039/132.htm",
+   "t": "2026-12-09 09:06:21",
+   "title": "全校师生免费用：中国科大“词元计划”Token 消耗总量突破 10 万亿，国内高校第一"
+  },
+  {
+   "ai": {
+    "amount": "免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Mousetroke"
+   },
+   "d": "12-09 16:23",
+   "link": "https://meta.appinn.net/t/topic/98149",
+   "t": "2026-12-09 09:06:21",
+   "title": "Mousetroke：适用于 Windows 的免费开源鼠标手势"
+  },
+  {
+   "ai": {
+    "amount": "免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "刻豆"
+   },
+   "d": "12-09 15:01",
+   "link": "https://meta.appinn.net/t/topic/98137",
+   "t": "2026-12-09 09:06:21",
+   "title": "刻豆 Tickumo：免费开源的 Windows 任务栏日历，支持农历、调休、日程提醒"
+  },
   {
    "ai": {
     "amount": null,
@@ -799,48 +841,6 @@
    "link": "https://meta.appinn.net/t/topic/96546",
    "t": "2026-11-21 13:38:48",
    "title": "【开发者自荐】账号星图 Atlas：记清每个邮箱、手机号注册和绑定了哪些 App，网页 + iOS + 安卓三端开源免费"
-  },
-  {
-   "ai": {
-    "amount": "8折优惠码",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "linux.do"
-   },
-   "d": "11-20 11:51",
-   "link": "https://linux.do/t/topic/3208700",
-   "t": "2026-11-20 03:54:01",
-   "title": "免费48team优惠码 8折优惠码 不限地区"
-  },
-  {
-   "ai": {
-    "amount": "Token用量与API等价成本分析仪表盘",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Codex Usage"
-   },
-   "d": "11-20 11:47",
-   "link": "https://linux.do/t/topic/3208665",
-   "t": "2026-11-20 03:54:01",
-   "title": "开源推广发帖模板-Codex Usage：纯本地、单文件的 Codex Token 用量与 API 等价成本分析仪表盘（支持 Win / Mac / Linux）"
-  },
-  {
-   "ai": {
-    "amount": "6.1 sol",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "hub站"
-   },
-   "d": "11-20 11:02",
-   "link": "https://linux.do/t/topic/3208275",
-   "t": "2026-11-20 03:09:15",
-   "title": "hub站免费6.1 sol"
   }
  ],
  "links": {
@@ -1398,6 +1398,8 @@
   "https://meta.appinn.net/t/topic/97932": "1",
   "https://meta.appinn.net/t/topic/97948": "1",
   "https://meta.appinn.net/t/topic/98068": "1",
+  "https://meta.appinn.net/t/topic/98137": "1",
+  "https://meta.appinn.net/t/topic/98149": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
   "https://openai.com/index/ai-effect-on-freelance-work": "1",
@@ -2208,6 +2210,11 @@
   "https://www.ithome.com/1/038/901.htm": "1",
   "https://www.ithome.com/1/038/910.htm": "1",
   "https://www.ithome.com/1/038/941.htm": "1",
+  "https://www.ithome.com/1/039/132.htm": "1",
+  "https://www.ithome.com/1/039/134.htm": "1",
+  "https://www.ithome.com/1/039/137.htm": "1",
+  "https://www.ithome.com/1/039/139.htm": "1",
+  "https://www.ithome.com/1/039/239.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2490,6 +2497,7 @@
   "IT之家:4ea8eaaaf0c5": "工信部：车企打“口水战”、互相揭短等网络乱象得到初步治理，将引导规范新车发布和产品测评活动",
   "IT之家:4eefe95656c4": "苏黎世机场联合文远知行部署两辆 L4 级全自动驾驶无人电动摆渡车，初期用于接送机场员工",
   "IT之家:4f19c8d486fc": "限时一口价 20.69 万元起，2026 款凯迪拉克 CT5 上市",
+  "IT之家:4f1ad1d389e2": "全校师生免费用：中国科大“词元计划”Token 消耗总量突破 10 万亿，国内高校第一",
   "IT之家:4f2d6cd10be2": "亚马逊正测试能爬楼梯的机器人，可从货车驶出将包裹配送到用户家门口",
   "IT之家:4f5eff0a722f": "雅思主办方回应：受影响考生增设两天免费专场考试，异地考生可报销交通住宿费",
   "IT之家:501a51fd6143": "Epic 喜加一：《Bread and Fred》游戏免费领取",
@@ -2654,6 +2662,7 @@
   "IT之家:836bf44e560a": "小米智能 4G 摄像机 3 发布：500 万像素、免费流量，众筹价 199 元",
   "IT之家:83850b945c07": "全球首款甲醇电混家轿吉利银河星耀 6 EF 发布：CLTC 综合续航最高 1880km，上市限时焕新价 7.68-9.68 万元",
   "IT之家:83d4e9f1d857": "10 月 5 日全国铁路预计发送旅客 2105 万人次，计划加开 1463 列",
+  "IT之家:84180821635b": "美团：“扣总收入 0.25%”在美团并不存在，也不存在因配送超时扣减骑手收入的情况",
   "IT之家:84194b535e6a": "B站“BLG 夺冠时刻”赠送大会员活动细则公布：可领 7 天、每位用户限领一次",
   "IT之家:846189d8672f": "123 云盘新增专业空间：原空间更名为标准空间，老用户免费配额为 50GB + 2TB",
   "IT之家:8544967d1029": "微软发布 Win11 26320.10137 等预览版更新：重新推送自动隐藏任务栏功能",
@@ -2778,6 +2787,7 @@
   "IT之家:acc9355990be": "Steam 喜加一：策略游戏《Save the Earth》转付费前免费领",
   "IT之家:acd8572a37e7": "美军把《GTA 6》变成留人福利：可 4 天畅玩游戏，43 名士兵已续签兵役合同",
   "IT之家:adf89f6fd355": "GameStop 与 eBay 矛盾再度升级：1 亿美元 Game Informer Vault 游戏藏品拍卖活动遭后者下架",
+  "IT之家:ae622a9591ae": "微软推送 Win10 今年最后一个扩展安全更新，修复打印等问题",
   "IT之家:ae9963795d67": "苹果首款智能家庭中枢 HomeView 及新款 Apple TV 4K 上市，首批订单已送至澳新客户手中",
   "IT之家:af289af3bde5": "富士胶片 X Summit 巴黎 2026 活动定档 12 月 2 日",
   "IT之家:afd2d80dfbcd": "谷歌向 Pixel 11 等手机推送安卓 17 QPR3 Beta 1，修复指纹解锁死机问题",
@@ -2951,6 +2961,7 @@
   "IT之家:eb301dc65087": "苹果向 AirPods 5 等耳机推送 Beta 测试固件 9B5045a 更新",
   "IT之家:eb3c33d4b1af": "中国联通上线“eSIM 业务首次线上办理资格抽取”限时活动，抽中用户可使用 App 办理相关业务",
   "IT之家:eb941a1af41f": "《F1 25》领衔，索尼公布本月 PS Plus 欧美区三款会员免费游戏",
+  "IT之家:ebab490a4787": "同比增 2603.51%！微软本月修复 1541 个漏洞，刷新补丁星期二活动纪录",
   "IT之家:ebab8356aa5a": "比亚迪仰望 U8 推送 OTA 升级：哨兵模式可预约，Apple CarPlay 正式上线",
   "IT之家:ec06a8dc8c5b": "庆祝《霍格沃茨之遗》上线 DLSS 5，英伟达推出定制版 RTX 5090 显卡抽奖活动",
   "IT之家:ec97a7676b64": "微信鸿蒙电脑版 App 发布 4.1.13.4 版本邀测升级，已支持图片视频发送后可合并展示等功能",
@@ -2976,6 +2987,7 @@
   "IT之家:f294cb497b33": "美团：将提高超重、体积大、步行上下楼等较难配送订单计费权重",
   "IT之家:f2b9a2d5b63b": "Steam 喜加一：2D 平台冒险游戏《Depths Unseen》转付费前限时免费领",
   "IT之家:f2ee000144b7": "上汽 MG 07 旅行车谍照曝光，现款限时补贴价 10.59 万元起",
+  "IT之家:f344a5891417": "开通联通 eSIM 送 200G 流量：iPhone Air 京东再破五千，12+256G 8799 → 4972 元",
   "IT之家:f395556964e3": "谷歌首次送先进芯片上天，估算 SpaceX 星舰发射 1800 次才能让太空数据中心“飞起来”",
   "IT之家:f3e7b6a27961": "撼讯为 AMD Radeon RX 7000 系列显卡推送新版固件，包含安全修复",
   "IT之家:f459a25e9610": "长安凯程 V919 荣耀版 8 方上市：限时 8.89 万元起，标配宁德时代电芯 CLTC 续航 355km",
@@ -3391,6 +3403,7 @@
   "小众软件论坛:0d28c019f711": "CloudCone 再次开启50%赠送：充值 5.1 美元，送 2.55 美元",
   "小众软件论坛:12fe8920628c": "NormalMapAI — 免费浏览器本地 AI 法线贴图与 PBR 材质生成器 (normalmapai.com)",
   "小众软件论坛:136310284535": "苹果隔空投送 AirDrop 已被逆向成功，正在被搬到普通电脑上｜omdrop-owl",
+  "小众软件论坛:157271a9eda3": "Mousetroke：适用于 Windows 的免费开源鼠标手势",
   "小众软件论坛:15f1e526eee0": "【效率工具】Kurenai：带粘贴队列的 Mac 剪贴板工具，免费开源",
   "小众软件论坛:18847ed226f1": "【效率工具】FreeKitHub：浏览器本地图片压到目标 KB、PDF 合并，文件不上传",
   "小众软件论坛:192d895f69dd": "Little Mungbean 一个免费、开源、简单、轻量的 AI 网关管理器",
@@ -3415,6 +3428,7 @@
   "小众软件论坛:269908277141": "时光助手：不是又一个时间管理工具，而是陪你走完「规划→执行→记录→复盘」闭环的进化伙伴（免费 · 五端同步）",
   "小众软件论坛:27f65228d05e": "FinderRight：让 Mac 访达也能 ⌘X 剪切、右键新建文件（免费开源）",
   "小众软件论坛:28af9563490f": "Focus RPG：专注越久，勇者越强的免费放置 RPG",
+  "小众软件论坛:29a10b986938": "刻豆 Tickumo：免费开源的 Windows 任务栏日历，支持农历、调休、日程提醒",
   "小众软件论坛:2a331000b8c3": "【开源自荐】tokenhush：AI本地脱敏 - 别让vibecoding泄露密钥给你造成无法挽回的损失",
   "小众软件论坛:2a33f34f53da": "限时上线一款有趣的万圣节主题：Spoopy",
   "小众软件论坛:2a97116ae140": "【开发者自荐】EEP Quest：免费的浏览器整蛊解谜游戏，20 个手绘关卡",

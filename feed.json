@@ -2,6 +2,48 @@
  "items": [
   {
    "ai": {
+    "amount": "10 万亿 Token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "中国科大"
+   },
+   "d": "12-09 14:04",
+   "link": "https://www.ithome.com/1/039/132.htm",
+   "t": "2026-12-09 09:06:21",
+   "title": "全校师生免费用：中国科大“词元计划”Token 消耗总量突破 10 万亿，国内高校第一"
+  },
+  {
+   "ai": {
+    "amount": "免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Mousetroke"
+   },
+   "d": "12-09 16:23",
+   "link": "https://meta.appinn.net/t/topic/98149",
+   "t": "2026-12-09 09:06:21",
+   "title": "Mousetroke：适用于 Windows 的免费开源鼠标手势"
+  },
+  {
+   "ai": {
+    "amount": "免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "刻豆"
+   },
+   "d": "12-09 15:01",
+   "link": "https://meta.appinn.net/t/topic/98137",
+   "t": "2026-12-09 09:06:21",
+   "title": "刻豆 Tickumo：免费开源的 Windows 任务栏日历，支持农历、调休、日程提醒"
+  },
+  {
+   "ai": {
     "amount": null,
     "deadline": null,
     "start": null,
@@ -797,48 +839,6 @@
    "link": "https://meta.appinn.net/t/topic/96546",
    "t": "2026-11-21 13:38:48",
    "title": "【开发者自荐】账号星图 Atlas：记清每个邮箱、手机号注册和绑定了哪些 App，网页 + iOS + 安卓三端开源免费"
-  },
-  {
-   "ai": {
-    "amount": "8折优惠码",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "linux.do"
-   },
-   "d": "11-20 11:51",
-   "link": "https://linux.do/t/topic/3208700",
-   "t": "2026-11-20 03:54:01",
-   "title": "免费48team优惠码 8折优惠码 不限地区"
-  },
-  {
-   "ai": {
-    "amount": "Token用量与API等价成本分析仪表盘",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Codex Usage"
-   },
-   "d": "11-20 11:47",
-   "link": "https://linux.do/t/topic/3208665",
-   "t": "2026-11-20 03:54:01",
-   "title": "开源推广发帖模板-Codex Usage：纯本地、单文件的 Codex Token 用量与 API 等价成本分析仪表盘（支持 Win / Mac / Linux）"
-  },
-  {
-   "ai": {
-    "amount": "6.1 sol",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "hub站"
-   },
-   "d": "11-20 11:02",
-   "link": "https://linux.do/t/topic/3208275",
-   "t": "2026-11-20 03:09:15",
-   "title": "hub站免费6.1 sol"
   }
  ]
 }
