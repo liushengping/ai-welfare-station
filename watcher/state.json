@@ -1,7 +1,38 @@
 {
- "digest": [],
+ "digest": [
+  {
+   "_age": 0.0019876800925925924,
+   "ai": {
+    "amount": "空间",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Meta"
+   },
+   "date": "Thu, 10 Dec 2026 03:32:26 +0000",
+   "date_str": "12-10 11:32",
+   "id": "小众软件论坛:2fb638443883",
+   "link": "https://meta.appinn.net/t/topic/98251",
+   "title": "115按注册时间送空间，有账号的记得去领"
+  }
+ ],
  "digest_date": "2026-12-10",
  "feed": [
+  {
+   "ai": {
+    "amount": "空间",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Meta"
+   },
+   "d": "12-10 11:32",
+   "link": "https://meta.appinn.net/t/topic/98251",
+   "t": "2026-12-10 03:36:15",
+   "title": "115按注册时间送空间，有账号的记得去领"
+  },
   {
    "ai": {
     "amount": "6个月会员",
@@ -827,20 +858,6 @@
    "link": "https://linux.do/t/topic/3220140",
    "t": "2026-11-22 13:00:45",
    "title": "【富可敌国】白嫖 $1.5 先测！spiderai Claude 全部分组 24h 可用率 100%，首字 1.5 秒起｜Gemini新货 已上架"
-  },
-  {
-   "ai": {
-    "amount": "10美金/月",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "向量化ai搜索"
-   },
-   "d": "11-22 10:01",
-   "link": "https://linux.do/t/topic/3219664",
-   "t": "2026-11-22 13:00:45",
-   "title": "免费向量化ai搜索每月10美金"
   }
  ],
  "links": {
@@ -1402,6 +1419,7 @@
   "https://meta.appinn.net/t/topic/98149": "1",
   "https://meta.appinn.net/t/topic/98243": "1",
   "https://meta.appinn.net/t/topic/98247": "1",
+  "https://meta.appinn.net/t/topic/98251": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
   "https://openai.com/index/ai-effect-on-freelance-work": "1",
@@ -3449,6 +3467,7 @@
   "小众软件论坛:2b3fa9e45286": "Abiurl.me 短网址与 UTM 生成器免费开发使用！",
   "小众软件论坛:2ced44861661": "【开发者自荐】Gamepadly Desktop：让 Switch 2 Pro 无线蓝牙连 Windows，不覆盖主机配对（开源免费）",
   "小众软件论坛:2f865d7217dc": "Opencode非订阅用户免费模型额度耗尽怎么续命？",
+  "小众软件论坛:2fb638443883": "115按注册时间送空间，有账号的记得去领",
   "小众软件论坛:318a15ae791f": "【语言学习】卡娜日语 / 卡娜英语：浏览器免费练五十音与英语词汇",
   "小众软件论坛:321fb14be2b6": "【开发者自荐】涟漪：免费的安卓自律和管孩子手机工具，有严格模式、防卸载、可设 0 分钟",
   "小众软件论坛:323bb3a21fe5": "【开发者自荐】DigiFlowery：免费在线送数字花束，做成链接发给对方",
