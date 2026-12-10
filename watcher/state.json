@@ -1,7 +1,21 @@
 {
  "digest": [],
- "digest_date": "2026-12-09",
+ "digest_date": "2026-12-10",
  "feed": [
+  {
+   "ai": {
+    "amount": "6个月会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "豆包"
+   },
+   "d": "12-10 10:55",
+   "link": "https://www.ithome.com/1/039/666.htm",
+   "t": "2026-12-10 03:06:48",
+   "title": "豆包工作宣布面向全国教师赠送 6 个月会员，每人价值 1000 元"
+  },
   {
    "ai": {
     "amount": "10 万亿 Token",
@@ -827,20 +841,6 @@
    "link": "https://linux.do/t/topic/3219664",
    "t": "2026-11-22 13:00:45",
    "title": "免费向量化ai搜索每月10美金"
-  },
-  {
-   "ai": {
-    "amount": "三端开源免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "星图 Atlas"
-   },
-   "d": "11-21 21:14",
-   "link": "https://meta.appinn.net/t/topic/96546",
-   "t": "2026-11-21 13:38:48",
-   "title": "【开发者自荐】账号星图 Atlas：记清每个邮箱、手机号注册和绑定了哪些 App，网页 + iOS + 安卓三端开源免费"
   }
  ],
  "links": {
@@ -1400,6 +1400,7 @@
   "https://meta.appinn.net/t/topic/98068": "1",
   "https://meta.appinn.net/t/topic/98137": "1",
   "https://meta.appinn.net/t/topic/98149": "1",
+  "https://meta.appinn.net/t/topic/98243": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
   "https://openai.com/index/ai-effect-on-freelance-work": "1",
@@ -2220,6 +2221,7 @@
   "https://www.ithome.com/1/039/536.htm": "1",
   "https://www.ithome.com/1/039/544.htm": "1",
   "https://www.ithome.com/1/039/587.htm": "1",
+  "https://www.ithome.com/1/039/666.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2476,6 +2478,7 @@
   "IT之家:4748d188d6f6": "腾讯 WorkBuddy 和 CodeBuddy 宣布 DeepSeek 服务故障用户 7 天内积分全额返还，额外送 500 积分",
   "IT之家:47785f2c566e": "百度宣布将搜索 API 活动价压至 4.9 元 / 千次，低于 DeepSeek 标准 5 元定价",
   "IT之家:47c3576a86c0": "华为 MateBook 鸿蒙电脑“鸿蒙有礼”权益上新，可免费领三个月标准版小艺 AI 会员",
+  "IT之家:47c671fe4b85": "豆包工作宣布面向全国教师赠送 6 个月会员，每人价值 1000 元",
   "IT之家:48da314e2da0": "TypeSafe AI 决策模型 Jev 日处理量达 1 万亿 Token，硅谷巨头火速跟进复刻",
   "IT之家:490769011860": "苹果推送 macOS 27.2 首个公测版：新增 16 段条形音量 / 亮度滑块",
   "IT之家:4949fcea7f9d": "吉利星瑞 L PLUS 将于 10 月 17 日正式上市，限时预售价 11.57 万元起",
@@ -3443,6 +3446,7 @@
   "小众软件论坛:2a33f34f53da": "限时上线一款有趣的万圣节主题：Spoopy",
   "小众软件论坛:2a97116ae140": "【开发者自荐】EEP Quest：免费的浏览器整蛊解谜游戏，20 个手绘关卡",
   "小众软件论坛:2b3fa9e45286": "Abiurl.me 短网址与 UTM 生成器免费开发使用！",
+  "小众软件论坛:2ced44861661": "【开发者自荐】Gamepadly Desktop：让 Switch 2 Pro 无线蓝牙连 Windows，不覆盖主机配对（开源免费）",
   "小众软件论坛:2f865d7217dc": "Opencode非订阅用户免费模型额度耗尽怎么续命？",
   "小众软件论坛:318a15ae791f": "【语言学习】卡娜日语 / 卡娜英语：浏览器免费练五十音与英语词汇",
   "小众软件论坛:321fb14be2b6": "【开发者自荐】涟漪：免费的安卓自律和管孩子手机工具，有严格模式、防卸载、可设 0 分钟",

@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "6个月会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "豆包"
+   },
+   "d": "12-10 10:55",
+   "link": "https://www.ithome.com/1/039/666.htm",
+   "t": "2026-12-10 03:06:48",
+   "title": "豆包工作宣布面向全国教师赠送 6 个月会员，每人价值 1000 元"
+  },
+  {
+   "ai": {
     "amount": "10 万亿 Token",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3219664",
    "t": "2026-11-22 13:00:45",
    "title": "免费向量化ai搜索每月10美金"
-  },
-  {
-   "ai": {
-    "amount": "三端开源免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "星图 Atlas"
-   },
-   "d": "11-21 21:14",
-   "link": "https://meta.appinn.net/t/topic/96546",
-   "t": "2026-11-21 13:38:48",
-   "title": "【开发者自荐】账号星图 Atlas：记清每个邮箱、手机号注册和绑定了哪些 App，网页 + iOS + 安卓三端开源免费"
   }
  ]
 }
