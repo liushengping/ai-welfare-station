@@ -15,10 +15,39 @@
    "id": "小众软件论坛:2fb638443883",
    "link": "https://meta.appinn.net/t/topic/98251",
    "title": "115按注册时间送空间，有账号的记得去领"
+  },
+  {
+   "_age": null,
+   "ai": {
+    "amount": "免费额度/邀请码",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "SiliconFlow"
+   },
+   "date_str": "",
+   "id": "硅基流动-更新公告:3a1f7b816cdc",
+   "link": "https://siliconflow.feishu.cn/share/base/form/shrcnDiK9EIkGN3sK0PepqN1Ppb?hide_subject_id=1&amp;hide_passport_id=1&amp;hide_phone=1&amp;hide_email=1",
+   "title": "ticket"
   }
  ],
  "digest_date": "2026-12-10",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费额度/邀请码",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "SiliconFlow"
+   },
+   "d": "",
+   "link": "https://siliconflow.feishu.cn/share/base/form/shrcnDiK9EIkGN3sK0PepqN1Ppb?hide_subject_id=1&amp;hide_passport_id=1&amp;hide_phone=1&amp;hide_email=1",
+   "t": "2026-12-10 04:48:35",
+   "title": "ticket"
+  },
   {
    "ai": {
     "amount": "空间",
@@ -844,20 +873,6 @@
    "link": "https://linux.do/t/topic/3222073",
    "t": "2026-11-22 13:00:45",
    "title": "【富可敌国】【OpenLux】11/22｜Qwen4-Max、Seedance 2.5 Flash等上新，留 ID 送 3.5 元"
-  },
-  {
-   "ai": {
-    "amount": "$1.5",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 75,
-    "vendor": "spiderai Claude"
-   },
-   "d": "11-22 11:40",
-   "link": "https://linux.do/t/topic/3220140",
-   "t": "2026-11-22 13:00:45",
-   "title": "【富可敌国】白嫖 $1.5 先测！spiderai Claude 全部分组 24h 可用率 100%，首字 1.5 秒起｜Gemini新货 已上架"
   }
  ],
  "links": {
@@ -1434,6 +1449,9 @@
   "https://openai.com/index/teen-safety-freedom-and-privacy": "1",
   "https://openai.com/index/the-den-family-social": "1",
   "https://seed4.me/users/register?promo=GIVE2026": "1",
+  "https://siliconflow.cn": "1",
+  "https://siliconflow.com": "1",
+  "https://siliconflow.feishu.cn/share/base/form/shrcnDiK9EIkGN3sK0PepqN1Ppb?hide_subject_id=1&amp;hide_passport_id=1&amp;hide_phone=1&amp;hide_email=1": "1",
   "https://t.me/+B3cgJUBg05U3Yjc1": "1",
   "https://t.me/+CIEfQOK_x_ZhNjc1": "1",
   "https://t.me/+PJ2kk5PsevUxMTc1": "1",
@@ -1449,6 +1467,7 @@
   "https://t.me/df78/408": "1",
   "https://t.me/pgkj666/4100": "1",
   "https://terms.alicdn.com/legal-agreement/terms/platform_service/20220906101446934/20220906101446934.html": "1",
+  "https://tokenplus.cn": "1",
   "https://www.alibaba.com": "1",
   "https://www.alibabagroup.com/cn/global/home": "1",
   "https://www.aliyun.com/about/what-is-cloud-computing": "1",
@@ -2241,6 +2260,7 @@
   "https://www.ithome.com/1/039/544.htm": "1",
   "https://www.ithome.com/1/039/587.htm": "1",
   "https://www.ithome.com/1/039/666.htm": "1",
+  "https://www.ithome.com/1/039/691.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2783,6 +2803,7 @@
   "IT之家:a3ddec8c8ea2": "B站宣布免费送所有人大会员，英雄联盟 S16 全球总决赛中国战队 BLG 夺冠",
   "IT之家:a40c0d414adc": "iPhone 17 Pro Max 2TB 美版 9339 元京东再降价，支持免费改双卡",
   "IT之家:a4681c2fa2f8": "启境 GX7 首次 OTA 全量推送：可通过华为乾崑 App 使用“云瞰”功能，新增车道级导航",
+  "IT之家:a4f6879e04d2": "特斯拉已向员工推送 FSD V15.1，Cybertruck、Model 3 获支持",
   "IT之家:a5098e5f4e9d": "无需购买门票，嫦娥六号月背样品 12 月起在上海科技馆免费展出",
   "IT之家:a554fd637bf1": "居然之家限时购：iPhone 18 Pro 天猫 9799 元 12 期免息",
   "IT之家:a5662ba89dff": "奕境 X9 在华为松山湖开启交付，限时优惠价 27.98 万元起",
@@ -3630,15 +3651,19 @@
   "硅基流动-更新公告:06cc747e4ade": "SiliconFlow Platform",
   "硅基流动-更新公告:15ff5d8c0337": "Dedicated Instances",
   "硅基流动-更新公告:32b241bfa10b": "Enterprise MaaS Platform (On-premises)",
+  "硅基流动-更新公告:3a1f7b816cdc": "ticket",
   "硅基流动-更新公告:41a3ead56030": "AI Compute Operation Services",
+  "硅基流动-更新公告:64f8a6a3c54c": "tokenplus.cn",
   "硅基流动-更新公告:768b4f7e54db": "https://api.siliconflow.cn",
   "硅基流动-更新公告:86c3a387377a": "\"Model Square\"",
   "硅基流动-更新公告:8e7f2688a17b": "Models",
+  "硅基流动-更新公告:9c210e3d7ede": "siliconflow.cn",
   "硅基流动-更新公告:9fab2ca8619a": "API Keys",
   "硅基流动-更新公告:a40d9161cfdb": "Private LLM Service Gateway",
   "硅基流动-更新公告:b5b37a7a86d5": "https://api-st.siliconflow.cn",
   "硅基流动-更新公告:c17c376b2f7f": "Models",
   "硅基流动-更新公告:c557582b79bc": "SiliconFlow Official Website",
+  "硅基流动-更新公告:c8bd28a81b44": "siliconflow.com",
   "硅基流动-更新公告:d96155e41cbd": "Models",
   "腾讯TokenHub-产品页:837214a8b574": "文档“捉虫”活动检视指定产品文档，发现和反馈有效问题，奖！",
   "腾讯TokenHub-产品页:83c38aa035e1": "新人免费体验包",

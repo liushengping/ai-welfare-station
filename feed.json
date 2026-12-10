@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费额度/邀请码",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "SiliconFlow"
+   },
+   "d": "",
+   "link": "https://siliconflow.feishu.cn/share/base/form/shrcnDiK9EIkGN3sK0PepqN1Ppb?hide_subject_id=1&amp;hide_passport_id=1&amp;hide_phone=1&amp;hide_email=1",
+   "t": "2026-12-10 04:48:35",
+   "title": "ticket"
+  },
+  {
+   "ai": {
     "amount": "空间",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3222073",
    "t": "2026-11-22 13:00:45",
    "title": "【富可敌国】【OpenLux】11/22｜Qwen4-Max、Seedance 2.5 Flash等上新，留 ID 送 3.5 元"
-  },
-  {
-   "ai": {
-    "amount": "$1.5",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 75,
-    "vendor": "spiderai Claude"
-   },
-   "d": "11-22 11:40",
-   "link": "https://linux.do/t/topic/3220140",
-   "t": "2026-11-22 13:00:45",
-   "title": "【富可敌国】白嫖 $1.5 先测！spiderai Claude 全部分组 24h 可用率 100%，首字 1.5 秒起｜Gemini新货 已上架"
   }
  ]
 }
