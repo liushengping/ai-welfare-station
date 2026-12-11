@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "免费工具",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Mearl"
+   },
+   "d": "12-11 14:46",
+   "link": "https://meta.appinn.net/t/topic/98373",
+   "t": "2026-12-11 07:26:10",
+   "title": "【开发者自荐】Mearl - 开源免费的 AI Agent 浏览器、桌面与手机控制工具[Chrome/macOS/Win/Linux]"
+  },
+  {
+   "ai": {
+    "amount": "免费网课",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 30,
+    "vendor": "香港特区"
+   },
+   "d": "12-11 10:44",
+   "link": "https://www.ithome.com/1/040/329.htm",
+   "t": "2026-12-11 07:26:10",
+   "title": "香港特区明年将推 AI 技能提升计划：为期 18 个月，提供免费网课"
+  },
+  {
+   "ai": {
     "amount": "免费额度/邀请码",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3221885",
    "t": "2026-11-22 13:00:45",
    "title": "【富可敌国】回帖送 1,000 万 Token（晒实测图再送 5,000 万）：国产大厂直供 128K+ 实测前缀保留 99.98%，防吞缓存"
-  },
-  {
-   "ai": {
-    "amount": "",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 85,
-    "vendor": "Google AI Pro"
-   },
-   "d": "11-22 14:43",
-   "link": "https://linux.do/t/topic/3220938",
-   "t": "2026-11-22 13:00:45",
-   "title": "Google AI Pro 又有免费领取渠道了"
-  },
-  {
-   "ai": {
-    "amount": "3.5元",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "富可敌国"
-   },
-   "d": "11-22 18:43",
-   "link": "https://linux.do/t/topic/3222073",
-   "t": "2026-11-22 13:00:45",
-   "title": "【富可敌国】【OpenLux】11/22｜Qwen4-Max、Seedance 2.5 Flash等上新，留 ID 送 3.5 元"
   }
  ]
 }

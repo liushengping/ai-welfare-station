@@ -1,39 +1,35 @@
 {
- "digest": [
+ "digest": [],
+ "digest_date": "2026-12-11",
+ "feed": [
   {
-   "_age": 0.0019876800925925924,
    "ai": {
-    "amount": "空间",
+    "amount": "免费工具",
     "deadline": null,
     "start": null,
     "urgent": false,
     "value": 50,
-    "vendor": "Meta"
+    "vendor": "Mearl"
    },
-   "date": "Thu, 10 Dec 2026 03:32:26 +0000",
-   "date_str": "12-10 11:32",
-   "id": "小众软件论坛:2fb638443883",
-   "link": "https://meta.appinn.net/t/topic/98251",
-   "title": "115按注册时间送空间，有账号的记得去领"
+   "d": "12-11 14:46",
+   "link": "https://meta.appinn.net/t/topic/98373",
+   "t": "2026-12-11 07:26:10",
+   "title": "【开发者自荐】Mearl - 开源免费的 AI Agent 浏览器、桌面与手机控制工具[Chrome/macOS/Win/Linux]"
   },
   {
-   "_age": null,
    "ai": {
-    "amount": "免费额度/邀请码",
+    "amount": "免费网课",
     "deadline": null,
     "start": null,
     "urgent": false,
-    "value": 50,
-    "vendor": "SiliconFlow"
+    "value": 30,
+    "vendor": "香港特区"
    },
-   "date_str": "",
-   "id": "硅基流动-更新公告:3a1f7b816cdc",
-   "link": "https://siliconflow.feishu.cn/share/base/form/shrcnDiK9EIkGN3sK0PepqN1Ppb?hide_subject_id=1&amp;hide_passport_id=1&amp;hide_phone=1&amp;hide_email=1",
-   "title": "ticket"
-  }
- ],
- "digest_date": "2026-12-10",
- "feed": [
+   "d": "12-11 10:44",
+   "link": "https://www.ithome.com/1/040/329.htm",
+   "t": "2026-12-11 07:26:10",
+   "title": "香港特区明年将推 AI 技能提升计划：为期 18 个月，提供免费网课"
+  },
   {
    "ai": {
     "amount": "免费额度/邀请码",
@@ -845,34 +841,6 @@
    "link": "https://linux.do/t/topic/3221885",
    "t": "2026-11-22 13:00:45",
    "title": "【富可敌国】回帖送 1,000 万 Token（晒实测图再送 5,000 万）：国产大厂直供 128K+ 实测前缀保留 99.98%，防吞缓存"
-  },
-  {
-   "ai": {
-    "amount": "",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 85,
-    "vendor": "Google AI Pro"
-   },
-   "d": "11-22 14:43",
-   "link": "https://linux.do/t/topic/3220938",
-   "t": "2026-11-22 13:00:45",
-   "title": "Google AI Pro 又有免费领取渠道了"
-  },
-  {
-   "ai": {
-    "amount": "3.5元",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "富可敌国"
-   },
-   "d": "11-22 18:43",
-   "link": "https://linux.do/t/topic/3222073",
-   "t": "2026-11-22 13:00:45",
-   "title": "【富可敌国】【OpenLux】11/22｜Qwen4-Max、Seedance 2.5 Flash等上新，留 ID 送 3.5 元"
   }
  ],
  "links": {
@@ -1439,6 +1407,10 @@
   "https://meta.appinn.net/t/topic/98311": "1",
   "https://meta.appinn.net/t/topic/98314": "1",
   "https://meta.appinn.net/t/topic/98329": "1",
+  "https://meta.appinn.net/t/topic/98343": "1",
+  "https://meta.appinn.net/t/topic/98347": "1",
+  "https://meta.appinn.net/t/topic/98364": "1",
+  "https://meta.appinn.net/t/topic/98373": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
   "https://openai.com/index/ai-effect-on-freelance-work": "1",
@@ -2267,6 +2239,8 @@
   "https://www.ithome.com/1/039/691.htm": "1",
   "https://www.ithome.com/1/040/026.htm": "1",
   "https://www.ithome.com/1/040/191.htm": "1",
+  "https://www.ithome.com/1/040/329.htm": "1",
+  "https://www.ithome.com/1/040/429.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2399,6 +2373,7 @@
   "IT之家:1d70c3525088": "一汽丰田全新亚洲龙上市，限时权益价 13.38 万元起",
   "IT之家:1d92026b5b88": "“童话大王”郑渊洁停更 2 年后发声：用 AI 手搓动画短片开放免费观看，祝贺 00 后赶上知识平权好时代",
   "IT之家:1ddc62c34254": "加州全票通过决议：为特斯拉、Zoox、Waymo 在机场开展自动驾驶接送服务扫清监管障碍",
+  "IT之家:1de5b0be1cee": "福建福州开启新一轮国补活动，购 6000 元以上数码产品提供 10% 补贴",
   "IT之家:1dfd615fa565": "微软 Win11 大规模界面改版已开始推送，首先升级 Win8 时代的自动播放弹窗",
   "IT之家:1dfed294a047": "蚂蚁数科发布决策模型 LingDT-Decision-1.0，将 Token 消耗降低超 90%",
   "IT之家:1e1eb60bf698": "定制全光谱灯珠：小米米家风扇灯 36 英寸国补后 366 元（初次免费安装）",
@@ -2855,6 +2830,7 @@
   "IT之家:b0d41e7faab4": "阶跃 Step 5 Preview 大模型权重开放，支持 100 万 token 上下文窗口",
   "IT之家:b0d5f54780d3": "2026 年度天猫双十一活动将于 10 月 20 日开启，88VIP 用户可自选消费券面额",
   "IT之家:b0e6f5317147": "苹果官宣北京时间 10 月 29 日举行特别活动，有望推出 OLED MacBook Pro / iPad mini 8 等机型",
+  "IT之家:b0e930031098": "香港特区明年将推 AI 技能提升计划：为期 18 个月，提供免费网课",
   "IT之家:b1baf758f2f3": "雷鸟创新发布 GT Max bilibili 限定版 AR 眼镜，同步开启“BLG 不夺冠 · 全退款”活动",
   "IT之家:b1eefc8f91ca": "华为 Mate X7、Mate80、Mate70、Pura80 等机型推送鸿蒙 HarmonyOS 7.0.0.111 SP12 版本更新：支持 iPhone 互联，实现消息相互流转",
   "IT之家:b1f391e35533": "亚马逊硬刚纽约拟议《配送保护法》：喊话消费者当心配送费涨价最高 5 美元",
@@ -3452,6 +3428,7 @@
   "linux.do-福利羊毛板块:fcba72bb4dce": "还有人没有muse号嘛？免费送几个",
   "linux.do-福利羊毛板块:fcc8504d3f23": "华住会金卡2张送，再送两张，四张已无了",
   "linux.do-福利羊毛板块:fe31c0bef072": "6Luna免费Key",
+  "小众软件论坛:00228931c529": "因为陈述了123取消免费用户下载权限这件事，我们的B站视频被 123 投诉删掉了。",
   "小众软件论坛:0080ca9844b6": "赛博领鸡蛋：智谱 ZCode 1024 程序员节免费送 5 亿 Tokens｜现在领，周末用。",
   "小众软件论坛:0098bf0b84d6": "小绿豆 • Little Mungbean • 一个免费、开源、简单、轻量的 AI 网关管理器",
   "小众软件论坛:044b5c5099e6": "又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器",
@@ -3509,6 +3486,7 @@
   "小众软件论坛:3827c8d73652": "【开发者自荐】TAPATCH：用 AI 写的 12 款免费 Windows 小工具",
   "小众软件论坛:389a66677600": "智盾 APK 加固：代码保护、防篡改与运行防护，目前免费",
   "小众软件论坛:39df64f8cf2f": "测测TA的烧心指数：8道日常相处题的免费网页问答",
+  "小众软件论坛:3b97120cc101": "【开发者自荐】WebSite Locker 网站锁：100% 本地免费时间账本 + 防手贱的「7天冻结黄金锁」[Chrome 扩展]",
   "小众软件论坛:3bfe6f244c2e": "【开发者自荐】TextTools.pro - 浏览器本地运行的免费在线字数统计、JSON 格式化与文本工具箱",
   "小众软件论坛:3cb1e32cd1ba": "用户分享：PatchX Freenote Agent，把已同步记录接入 AI",
   "小众软件论坛:3ea4eb6c307f": "宝塔那个免费防火墙我真的建议你们删了吧，作者就没打算让你安全",
@@ -3576,6 +3554,7 @@
   "小众软件论坛:9ce3ac38f957": "【开发者自荐】YouTube 缩略图内持续预览 Shorts，调节音量与进度（Chrome / Edge 免费扩展）",
   "小众软件论坛:9e913a6d5799": "Epic 免费游戏 2026-11-20",
   "小众软件论坛:a006e34a52fd": "MicYou for iOS - 老 iPhone 又有新用途：变成电脑麦克风，免费开源",
+  "小众软件论坛:a082b2e1c387": "BingScape: 免费好用的桌面壁纸软件,每天一张高清4K风景壁纸",
   "小众软件论坛:a08f667d5162": "【开发者自荐】NexusNote：免登录送20万+免费DeepSeek Tokens！AI驱动的轻量所见即所得全格式编辑器（兼容Typora/Obsidian）",
   "小众软件论坛:a124c5d4405c": "cmdgif：用 npx 把短命令录成 GIF（免费开源，早期测试）",
   "小众软件论坛:a3a509bffc99": "【收集向】免费的 token 们",
@@ -3609,6 +3588,7 @@
   "小众软件论坛:c9708e2e480d": "宝塔 Nginx 免费防火墙 8.4 存在：代码执行、凭据泄露与源码外传风险",
   "小众软件论坛:cf5438dcb8fb": "【开发者自荐】截墨 Jiemo 一款免费开源无比丝滑的 macOS 截图软件",
   "小众软件论坛:cfe5e85e3f5b": "如何通过 Cloudflare 免费使用神秘模型 Union Alpha",
+  "小众软件论坛:cff0ca5f8abb": "【开发者自荐】Mearl - 开源免费的 AI Agent 浏览器、桌面与手机控制工具[Chrome/macOS/Win/Linux]",
   "小众软件论坛:cff90bdff131": "JustWallpaper：免费的 Windows 多屏壁纸工具，支持横竖屏自动选图、各屏幕独立轮播",
   "小众软件论坛:d12beca6f671": "[Windows] 挖兔硬盘精灵 v1.1.2 —— 免费开源的硬盘健康检测工具（六档颜色预警）",
   "小众软件论坛:d414b179ead2": "全国老师都能领：腾讯送出一年 AI 助手，备课、做 PPT 都能用",
