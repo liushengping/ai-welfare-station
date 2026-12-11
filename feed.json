@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "AI视频图像增强终身版",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "VideoProc"
+   },
+   "d": "12-11 16:50",
+   "link": "https://meta.appinn.net/t/topic/98379",
+   "t": "2026-12-11 08:53:11",
+   "title": "26款软件免费拿！VideoProc 圣诞狂欢，还有 AI 视频图像增强终身版"
+  },
+  {
+   "ai": {
     "amount": "20GB每月",
     "deadline": null,
     "start": "2026-12-11 00:00",
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3223596",
    "t": "2026-11-22 16:09:25",
    "title": "muse free现在的模型基本都是muse-wonder"
-  },
-  {
-   "ai": {
-    "amount": "免费API",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 40,
-    "vendor": null
-   },
-   "d": "11-22 23:58",
-   "link": "https://linux.do/t/topic/3223572",
-   "t": "2026-11-22 16:09:25",
-   "title": "新免费api logo征集"
   }
  ]
 }
