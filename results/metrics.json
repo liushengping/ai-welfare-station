@@ -1,0 +1,59 @@
+{
+  "data_source": "仓库内 feed.json 与 watcher/state.json（真实运行产物，非模拟数据）",
+  "feed_items": 60,
+  "feed_with_ai_verdict": 60,
+  "ai_coverage_pct": 100.0,
+  "urgent_items": 8,
+  "with_deadline": 1,
+  "with_amount": 54,
+  "distinct_vendors": 50,
+  "top_vendors": [
+    [
+      "豆包工作",
+      2
+    ],
+    [
+      "阿里千问",
+      2
+    ],
+    [
+      "Sidrune AI",
+      2
+    ],
+    [
+      "Gemini",
+      2
+    ],
+    [
+      "VideoProc",
+      1
+    ],
+    [
+      "123 云盘",
+      1
+    ],
+    [
+      "Mearl",
+      1
+    ],
+    [
+      "香港特区",
+      1
+    ],
+    [
+      "SiliconFlow",
+      1
+    ],
+    [
+      "Meta",
+      1
+    ]
+  ],
+  "seen_entries": 1449,
+  "tracked_links": 1413,
+  "configured_sources": 16,
+  "sources_ok": 16,
+  "sources_degraded": 0,
+  "degraded_source_names": [],
+  "digest_entries": 2
+}
