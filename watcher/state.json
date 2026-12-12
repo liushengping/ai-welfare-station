@@ -1,7 +1,38 @@
 {
- "digest": [],
+ "digest": [
+  {
+   "_age": 0.00898345769675926,
+   "ai": {
+    "amount": "3x额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "OpenAI"
+   },
+   "date": "Sat, 12 Dec 2026 05:30:51 GMT",
+   "date_str": "12-12 13:30",
+   "id": "IT之家:7a894fcc80b5",
+   "link": "https://www.ithome.com/1/040/897.htm",
+   "title": "AI 额度已重置：OpenAI 欢庆 GPT-6.3 Astra 发布，ChatGPT Plus 等享 3x 额度"
+  }
+ ],
  "digest_date": "2026-12-12",
  "feed": [
+  {
+   "ai": {
+    "amount": "3x额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "OpenAI"
+   },
+   "d": "12-12 13:30",
+   "link": "https://www.ithome.com/1/040/897.htm",
+   "t": "2026-12-12 05:44:08",
+   "title": "AI 额度已重置：OpenAI 欢庆 GPT-6.3 Astra 发布，ChatGPT Plus 等享 3x 额度"
+  },
   {
    "ai": {
     "amount": "AI视频图像增强终身版",
@@ -827,20 +858,6 @@
    "link": "https://linux.do/t/topic/3223638",
    "t": "2026-11-22 16:23:52",
    "title": "gemini pro（包括jio）的Neon每周有10-20亿token（实测估算）"
-  },
-  {
-   "ai": {
-    "amount": "免费模型使用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "muse"
-   },
-   "d": "11-23 00:04",
-   "link": "https://linux.do/t/topic/3223596",
-   "t": "2026-11-22 16:09:25",
-   "title": "muse free现在的模型基本都是muse-wonder"
   }
  ],
  "links": {
@@ -2254,6 +2271,7 @@
   "https://www.ithome.com/1/040/809.htm": "1",
   "https://www.ithome.com/1/040/825.htm": "1",
   "https://www.ithome.com/1/040/883.htm": "1",
+  "https://www.ithome.com/1/040/897.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2674,6 +2692,7 @@
   "IT之家:79b663a98433": "云、算力、Token 等新兴业务快速演进，工信部规范互联网数据中心业务计费管理工作",
   "IT之家:7a008f2f0b1b": "Epic 喜加二：《心灵警探》《将军对决》游戏免费领",
   "IT之家:7a7403587586": "科乐美《恶魔城》系列 IP 迎 40 周年，FC 初代游戏移动平台移植版限时免费喜加一",
+  "IT之家:7a894fcc80b5": "AI 额度已重置：OpenAI 欢庆 GPT-6.3 Astra 发布，ChatGPT Plus 等享 3x 额度",
   "IT之家:7b3d3ea52594": "Steam 喜加一：原价 33 元休闲游戏《Fireside Feelings》免费领",
   "IT之家:7baa9083235f": "英伟达展示 DSX MaxLPS 技术，AI 工厂每兆瓦 token 吞吐量最高提升 40%",
   "IT之家:7bbe248011ea": "限时返场：WPS 京东 PLUS 联合会员 191 元随缘发车，单个会员 1 年仅需 47 元",

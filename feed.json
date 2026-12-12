@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "3x额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "OpenAI"
+   },
+   "d": "12-12 13:30",
+   "link": "https://www.ithome.com/1/040/897.htm",
+   "t": "2026-12-12 05:44:08",
+   "title": "AI 额度已重置：OpenAI 欢庆 GPT-6.3 Astra 发布，ChatGPT Plus 等享 3x 额度"
+  },
+  {
+   "ai": {
     "amount": "AI视频图像增强终身版",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3223638",
    "t": "2026-11-22 16:23:52",
    "title": "gemini pro（包括jio）的Neon每周有10-20亿token（实测估算）"
-  },
-  {
-   "ai": {
-    "amount": "免费模型使用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "muse"
-   },
-   "d": "11-23 00:04",
-   "link": "https://linux.do/t/topic/3223596",
-   "t": "2026-11-22 16:09:25",
-   "title": "muse free现在的模型基本都是muse-wonder"
   }
  ]
 }
