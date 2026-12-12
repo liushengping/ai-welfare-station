@@ -1,39 +1,6 @@
 {
- "digest": [
-  {
-   "_age": 0.014641418159722221,
-   "ai": {
-    "amount": "20GB每月",
-    "deadline": null,
-    "start": "2026-12-11 00:00",
-    "urgent": false,
-    "value": 80,
-    "vendor": "123 云盘"
-   },
-   "date": "Fri, 11 Dec 2026 08:03:12 GMT",
-   "date_str": "12-11 16:03",
-   "id": "IT之家:7293548b10a9",
-   "link": "https://www.ithome.com/1/040/531.htm",
-   "title": "123 云盘回应免费用户呼声：每月赠送 20GB 文件首传流量，每日 2~9 点可取回私人文件"
-  },
-  {
-   "_age": 0.0015838061574074075,
-   "ai": {
-    "amount": "AI视频图像增强终身版",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "VideoProc"
-   },
-   "date": "Fri, 11 Dec 2026 08:50:38 +0000",
-   "date_str": "12-11 16:50",
-   "id": "小众软件论坛:f495b569882e",
-   "link": "https://meta.appinn.net/t/topic/98379",
-   "title": "26款软件免费拿！VideoProc 圣诞狂欢，还有 AI 视频图像增强终身版"
-  }
- ],
- "digest_date": "2026-12-11",
+ "digest": [],
+ "digest_date": "2026-12-12",
  "feed": [
   {
    "ai": {
