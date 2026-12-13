@@ -1,23 +1,6 @@
 {
- "digest": [
-  {
-   "_age": 0.00898345769675926,
-   "ai": {
-    "amount": "3x额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "OpenAI"
-   },
-   "date": "Sat, 12 Dec 2026 05:30:51 GMT",
-   "date_str": "12-12 13:30",
-   "id": "IT之家:7a894fcc80b5",
-   "link": "https://www.ithome.com/1/040/897.htm",
-   "title": "AI 额度已重置：OpenAI 欢庆 GPT-6.3 Astra 发布，ChatGPT Plus 等享 3x 额度"
-  }
- ],
- "digest_date": "2026-12-12",
+ "digest": [],
+ "digest_date": "2026-12-13",
  "feed": [
   {
    "ai": {
@@ -1431,6 +1414,7 @@
   "https://meta.appinn.net/t/topic/98379": "1",
   "https://meta.appinn.net/t/topic/98400": "1",
   "https://meta.appinn.net/t/topic/98473": "1",
+  "https://meta.appinn.net/t/topic/98505": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
   "https://openai.com/index/ai-effect-on-freelance-work": "1",
@@ -2276,6 +2260,9 @@
   "https://www.ithome.com/1/040/989.htm": "1",
   "https://www.ithome.com/1/041/037.htm": "1",
   "https://www.ithome.com/1/041/048.htm": "1",
+  "https://www.ithome.com/1/041/087.htm": "1",
+  "https://www.ithome.com/1/041/125.htm": "1",
+  "https://www.ithome.com/1/041/152.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2489,6 +2476,7 @@
   "IT之家:388928569014": "Epic 喜加一：《斗阵骑士 Knightica》游戏免费领取",
   "IT之家:3915470bebab": "字节火山引擎发布 Seedance 影视合作计划：提供 Token 补贴，单项目激励最高达百万",
   "IT之家:3a2a089f9e00": "华为 FreeClip 系列耳夹耳机 24 年开售至今发货量突破 1000 万台",
+  "IT之家:3a5a1815bb7e": "自动“喜加一”：开发者推出 Free Game Claimer 浏览器扩展，可自动领取各大平台限免游戏",
   "IT之家:3a5d3839f2aa": "Steam 喜加一：卡牌 Roguelike 游戏《Hex Reverse》限时免费领",
   "IT之家:3ae99ec7780b": "苹果为第四代 Apple TV 4K 推送专属 24K154 更新，可启用 Siri AI",
   "IT之家:3b2d8c0da13a": "谷歌推送 Android 17 QPR1 更新，覆盖 Pixel 6 至 Pixel 11 系列",
@@ -3062,6 +3050,7 @@
   "IT之家:efd55c8067db": "小鹏汽车第二代 VLA 全新版本 XOS 6.3.0 开启推送，号称从 3D 空间识别跃迁至 4D 时空理解",
   "IT之家:f0282966a10b": "雷神科技升级售后服务体系：笔记本、显示器、迷你主机全型号免费上门取送机，全流程可视化",
   "IT之家:f02861fcc059": "日本经济新闻社一员工微软 Microsoft 365 账号遭黑客入侵，被操控发送 9000 封钓鱼邮件",
+  "IT之家:f094723c5858": "《控制：共振》免费试玩版上线 Steam，可体验训练竞技场及游戏独立剧情任务“天坑”",
   "IT之家:f0c1a066178c": "Steam 喜加一：像素风塔防游戏《I Missed the Apocalypse》转付费前免费领",
   "IT之家:f0d34129a07b": "拼多多新规生效：商家若违背专属标识订单“送货上门”承诺，每单将赔付 10 元",
   "IT之家:f1209a4ff878": "玩家为破解后的索尼 PS5 游戏机开发自制应用商店，可免费下载各大作品",
@@ -3111,6 +3100,7 @@
   "IT之家:fde69bd0a3db": "2026 年国庆假期七天铁路发送旅客超 1.52 亿人次，多项指标创历史新高",
   "IT之家:fe9327b4e966": "苦 Adobe 高价订阅久矣？四人团队借 AI 开发免费开源“平替”ArtCraft 套件",
   "IT之家:feb80588b986": "2027 款长安启源 A06 家轿上市：CLTC 800km 纯电续航、800V 碳化硅高压平台，限时 11.69 万元起",
+  "IT之家:fee862564dd6": "《潜水员戴夫》“哥斯拉”联动免费 DLC 将于 12 月 31 日下架，主机玩家需手动领取",
   "OpenAI-news:10c90d7cc781": "A free version of ChatGPT built for teachers",
   "OpenAI-news:20a5940b926b": "New Credit Facility Enhances Financial Flexibility",
   "OpenAI-news:48bed504eb23": "Intellectual freedom by design",
@@ -3581,6 +3571,7 @@
   "小众软件论坛:7a040502bc56": "电脑驱动更新工具 Driver Booster 13 Pro，限时 7 折特惠快入手！",
   "小众软件论坛:7afebfe516db": "【开发者自荐】KeyGuard - 免费在线给软件加授权锁的工具",
   "小众软件论坛:7b196932fe9d": "Reloadwright：Edge 自动刷新插件，刷新免费不限量，网页一变能提醒到手机",
+  "小众软件论坛:7cb2ceee9f11": "「开发者自荐」超好用超好看的「免费」Jellyfin/Emby 播放器",
   "小众软件论坛:7ec7984b0419": "免费征集各种损坏文件，协助诊断与修复（PDF、EPUB、Office、图片、压缩包等，其他格式也欢迎）",
   "小众软件论坛:7fdb7b4e8267": "告别iCloud月费，更赢免费注册码！这款神器让iPhone数据管理既省心又省钱",
   "小众软件论坛:863e7d02a651": "【开源自荐】旁白/Aside：一款免费的浏览器插件，自选 AI 模型，在网页里翻译、解释和提问",
