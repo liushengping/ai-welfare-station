@@ -2,6 +2,104 @@
  "items": [
   {
    "ai": {
+    "amount": "免费无限Astra子代理",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "GPT Dot"
+   },
+   "d": "12-13 17:52",
+   "link": "https://linux.do/t/topic/3354104",
+   "t": "2026-12-13 22:03:00",
+   "title": "GPT Dot免费无限Astra子代理"
+  },
+  {
+   "ai": {
+    "amount": "ChatGPT Team首月免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 85,
+    "vendor": "Infini 虚拟卡"
+   },
+   "d": "12-14 05:41",
+   "link": "https://linux.do/t/topic/3356190",
+   "t": "2026-12-13 22:03:00",
+   "title": "讲讲0 成本开通 Infini 虚拟卡，丝滑拿下 ChatGPT Team 首月免费"
+  },
+  {
+   "ai": {
+    "amount": "6个月免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "GPT-6.3 Astra"
+   },
+   "d": "12-14 01:21",
+   "link": "https://linux.do/t/topic/3355944",
+   "t": "2026-12-13 22:03:00",
+   "title": "GPT-6.3 Astra 免费申请6个月试试？"
+  },
+  {
+   "ai": {
+    "amount": "6刀API额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 75,
+    "vendor": "富可敌国TPSRouter"
+   },
+   "d": "12-13 13:54",
+   "link": "https://linux.do/t/topic/3353032",
+   "t": "2026-12-13 22:03:00",
+   "title": "【富可敌国】【TPSRouter】庆祝 6.3astra 上线！「Astra专享」分组仅 0.1x！｜白嫖 6 刀 API 额度｜抽 3 台 4 核 8G 独立 KVM"
+  },
+  {
+   "ai": {
+    "amount": "免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "deepseek-v4.1-1017"
+   },
+   "d": "12-13 23:12",
+   "link": "https://linux.do/t/topic/3355396",
+   "t": "2026-12-13 22:03:00",
+   "title": "免费 deepseek-v4.1-1017"
+  },
+  {
+   "ai": {
+    "amount": "100额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "keyruo公益站 AI API 中转"
+   },
+   "d": "12-13 16:51",
+   "link": "https://linux.do/t/topic/3353826",
+   "t": "2026-12-13 22:03:00",
+   "title": "keyruo公益站 AI API 中转：Linux.do 登录送 100 额度，可用 GPT-6.3 Astra /6.1sol，再抽 20 位送 300 额度"
+  },
+  {
+   "ai": {
+    "amount": "pro免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "tibo"
+   },
+   "d": "12-13 14:21",
+   "link": "https://linux.do/t/topic/3353153",
+   "t": "2026-12-13 22:03:00",
+   "title": "tibo免费送pro了"
+  },
+  {
+   "ai": {
     "amount": "3x额度",
     "deadline": null,
     "start": null,
@@ -741,104 +839,6 @@
    "link": "https://www.ithome.com/1/032/457.htm",
    "t": "2026-11-25 11:24:04",
    "title": "Gucci 将纽约时代广场时装秀制作为空间视频，可在苹果 Vision Pro 上免费观看"
-  },
-  {
-   "ai": {
-    "amount": "本地优先原生工作台",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "FreeFolio"
-   },
-   "d": "11-25 14:42",
-   "link": "https://meta.appinn.net/t/topic/96875",
-   "t": "2026-11-25 06:49:42",
-   "title": "【开源自荐】FreeFolio 支持空间管理与单文件浏览的本地优先原生工作台"
-  },
-  {
-   "ai": {
-    "amount": "免费代打电话服务",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 85,
-    "vendor": "阿里千问"
-   },
-   "d": "11-25 11:12",
-   "link": "https://www.ithome.com/1/031/977.htm",
-   "t": "2026-11-25 06:35:25",
-   "title": "阿里千问 Go 全面开放免费代打电话服务，支持订餐厅、找快递、寻失物"
-  },
-  {
-   "ai": {
-    "amount": "70+ 包装工程与 3D 装柜免费计算器",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "盒易包装工具箱"
-   },
-   "d": "11-25 01:30",
-   "link": "https://meta.appinn.net/t/topic/96822",
-   "t": "2026-11-24 19:23:45",
-   "title": "盒易包装工具箱 [Web] - 免注册、100% 浏览器本地运算的 70+ 包装工程与 3D 装柜免费计算器"
-  },
-  {
-   "ai": {
-    "amount": "免费开源工具",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Win顺"
-   },
-   "d": "11-24 09:35",
-   "link": "https://meta.appinn.net/t/topic/96724",
-   "t": "2026-11-24 07:58:43",
-   "title": "Win顺：免费开源的 Windows 快速搜索启动器、文本搜索、、剪贴板管理、截图等工具"
-  },
-  {
-   "ai": {
-    "amount": "不限额度",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 85,
-    "vendor": "DeepSeek"
-   },
-   "d": "11-23 00:38",
-   "link": "https://linux.do/t/topic/3223717",
-   "t": "2026-11-22 18:06:01",
-   "title": "不限额度deepseek v4.1 flash，已叠加破甲提示词，速蹬！"
-  },
-  {
-   "ai": {
-    "amount": "免费GPU和服务器",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "焚决"
-   },
-   "d": "11-23 01:06",
-   "link": "https://linux.do/t/topic/3223815",
-   "t": "2026-11-22 17:08:48",
-   "title": "免费GPU和服务器焚决，提示词直接给muse即可薅"
-  },
-  {
-   "ai": {
-    "amount": "10-20亿token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "Google"
-   },
-   "d": "11-23 00:12",
-   "link": "https://linux.do/t/topic/3223638",
-   "t": "2026-11-22 16:23:52",
-   "title": "gemini pro（包括jio）的Neon每周有10-20亿token（实测估算）"
   }
  ]
 }
