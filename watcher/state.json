@@ -127,10 +127,40 @@
    "id": "linux.do-福利羊毛板块:2d7d97f8532c",
    "link": "https://linux.do/t/topic/3360578",
    "title": "Gigsky × Visa 免费领取esim流量卡 中国可用"
+  },
+  {
+   "_age": 0.009015837002314814,
+   "ai": {
+    "amount": "教师免费套餐",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "豆包"
+   },
+   "date": "Mon, 14 Dec 2026 13:01:18 +0000",
+   "date_str": "12-14 21:01",
+   "id": "linux.do-福利羊毛板块:47c2aa54c8a8",
+   "link": "https://linux.do/t/topic/3361234",
+   "title": "豆包教师免费套餐可薅"
   }
  ],
  "digest_date": "2026-12-14",
  "feed": [
+  {
+   "ai": {
+    "amount": "教师免费套餐",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "豆包"
+   },
+   "d": "12-14 21:01",
+   "link": "https://linux.do/t/topic/3361234",
+   "t": "2026-12-14 13:15:02",
+   "title": "豆包教师免费套餐可薅"
+  },
   {
    "ai": {
     "amount": "10天会员",
@@ -956,20 +986,6 @@
    "link": "https://linux.do/t/topic/3269845",
    "t": "2026-11-29 15:28:18",
    "title": "【开源推广】Pymss Studio：免费开源、跨平台的本地 AI 音乐分轨与混音工具"
-  },
-  {
-   "ai": {
-    "amount": "咕咕嘎嘎",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "华硕"
-   },
-   "d": "11-29 22:46",
-   "link": "https://linux.do/t/topic/3269741",
-   "t": "2026-11-29 14:58:05",
-   "title": "华硕咕咕嘎嘎领取成功"
   }
  ],
  "links": {
@@ -1385,6 +1401,7 @@
   "https://linux.do/t/topic/3361048": "1",
   "https://linux.do/t/topic/3361076": "1",
   "https://linux.do/t/topic/3361204": "1",
+  "https://linux.do/t/topic/3361234": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3563,6 +3580,7 @@
   "linux.do-福利羊毛板块:42b8d3f7a6c9": "不限额度deepseek v4.1 flash，已叠加破甲提示词，速蹬！",
   "linux.do-福利羊毛板块:440f1f0e2dab": "【富可敌国】【LLMlux】11/29｜Gemini 4 Neon、Gemini 3.8 Flash等上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:462c12af6edc": "免费发放100000张！苏州NFC交通卡可领5折叠加券",
+  "linux.do-福利羊毛板块:47c2aa54c8a8": "豆包教师免费套餐可薅",
   "linux.do-福利羊毛板块:47ddbcae4354": "【14:00 抢】送 gpt-astra 额度",
   "linux.do-福利羊毛板块:48ad8b6af9d1": "11月12日免费薅羊毛合集",
   "linux.do-福利羊毛板块:4c1343d94dd0": "GPT-6.3 Astra 免费申请6个月试试？",

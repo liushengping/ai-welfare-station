@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "教师免费套餐",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "豆包"
+   },
+   "d": "12-14 21:01",
+   "link": "https://linux.do/t/topic/3361234",
+   "t": "2026-12-14 13:15:02",
+   "title": "豆包教师免费套餐可薅"
+  },
+  {
+   "ai": {
     "amount": "10天会员",
     "deadline": "2026-12-24 23:59",
     "start": "2026-12-14 00:00",
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3269845",
    "t": "2026-11-29 15:28:18",
    "title": "【开源推广】Pymss Studio：免费开源、跨平台的本地 AI 音乐分轨与混音工具"
-  },
-  {
-   "ai": {
-    "amount": "咕咕嘎嘎",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "华硕"
-   },
-   "d": "11-29 22:46",
-   "link": "https://linux.do/t/topic/3269741",
-   "t": "2026-11-29 14:58:05",
-   "title": "华硕咕咕嘎嘎领取成功"
   }
  ]
 }
