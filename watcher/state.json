@@ -53,6 +53,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "$1体验金",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "富可敌国"
+   },
+   "d": "12-14 10:37",
+   "link": "https://linux.do/t/topic/3357052",
+   "t": "2026-12-14 02:38:49",
+   "title": "【富可敌国】【TeamoRouter】GPT 6.3 Astra 上线 TeamoRouter丨 低至 1.6 折，纯血不降智丨回帖即领$1体验金丨 SLA≥99.8% 可用于生产环境"
+  },
+  {
+   "ai": {
     "amount": "12月免费pro",
     "deadline": null,
     "start": "2026-12-14 00:00",
@@ -876,20 +890,6 @@
    "link": "https://meta.appinn.net/t/topic/97186",
    "t": "2026-11-29 03:27:07",
    "title": "SaidSpark：可以查阅出处的免费名言、格言与谚语检索工具"
-  },
-  {
-   "ai": {
-    "amount": "null",
-    "deadline": null,
-    "start": "2026-12-11 00:00",
-    "urgent": false,
-    "value": 100,
-    "vendor": "null"
-   },
-   "d": "11-28 08:25",
-   "link": "https://www.ithome.com/1/033/792.htm",
-   "t": "2026-11-28 06:11:40",
-   "title": "《空洞骑士：丝之歌》首个大型扩展「悲恸之海」12 月 11 日免费发布"
   }
  ],
  "links": {
@@ -1281,6 +1281,8 @@
   "https://linux.do/t/topic/3356707": "1",
   "https://linux.do/t/topic/3356839": "1",
   "https://linux.do/t/topic/3356881": "1",
+  "https://linux.do/t/topic/3357027": "1",
+  "https://linux.do/t/topic/3357052": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -1493,6 +1495,7 @@
   "https://meta.appinn.net/t/topic/98505": "1",
   "https://meta.appinn.net/t/topic/98548": "1",
   "https://meta.appinn.net/t/topic/98623": "1",
+  "https://meta.appinn.net/t/topic/98630": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
   "https://openai.com/index/ai-effect-on-freelance-work": "1",
@@ -3234,6 +3237,7 @@
   "linux.do-最新:108cca6669f3": "佬们，咨询一下有没有免费的Windows和macOS应用发布签名的渠道？",
   "linux.do-最新:11232f70fb8a": "GPT是不是又砍额度了?pro200只有 864.50了",
   "linux.do-最新:12f66bd5fdc5": "有好感的女生过生日送什么礼物合适？",
+  "linux.do-最新:133a50a9c50d": "记录VPS未被送中但谷歌账号地区被修改为中国问题排查",
   "linux.do-最新:1445222cb62c": "临睡觉看到佬们发 token，一下子熬到现在，洗澡睡觉",
   "linux.do-最新:14689c1f7b84": "关于gemini ultra家庭组，这个额度是谁抢到的多就用的多吗？",
   "linux.do-最新:155870625fcc": "佬 ，白嫖 Google Ultra 1个月 需要用什么卡呢？",
@@ -3409,6 +3413,7 @@
   "linux.do-福利羊毛板块:25331e4476ea": "AMD免费领10美元，可以完成任务获取更多的积分",
   "linux.do-福利羊毛板块:260d0f4be41d": "如果去香港开卡和券商可以薅很多羊毛",
   "linux.do-福利羊毛板块:27c352ea7d1e": "送点谷歌普通（不是pro搞错了）账号 开Ultra掉的",
+  "linux.do-福利羊毛板块:2896bd7a9075": "【富可敌国】【TeamoRouter】GPT 6.3 Astra 上线 TeamoRouter丨 低至 1.6 折，纯血不降智丨回帖即领$1体验金丨 SLA≥99.8% 可用于生产环境",
   "linux.do-福利羊毛板块:289d1b05610d": "免费领取一年咪咕音乐天籁体验会员",
   "linux.do-福利羊毛板块:28c606a13dcc": "Envato 官方限免活动，免费账号也可以参加，活动期间开放 MiniMax H3 视频生成，不需要购买 Envato 订阅。",
   "linux.do-福利羊毛板块:2b34f4af2f9f": "中国银行 2233 卡活动",
@@ -3736,6 +3741,7 @@
   "小众软件论坛:ba4cba96e8c9": "下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元",
   "小众软件论坛:bb032e75cecc": "【开发者自荐】Echo：Mac 智能剪贴板，丝滑，免费，开源，智能",
   "小众软件论坛:bd2e5a4025b8": "开发者自荐：让 Windows 和 Mac 上的 AI 接力干活，DualTransfer 免费试用",
+  "小众软件论坛:be6e654f75fd": "大橘狐狸尾（福利味）——碎碎念以及乱炖",
   "小众软件论坛:bf028520e780": "Epic 免费游戏 2026-10-23",
   "小众软件论坛:c000705a7ed3": "【开发者自荐】Spare Mac：说一句话生成 Mac 插件，GPT-5.6 免费用",
   "小众软件论坛:c0355109e278": "UU远程开始收费：24元/月起，免费版只剩1080P 30帧",
