@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "12个月免费学生计划",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "谷歌"
+   },
+   "d": "12-14 08:55",
+   "link": "https://linux.do/t/topic/3356415",
+   "t": "2026-12-14 01:09:46",
+   "title": "谷歌邮箱收到12个月免费学生计划，要不要点。"
+  },
+  {
+   "ai": {
     "amount": "免费无限Astra子代理",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://meta.appinn.net/t/topic/97040",
    "t": "2026-11-27 06:32:10",
    "title": "Epic 免费游戏 2026-11-27"
-  },
-  {
-   "ai": {
-    "amount": "null",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "Gucci"
-   },
-   "d": "11-25 18:53",
-   "link": "https://www.ithome.com/1/032/457.htm",
-   "t": "2026-11-25 11:24:04",
-   "title": "Gucci 将纽约时代广场时装秀制作为空间视频，可在苹果 Vision Pro 上免费观看"
   }
  ]
 }
