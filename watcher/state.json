@@ -15,10 +15,40 @@
    "id": "linux.do-福利羊毛板块:ea4440f1150d",
    "link": "https://linux.do/t/topic/3356481",
    "title": "送177个muse 回馈一下各位L站佬的帮助（可以关注一下，随时补）"
+  },
+  {
+   "_age": 0.002273577337962963,
+   "ai": {
+    "amount": "GPT绘图",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "富可敌国"
+   },
+   "date": "Mon, 14 Dec 2026 01:49:58 +0000",
+   "date_str": "12-14 09:49",
+   "id": "linux.do-福利羊毛板块:807d7bd67ef9",
+   "link": "https://linux.do/t/topic/3356707",
+   "title": "【富可敌国】之前免费组放了 Luna，这次把 GPT 绘图也加进来了，常规组支持大量生图欢迎体验。Gemini 4 稳定。新注册用户评论再送 ¥3"
   }
  ],
  "digest_date": "2026-12-14",
  "feed": [
+  {
+   "ai": {
+    "amount": "GPT绘图",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "富可敌国"
+   },
+   "d": "12-14 09:49",
+   "link": "https://linux.do/t/topic/3356707",
+   "t": "2026-12-14 01:54:08",
+   "title": "【富可敌国】之前免费组放了 Luna，这次把 GPT 绘图也加进来了，常规组支持大量生图欢迎体验。Gemini 4 稳定。新注册用户评论再送 ¥3"
+  },
   {
    "ai": {
     "amount": "177个",
@@ -844,20 +874,6 @@
    "link": "https://www.ithome.com/1/033/777.htm",
    "t": "2026-11-28 06:11:40",
    "title": "全球首个：联想为部分 Win11 商用电脑预装 OpenAI ChatGPT，企业登录最高可领 100 美元优惠额度"
-  },
-  {
-   "ai": {
-    "amount": "OTA升级",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "深蓝汽车"
-   },
-   "d": "11-27 11:39",
-   "link": "https://www.ithome.com/1/033/280.htm",
-   "t": "2026-11-27 06:32:10",
-   "title": "深蓝汽车：2027 年华为引望星驰辅助驾驶开通订阅时，所有已售“AI 激光版”车辆免费 OTA 升级"
   }
  ],
  "links": {
@@ -1244,6 +1260,9 @@
   "https://linux.do/t/topic/3356481": "1",
   "https://linux.do/t/topic/3356509": "1",
   "https://linux.do/t/topic/3356614": "1",
+  "https://linux.do/t/topic/3356626": "1",
+  "https://linux.do/t/topic/3356636": "1",
+  "https://linux.do/t/topic/3356707": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3221,6 +3240,7 @@
   "linux.do-最新:41854aa7724c": "刚配置了两个账号到cpa,还没开始用，额度就没了。",
   "linux.do-最新:41ec9dd87be2": "Claude free 也被封了",
   "linux.do-最新:4267f44e8918": "Gemini 4 Carbon的消耗额度太快吧,你们的怎么样?",
+  "linux.do-最新:442265a1ddc2": "ChatGPT Web Chat 额度居然还没有被合并",
   "linux.do-最新:457dee01ff73": "现在Gemini 还有什么优惠或者羊毛渠道吗",
   "linux.do-最新:4b2c4c53b6ae": "MLH 领取您的SpaceXAI促销代码",
   "linux.do-最新:4e5075596b9f": "长期使用GPT，培养了及时复盘和测试的习惯，我称之为GPT降智送给我的礼物",
@@ -3316,6 +3336,7 @@
   "linux.do-最新:e0124891dc68": "听说Devin里面的Claude额度是除了Claude官方以外最多的？",
   "linux.do-最新:e2c59d662756": "求问：学生认证被杀了后只给 Plus 免费一年，Pro 要 $8.99/月，还有更便宜的路子吗？",
   "linux.do-最新:e307f69f5157": "PLUS 和 TEAM已经推送6.2 都来测测耐用不",
+  "linux.do-最新:e5bc7cebcb18": "Gemini PRO 只用Neon 5H和周额度能跑多少token",
   "linux.do-最新:e836ac2ab37b": "666 opencode的deepseek额度涨上去了",
   "linux.do-最新:e95566c41af1": "用Gemini 4 Hydrogen周额度消耗好快啊",
   "linux.do-最新:eec4010228e8": "注册了个muse 请问现在还能白嫖token吗",
@@ -3440,6 +3461,7 @@
   "linux.do-福利羊毛板块:7e45309730f7": "【Vomni】留 ID 领 3.3 元｜一只猫变 6 格连贯分镜，预设点选即可，不用手写提示词，抠图免费不限次",
   "linux.do-福利羊毛板块:7e67898c7cf3": "DediRock 服务商 支持已有订单申请带宽翻倍+免费ipv6",
   "linux.do-福利羊毛板块:8012c5aa1860": "cursor又送羊毛了？",
+  "linux.do-福利羊毛板块:807d7bd67ef9": "【富可敌国】之前免费组放了 Luna，这次把 GPT 绘图也加进来了，常规组支持大量生图欢迎体验。Gemini 4 稳定。新注册用户评论再送 ¥3",
   "linux.do-福利羊毛板块:80cdd35bfb73": "快讯，智谱又发3亿token",
   "linux.do-福利羊毛板块:8252198ce764": "【富可敌国】PQH｜CCMAX 0注入现签 1.75x，可蒸馏、可溯源、能给管理｜支持 Fable 5.2｜新用户留 ID 送 $3",
   "linux.do-福利羊毛板块:826039819478": "豆包工作入职礼——1000额度（直接领）+瑞幸咖啡券（需拉新）",

@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "GPT绘图",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "富可敌国"
+   },
+   "d": "12-14 09:49",
+   "link": "https://linux.do/t/topic/3356707",
+   "t": "2026-12-14 01:54:08",
+   "title": "【富可敌国】之前免费组放了 Luna，这次把 GPT 绘图也加进来了，常规组支持大量生图欢迎体验。Gemini 4 稳定。新注册用户评论再送 ¥3"
+  },
+  {
+   "ai": {
     "amount": "177个",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://www.ithome.com/1/033/777.htm",
    "t": "2026-11-28 06:11:40",
    "title": "全球首个：联想为部分 Win11 商用电脑预装 OpenAI ChatGPT，企业登录最高可领 100 美元优惠额度"
-  },
-  {
-   "ai": {
-    "amount": "OTA升级",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "深蓝汽车"
-   },
-   "d": "11-27 11:39",
-   "link": "https://www.ithome.com/1/033/280.htm",
-   "t": "2026-11-27 06:32:10",
-   "title": "深蓝汽车：2027 年华为引望星驰辅助驾驶开通订阅时，所有已售“AI 激光版”车辆免费 OTA 升级"
   }
  ]
 }
