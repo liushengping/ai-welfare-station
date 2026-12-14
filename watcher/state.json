@@ -181,6 +181,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "十天WPS大会员",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "WPS"
+   },
+   "d": "12-14 21:58",
+   "link": "https://linux.do/t/topic/3361501",
+   "t": "2026-12-14 13:58:51",
+   "title": "薅羊毛，十天WPS大会员 (看到大佬发，我也发一个)"
+  },
+  {
+   "ai": {
     "amount": "长对话省 48%–57% Token",
     "deadline": null,
     "start": null,
@@ -1004,20 +1018,6 @@
    "link": "https://linux.do/t/topic/3270470",
    "t": "2026-11-29 21:53:21",
    "title": "送三张glm的 **GLM Coding Plan 体验卡**"
-  },
-  {
-   "ai": {
-    "amount": "免费调用付费服务",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "GLM"
-   },
-   "d": "11-30 03:23",
-   "link": "https://linux.do/t/topic/3270447",
-   "t": "2026-11-29 19:30:51",
-   "title": "GLM编程计划似乎可以免费调用付费服务了？"
   }
  ],
  "links": {
@@ -1434,6 +1434,8 @@
   "https://linux.do/t/topic/3361076": "1",
   "https://linux.do/t/topic/3361204": "1",
   "https://linux.do/t/topic/3361234": "1",
+  "https://linux.do/t/topic/3361453": "1",
+  "https://linux.do/t/topic/3361501": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3482,6 +3484,7 @@
   "linux.do-最新:a6c2225c9819": "最好的Token 自由时光",
   "linux.do-最新:a7314b5bb656": "最近用站里免费的资源，它总是限制一个会话最多只能跑 100 轮",
   "linux.do-最新:a755db585f1b": "Devin的fable 5.2的额度参考，中等推理强度，约4千万token",
+  "linux.do-最新:a797d5bcc69e": "Gemini的额度太少了，实测十一个账号额度如下 :smiling_face_with_tear:",
   "linux.do-最新:a7d0e883d270": "UU 远程 Q&A：文件传输等多项功能免费版可用",
   "linux.do-最新:a84d11b88a91": "opencode go 10刀的GLM5.3额度提升到 200刀, 和 glm coding plan lite 哪个更香",
   "linux.do-最新:ac9d8645b8c7": "新免费api logo征集",
@@ -3741,6 +3744,7 @@
   "linux.do-福利羊毛板块:d915a73b3f4b": "【10:30 抢】继续送 gpt-astra",
   "linux.do-福利羊毛板块:da81ef73387b": "「佬友们检查收件箱」大模型竞技场Arena API平台上线，赠送 50 刀，可用Fable 5.2/Gemini 4 Carbon/6.1 Sol!",
   "linux.do-福利羊毛板块:dac3d61fd682": "阿里云ECS免费试用个人300元可用3个月",
+  "linux.do-福利羊毛板块:db5262fad598": "薅羊毛，十天WPS大会员 (看到大佬发，我也发一个)",
   "linux.do-福利羊毛板块:ddf14b766786": "第一次发福利羊毛，周六啦给佬友们准备了点token",
   "linux.do-福利羊毛板块:dea2fe1b042f": "【Moonup 双11】今日充值最高加赠 18.2%｜GPT 0.06 倍率｜抽 11 位各送 $50",
   "linux.do-福利羊毛板块:debd0491dfc4": "ZCodex 3亿token 23：00后可用",
