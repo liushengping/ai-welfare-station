@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "25亿Token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Codex"
+   },
+   "d": "12-14 22:21",
+   "link": "https://linux.do/t/topic/3361634",
+   "t": "2026-12-14 14:27:31",
+   "title": "Codex 一天25亿Token ，感谢重置"
+  },
+  {
+   "ai": {
     "amount": "十天WPS大会员",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3270553",
    "t": "2026-11-29 23:20:03",
    "title": "token用不完又马上要到期你们会怎么办"
-  },
-  {
-   "ai": {
-    "amount": "GLM Coding Plan 体验卡x3",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "linux.do"
-   },
-   "d": "11-30 04:04",
-   "link": "https://linux.do/t/topic/3270470",
-   "t": "2026-11-29 21:53:21",
-   "title": "送三张glm的 **GLM Coding Plan 体验卡**"
   }
  ]
 }

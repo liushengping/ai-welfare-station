@@ -175,10 +175,40 @@
    "id": "小众软件论坛:2f0fd50753bd",
    "link": "https://meta.appinn.net/t/topic/98725",
    "title": "【开发者自荐】爪爪有记：免费、本地存储的养宠记录小程序"
+  },
+  {
+   "_age": 0.003718761574074074,
+   "ai": {
+    "amount": "25亿Token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Codex"
+   },
+   "date": "Mon, 14 Dec 2026 14:21:49 +0000",
+   "date_str": "12-14 22:21",
+   "id": "linux.do-最新:952f8b1ee9d2",
+   "link": "https://linux.do/t/topic/3361634",
+   "title": "Codex 一天25亿Token ，感谢重置"
   }
  ],
  "digest_date": "2026-12-14",
  "feed": [
+  {
+   "ai": {
+    "amount": "25亿Token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Codex"
+   },
+   "d": "12-14 22:21",
+   "link": "https://linux.do/t/topic/3361634",
+   "t": "2026-12-14 14:27:31",
+   "title": "Codex 一天25亿Token ，感谢重置"
+  },
   {
    "ai": {
     "amount": "十天WPS大会员",
@@ -1004,20 +1034,6 @@
    "link": "https://linux.do/t/topic/3270553",
    "t": "2026-11-29 23:20:03",
    "title": "token用不完又马上要到期你们会怎么办"
-  },
-  {
-   "ai": {
-    "amount": "GLM Coding Plan 体验卡x3",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "linux.do"
-   },
-   "d": "11-30 04:04",
-   "link": "https://linux.do/t/topic/3270470",
-   "t": "2026-11-29 21:53:21",
-   "title": "送三张glm的 **GLM Coding Plan 体验卡**"
   }
  ],
  "links": {
@@ -1436,6 +1452,8 @@
   "https://linux.do/t/topic/3361234": "1",
   "https://linux.do/t/topic/3361453": "1",
   "https://linux.do/t/topic/3361501": "1",
+  "https://linux.do/t/topic/3361634": "1",
+  "https://linux.do/t/topic/3361641": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3473,6 +3491,7 @@
   "linux.do-最新:8dc74ad9bb89": "gpt chat 和 work 合并的话 free 号额度会不会变高",
   "linux.do-最新:90687cd630fb": "内塔尼亚胡下台后，号召民众反对新政府，反对游行演变为暴力活动",
   "linux.do-最新:92735762d3a7": "腾讯服务器拼团，我已开团拼团成功送3个月时长",
+  "linux.do-最新:952f8b1ee9d2": "Codex 一天25亿Token ，感谢重置",
   "linux.do-最新:95e52e14f363": "开源推广发帖模板-Codex Usage：纯本地、单文件的 Codex Token 用量与 API 等价成本分析仪表盘（支持 Win / Mac / Linux）",
   "linux.do-最新:971d9cab0ccb": "credit登录提示服务器错误，为哈啊",
   "linux.do-最新:98e1b602261d": "Claude 合作超半年送两次fable重置",
@@ -3553,6 +3572,7 @@
   "linux.do-最新:fb9593863353": "谷歌员工回应白嫖Gemini Ultra事件",
   "linux.do-最新:fdaefe98e8d7": "谷歌邮箱收到12个月免费学生计划，要不要点。",
   "linux.do-最新:feea6761b2ba": "codex没使用额度消失？",
+  "linux.do-最新:ff3fc1b70ca3": "想问下各位佬目前GPT 10x Pro的额度怎么样？和Claude对比起来如何？",
   "linux.do-最新:ff4b5822d6fb": "有人用过glm的重置卡吗？会推迟下次额度刷新时间吗？",
   "linux.do-最新:ff7598ac2099": "antigravity额度问题求解",
   "linux.do-福利羊毛板块:00313c31e640": "今天继续【抽奖】muse20亿token",
