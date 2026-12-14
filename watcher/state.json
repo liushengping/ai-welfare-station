@@ -31,10 +31,40 @@
    "id": "linux.do-福利羊毛板块:807d7bd67ef9",
    "link": "https://linux.do/t/topic/3356707",
    "title": "【富可敌国】之前免费组放了 Luna，这次把 GPT 绘图也加进来了，常规组支持大量生图欢迎体验。Gemini 4 稳定。新注册用户评论再送 ¥3"
+  },
+  {
+   "_age": 0.005129742233796296,
+   "ai": {
+    "amount": "12月免费pro",
+    "deadline": null,
+    "start": "2026-12-14 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "gemini"
+   },
+   "date": "Mon, 14 Dec 2026 02:15:17 +0000",
+   "date_str": "12-14 10:15",
+   "id": "linux.do-最新:091675e5a726",
+   "link": "https://linux.do/t/topic/3356881",
+   "title": "gemini 今天突然问我要不要12月免费pro"
   }
  ],
  "digest_date": "2026-12-14",
  "feed": [
+  {
+   "ai": {
+    "amount": "12月免费pro",
+    "deadline": null,
+    "start": "2026-12-14 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "gemini"
+   },
+   "d": "12-14 10:15",
+   "link": "https://linux.do/t/topic/3356881",
+   "t": "2026-12-14 02:23:48",
+   "title": "gemini 今天突然问我要不要12月免费pro"
+  },
   {
    "ai": {
     "amount": "GPT绘图",
@@ -860,20 +890,6 @@
    "link": "https://www.ithome.com/1/033/792.htm",
    "t": "2026-11-28 06:11:40",
    "title": "《空洞骑士：丝之歌》首个大型扩展「悲恸之海」12 月 11 日免费发布"
-  },
-  {
-   "ai": {
-    "amount": "100美元",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "联想"
-   },
-   "d": "11-28 07:04",
-   "link": "https://www.ithome.com/1/033/777.htm",
-   "t": "2026-11-28 06:11:40",
-   "title": "全球首个：联想为部分 Win11 商用电脑预装 OpenAI ChatGPT，企业登录最高可领 100 美元优惠额度"
   }
  ],
  "links": {
@@ -1263,6 +1279,8 @@
   "https://linux.do/t/topic/3356626": "1",
   "https://linux.do/t/topic/3356636": "1",
   "https://linux.do/t/topic/3356707": "1",
+  "https://linux.do/t/topic/3356839": "1",
+  "https://linux.do/t/topic/3356881": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -1474,6 +1492,7 @@
   "https://meta.appinn.net/t/topic/98473": "1",
   "https://meta.appinn.net/t/topic/98505": "1",
   "https://meta.appinn.net/t/topic/98548": "1",
+  "https://meta.appinn.net/t/topic/98623": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
   "https://openai.com/index/ai-effect-on-freelance-work": "1",
@@ -2325,6 +2344,7 @@
   "https://www.ithome.com/1/041/156.htm": "1",
   "https://www.ithome.com/1/041/273.htm": "1",
   "https://www.ithome.com/1/041/291.htm": "1",
+  "https://www.ithome.com/1/041/340.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2846,6 +2866,7 @@
   "IT之家:983a727aa6c2": "小米 YU7 全新配色「靛石绿」实车亮相广州车展，12 月选装限时免费",
   "IT之家:994bd4653566": "Steam 喜加一：益智游戏《Colleccct》转付费前免费领",
   "IT之家:99ccf3a5f939": "华为 FreeClip 2 耳夹耳机拼色设计上市，限时优惠价 1249 元",
+  "IT之家:99d1bb8ff711": "特斯拉 2026 假日更新北美推送：AI4 车型迎来 FSD V15.1.1",
   "IT之家:99e83bdc1ba9": "索尼 PS Plus 推出新福利：订阅可获得 YouTube Premium 试用资格或硬件产品折扣，玩家并不买账",
   "IT之家:99efc6ebca0f": "腾讯向员工致歉：取消对外部模型额度比例限制，承认前期调研不充分",
   "IT之家:9a0dc4eb7c92": "华为 FreeClip 2 耳夹耳机全新潮玩拼色版预售，1299 元",
@@ -3208,6 +3229,7 @@
   "linux.do-最新:04a2d13a27c1": "Siri ai经常报告额度不足，原因可能是ip不干净导致风控？",
   "linux.do-最新:074a574a9dad": "Tibo送pro",
   "linux.do-最新:08f647b53ad0": "注册WhatsApp无法发送验证码了",
+  "linux.do-最新:091675e5a726": "gemini 今天突然问我要不要12月免费pro",
   "linux.do-最新:0abbbbe8b7a8": "刚注册的google账号就被送中了，给大家整个活，告诉google我是中国人，会让我改地址吗",
   "linux.do-最新:108cca6669f3": "佬们，咨询一下有没有免费的Windows和macOS应用发布签名的渠道？",
   "linux.do-最新:11232f70fb8a": "GPT是不是又砍额度了?pro200只有 864.50了",
@@ -3246,6 +3268,7 @@
   "linux.do-最新:4e5075596b9f": "长期使用GPT，培养了及时复盘和测试的习惯，我称之为GPT降智送给我的礼物",
   "linux.do-最新:4f116fe96102": "gemini studio 额度问题",
   "linux.do-最新:512b504c5a45": "哈基米5x，使用carbon的token用量是多少",
+  "linux.do-最新:53390ba1c97e": "反重力的额度太奇怪了，周限从1%弹回30%",
   "linux.do-最新:563869e96121": "佬们觉得GPT6.2Sol/Astra哪个推理等级用起来最舒服？额度消耗快吗？",
   "linux.do-最新:5942e8d8c6ca": "谷歌5x和20x的差距好大啊 5x的额度消耗非常快 20x的用不完",
   "linux.do-最新:5b65ae5e936c": "还有福利站可以去吗",
@@ -3665,6 +3688,7 @@
   "小众软件论坛:7cb2ceee9f11": "「开发者自荐」超好用超好看的「免费」Jellyfin/Emby 播放器",
   "小众软件论坛:7ec7984b0419": "免费征集各种损坏文件，协助诊断与修复（PDF、EPUB、Office、图片、压缩包等，其他格式也欢迎）",
   "小众软件论坛:7fdb7b4e8267": "告别iCloud月费，更赢免费注册码！这款神器让iPhone数据管理既省心又省钱",
+  "小众软件论坛:84a383b563a0": "【开发者自荐】KAIJUMIETZ：输入你家地址，让巨型猫把整条街踩平的免费网页游戏",
   "小众软件论坛:863e7d02a651": "【开源自荐】旁白/Aside：一款免费的浏览器插件，自选 AI 模型，在网页里翻译、解释和提问",
   "小众软件论坛:8b2597644aec": "〖开发者自荐〗PicViewer：做游戏美术用的免费看图、参考板和截图贴图工具",
   "小众软件论坛:8bbafa1ebbe9": "微软为 Mac 推出 Process Explorer：比活动监视器更强大的进程管理工具",
