@@ -69,6 +69,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "剩余1.5w+额度",
+    "deadline": null,
+    "start": "2026-12-14 00:00:00",
+    "urgent": true,
+    "value": 80,
+    "vendor": "Free生图GPT"
+   },
+   "d": "12-14 11:02",
+   "link": "https://linux.do/t/topic/3357256",
+   "t": "2026-12-14 03:07:55",
+   "title": "14号Free生图GPT （剩余1.5w+额度）"
+  },
+  {
+   "ai": {
     "amount": "最高价值人民币 50 元额度",
     "deadline": null,
     "start": null,
@@ -892,20 +906,6 @@
    "link": "https://linux.do/t/topic/3269525",
    "t": "2026-11-29 14:43:45",
    "title": "【富可敌国】【LLMlux】11/29｜Gemini 4 Neon、Gemini 3.8 Flash等上新，留 ID 送 3 元"
-  },
-  {
-   "ai": {
-    "amount": "free AI Resources",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "AI Leak"
-   },
-   "d": "",
-   "link": "https://aileak.zip/free",
-   "t": "2026-11-29 05:06:29",
-   "title": "AI Leak — Free AI Resources"
   }
  ],
  "links": {
@@ -1302,6 +1302,7 @@
   "https://linux.do/t/topic/3357065": "1",
   "https://linux.do/t/topic/3357083": "1",
   "https://linux.do/t/topic/3357170": "1",
+  "https://linux.do/t/topic/3357256": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3552,6 +3553,7 @@
   "linux.do-福利羊毛板块:ae94c67be360": "已失效 免费1个月vps",
   "linux.do-福利羊毛板块:af854df84f52": "【RelayFor】6Luna不限量，不降汁免费压测",
   "linux.do-福利羊毛板块:b02bf935dcd2": "【RelayFor】我免费辣",
+  "linux.do-福利羊毛板块:b5de7ffca769": "14号Free生图GPT （剩余1.5w+额度）",
   "linux.do-福利羊毛板块:b7ebe5ef9d90": "【富可敌国】CUN.AI 【限量200份｜首充低至3.55折】实充 $119 拿下 GPT‑6 / Claude Fable 5.1 的 $335 额度！新用户注册就送5.8刀！内附300张兑换码",
   "linux.do-福利羊毛板块:b86ccfe5dd8d": "cloudflare支持部署更大的 Worker——免费和付费方案均支持高达 64 MiB 的容量。",
   "linux.do-福利羊毛板块:bad7a92192b3": "跟风送几个muse号",

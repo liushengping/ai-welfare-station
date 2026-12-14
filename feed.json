@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "剩余1.5w+额度",
+    "deadline": null,
+    "start": "2026-12-14 00:00:00",
+    "urgent": true,
+    "value": 80,
+    "vendor": "Free生图GPT"
+   },
+   "d": "12-14 11:02",
+   "link": "https://linux.do/t/topic/3357256",
+   "t": "2026-12-14 03:07:55",
+   "title": "14号Free生图GPT （剩余1.5w+额度）"
+  },
+  {
+   "ai": {
     "amount": "最高价值人民币 50 元额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3269525",
    "t": "2026-11-29 14:43:45",
    "title": "【富可敌国】【LLMlux】11/29｜Gemini 4 Neon、Gemini 3.8 Flash等上新，留 ID 送 3 元"
-  },
-  {
-   "ai": {
-    "amount": "free AI Resources",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "AI Leak"
-   },
-   "d": "",
-   "link": "https://aileak.zip/free",
-   "t": "2026-11-29 05:06:29",
-   "title": "AI Leak — Free AI Resources"
   }
  ]
 }
