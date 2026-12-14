@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "0-Token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "linux.do"
+   },
+   "d": "12-14 23:54",
+   "link": "https://linux.do/t/topic/3362039",
+   "t": "2026-12-14 16:07:58",
+   "title": "免费 .com 白嫖成功"
+  },
+  {
+   "ai": {
+    "amount": "0-Token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "WebsiteGPS"
+   },
+   "d": "12-15 00:04",
+   "link": "https://linux.do/t/topic/3362083",
+   "t": "2026-12-14 16:07:58",
+   "title": "【开源推广】WebsiteGPS：给 AI 浏览器 Agent 装上确定性导航与 0-Token 自愈雷达（DOM Token 直降 93%+，零依赖）"
+  },
+  {
+   "ai": {
     "amount": "100个",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3271189",
    "t": "2026-11-30 02:02:23",
    "title": "【富可敌国】Gemini 4 Argon / Carbon / Hydrogen / Neon 稳定调用，GPT / Claude / Grok 等也能用，支持企业开票，新用户评论送 ¥3"
-  },
-  {
-   "ai": {
-    "amount": "额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "Sidrune AI"
-   },
-   "d": "11-30 09:05",
-   "link": "https://linux.do/t/topic/3270802",
-   "t": "2026-11-30 01:31:26",
-   "title": "券商万一免五开户！【联名】[Sidrune AI中转站]低至0.13/刀，评论留id送额度！新老用户都送！"
-  },
-  {
-   "ai": {
-    "amount": "5000",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 1950,
-    "vendor": "Gemini GPT"
-   },
-   "d": "11-30 08:55",
-   "link": "https://linux.do/t/topic/3270758",
-   "t": "2026-11-30 01:01:49",
-   "title": "《公益推广》Gemini GPT key额度5000"
   }
  ]
 }

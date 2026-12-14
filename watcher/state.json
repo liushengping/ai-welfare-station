@@ -191,10 +191,70 @@
    "id": "linux.do-最新:952f8b1ee9d2",
    "link": "https://linux.do/t/topic/3361634",
    "title": "Codex 一天25亿Token ，感谢重置"
+  },
+  {
+   "_age": 0.00886514787037037,
+   "ai": {
+    "amount": "0-Token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "linux.do"
+   },
+   "date": "Mon, 14 Dec 2026 15:54:49 +0000",
+   "date_str": "12-14 23:54",
+   "id": "linux.do-福利羊毛板块:efe9cc4801ea",
+   "link": "https://linux.do/t/topic/3362039",
+   "title": "免费 .com 白嫖成功"
+  },
+  {
+   "_age": 0.002222947777777778,
+   "ai": {
+    "amount": "0-Token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "WebsiteGPS"
+   },
+   "date": "Mon, 14 Dec 2026 16:04:23 +0000",
+   "date_str": "12-15 00:04",
+   "id": "linux.do-最新:90030b969104",
+   "link": "https://linux.do/t/topic/3362083",
+   "title": "【开源推广】WebsiteGPS：给 AI 浏览器 Agent 装上确定性导航与 0-Token 自愈雷达（DOM Token 直降 93%+，零依赖）"
   }
  ],
  "digest_date": "2026-12-14",
  "feed": [
+  {
+   "ai": {
+    "amount": "0-Token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "linux.do"
+   },
+   "d": "12-14 23:54",
+   "link": "https://linux.do/t/topic/3362039",
+   "t": "2026-12-14 16:07:58",
+   "title": "免费 .com 白嫖成功"
+  },
+  {
+   "ai": {
+    "amount": "0-Token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "WebsiteGPS"
+   },
+   "d": "12-15 00:04",
+   "link": "https://linux.do/t/topic/3362083",
+   "t": "2026-12-14 16:07:58",
+   "title": "【开源推广】WebsiteGPS：给 AI 浏览器 Agent 装上确定性导航与 0-Token 自愈雷达（DOM Token 直降 93%+，零依赖）"
+  },
   {
    "ai": {
     "amount": "100个",
@@ -1006,34 +1066,6 @@
    "link": "https://linux.do/t/topic/3271189",
    "t": "2026-11-30 02:02:23",
    "title": "【富可敌国】Gemini 4 Argon / Carbon / Hydrogen / Neon 稳定调用，GPT / Claude / Grok 等也能用，支持企业开票，新用户评论送 ¥3"
-  },
-  {
-   "ai": {
-    "amount": "额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "Sidrune AI"
-   },
-   "d": "11-30 09:05",
-   "link": "https://linux.do/t/topic/3270802",
-   "t": "2026-11-30 01:31:26",
-   "title": "券商万一免五开户！【联名】[Sidrune AI中转站]低至0.13/刀，评论留id送额度！新老用户都送！"
-  },
-  {
-   "ai": {
-    "amount": "5000",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 1950,
-    "vendor": "Gemini GPT"
-   },
-   "d": "11-30 08:55",
-   "link": "https://linux.do/t/topic/3270758",
-   "t": "2026-11-30 01:01:49",
-   "title": "《公益推广》Gemini GPT key额度5000"
   }
  ],
  "links": {
@@ -1456,6 +1488,9 @@
   "https://linux.do/t/topic/3361641": "1",
   "https://linux.do/t/topic/3362026": "1",
   "https://linux.do/t/topic/3362036": "1",
+  "https://linux.do/t/topic/3362039": "1",
+  "https://linux.do/t/topic/3362061": "1",
+  "https://linux.do/t/topic/3362083": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3491,6 +3526,7 @@
   "linux.do-最新:8bcce7118143": "阿里云企业邮箱免费版无法购买",
   "linux.do-最新:8cf25233d4a6": "百度官方也弄中转站了（大模型交易平台词元所，日均调用Token超7000亿）",
   "linux.do-最新:8dc74ad9bb89": "gpt chat 和 work 合并的话 free 号额度会不会变高",
+  "linux.do-最新:90030b969104": "【开源推广】WebsiteGPS：给 AI 浏览器 Agent 装上确定性导航与 0-Token 自愈雷达（DOM Token 直降 93%+，零依赖）",
   "linux.do-最新:90687cd630fb": "内塔尼亚胡下台后，号召民众反对新政府，反对游行演变为暴力活动",
   "linux.do-最新:92735762d3a7": "腾讯服务器拼团，我已开团拼团成功送3个月时长",
   "linux.do-最新:952f8b1ee9d2": "Codex 一天25亿Token ，感谢重置",
@@ -3533,6 +3569,7 @@
   "linux.do-最新:c33e815b1c41": "什么意思啊，这是给降额度了？",
   "linux.do-最新:c4945c1b40f5": "gpt pro 送100刀？",
   "linux.do-最新:c4b0a9dacf49": "随着三方工具可以使用openai订阅额度，后面替代grokbot的最好方案是？",
+  "linux.do-最新:c579a5ace1f5": "Gemini网页版额度怎么这么耐蹬？",
   "linux.do-最新:c58753840c3f": "claude网页端灰度了全新的额度界面",
   "linux.do-最新:c6564819c1e0": "codex 更新后额度消耗怎么变的越来快了",
   "linux.do-最新:c7ff2e3d95c9": "今年下半年的羊毛有点多啊",
@@ -3783,6 +3820,7 @@
   "linux.do-福利羊毛板块:eb7193e6bc68": "AMD玩具羊毛级别免费API和云GPU",
   "linux.do-福利羊毛板块:ee38d0470607": "krak card英国 10英镑奖励活动最新规则 加好友互转贴",
   "linux.do-福利羊毛板块:ef0fde005c6f": "【富可敌国】PQH中转站｜GPT Pro 0.15x、CCMax 0.8x起，新用户可领$5体验额度｜支持Claude Code、Codex及多种模型统一接入，团队采购以及定制化服务可以进一步沟通。",
+  "linux.do-福利羊毛板块:efe9cc4801ea": "免费 .com 白嫖成功",
   "linux.do-福利羊毛板块:f1c44ccc45c6": "ds羊毛，蹬不动，给能者尝试",
   "linux.do-福利羊毛板块:f2304df5a617": "【富可敌国】星驰公益每天放福利啦 送1000刀 送1000刀 无任何充值",
   "linux.do-福利羊毛板块:f4274f1787ca": "【NEXA】双11特惠分组 不降脂0.11xGPT 0.6x CCMAX神秘渠道 | fable5.2上线 香蕉8分 image2.6 1分 | 1：1充值 | 高智 稳定 5分钟测智 | 谁来都送2体验额度",
