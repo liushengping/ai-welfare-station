@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "10天会员",
+    "deadline": "2026-12-24 23:59",
+    "start": "2026-12-14 00:00",
+    "urgent": true,
+    "value": 20,
+    "vendor": "WPS"
+   },
+   "d": "12-14 20:18",
+   "link": "https://linux.do/t/topic/3361028",
+   "t": "2026-12-14 12:30:52",
+   "title": "薅羊毛，十天WPS大会员，已经没了"
+  },
+  {
+   "ai": {
+    "amount": "V4.1-Flash",
+    "deadline": "2026-12-14 23:59",
+    "start": "2026-12-14 00:00",
+    "urgent": true,
+    "value": 10,
+    "vendor": "DeepSeek"
+   },
+   "d": "12-14 20:22",
+   "link": "https://linux.do/t/topic/3361048",
+   "t": "2026-12-14 12:30:52",
+   "title": "白嫖DeepSeek-V4.1-Flash-1214"
+  },
+  {
+   "ai": {
     "amount": "muse20亿token",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3269741",
    "t": "2026-11-29 14:58:05",
    "title": "华硕咕咕嘎嘎领取成功"
-  },
-  {
-   "ai": {
-    "amount": "5$",
-    "deadline": null,
-    "start": "2026-11-29 00:00",
-    "urgent": false,
-    "value": 40,
-    "vendor": "daNew ai"
-   },
-   "d": "11-29 16:04",
-   "link": "https://linux.do/t/topic/3267878",
-   "t": "2026-11-29 14:43:45",
-   "title": "【富可敌国】daNew ai 上线daNew中转，gpt、claude、gemini一应俱全，评论区回复ID，即可送5$，gpt最低0.06"
-  },
-  {
-   "ai": {
-    "amount": "10,000+刀",
-    "deadline": null,
-    "start": "2026-11-29 00:00",
-    "urgent": false,
-    "value": 35,
-    "vendor": "Crab AI"
-   },
-   "d": "11-29 16:59",
-   "link": "https://linux.do/t/topic/3268153",
-   "t": "2026-11-29 14:43:45",
-   "title": "【Crab AI 福利第6弹】再送 10,000+ 刀 OpenAI 官渠- standard渠道额度｜🥚鸡蛋不烧心｜回帖留 UID 领 5 刀，新用户入群至高 10 刀｜Plus 代充低至 115 元/月｜全渠道稳定运营"
   }
  ]
 }

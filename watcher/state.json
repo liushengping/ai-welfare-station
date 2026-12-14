@@ -133,6 +133,34 @@
  "feed": [
   {
    "ai": {
+    "amount": "10天会员",
+    "deadline": "2026-12-24 23:59",
+    "start": "2026-12-14 00:00",
+    "urgent": true,
+    "value": 20,
+    "vendor": "WPS"
+   },
+   "d": "12-14 20:18",
+   "link": "https://linux.do/t/topic/3361028",
+   "t": "2026-12-14 12:30:52",
+   "title": "薅羊毛，十天WPS大会员，已经没了"
+  },
+  {
+   "ai": {
+    "amount": "V4.1-Flash",
+    "deadline": "2026-12-14 23:59",
+    "start": "2026-12-14 00:00",
+    "urgent": true,
+    "value": 10,
+    "vendor": "DeepSeek"
+   },
+   "d": "12-14 20:22",
+   "link": "https://linux.do/t/topic/3361048",
+   "t": "2026-12-14 12:30:52",
+   "title": "白嫖DeepSeek-V4.1-Flash-1214"
+  },
+  {
+   "ai": {
     "amount": "muse20亿token",
     "deadline": null,
     "start": null,
@@ -942,34 +970,6 @@
    "link": "https://linux.do/t/topic/3269741",
    "t": "2026-11-29 14:58:05",
    "title": "华硕咕咕嘎嘎领取成功"
-  },
-  {
-   "ai": {
-    "amount": "5$",
-    "deadline": null,
-    "start": "2026-11-29 00:00",
-    "urgent": false,
-    "value": 40,
-    "vendor": "daNew ai"
-   },
-   "d": "11-29 16:04",
-   "link": "https://linux.do/t/topic/3267878",
-   "t": "2026-11-29 14:43:45",
-   "title": "【富可敌国】daNew ai 上线daNew中转，gpt、claude、gemini一应俱全，评论区回复ID，即可送5$，gpt最低0.06"
-  },
-  {
-   "ai": {
-    "amount": "10,000+刀",
-    "deadline": null,
-    "start": "2026-11-29 00:00",
-    "urgent": false,
-    "value": 35,
-    "vendor": "Crab AI"
-   },
-   "d": "11-29 16:59",
-   "link": "https://linux.do/t/topic/3268153",
-   "t": "2026-11-29 14:43:45",
-   "title": "【Crab AI 福利第6弹】再送 10,000+ 刀 OpenAI 官渠- standard渠道额度｜🥚鸡蛋不烧心｜回帖留 UID 领 5 刀，新用户入群至高 10 刀｜Plus 代充低至 115 元/月｜全渠道稳定运营"
   }
  ],
  "links": {
@@ -1380,6 +1380,10 @@
   "https://linux.do/t/topic/3359998": "1",
   "https://linux.do/t/topic/3360214": "1",
   "https://linux.do/t/topic/3360578": "1",
+  "https://linux.do/t/topic/3361028": "1",
+  "https://linux.do/t/topic/3361042": "1",
+  "https://linux.do/t/topic/3361048": "1",
+  "https://linux.do/t/topic/3361076": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3335,6 +3339,7 @@
   "TG-白嫖分享社:f579f817b3bc": "白嫖小仓库 丨 抽奖福利之家",
   "TG-白嫖分享社:fae69226b53a": "[GIF] 🤖 Filee — 免费开源的全能文件格式转换器",
   "linux.do-最新:0191b95086c6": "Gemini3.8Flash每周7亿Token，100刀，大善人又回来了！",
+  "linux.do-最新:02e76cd66865": "草我想起来了，Freehand不就是DSH的那个极简模式吗？",
   "linux.do-最新:04a2d13a27c1": "Siri ai经常报告额度不足，原因可能是ip不干净导致风控？",
   "linux.do-最新:074a574a9dad": "Tibo送pro",
   "linux.do-最新:08f647b53ad0": "注册WhatsApp无法发送验证码了",
@@ -3400,6 +3405,7 @@
   "linux.do-最新:759f50946091": "AGY 额度持续下降，怎么回事？",
   "linux.do-最新:76ad903eb061": "6.2 Astra发布了，会重置额度吗",
   "linux.do-最新:78c0a879b340": "codex 旧推理 token 计算重复导致提前压缩",
+  "linux.do-最新:7d915a797985": "ds1214的token效率怎么样",
   "linux.do-最新:807a197a2f54": "越来越多的苏格兰年轻人申领残疾福利金",
   "linux.do-最新:81551543b5fe": "gemini pro（包括jio）的Neon每周有10-20亿token（实测估算）",
   "linux.do-最新:8220048d3798": "token，token，token，蹬完了",
@@ -3546,6 +3552,8 @@
   "linux.do-福利羊毛板块:3ad399be00e8": "送些claude账号",
   "linux.do-福利羊毛板块:3c624cfbde46": "neoheberg v6免费鸡",
   "linux.do-福利羊毛板块:4025f0a8fd32": "zcode周末福利来了",
+  "linux.do-福利羊毛板块:409079a7e2a0": "白嫖DeepSeek-V4.1-Flash-1214",
+  "linux.do-福利羊毛板块:41d63c52e309": "薅羊毛，十天WPS大会员，已经没了",
   "linux.do-福利羊毛板块:42584e566dcf": "送个Gmail EDU教育邮箱短租",
   "linux.do-福利羊毛板块:42aa19a0b27a": "梳理下目前的谷歌羊毛",
   "linux.do-福利羊毛板块:42b8d3f7a6c9": "不限额度deepseek v4.1 flash，已叠加破甲提示词，速蹬！",
