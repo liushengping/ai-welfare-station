@@ -2,6 +2,76 @@
  "items": [
   {
    "ai": {
+    "amount": "muse20亿token",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 90,
+    "vendor": "无"
+   },
+   "d": "12-14 15:37",
+   "link": "https://linux.do/t/topic/3359144",
+   "t": "2026-12-14 12:01:21",
+   "title": "今天继续【抽奖】muse20亿token"
+  },
+  {
+   "ai": {
+    "amount": "ECS免费试用个人300元可用3个月",
+    "deadline": "2027-03-14 23:59",
+    "start": null,
+    "urgent": false,
+    "value": 85,
+    "vendor": "阿里云"
+   },
+   "d": "12-14 15:36",
+   "link": "https://linux.do/t/topic/3359137",
+   "t": "2026-12-14 12:01:21",
+   "title": "阿里云ECS免费试用个人300元可用3个月"
+  },
+  {
+   "ai": {
+    "amount": "免费API和云GPU",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "AMD"
+   },
+   "d": "12-14 14:00",
+   "link": "https://linux.do/t/topic/3358398",
+   "t": "2026-12-14 12:01:21",
+   "title": "AMD玩具羊毛级别免费API和云GPU"
+  },
+  {
+   "ai": {
+    "amount": "免费2GB全球eSIM邮箱领",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 75,
+    "vendor": "KnowRoaming"
+   },
+   "d": "12-14 14:02",
+   "link": "https://linux.do/t/topic/3358410",
+   "t": "2026-12-14 12:01:21",
+   "title": "免费 2GB 全球 eSIM，邮箱就能领！ KnowRoaming 活动 https://www.knowroaming.com/zh/traveloffer"
+  },
+  {
+   "ai": {
+    "amount": "免费领取esim流量卡中国可用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Gigsky × Visa"
+   },
+   "d": "12-14 18:43",
+   "link": "https://linux.do/t/topic/3360578",
+   "t": "2026-12-14 12:01:21",
+   "title": "Gigsky × Visa 免费领取esim流量卡 中国可用"
+  },
+  {
+   "ai": {
     "amount": "剩余1.5w+额度",
     "deadline": null,
     "start": "2026-12-14 00:00:00",
@@ -769,76 +839,6 @@
    "link": "https://linux.do/t/topic/3268153",
    "t": "2026-11-29 14:43:45",
    "title": "【Crab AI 福利第6弹】再送 10,000+ 刀 OpenAI 官渠- standard渠道额度｜🥚鸡蛋不烧心｜回帖留 UID 领 5 刀，新用户入群至高 10 刀｜Plus 代充低至 115 元/月｜全渠道稳定运营"
-  },
-  {
-   "ai": {
-    "amount": "$3",
-    "deadline": null,
-    "start": "2026-11-29 00:00",
-    "urgent": false,
-    "value": 30,
-    "vendor": "FastAI"
-   },
-   "d": "11-29 17:00",
-   "link": "https://linux.do/t/topic/3268166",
-   "t": "2026-11-29 14:43:45",
-   "title": "【FastAI】AI中转老品牌，B端企业客户长期信赖，合同开票清单支持，C端后台自助开票 | 做全网最稳Claude ccmax | L站注册自动送3$，评论再送3$ |国模Deepsekk/GLM/Kimi/Doubao/Qwen/Hy包满血低价 | 视频生图圈模型（第一主贴）"
-  },
-  {
-   "ai": {
-    "amount": "$1",
-    "deadline": null,
-    "start": "2026-11-29 00:00",
-    "urgent": false,
-    "value": 25,
-    "vendor": "fun123.ai"
-   },
-   "d": "11-29 19:08",
-   "link": "https://linux.do/t/topic/3268768",
-   "t": "2026-11-29 14:43:45",
-   "title": "[富可敌国] fun123.ai：Claude Opus 5.5 最低 1.4 折、Codex 最低 0.7 折，注册送 $1、进群再送 $1、首充满 ¥30 再送 $1"
-  },
-  {
-   "ai": {
-    "amount": "3个月",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 20,
-    "vendor": "Gemini Pro"
-   },
-   "d": "11-29 20:41",
-   "link": "https://linux.do/t/topic/3269182",
-   "t": "2026-11-29 14:43:45",
-   "title": "【门槛有点高，用处不大】【coursera】免费领 3 个月 Gemini Pro"
-  },
-  {
-   "ai": {
-    "amount": "2～20元/天",
-    "deadline": null,
-    "start": "2026-11-29 00:00",
-    "urgent": false,
-    "value": 15,
-    "vendor": "RunToken"
-   },
-   "d": "11-29 19:13",
-   "link": "https://linux.do/t/topic/3268791",
-   "t": "2026-11-29 14:43:45",
-   "title": "送1000000刀为止，原 FoxCode 已焕新 RunToken，每天签到领 2～20 元，评论领10元"
-  },
-  {
-   "ai": {
-    "amount": "3元",
-    "deadline": null,
-    "start": "2026-11-29 00:00",
-    "urgent": false,
-    "value": 10,
-    "vendor": "Gemini"
-   },
-   "d": "11-29 22:01",
-   "link": "https://linux.do/t/topic/3269525",
-   "t": "2026-11-29 14:43:45",
-   "title": "【富可敌国】【LLMlux】11/29｜Gemini 4 Neon、Gemini 3.8 Flash等上新，留 ID 送 3 元"
   }
  ]
 }
