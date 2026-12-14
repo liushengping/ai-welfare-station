@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "100个",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "ChatGpt"
+   },
+   "d": "12-14 23:51",
+   "link": "https://linux.do/t/topic/3362026",
+   "t": "2026-12-14 15:53:30",
+   "title": "ChatGpt Free账号100个，先到先得"
+  },
+  {
+   "ai": {
+    "amount": "额度不多",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 50,
+    "vendor": "linux.do"
+   },
+   "d": "12-14 23:53",
+   "link": "https://linux.do/t/topic/3362036",
+   "t": "2026-12-14 15:53:30",
+   "title": "鸟人站上了1214，额度不多，轻点蹬"
+  },
+  {
+   "ai": {
     "amount": "25亿Token",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3270758",
    "t": "2026-11-30 01:01:49",
    "title": "《公益推广》Gemini GPT key额度5000"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "11-30 07:16",
-   "link": "https://linux.do/t/topic/3270558",
-   "t": "2026-11-29 23:20:03",
-   "title": "【公益API】MengMa AI：注册送 100 余额，每天随机加赠保底 30"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "11-30 07:13",
-   "link": "https://linux.do/t/topic/3270553",
-   "t": "2026-11-29 23:20:03",
-   "title": "token用不完又马上要到期你们会怎么办"
   }
  ]
 }
