@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "177个",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "muse"
+   },
+   "d": "12-14 09:09",
+   "link": "https://linux.do/t/topic/3356481",
+   "t": "2026-12-14 01:24:48",
+   "title": "送177个muse 回馈一下各位L站佬的帮助（可以关注一下，随时补）"
+  },
+  {
+   "ai": {
     "amount": "12个月免费学生计划",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://www.ithome.com/1/033/280.htm",
    "t": "2026-11-27 06:32:10",
    "title": "深蓝汽车：2027 年华为引望星驰辅助驾驶开通订阅时，所有已售“AI 激光版”车辆免费 OTA 升级"
-  },
-  {
-   "ai": {
-    "amount": "游戏",
-    "deadline": "2026-11-27 23:59",
-    "start": "2026-11-27 00:00",
-    "urgent": false,
-    "value": 10,
-    "vendor": "Epic"
-   },
-   "d": "11-27 12:28",
-   "link": "https://meta.appinn.net/t/topic/97040",
-   "t": "2026-11-27 06:32:10",
-   "title": "Epic 免费游戏 2026-11-27"
   }
  ]
 }

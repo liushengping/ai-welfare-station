@@ -1,7 +1,38 @@
 {
- "digest": [],
+ "digest": [
+  {
+   "_age": 0.010111755509259258,
+   "ai": {
+    "amount": "177个",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "muse"
+   },
+   "date": "Mon, 14 Dec 2026 01:09:16 +0000",
+   "date_str": "12-14 09:09",
+   "id": "linux.do-福利羊毛板块:ea4440f1150d",
+   "link": "https://linux.do/t/topic/3356481",
+   "title": "送177个muse 回馈一下各位L站佬的帮助（可以关注一下，随时补）"
+  }
+ ],
  "digest_date": "2026-12-14",
  "feed": [
+  {
+   "ai": {
+    "amount": "177个",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "muse"
+   },
+   "d": "12-14 09:09",
+   "link": "https://linux.do/t/topic/3356481",
+   "t": "2026-12-14 01:24:48",
+   "title": "送177个muse 回馈一下各位L站佬的帮助（可以关注一下，随时补）"
+  },
   {
    "ai": {
     "amount": "12个月免费学生计划",
@@ -827,20 +858,6 @@
    "link": "https://www.ithome.com/1/033/280.htm",
    "t": "2026-11-27 06:32:10",
    "title": "深蓝汽车：2027 年华为引望星驰辅助驾驶开通订阅时，所有已售“AI 激光版”车辆免费 OTA 升级"
-  },
-  {
-   "ai": {
-    "amount": "游戏",
-    "deadline": "2026-11-27 23:59",
-    "start": "2026-11-27 00:00",
-    "urgent": false,
-    "value": 10,
-    "vendor": "Epic"
-   },
-   "d": "11-27 12:28",
-   "link": "https://meta.appinn.net/t/topic/97040",
-   "t": "2026-11-27 06:32:10",
-   "title": "Epic 免费游戏 2026-11-27"
   }
  ],
  "links": {
@@ -1224,6 +1241,8 @@
   "https://linux.do/t/topic/3356410": "1",
   "https://linux.do/t/topic/3356413": "1",
   "https://linux.do/t/topic/3356415": "1",
+  "https://linux.do/t/topic/3356481": "1",
+  "https://linux.do/t/topic/3356509": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3425,6 +3444,7 @@
   "linux.do-福利羊毛板块:826bc7cba948": "佬友们平时更习惯怎么付款？支付方式征集｜Linux.do 新用户注册送 $10 Token",
   "linux.do-福利羊毛板块:82cf160c7843": "联通云 免费云桌面4C8G（1个月）、ECS 2C4G 50G 3M ¥11.11 6个月",
   "linux.do-福利羊毛板块:839c91f98b48": "【公益API】MengMa AI：注册送 100 余额，每天随机加赠保底 30",
+  "linux.do-福利羊毛板块:83e8c71ebbe0": "【两元羊毛】支付宝点击就送",
   "linux.do-福利羊毛板块:859131f4a9c4": "众安银行lv2拼团， anonaddy.com 域名群组认证免费领实体卡",
   "linux.do-福利羊毛板块:86a4039773ef": "numes.ai多个模型限时免费（超级慢，分享给有能者用）",
   "linux.do-福利羊毛板块:8711be6d3f71": "keyruo公益站 AI API 中转：Linux.do 登录送 100 额度，可用 GPT-6.3 Astra /6.1sol，再抽 20 位送 300 额度",
@@ -3495,6 +3515,7 @@
   "linux.do-福利羊毛板块:e27d9a1066e1": "深夜福利，发100个额度盲盒",
   "linux.do-福利羊毛板块:e76869ca0c75": "Workbuddy AI国际版DeepSeek-V4.1-Flash 免费",
   "linux.do-福利羊毛板块:e82cb0bdbaac": "链趣公益站注册送20积分 每天签到10积分 L站登录方式在修复",
+  "linux.do-福利羊毛板块:ea4440f1150d": "送177个muse 回馈一下各位L站佬的帮助（可以关注一下，随时补）",
   "linux.do-福利羊毛板块:ee38d0470607": "krak card英国 10英镑奖励活动最新规则 加好友互转贴",
   "linux.do-福利羊毛板块:ef0fde005c6f": "【富可敌国】PQH中转站｜GPT Pro 0.15x、CCMax 0.8x起，新用户可领$5体验额度｜支持Claude Code、Codex及多种模型统一接入，团队采购以及定制化服务可以进一步沟通。",
   "linux.do-福利羊毛板块:f1c44ccc45c6": "ds羊毛，蹬不动，给能者尝试",
