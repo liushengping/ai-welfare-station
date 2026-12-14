@@ -223,10 +223,40 @@
    "id": "linux.do-最新:90030b969104",
    "link": "https://linux.do/t/topic/3362083",
    "title": "【开源推广】WebsiteGPS：给 AI 浏览器 Agent 装上确定性导航与 0-Token 自愈雷达（DOM Token 直降 93%+，零依赖）"
+  },
+  {
+   "_age": 0.00820397912037037,
+   "ai": {
+    "amount": "12个月免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Google AI"
+   },
+   "date": "Mon, 14 Dec 2026 16:53:13 +0000",
+   "date_str": "12-15 00:53",
+   "id": "linux.do-最新:deea17cda9ed",
+   "link": "https://linux.do/t/topic/3362261",
+   "title": "Google AI 学生 12 个月免费试用已生效，请问现在就能取消订阅吗？还是等快到期？"
   }
  ],
  "digest_date": "2026-12-14",
  "feed": [
+  {
+   "ai": {
+    "amount": "12个月免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Google AI"
+   },
+   "d": "12-15 00:53",
+   "link": "https://linux.do/t/topic/3362261",
+   "t": "2026-12-14 17:05:25",
+   "title": "Google AI 学生 12 个月免费试用已生效，请问现在就能取消订阅吗？还是等快到期？"
+  },
   {
    "ai": {
     "amount": "0-Token",
@@ -1052,20 +1082,6 @@
    "link": "https://linux.do/t/topic/3271150",
    "t": "2026-11-30 02:02:23",
    "title": "证券万一免五开户！【联名】[Sidrune AI中转站]低至0.13/刀，评论留id送额度！新老用户都送！"
-  },
-  {
-   "ai": {
-    "amount": "¥3",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "Gemini"
-   },
-   "d": "11-30 09:58",
-   "link": "https://linux.do/t/topic/3271189",
-   "t": "2026-11-30 02:02:23",
-   "title": "【富可敌国】Gemini 4 Argon / Carbon / Hydrogen / Neon 稳定调用，GPT / Claude / Grok 等也能用，支持企业开票，新用户评论送 ¥3"
   }
  ],
  "links": {
@@ -1492,6 +1508,9 @@
   "https://linux.do/t/topic/3362061": "1",
   "https://linux.do/t/topic/3362083": "1",
   "https://linux.do/t/topic/3362193": "1",
+  "https://linux.do/t/topic/3362237": "1",
+  "https://linux.do/t/topic/3362261": "1",
+  "https://linux.do/t/topic/3362284": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3522,6 +3541,7 @@
   "linux.do-最新:807a197a2f54": "越来越多的苏格兰年轻人申领残疾福利金",
   "linux.do-最新:81551543b5fe": "gemini pro（包括jio）的Neon每周有10-20亿token（实测估算）",
   "linux.do-最新:8220048d3798": "token，token，token，蹬完了",
+  "linux.do-最新:879f56fc13cb": "现在 哪个渠道能薅到 gemini 羊毛",
   "linux.do-最新:89550c2cdca1": "酒馆真吃token啊，佬有什么好法可以低价搞到一些token吗",
   "linux.do-最新:8b995958d407": "Claude Ultra订阅跑Fable一天用完了所有额度",
   "linux.do-最新:8bc5ed9b7893": "Neon额度消耗快的原因找到了",
@@ -3592,12 +3612,14 @@
   "linux.do-最新:ddd2bf705cdb": "Claude Desktop MCP占用token巨大？",
   "linux.do-最新:de08d4b7daf8": "美区账户冲了100刀，结果风控72小时，黑五活动都过了，还能买啥",
   "linux.do-最新:de306f33cdc2": "请教一下LINUX DO Credit要什么条件才可以进入？",
+  "linux.do-最新:deea17cda9ed": "Google AI 学生 12 个月免费试用已生效，请问现在就能取消订阅吗？还是等快到期？",
   "linux.do-最新:e0124891dc68": "听说Devin里面的Claude额度是除了Claude官方以外最多的？",
   "linux.do-最新:e2c59d662756": "求问：学生认证被杀了后只给 Plus 免费一年，Pro 要 $8.99/月，还有更便宜的路子吗？",
   "linux.do-最新:e307f69f5157": "PLUS 和 TEAM已经推送6.2 都来测测耐用不",
   "linux.do-最新:e5bc7cebcb18": "Gemini PRO 只用Neon 5H和周额度能跑多少token",
   "linux.do-最新:e836ac2ab37b": "666 opencode的deepseek额度涨上去了",
   "linux.do-最新:e95566c41af1": "用Gemini 4 Hydrogen周额度消耗好快啊",
+  "linux.do-最新:ec3174e0f287": "奇怪，为什么ds1214这次提升这么大，发布好几个小时了，还没有看到各大自媒体的测评推送",
   "linux.do-最新:eec4010228e8": "注册了个muse 请问现在还能白嫖token吗",
   "linux.do-最新:f027f204d3e5": "原来我一个月也用百亿token!",
   "linux.do-最新:f0990e959445": "【顶级阳谋】谷歌Ultra免费试用之后留下了什么？",
