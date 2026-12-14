@@ -143,10 +143,70 @@
    "id": "linux.do-福利羊毛板块:47c2aa54c8a8",
    "link": "https://linux.do/t/topic/3361234",
    "title": "豆包教师免费套餐可薅"
+  },
+  {
+   "_age": 0.016221607256944444,
+   "ai": {
+    "amount": "长对话省 48%–57% Token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Tedcub"
+   },
+   "date": "Mon, 14 Dec 2026 13:05:46 +0000",
+   "date_str": "12-14 21:05",
+   "id": "小众软件论坛:c9229b78d221",
+   "link": "https://meta.appinn.net/t/topic/98722",
+   "title": "【开发者自荐】Tedcub：像微信群一样使唤本地 AI 队友干活，长对话省 48%–57% Token（MIT 开源）"
+  },
+  {
+   "_age": 0.01599012523148148,
+   "ai": {
+    "amount": "免费养宠记录小程序",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "爪爪有记"
+   },
+   "date": "Mon, 14 Dec 2026 13:06:06 +0000",
+   "date_str": "12-14 21:06",
+   "id": "小众软件论坛:2f0fd50753bd",
+   "link": "https://meta.appinn.net/t/topic/98725",
+   "title": "【开发者自荐】爪爪有记：免费、本地存储的养宠记录小程序"
   }
  ],
  "digest_date": "2026-12-14",
  "feed": [
+  {
+   "ai": {
+    "amount": "长对话省 48%–57% Token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Tedcub"
+   },
+   "d": "12-14 21:05",
+   "link": "https://meta.appinn.net/t/topic/98722",
+   "t": "2026-12-14 13:30:06",
+   "title": "【开发者自荐】Tedcub：像微信群一样使唤本地 AI 队友干活，长对话省 48%–57% Token（MIT 开源）"
+  },
+  {
+   "ai": {
+    "amount": "免费养宠记录小程序",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "爪爪有记"
+   },
+   "d": "12-14 21:06",
+   "link": "https://meta.appinn.net/t/topic/98725",
+   "t": "2026-12-14 13:30:06",
+   "title": "【开发者自荐】爪爪有记：免费、本地存储的养宠记录小程序"
+  },
   {
    "ai": {
     "amount": "教师免费套餐",
@@ -958,34 +1018,6 @@
    "link": "https://linux.do/t/topic/3270447",
    "t": "2026-11-29 19:30:51",
    "title": "GLM编程计划似乎可以免费调用付费服务了？"
-  },
-  {
-   "ai": {
-    "amount": "未知",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "kiro"
-   },
-   "d": "11-29 23:51",
-   "link": "https://linux.do/t/topic/3270066",
-   "t": "2026-11-29 15:57:09",
-   "title": "感谢佬友，薅到kiro的羊毛了"
-  },
-  {
-   "ai": {
-    "amount": "免费开源",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Pymss Studio"
-   },
-   "d": "11-29 23:08",
-   "link": "https://linux.do/t/topic/3269845",
-   "t": "2026-11-29 15:28:18",
-   "title": "【开源推广】Pymss Studio：免费开源、跨平台的本地 AI 音乐分轨与混音工具"
   }
  ],
  "links": {
@@ -1618,6 +1650,8 @@
   "https://meta.appinn.net/t/topic/98643": "1",
   "https://meta.appinn.net/t/topic/98653": "1",
   "https://meta.appinn.net/t/topic/98683": "1",
+  "https://meta.appinn.net/t/topic/98722": "1",
+  "https://meta.appinn.net/t/topic/98725": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
   "https://openai.com/index/ai-effect-on-freelance-work": "1",
@@ -3783,6 +3817,7 @@
   "小众软件论坛:2a97116ae140": "【开发者自荐】EEP Quest：免费的浏览器整蛊解谜游戏，20 个手绘关卡",
   "小众软件论坛:2b3fa9e45286": "Abiurl.me 短网址与 UTM 生成器免费开发使用！",
   "小众软件论坛:2ced44861661": "【开发者自荐】Gamepadly Desktop：让 Switch 2 Pro 无线蓝牙连 Windows，不覆盖主机配对（开源免费）",
+  "小众软件论坛:2f0fd50753bd": "【开发者自荐】爪爪有记：免费、本地存储的养宠记录小程序",
   "小众软件论坛:2f102a8281ba": "[白嫖] 0 元拿下一年 .cv 顶级根域名（ola.cv），免信用卡实测可用且可托管 CF",
   "小众软件论坛:2f865d7217dc": "Opencode非订阅用户免费模型额度耗尽怎么续命？",
   "小众软件论坛:2fb638443883": "115按注册时间送空间，有账号的记得去领",
@@ -3905,6 +3940,7 @@
   "小众软件论坛:c3a40f2ae724": "Radicle - 免费去中心化代码托管，GitHub、GitLab 的替代品",
   "小众软件论坛:c65136640864": "Epic 免费游戏 2026-12-11",
   "小众软件论坛:c6804e8d7a2a": "Win顺：免费开源的 Windows 快速搜索启动器、文本搜索、、剪贴板管理、截图等工具",
+  "小众软件论坛:c9229b78d221": "【开发者自荐】Tedcub：像微信群一样使唤本地 AI 队友干活，长对话省 48%–57% Token（MIT 开源）",
   "小众软件论坛:c9708e2e480d": "宝塔 Nginx 免费防火墙 8.4 存在：代码执行、凭据泄露与源码外传风险",
   "小众软件论坛:cf5438dcb8fb": "【开发者自荐】截墨 Jiemo 一款免费开源无比丝滑的 macOS 截图软件",
   "小众软件论坛:cfe5e85e3f5b": "如何通过 Cloudflare 免费使用神秘模型 Union Alpha",

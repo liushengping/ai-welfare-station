@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "长对话省 48%–57% Token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Tedcub"
+   },
+   "d": "12-14 21:05",
+   "link": "https://meta.appinn.net/t/topic/98722",
+   "t": "2026-12-14 13:30:06",
+   "title": "【开发者自荐】Tedcub：像微信群一样使唤本地 AI 队友干活，长对话省 48%–57% Token（MIT 开源）"
+  },
+  {
+   "ai": {
+    "amount": "免费养宠记录小程序",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "爪爪有记"
+   },
+   "d": "12-14 21:06",
+   "link": "https://meta.appinn.net/t/topic/98725",
+   "t": "2026-12-14 13:30:06",
+   "title": "【开发者自荐】爪爪有记：免费、本地存储的养宠记录小程序"
+  },
+  {
+   "ai": {
     "amount": "教师免费套餐",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3270447",
    "t": "2026-11-29 19:30:51",
    "title": "GLM编程计划似乎可以免费调用付费服务了？"
-  },
-  {
-   "ai": {
-    "amount": "未知",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "kiro"
-   },
-   "d": "11-29 23:51",
-   "link": "https://linux.do/t/topic/3270066",
-   "t": "2026-11-29 15:57:09",
-   "title": "感谢佬友，薅到kiro的羊毛了"
-  },
-  {
-   "ai": {
-    "amount": "免费开源",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Pymss Studio"
-   },
-   "d": "11-29 23:08",
-   "link": "https://linux.do/t/topic/3269845",
-   "t": "2026-11-29 15:28:18",
-   "title": "【开源推广】Pymss Studio：免费开源、跨平台的本地 AI 音乐分轨与混音工具"
   }
  ]
 }
