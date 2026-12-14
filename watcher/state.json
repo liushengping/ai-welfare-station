@@ -47,10 +47,40 @@
    "id": "linux.do-最新:091675e5a726",
    "link": "https://linux.do/t/topic/3356881",
    "title": "gemini 今天突然问我要不要12月免费pro"
+  },
+  {
+   "_age": 0.00799265420138889,
+   "ai": {
+    "amount": "最高价值人民币 50 元额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "RelayRouter"
+   },
+   "date": "Mon, 14 Dec 2026 02:41:23 +0000",
+   "date_str": "12-14 10:41",
+   "id": "linux.do-福利羊毛板块:2871491707ff",
+   "link": "https://linux.do/t/topic/3357083",
+   "title": "【RelayRouter】留 ID 送最高价值人民币 50 元额度｜GPT-6.3 Astra 已上架，最高比 OpenAI 官方优惠 96% | 送 CDK 每日补量"
   }
  ],
  "digest_date": "2026-12-14",
  "feed": [
+  {
+   "ai": {
+    "amount": "最高价值人民币 50 元额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "RelayRouter"
+   },
+   "d": "12-14 10:41",
+   "link": "https://linux.do/t/topic/3357083",
+   "t": "2026-12-14 02:53:17",
+   "title": "【RelayRouter】留 ID 送最高价值人民币 50 元额度｜GPT-6.3 Astra 已上架，最高比 OpenAI 官方优惠 96% | 送 CDK 每日补量"
+  },
   {
    "ai": {
     "amount": "$1体验金",
@@ -876,20 +906,6 @@
    "link": "https://aileak.zip/free",
    "t": "2026-11-29 05:06:29",
    "title": "AI Leak — Free AI Resources"
-  },
-  {
-   "ai": {
-    "amount": "免费工具",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "SaidSpark"
-   },
-   "d": "11-29 11:14",
-   "link": "https://meta.appinn.net/t/topic/97186",
-   "t": "2026-11-29 03:27:07",
-   "title": "SaidSpark：可以查阅出处的免费名言、格言与谚语检索工具"
   }
  ],
  "links": {
@@ -1283,6 +1299,9 @@
   "https://linux.do/t/topic/3356881": "1",
   "https://linux.do/t/topic/3357027": "1",
   "https://linux.do/t/topic/3357052": "1",
+  "https://linux.do/t/topic/3357065": "1",
+  "https://linux.do/t/topic/3357083": "1",
+  "https://linux.do/t/topic/3357170": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3283,6 +3302,7 @@
   "linux.do-最新:60de5b35ff5c": "悲，workbuddy的hy3&4结束免费了",
   "linux.do-最新:66bee824cc15": "阿斯加特内存能个人送保吗",
   "linux.do-最新:68ba146ed415": "gpt pro100x送的100刀要不要领？会不会封号",
+  "linux.do-最新:6ab9e266ca9b": "现在gpt team 6.3 astra多少额度呀",
   "linux.do-最新:6dc0f2e3208a": "gpt plus好像把聊天合并额度了",
   "linux.do-最新:6e2fc8880b69": "codex剩余额度在没使用情况下突然从33%降到12%",
   "linux.do-最新:6ee59502bd7e": "请教一下，自己购买的 API 免费分享给佬友算违规推广吗？",
@@ -3329,6 +3349,7 @@
   "linux.do-最新:b5b29b5141b9": "现在个人用的token订阅, api管理啥的, 是不是magpie最好了",
   "linux.do-最新:b74adbe7668d": "Taotoken coding plan的这个DS 4.1是真的慢啊",
   "linux.do-最新:b8b285355a19": "免费Token，无上限",
+  "linux.do-最新:ba5907b8dc28": "gemini pro 有多少刀额度",
   "linux.do-最新:bb3c653a20df": "史上最幽默的重置，提前45分钟刷新额度的反重力",
   "linux.do-最新:bb734aaece1e": "感谢微软送来的macmini！",
   "linux.do-最新:bc62f6aac702": "codex有bug？上午没耗一点额度？",
@@ -3413,6 +3434,7 @@
   "linux.do-福利羊毛板块:25331e4476ea": "AMD免费领10美元，可以完成任务获取更多的积分",
   "linux.do-福利羊毛板块:260d0f4be41d": "如果去香港开卡和券商可以薅很多羊毛",
   "linux.do-福利羊毛板块:27c352ea7d1e": "送点谷歌普通（不是pro搞错了）账号 开Ultra掉的",
+  "linux.do-福利羊毛板块:2871491707ff": "【RelayRouter】留 ID 送最高价值人民币 50 元额度｜GPT-6.3 Astra 已上架，最高比 OpenAI 官方优惠 96% | 送 CDK 每日补量",
   "linux.do-福利羊毛板块:2896bd7a9075": "【富可敌国】【TeamoRouter】GPT 6.3 Astra 上线 TeamoRouter丨 低至 1.6 折，纯血不降智丨回帖即领$1体验金丨 SLA≥99.8% 可用于生产环境",
   "linux.do-福利羊毛板块:289d1b05610d": "免费领取一年咪咕音乐天籁体验会员",
   "linux.do-福利羊毛板块:28c606a13dcc": "Envato 官方限免活动，免费账号也可以参加，活动期间开放 MiniMax H3 视频生成，不需要购买 Envato 订阅。",

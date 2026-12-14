@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "最高价值人民币 50 元额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "RelayRouter"
+   },
+   "d": "12-14 10:41",
+   "link": "https://linux.do/t/topic/3357083",
+   "t": "2026-12-14 02:53:17",
+   "title": "【RelayRouter】留 ID 送最高价值人民币 50 元额度｜GPT-6.3 Astra 已上架，最高比 OpenAI 官方优惠 96% | 送 CDK 每日补量"
+  },
+  {
+   "ai": {
     "amount": "$1体验金",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://aileak.zip/free",
    "t": "2026-11-29 05:06:29",
    "title": "AI Leak — Free AI Resources"
-  },
-  {
-   "ai": {
-    "amount": "免费工具",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "SaidSpark"
-   },
-   "d": "11-29 11:14",
-   "link": "https://meta.appinn.net/t/topic/97186",
-   "t": "2026-11-29 03:27:07",
-   "title": "SaidSpark：可以查阅出处的免费名言、格言与谚语检索工具"
   }
  ]
 }
