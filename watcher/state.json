@@ -1,7 +1,38 @@
 {
- "digest": [],
+ "digest": [
+  {
+   "_age": 0.012081344363425926,
+   "ai": {
+    "amount": "Gemini Live高级功能",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "谷歌"
+   },
+   "date": "Tue, 15 Dec 2026 15:03:48 GMT",
+   "date_str": "12-15 23:03",
+   "id": "IT之家:ce037fe4e4bf",
+   "link": "https://www.ithome.com/1/042/492.htm",
+   "title": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作"
+  }
+ ],
  "digest_date": "2026-12-15",
  "feed": [
+  {
+   "ai": {
+    "amount": "Gemini Live高级功能",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "谷歌"
+   },
+   "d": "12-15 23:03",
+   "link": "https://www.ithome.com/1/042/492.htm",
+   "t": "2026-12-15 15:21:40",
+   "title": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作"
+  },
   {
    "ai": {
     "amount": "3个月会员",
@@ -827,20 +858,6 @@
    "link": "https://www.ithome.com/1/035/316.htm",
    "t": "2026-12-01 14:01:01",
    "title": "豆包工作官宣给医护工作人员免费送会员：面向全国医生、护士群体发放 6 个月体验套餐"
-  },
-  {
-   "ai": {
-    "amount": "一个月免费会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "阿里千问"
-   },
-   "d": "11-30 15:00",
-   "link": "https://www.ithome.com/1/034/433.htm",
-   "t": "2026-11-30 07:38:58",
-   "title": "阿里千问办公送全国电商人一个月免费会员，淘宝、拼多多、京东、抖音、小红书从业者都能领"
   }
  ],
  "links": {
@@ -2355,6 +2372,7 @@
   "https://www.ithome.com/1/042/385.htm": "1",
   "https://www.ithome.com/1/042/437.htm": "1",
   "https://www.ithome.com/1/042/455.htm": "1",
+  "https://www.ithome.com/1/042/492.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3047,6 +3065,7 @@
   "IT之家:ccb612d0eec4": "上汽大众“超能纯电 SUV”ID. ERA 5X 上市，限时 9.99 万-13.99 万元",
   "IT之家:cce8a97f25ba": "AMD CES 2027 发布活动定档当地时间 1 月 5 日 10:00",
   "IT之家:ce025dcd2e08": "荣耀与中国移动联合首发 Token 套餐：169 元 / 月起，能用话费支付",
+  "IT之家:ce037fe4e4bf": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作",
   "IT之家:ce2907cfcc73": "特斯拉 10 月 1 日举办全新活动，展示新一代 Roadster 超跑",
   "IT之家:ce8f32d9d9ca": "阿里千问 AI 眼镜 N1 系列 OTA 1.8.0 版本推送，新增通话 / 媒体录音等",
   "IT之家:cf1ed17c5693": "苹果 Apple Music 宣布免费直播 Head Trip 音乐节",
