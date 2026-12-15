@@ -1,248 +1,49 @@
 {
- "digest": [
+ "digest": [],
+ "digest_date": "2026-12-15",
+ "feed": [
   {
-   "_age": 0.010111755509259258,
    "ai": {
-    "amount": "177个",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "muse"
-   },
-   "date": "Mon, 14 Dec 2026 01:09:16 +0000",
-   "date_str": "12-14 09:09",
-   "id": "linux.do-福利羊毛板块:ea4440f1150d",
-   "link": "https://linux.do/t/topic/3356481",
-   "title": "送177个muse 回馈一下各位L站佬的帮助（可以关注一下，随时补）"
-  },
-  {
-   "_age": 0.002273577337962963,
-   "ai": {
-    "amount": "GPT绘图",
+    "amount": "3个月会员",
     "deadline": null,
     "start": null,
     "urgent": false,
     "value": 80,
-    "vendor": "富可敌国"
+    "vendor": "牌友迹"
    },
-   "date": "Mon, 14 Dec 2026 01:49:58 +0000",
-   "date_str": "12-14 09:49",
-   "id": "linux.do-福利羊毛板块:807d7bd67ef9",
-   "link": "https://linux.do/t/topic/3356707",
-   "title": "【富可敌国】之前免费组放了 Luna，这次把 GPT 绘图也加进来了，常规组支持大量生图欢迎体验。Gemini 4 稳定。新注册用户评论再送 ¥3"
+   "d": "12-15 13:47",
+   "link": "https://meta.appinn.net/t/topic/98783",
+   "t": "2026-12-15 09:52:37",
+   "title": "【开发者自荐】牌友迹：微信小程序打牌记分、管筹码，送 3 个月会员"
   },
   {
-   "_age": 0.005129742233796296,
    "ai": {
-    "amount": "12月免费pro",
-    "deadline": null,
-    "start": "2026-12-14 00:00",
-    "urgent": false,
-    "value": 100,
-    "vendor": "gemini"
-   },
-   "date": "Mon, 14 Dec 2026 02:15:17 +0000",
-   "date_str": "12-14 10:15",
-   "id": "linux.do-最新:091675e5a726",
-   "link": "https://linux.do/t/topic/3356881",
-   "title": "gemini 今天突然问我要不要12月免费pro"
-  },
-  {
-   "_age": 0.00799265420138889,
-   "ai": {
-    "amount": "最高价值人民币 50 元额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "RelayRouter"
-   },
-   "date": "Mon, 14 Dec 2026 02:41:23 +0000",
-   "date_str": "12-14 10:41",
-   "id": "linux.do-福利羊毛板块:2871491707ff",
-   "link": "https://linux.do/t/topic/3357083",
-   "title": "【RelayRouter】留 ID 送最高价值人民币 50 元额度｜GPT-6.3 Astra 已上架，最高比 OpenAI 官方优惠 96% | 送 CDK 每日补量"
-  },
-  {
-   "_age": 0.18260976626157407,
-   "ai": {
-    "amount": "ECS免费试用个人300元可用3个月",
-    "deadline": "2027-03-14 23:59",
-    "start": null,
-    "urgent": false,
-    "value": 85,
-    "vendor": "阿里云"
-   },
-   "date": "Mon, 14 Dec 2026 07:36:08 +0000",
-   "date_str": "12-14 15:36",
-   "id": "linux.do-福利羊毛板块:dac3d61fd682",
-   "link": "https://linux.do/t/topic/3359137",
-   "title": "阿里云ECS免费试用个人300元可用3个月"
-  },
-  {
-   "_age": 0.24921856318287036,
-   "ai": {
-    "amount": "免费API和云GPU",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "AMD"
-   },
-   "date": "Mon, 14 Dec 2026 06:00:13 +0000",
-   "date_str": "12-14 14:00",
-   "id": "linux.do-福利羊毛板块:eb7193e6bc68",
-   "link": "https://linux.do/t/topic/3358398",
-   "title": "AMD玩具羊毛级别免费API和云GPU"
-  },
-  {
-   "_age": 0.247517174212963,
-   "ai": {
-    "amount": "免费2GB全球eSIM邮箱领",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 75,
-    "vendor": "KnowRoaming"
-   },
-   "date": "Mon, 14 Dec 2026 06:02:40 +0000",
-   "date_str": "12-14 14:02",
-   "id": "linux.do-福利羊毛板块:16419c5e38be",
-   "link": "https://linux.do/t/topic/3358410",
-   "title": "免费 2GB 全球 eSIM，邮箱就能领！ KnowRoaming 活动 https://www.knowroaming.com/zh/traveloffer"
-  },
-  {
-   "_age": 0.05240143200231481,
-   "ai": {
-    "amount": "免费领取esim流量卡中国可用",
+    "amount": "共享额度",
     "deadline": null,
     "start": null,
     "urgent": false,
     "value": 70,
-    "vendor": "Gigsky × Visa"
+    "vendor": "OpenAI"
    },
-   "date": "Mon, 14 Dec 2026 10:43:38 +0000",
-   "date_str": "12-14 18:43",
-   "id": "linux.do-福利羊毛板块:2d7d97f8532c",
-   "link": "https://linux.do/t/topic/3360578",
-   "title": "Gigsky × Visa 免费领取esim流量卡 中国可用"
+   "d": "12-15 12:04",
+   "link": "https://meta.appinn.net/t/topic/98773",
+   "t": "2026-12-15 09:52:37",
+   "title": "OpenAI 现已合并 Chat 与 Work，两者共享额度"
   },
   {
-   "_age": 0.009015837002314814,
    "ai": {
-    "amount": "教师免费套餐",
+    "amount": "免费使用",
     "deadline": null,
     "start": null,
     "urgent": false,
-    "value": 60,
-    "vendor": "豆包"
+    "value": 50,
+    "vendor": "free.upscaler.video"
    },
-   "date": "Mon, 14 Dec 2026 13:01:18 +0000",
-   "date_str": "12-14 21:01",
-   "id": "linux.do-福利羊毛板块:47c2aa54c8a8",
-   "link": "https://linux.do/t/topic/3361234",
-   "title": "豆包教师免费套餐可薅"
+   "d": "",
+   "link": "https://free.upscaler.video/zh/",
+   "t": "2026-12-15 09:52:37",
+   "title": "https://free.upscaler.video/zh/"
   },
-  {
-   "_age": 0.016221607256944444,
-   "ai": {
-    "amount": "长对话省 48%–57% Token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "Tedcub"
-   },
-   "date": "Mon, 14 Dec 2026 13:05:46 +0000",
-   "date_str": "12-14 21:05",
-   "id": "小众软件论坛:c9229b78d221",
-   "link": "https://meta.appinn.net/t/topic/98722",
-   "title": "【开发者自荐】Tedcub：像微信群一样使唤本地 AI 队友干活，长对话省 48%–57% Token（MIT 开源）"
-  },
-  {
-   "_age": 0.01599012523148148,
-   "ai": {
-    "amount": "免费养宠记录小程序",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "爪爪有记"
-   },
-   "date": "Mon, 14 Dec 2026 13:06:06 +0000",
-   "date_str": "12-14 21:06",
-   "id": "小众软件论坛:2f0fd50753bd",
-   "link": "https://meta.appinn.net/t/topic/98725",
-   "title": "【开发者自荐】爪爪有记：免费、本地存储的养宠记录小程序"
-  },
-  {
-   "_age": 0.003718761574074074,
-   "ai": {
-    "amount": "25亿Token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Codex"
-   },
-   "date": "Mon, 14 Dec 2026 14:21:49 +0000",
-   "date_str": "12-14 22:21",
-   "id": "linux.do-最新:952f8b1ee9d2",
-   "link": "https://linux.do/t/topic/3361634",
-   "title": "Codex 一天25亿Token ，感谢重置"
-  },
-  {
-   "_age": 0.00886514787037037,
-   "ai": {
-    "amount": "0-Token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "linux.do"
-   },
-   "date": "Mon, 14 Dec 2026 15:54:49 +0000",
-   "date_str": "12-14 23:54",
-   "id": "linux.do-福利羊毛板块:efe9cc4801ea",
-   "link": "https://linux.do/t/topic/3362039",
-   "title": "免费 .com 白嫖成功"
-  },
-  {
-   "_age": 0.002222947777777778,
-   "ai": {
-    "amount": "0-Token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "WebsiteGPS"
-   },
-   "date": "Mon, 14 Dec 2026 16:04:23 +0000",
-   "date_str": "12-15 00:04",
-   "id": "linux.do-最新:90030b969104",
-   "link": "https://linux.do/t/topic/3362083",
-   "title": "【开源推广】WebsiteGPS：给 AI 浏览器 Agent 装上确定性导航与 0-Token 自愈雷达（DOM Token 直降 93%+，零依赖）"
-  },
-  {
-   "_age": 0.00820397912037037,
-   "ai": {
-    "amount": "12个月免费试用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Google AI"
-   },
-   "date": "Mon, 14 Dec 2026 16:53:13 +0000",
-   "date_str": "12-15 00:53",
-   "id": "linux.do-最新:deea17cda9ed",
-   "link": "https://linux.do/t/topic/3362261",
-   "title": "Google AI 学生 12 个月免费试用已生效，请问现在就能取消订阅吗？还是等快到期？"
-  }
- ],
- "digest_date": "2026-12-14",
- "feed": [
   {
    "ai": {
     "amount": "12个月免费试用",
@@ -1040,48 +841,6 @@
    "link": "https://www.ithome.com/1/034/433.htm",
    "t": "2026-11-30 07:38:58",
    "title": "阿里千问办公送全国电商人一个月免费会员，淘宝、拼多多、京东、抖音、小红书从业者都能领"
-  },
-  {
-   "ai": {
-    "amount": "3.3元",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Vomni"
-   },
-   "d": "11-30 11:02",
-   "link": "https://linux.do/t/topic/3271747",
-   "t": "2026-11-30 03:15:30",
-   "title": "【Vomni】留 ID 领 3.3 元｜一只猫变 6 格连贯分镜，预设点选即可，不用手写提示词，抠图免费不限次"
-  },
-  {
-   "ai": {
-    "amount": "1000额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 20,
-    "vendor": "豆包工作"
-   },
-   "d": "11-30 09:30",
-   "link": "https://linux.do/t/topic/3270956",
-   "t": "2026-11-30 02:02:23",
-   "title": "豆包工作入职礼——1000额度（直接领）+瑞幸咖啡券（需拉新）"
-  },
-  {
-   "ai": {
-    "amount": "额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 15,
-    "vendor": "Sidrune AI"
-   },
-   "d": "11-30 09:54",
-   "link": "https://linux.do/t/topic/3271150",
-   "t": "2026-11-30 02:02:23",
-   "title": "证券万一免五开户！【联名】[Sidrune AI中转站]低至0.13/刀，评论留id送额度！新老用户都送！"
   }
  ],
  "links": {
@@ -1108,6 +867,7 @@
   "https://billing-cost.console.aliyun.com/home/alarm-threshold": "1",
   "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api": "1",
   "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga": "1",
+  "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga": "1",
   "https://botkeep.cloud/app/affiliation?invite=C566780F828ECB33": "1",
   "https://cloud.siliconflow.cn": "1",
   "https://cloud.siliconflow.cn/account/ak": "1",
@@ -1123,6 +883,7 @@
   "https://dashi.aliyun.com/?ambRef=shouYeDaoHang2&amp;pageCode=yunparterIndex": "1",
   "https://developer.amd.com.cn/radeon/tokenfactory": "1",
   "https://domain.miit.gov.cn/域名注册服务机构/互联网域名/阿里云计算有限公司 ": "1",
+  "https://free.upscaler.video/zh": "1",
   "https://freetier.wasmer.app": "1",
   "https://github.blog/changelog/2026-09-18-stage-only-npm-tokens-for-safer-automation": "1",
   "https://github.blog/changelog/2026-10-02-stateless-github-app-installation-tokens-rolled-out": "1",
@@ -1729,6 +1490,10 @@
   "https://meta.appinn.net/t/topic/98683": "1",
   "https://meta.appinn.net/t/topic/98722": "1",
   "https://meta.appinn.net/t/topic/98725": "1",
+  "https://meta.appinn.net/t/topic/98749": "1",
+  "https://meta.appinn.net/t/topic/98773": "1",
+  "https://meta.appinn.net/t/topic/98783": "1",
+  "https://meta.appinn.net/t/topic/98797": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
   "https://openai.com/index/ai-effect-on-freelance-work": "1",
@@ -2585,6 +2350,8 @@
   "https://www.ithome.com/1/041/745.htm": "1",
   "https://www.ithome.com/1/041/751.htm": "1",
   "https://www.ithome.com/1/041/772.htm": "1",
+  "https://www.ithome.com/1/042/204.htm": "1",
+  "https://www.ithome.com/1/042/209.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2594,6 +2361,7 @@
   "https://www.siliconflow.cn/token-factory": "1"
  },
  "seen": {
+  "GitHub-Changelog:0389e9494b2d": "npm to end direct publishing with bypass-2FA tokens",
   "GitHub-Changelog:0920639c75a4": "GitHub CLI: Opt in to expiring, auto-refreshing OAuth tokens",
   "GitHub-Changelog:4d04b22fb79d": "Stage-only npm tokens for safer automation",
   "GitHub-Changelog:7456810ff9cc": "Per-model token breakdown in the AI usage REST API",
@@ -3163,6 +2931,7 @@
   "IT之家:a7c3101dd48d": "微软 XBOX 面向内测频道推送主页动态背景轮播等测试功能",
   "IT之家:a8090fea05cc": "IT早报 1002：5999 元起华为 Mate 90 系列旗舰手机发布；2026 年 9 月车企销量交付汇总；华为与赛力斯达成新五年合作；曝苹果 HomeHub 宣传物料已送往苹果门店...",
   "IT之家:a8098a81fa84": "联力宣布限量活动：Edge V2 电源用户可免费领取短款主板、12V-2×6 供电线",
+  "IT之家:a824c8c34048": "国区 Apple 智能随 iOS / iPadOS 27.3 推送上线，OPPO 刘作虎发文欢迎苹果智能落地",
   "IT之家:a85098e8daab": "英伟达为 G-Sync Pulsar 显示器推送 1.1.10 固件，240Hz 下 MPRT 响应速度可降至 0.97ms",
   "IT之家:a8911c301e63": "全新奔驰纯电 GLC SUV 上市：限时 25.49~36.22 万元，标配 800V 架构与 Momenta 智驾",
   "IT之家:a8e64036077f": "Meta 为 Quest 系列头显推送 Horizon OS 2.10 公测版：全新虚拟影院环境、小改系统启动器布局...",
@@ -3367,6 +3136,7 @@
   "IT之家:ebab490a4787": "同比增 2603.51%！微软本月修复 1541 个漏洞，刷新补丁星期二活动纪录",
   "IT之家:ebab8356aa5a": "比亚迪仰望 U8 推送 OTA 升级：哨兵模式可预约，Apple CarPlay 正式上线",
   "IT之家:ec06a8dc8c5b": "庆祝《霍格沃茨之遗》上线 DLSS 5，英伟达推出定制版 RTX 5090 显卡抽奖活动",
+  "IT之家:ec8036276969": "iPhone“地震预警”来了：苹果 iOS 27.3 新增中国公共预警系统的警报推送，含地震、台风等",
   "IT之家:ec97a7676b64": "微信鸿蒙电脑版 App 发布 4.1.13.4 版本邀测升级，已支持图片视频发送后可合并展示等功能",
   "IT之家:ecbf1ffdf7c1": "嫦娥六号月壤样本研究发现月球液态水活动痕迹",
   "IT之家:ed025ac21107": "苹果 iOS / iPadOS 27.2 开发者预览版 Beta 4 发布，同步推送第 3 个公测版",
@@ -3464,6 +3234,7 @@
   "TG-白嫖分享社:a96032a6a4bb": "山茶花の机场频道｜免费机场推荐",
   "TG-白嫖分享社:bb1fda0cd2a2": "https://freetier.wasmer.app/",
   "TG-白嫖分享社:d5b1a990147b": "🖼 🧠 100 美元即可免费访问人工智能模型的 API",
+  "TG-白嫖分享社:d83b0088e1ec": "https://free.upscaler.video/zh/",
   "TG-白嫖分享社:dd74ca9be05a": "（或发送至邮箱：freewealthbiz@proton.me",
   "TG-白嫖分享社:ed160ce63444": "白嫖机场节点 VPN 免费分享频道",
   "TG-白嫖分享社:f2c19d605adc": "墨理破解软件免费翻墙节点分享社",
@@ -3866,6 +3637,7 @@
   "小众软件论坛:00228931c529": "因为陈述了123取消免费用户下载权限这件事，我们的B站视频被 123 投诉删掉了。",
   "小众软件论坛:0080ca9844b6": "赛博领鸡蛋：智谱 ZCode 1024 程序员节免费送 5 亿 Tokens｜现在领，周末用。",
   "小众软件论坛:0098bf0b84d6": "小绿豆 • Little Mungbean • 一个免费、开源、简单、轻量的 AI 网关管理器",
+  "小众软件论坛:02c2450c731c": "【开发者自荐】牌友迹：微信小程序打牌记分、管筹码，送 3 个月会员",
   "小众软件论坛:044b5c5099e6": "又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器",
   "小众软件论坛:05db84a1f1b3": "【开发者自荐】毛剪剪·MaoCut：Mac上的免费剪辑软件，用它已经剪了40期环中国游记",
   "小众软件论坛:069723a69676": "赛博领鸡蛋：InstaBox，免费领 4 核 8GB 云电脑，支持 Linux 桌面、安卓镜像和 AI Agent",
@@ -4011,6 +3783,7 @@
   "小众软件论坛:ac95e9a7f90e": "有人测过WorkBuddy积分加折扣使用DeepSeek与DeepSeek自己API的token费率吗？",
   "小众软件论坛:aca31b97ac5b": "【开源免费】NonsPlayer——简约，多音源，插件化的音乐播放器",
   "小众软件论坛:ae9da9319eca": "【开发者自荐·免费测试版】SsakCut：Windows 视频编辑与保留尺寸的 GIF 体积目标",
+  "小众软件论坛:b04d6a8af130": "〖开发者自荐〗Critivest：一款支持自定义投资策略和自动提醒的免费股票分析工具",
   "小众软件论坛:b066d2ba8dd8": "5000+ 跨行业、纯前端的免费在线工具箱",
   "小众软件论坛:b152682fb5aa": "〖开发者自荐〗ClickPulse：免费开源的键鼠活动统计工具，支持 macOS、Windows 和 Linux",
   "小众软件论坛:b1e327c8ea74": "刚知道Gemini 订阅还会送colab的订阅，可以用A100 GPU",
@@ -4032,6 +3805,7 @@
   "小众软件论坛:c6804e8d7a2a": "Win顺：免费开源的 Windows 快速搜索启动器、文本搜索、、剪贴板管理、截图等工具",
   "小众软件论坛:c9229b78d221": "【开发者自荐】Tedcub：像微信群一样使唤本地 AI 队友干活，长对话省 48%–57% Token（MIT 开源）",
   "小众软件论坛:c9708e2e480d": "宝塔 Nginx 免费防火墙 8.4 存在：代码执行、凭据泄露与源码外传风险",
+  "小众软件论坛:cb06ea61555e": "有开发者推出 Free Game Claimer 浏览器扩展，可自动领取各大平台限免游戏",
   "小众软件论坛:cf5438dcb8fb": "【开发者自荐】截墨 Jiemo 一款免费开源无比丝滑的 macOS 截图软件",
   "小众软件论坛:cfe5e85e3f5b": "如何通过 Cloudflare 免费使用神秘模型 Union Alpha",
   "小众软件论坛:cff0ca5f8abb": "【开发者自荐】Mearl - 开源免费的 AI Agent 浏览器、桌面与手机控制工具[Chrome/macOS/Win/Linux]",
@@ -4079,6 +3853,7 @@
   "小众软件论坛:f897a8214900": "【开源自荐】FreeControl2 - 新的scrcpy GUI",
   "小众软件论坛:f8ff860bd708": "〖开发者自荐〗Kites：支持全程本地运行的免费漫画翻译扩展",
   "小众软件论坛:fba3b1dc71b3": "盒易包装工具箱 [Web] - 免注册、100% 浏览器本地运算的 70+ 包装工程与 3D 装柜免费计算器",
+  "小众软件论坛:fd92a85acc38": "OpenAI 现已合并 Chat 与 Work，两者共享额度",
   "小众软件论坛:fdec5022efd8": "【软件自荐】MyShell：Mac 上免费的终端和 SSH 客户端，支持 JumpServer 堡垒机，AI 助手可复用已登录的连接",
   "小众软件论坛:ffe3b9d73080": "123 云盘免费用户已无法上传、下载文件，取回自己的文件也要付费",
   "智谱BigModel-活动文档:0316c040575a": "智谱AI开放文档 home page",
