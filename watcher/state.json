@@ -1,23 +1,6 @@
 {
- "digest": [
-  {
-   "_age": 0.012081344363425926,
-   "ai": {
-    "amount": "Gemini Live高级功能",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "谷歌"
-   },
-   "date": "Tue, 15 Dec 2026 15:03:48 GMT",
-   "date_str": "12-15 23:03",
-   "id": "IT之家:ce037fe4e4bf",
-   "link": "https://www.ithome.com/1/042/492.htm",
-   "title": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作"
-  }
- ],
- "digest_date": "2026-12-15",
+ "digest": [],
+ "digest_date": "2026-12-16",
  "feed": [
   {
    "ai": {
@@ -2373,6 +2356,8 @@
   "https://www.ithome.com/1/042/437.htm": "1",
   "https://www.ithome.com/1/042/455.htm": "1",
   "https://www.ithome.com/1/042/492.htm": "1",
+  "https://www.ithome.com/1/042/592.htm": "1",
+  "https://www.ithome.com/1/042/620.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2510,12 +2495,14 @@
   "IT之家:1d92026b5b88": "“童话大王”郑渊洁停更 2 年后发声：用 AI 手搓动画短片开放免费观看，祝贺 00 后赶上知识平权好时代",
   "IT之家:1ddc62c34254": "加州全票通过决议：为特斯拉、Zoox、Waymo 在机场开展自动驾驶接送服务扫清监管障碍",
   "IT之家:1de5b0be1cee": "福建福州开启新一轮国补活动，购 6000 元以上数码产品提供 10% 补贴",
+  "IT之家:1df97cb5a8a1": "“史上最强”比亚迪第三代秦 PLUS EV 上市，限时 9.69 万-10.69 万元",
   "IT之家:1dfd615fa565": "微软 Win11 大规模界面改版已开始推送，首先升级 Win8 时代的自动播放弹窗",
   "IT之家:1dfed294a047": "蚂蚁数科发布决策模型 LingDT-Decision-1.0，将 Token 消耗降低超 90%",
   "IT之家:1e1eb60bf698": "定制全光谱灯珠：小米米家风扇灯 36 英寸国补后 366 元（初次免费安装）",
   "IT之家:1ed36f8d4f8b": "新增多地支持国补：华为 FreeClip 2 耳夹耳机 1299 → 978 元京东探底",
   "IT之家:1eed4af14eee": "荣耀 AgenticOS 亮相，10 月面向 Magic9 系列用户开放尝鲜招募与推送",
   "IT之家:1f8d8169c540": "小米云服务双十一特惠活动上线，会员包年 3 折起",
+  "IT之家:1fbbff7d82d5": "字节跳动 CEO 梁汝波谈视频生成模型算力：复用旧芯片，Token 消耗仅占 1.4%",
   "IT之家:1fccd27ae47f": "比亚迪方程豹钛 7 第六次 OTA 开启推送，新增一键无痕、智慧寻车等功能",
   "IT之家:1fd5c7374e50": "微软 Office 365 A1 退役：2028 年起取消 100TB 教育版基础存储，免费 A0 学生版不含 Teams 与邮箱",
   "IT之家:1fdb105e6d84": "英特尔为第 11~14 代酷睿处理器核显推送 7092 驱动，修复《永劫无间》问题",
