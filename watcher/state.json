@@ -1,7 +1,68 @@
 {
- "digest": [],
+ "digest": [
+  {
+   "_age": 0.13658833024305556,
+   "ai": {
+    "amount": "辅助驾驶系统终身免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "一汽红旗"
+   },
+   "date": "Wed, 16 Dec 2026 12:27:58 GMT",
+   "date_str": "12-16 20:27",
+   "id": "IT之家:ec2bb25348c9",
+   "link": "https://www.ithome.com/1/043/132.htm",
+   "title": "一汽红旗官宣：天工全系在售车型组合辅助驾驶系统终身免费"
+  },
+  {
+   "_age": 0.14026888592592593,
+   "ai": {
+    "amount": "1321 Token/s",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "清程极智"
+   },
+   "date": "Wed, 16 Dec 2026 12:22:40 GMT",
+   "date_str": "12-16 20:22",
+   "id": "IT之家:092895b34f4d",
+   "link": "https://www.ithome.com/1/043/130.htm",
+   "title": "单请求 1321 Token/s，清程极智首发华为昇腾 950DT + DeepSeek-V4.1-Flash 超高速推理方案"
+  }
+ ],
  "digest_date": "2026-12-16",
  "feed": [
+  {
+   "ai": {
+    "amount": "辅助驾驶系统终身免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "一汽红旗"
+   },
+   "d": "12-16 20:27",
+   "link": "https://www.ithome.com/1/043/132.htm",
+   "t": "2026-12-16 15:44:58",
+   "title": "一汽红旗官宣：天工全系在售车型组合辅助驾驶系统终身免费"
+  },
+  {
+   "ai": {
+    "amount": "1321 Token/s",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "清程极智"
+   },
+   "d": "12-16 20:22",
+   "link": "https://www.ithome.com/1/043/130.htm",
+   "t": "2026-12-16 15:44:58",
+   "title": "单请求 1321 Token/s，清程极智首发华为昇腾 950DT + DeepSeek-V4.1-Flash 超高速推理方案"
+  },
   {
    "ai": {
     "amount": "Gemini Live高级功能",
@@ -813,34 +874,6 @@
    "link": "https://meta.appinn.net/t/topic/97477",
    "t": "2026-12-02 12:11:18",
    "title": "【开发者自荐】TAPATCH：用 AI 写的 12 款免费 Windows 小工具"
-  },
-  {
-   "ai": {
-    "amount": "免费跨平台桌面端UI原型构建器",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "LiorUI"
-   },
-   "d": "12-01 18:44",
-   "link": "https://meta.appinn.net/t/topic/97434",
-   "t": "2026-12-01 14:01:01",
-   "title": "【开发者自荐】LiorUI 一款AI驱动的免费跨平台桌面端 UI原型构建器"
-  },
-  {
-   "ai": {
-    "amount": "6个月会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "豆包工作"
-   },
-   "d": "12-01 20:43",
-   "link": "https://www.ithome.com/1/035/316.htm",
-   "t": "2026-12-01 14:01:01",
-   "title": "豆包工作官宣给医护工作人员免费送会员：面向全国医生、护士群体发放 6 个月体验套餐"
   }
  ],
  "links": {
@@ -2363,6 +2396,10 @@
   "https://www.ithome.com/1/042/805.htm": "1",
   "https://www.ithome.com/1/042/898.htm": "1",
   "https://www.ithome.com/1/042/905.htm": "1",
+  "https://www.ithome.com/1/043/130.htm": "1",
+  "https://www.ithome.com/1/043/132.htm": "1",
+  "https://www.ithome.com/1/043/139.htm": "1",
+  "https://www.ithome.com/1/043/180.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2424,6 +2461,7 @@
   "IT之家:07ba5e063fad": "理想汽车 OTA 9.2.0 开启推送：新增苹果 CarPlay、华为 HiCar、ICCOA Carlink 手车互联",
   "IT之家:07c7205db14c": "2026 年度 Steam 秋季特卖计划活动将于 10 月 2 日开启，预计持续一周至 10 月 9 日结束",
   "IT之家:08cc9016592e": "微软推送 Win11 26x00.10075 可选更新：重构搜索体验，内存占用降低 15%~20%",
+  "IT之家:092895b34f4d": "单请求 1321 Token/s，清程极智首发华为昇腾 950DT + DeepSeek-V4.1-Flash 超高速推理方案",
   "IT之家:09d43952d956": "长城猛龙 PLUS 力魂版、Hi4 255 Ultra 版车型上市，限时优惠换新价 17.78 万元起",
   "IT之家:0a03977b086c": "华为 Mate 90 标准版 / Pro Max 等机型开放 24 期免息分期活动，国补价 5499 元起",
   "IT之家:0a850d6d2654": "华为 Mate 60、Pura 70 等机型推送 HarmonyOS 7.0.0.109 SP6 版本，新增智能识别信息内容等功能",
@@ -2645,6 +2683,7 @@
   "IT之家:4baa0deda0e0": "Epic 喜加二：《烂奶酪》《Agent A - 伪装游戏》游戏免费领取",
   "IT之家:4bf8a4052558": "吉利银河 TT 上市 15 分钟大定突破 1 万台，限时先享价 12.99 万起",
   "IT之家:4c235fa4fba4": "经典模拟经营 IP 新作《海岛大亨 7》试玩 Demo 免费登陆 Steam，支持简体中文",
+  "IT之家:4c7d99255947": "消息称 OpenAI 上市前寻求扩大信贷额度，遭部分银行抵制",
   "IT之家:4c7e5b759939": "7-Eleven 日本公司送货上门服务遭非法访问，超 16 万条客户信息外泄",
   "IT之家:4c9015be398e": "横跨六省区、全长 2370 公里，“西电东送”大动脉启动送受双端联合调试",
   "IT之家:4c9560302cc9": "2027 款极狐阿尔法 S5 上市：增加激光雷达，限时补贴价 11.58 万元起",
@@ -3157,6 +3196,7 @@
   "IT之家:ebab490a4787": "同比增 2603.51%！微软本月修复 1541 个漏洞，刷新补丁星期二活动纪录",
   "IT之家:ebab8356aa5a": "比亚迪仰望 U8 推送 OTA 升级：哨兵模式可预约，Apple CarPlay 正式上线",
   "IT之家:ec06a8dc8c5b": "庆祝《霍格沃茨之遗》上线 DLSS 5，英伟达推出定制版 RTX 5090 显卡抽奖活动",
+  "IT之家:ec2bb25348c9": "一汽红旗官宣：天工全系在售车型组合辅助驾驶系统终身免费",
   "IT之家:ec8036276969": "iPhone“地震预警”来了：苹果 iOS 27.3 新增中国公共预警系统的警报推送，含地震、台风等",
   "IT之家:ec97a7676b64": "微信鸿蒙电脑版 App 发布 4.1.13.4 版本邀测升级，已支持图片视频发送后可合并展示等功能",
   "IT之家:ecbf1ffdf7c1": "嫦娥六号月壤样本研究发现月球液态水活动痕迹",
@@ -3169,6 +3209,7 @@
   "IT之家:eef1fee93962": "华为鸿蒙 HarmonyOS 7.0.0.111SP12 Patch22 补丁包推送，部分机型可尝试与 Apple Watch 配对",
   "IT之家:ef38e76f98b5": "面壁智能发布新一代端侧多模态大模型 MiniCPM-V 4.7，仅 3GB 内存可实现 13+ token/s 解码速度",
   "IT之家:ef64ef1b0779": "曼联联名微软 Surface Laptop 亮相：搭载高通骁龙 X2 Elite，仅限抽签赠送",
+  "IT之家:ef96d9d05161": "广汽埃安 Ray7 702 后驱 EMB 宁德版上市：华为智擎全栈技术赋能，限时价 13.47 万元",
   "IT之家:efd55c8067db": "小鹏汽车第二代 VLA 全新版本 XOS 6.3.0 开启推送，号称从 3D 空间识别跃迁至 4D 时空理解",
   "IT之家:f0282966a10b": "雷神科技升级售后服务体系：笔记本、显示器、迷你主机全型号免费上门取送机，全流程可视化",
   "IT之家:f02861fcc059": "日本经济新闻社一员工微软 Microsoft 365 账号遭黑客入侵，被操控发送 9000 封钓鱼邮件",

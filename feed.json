@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "辅助驾驶系统终身免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "一汽红旗"
+   },
+   "d": "12-16 20:27",
+   "link": "https://www.ithome.com/1/043/132.htm",
+   "t": "2026-12-16 15:44:58",
+   "title": "一汽红旗官宣：天工全系在售车型组合辅助驾驶系统终身免费"
+  },
+  {
+   "ai": {
+    "amount": "1321 Token/s",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "清程极智"
+   },
+   "d": "12-16 20:22",
+   "link": "https://www.ithome.com/1/043/130.htm",
+   "t": "2026-12-16 15:44:58",
+   "title": "单请求 1321 Token/s，清程极智首发华为昇腾 950DT + DeepSeek-V4.1-Flash 超高速推理方案"
+  },
+  {
+   "ai": {
     "amount": "Gemini Live高级功能",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://meta.appinn.net/t/topic/97477",
    "t": "2026-12-02 12:11:18",
    "title": "【开发者自荐】TAPATCH：用 AI 写的 12 款免费 Windows 小工具"
-  },
-  {
-   "ai": {
-    "amount": "免费跨平台桌面端UI原型构建器",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "LiorUI"
-   },
-   "d": "12-01 18:44",
-   "link": "https://meta.appinn.net/t/topic/97434",
-   "t": "2026-12-01 14:01:01",
-   "title": "【开发者自荐】LiorUI 一款AI驱动的免费跨平台桌面端 UI原型构建器"
-  },
-  {
-   "ai": {
-    "amount": "6个月会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "豆包工作"
-   },
-   "d": "12-01 20:43",
-   "link": "https://www.ithome.com/1/035/316.htm",
-   "t": "2026-12-01 14:01:01",
-   "title": "豆包工作官宣给医护工作人员免费送会员：面向全国医生、护士群体发放 6 个月体验套餐"
   }
  ]
 }
