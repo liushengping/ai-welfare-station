@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "一年学生Pro",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Google"
+   },
+   "d": "12-18 05:48",
+   "link": "https://linux.do/t/topic/3382086",
+   "t": "2026-12-17 22:07:06",
+   "title": "google 抽风了？突然要送我一年学生 pro"
+  },
+  {
+   "ai": {
     "amount": "GPT",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3353153",
    "t": "2026-12-13 22:03:00",
    "title": "tibo免费送pro了"
-  },
-  {
-   "ai": {
-    "amount": "3x额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "OpenAI"
-   },
-   "d": "12-12 13:30",
-   "link": "https://www.ithome.com/1/040/897.htm",
-   "t": "2026-12-12 05:44:08",
-   "title": "AI 额度已重置：OpenAI 欢庆 GPT-6.3 Astra 发布，ChatGPT Plus 等享 3x 额度"
   }
  ]
 }

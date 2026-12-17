@@ -207,10 +207,40 @@
    "id": "linux.do-福利羊毛板块:e9602d05ebab",
    "link": "https://linux.do/t/topic/3381943",
    "title": "夜猫子福利 国模 GPT 都有"
+  },
+  {
+   "_age": 0.012330556817129629,
+   "ai": {
+    "amount": "一年学生Pro",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Google"
+   },
+   "date": "Thu, 17 Dec 2026 21:48:48 +0000",
+   "date_str": "12-18 05:48",
+   "id": "linux.do-最新:733c7fd05cdc",
+   "link": "https://linux.do/t/topic/3382086",
+   "title": "google 抽风了？突然要送我一年学生 pro"
   }
  ],
  "digest_date": "2026-12-17",
  "feed": [
+  {
+   "ai": {
+    "amount": "一年学生Pro",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Google"
+   },
+   "d": "12-18 05:48",
+   "link": "https://linux.do/t/topic/3382086",
+   "t": "2026-12-17 22:07:06",
+   "title": "google 抽风了？突然要送我一年学生 pro"
+  },
   {
    "ai": {
     "amount": "GPT",
@@ -1036,20 +1066,6 @@
    "link": "https://linux.do/t/topic/3353153",
    "t": "2026-12-13 22:03:00",
    "title": "tibo免费送pro了"
-  },
-  {
-   "ai": {
-    "amount": "3x额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "OpenAI"
-   },
-   "d": "12-12 13:30",
-   "link": "https://www.ithome.com/1/040/897.htm",
-   "t": "2026-12-12 05:44:08",
-   "title": "AI 额度已重置：OpenAI 欢庆 GPT-6.3 Astra 发布，ChatGPT Plus 等享 3x 额度"
   }
  ],
  "links": {
@@ -1566,6 +1582,8 @@
   "https://linux.do/t/topic/3381943": "1",
   "https://linux.do/t/topic/3382002": "1",
   "https://linux.do/t/topic/3382055": "1",
+  "https://linux.do/t/topic/3382082": "1",
+  "https://linux.do/t/topic/3382086": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3614,6 +3632,7 @@
   "linux.do-最新:0e493a5f34ab": "Orca怎么感觉在偷用户的额度？？？？",
   "linux.do-最新:108cca6669f3": "佬们，咨询一下有没有免费的Windows和macOS应用发布签名的渠道？",
   "linux.do-最新:11232f70fb8a": "GPT是不是又砍额度了?pro200只有 864.50了",
+  "linux.do-最新:12498021c08d": "codex额度为什么消耗这么快？看看你的缓存命中吧。",
   "linux.do-最新:12f4e3578a29": "Gemini 的额度怎么样可以反代出来啊，agy 不够的时候可以用用",
   "linux.do-最新:12f66bd5fdc5": "有好感的女生过生日送什么礼物合适？",
   "linux.do-最新:133a50a9c50d": "记录VPS未被送中但谷歌账号地区被修改为中国问题排查",
@@ -3691,6 +3710,7 @@
   "linux.do-最新:6fa713a48954": "token用不完又马上要到期你们会怎么办",
   "linux.do-最新:71094289a7ea": "多余的GPT额度蹬不完定价多少ldc合适",
   "linux.do-最新:730a24dbb84d": "免费GPU和服务器焚决，提示词直接给muse即可薅",
+  "linux.do-最新:733c7fd05cdc": "google 抽风了？突然要送我一年学生 pro",
   "linux.do-最新:73f01fdf121b": "Gemini任务模式额度更多？",
   "linux.do-最新:7511842ee678": "Openai正在向部分plus和所有team用户推送Dots",
   "linux.do-最新:759f50946091": "AGY 额度持续下降，怎么回事？",
