@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "277亿token",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "OAI"
+   },
+   "d": "12-17 21:14",
+   "link": "https://linux.do/t/topic/3380855",
+   "t": "2026-12-17 13:19:27",
+   "title": "用Dot让OAI爆了277亿token 6.3 astra的金币"
+  },
+  {
+   "ai": {
     "amount": "-0.01倍",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://meta.appinn.net/t/topic/98251",
    "t": "2026-12-10 03:36:15",
    "title": "115按注册时间送空间，有账号的记得去领"
-  },
-  {
-   "ai": {
-    "amount": "6个月会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "豆包"
-   },
-   "d": "12-10 10:55",
-   "link": "https://www.ithome.com/1/039/666.htm",
-   "t": "2026-12-10 03:06:48",
-   "title": "豆包工作宣布面向全国教师赠送 6 个月会员，每人价值 1000 元"
   }
  ]
 }

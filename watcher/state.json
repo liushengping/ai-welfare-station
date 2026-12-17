@@ -165,6 +165,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "277亿token",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "OAI"
+   },
+   "d": "12-17 21:14",
+   "link": "https://linux.do/t/topic/3380855",
+   "t": "2026-12-17 13:19:27",
+   "title": "用Dot让OAI爆了277亿token 6.3 astra的金币"
+  },
+  {
+   "ai": {
     "amount": "-0.01倍",
     "deadline": null,
     "start": null,
@@ -988,20 +1002,6 @@
    "link": "https://meta.appinn.net/t/topic/98251",
    "t": "2026-12-10 03:36:15",
    "title": "115按注册时间送空间，有账号的记得去领"
-  },
-  {
-   "ai": {
-    "amount": "6个月会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "豆包"
-   },
-   "d": "12-10 10:55",
-   "link": "https://www.ithome.com/1/039/666.htm",
-   "t": "2026-12-10 03:06:48",
-   "title": "豆包工作宣布面向全国教师赠送 6 个月会员，每人价值 1000 元"
   }
  ],
  "links": {
@@ -1485,6 +1485,9 @@
   "https://linux.do/t/topic/3380656": "1",
   "https://linux.do/t/topic/3380668": "1",
   "https://linux.do/t/topic/3380691": "1",
+  "https://linux.do/t/topic/3380825": "1",
+  "https://linux.do/t/topic/3380843": "1",
+  "https://linux.do/t/topic/3380855": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3600,6 +3603,7 @@
   "linux.do-最新:807a197a2f54": "越来越多的苏格兰年轻人申领残疾福利金",
   "linux.do-最新:81551543b5fe": "gemini pro（包括jio）的Neon每周有10-20亿token（实测估算）",
   "linux.do-最新:8220048d3798": "token，token，token，蹬完了",
+  "linux.do-最新:84c73773f092": "今天6.3的额度是不是大削了？",
   "linux.do-最新:879f56fc13cb": "现在 哪个渠道能薅到 gemini 羊毛",
   "linux.do-最新:89550c2cdca1": "酒馆真吃token啊，佬有什么好法可以低价搞到一些token吗",
   "linux.do-最新:8b995958d407": "Claude Ultra订阅跑Fable一天用完了所有额度",
@@ -3660,6 +3664,7 @@
   "linux.do-最新:c7ff2e3d95c9": "今年下半年的羊毛有点多啊",
   "linux.do-最新:c9e3d129e1ca": "域名邮箱批量注册GPT Free账号会有什么风险",
   "linux.do-最新:c9fdec0c0ae6": "讲讲0 成本开通 Infini 虚拟卡，丝滑拿下 ChatGPT Team 首月免费",
+  "linux.do-最新:cb1c5ca36f64": "用Dot让OAI爆了277亿token 6.3 astra的金币",
   "linux.do-最新:cc46214318b6": "muse邮箱目前三个字母的还不少，免费用户可开",
   "linux.do-最新:ce5202b6d52b": "做了个免费AI模型雷达：每天自动扫 OpenRouter + OpenCode，哪些免费、哪些刚下架、哪些真的能调",
   "linux.do-最新:d05456da462b": "聚合查看AI供应商额度,支持 一键导入 magpie/cpa/9router/cc-switch",
@@ -3686,6 +3691,7 @@
   "linux.do-最新:e5bc7cebcb18": "Gemini PRO 只用Neon 5H和周额度能跑多少token",
   "linux.do-最新:e836ac2ab37b": "666 opencode的deepseek额度涨上去了",
   "linux.do-最新:e95566c41af1": "用Gemini 4 Hydrogen周额度消耗好快啊",
+  "linux.do-最新:e9d263ca816a": "“天才就是 1% 的灵感加 99% 的 Token”",
   "linux.do-最新:ec3174e0f287": "奇怪，为什么ds1214这次提升这么大，发布好几个小时了，还没有看到各大自媒体的测评推送",
   "linux.do-最新:eec4010228e8": "注册了个muse 请问现在还能白嫖token吗",
   "linux.do-最新:f027f204d3e5": "原来我一个月也用百亿token!",
