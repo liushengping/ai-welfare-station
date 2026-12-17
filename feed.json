@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "250 token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Coding Agent"
+   },
+   "d": "12-17 23:19",
+   "link": "https://linux.do/t/topic/3381484",
+   "t": "2026-12-17 15:30:45",
+   "title": "给 Coding Agent 摘掉眼罩：一个 250 token 的 SessionStart Hook，把本机 rg 使用率从 0 拉到 100%"
+  },
+  {
+   "ai": {
     "amount": "30-100测试金",
     "deadline": "2026-12-27 23:59",
     "start": "2026-12-17 00:00",
@@ -825,20 +839,6 @@
    "link": "https://www.ithome.com/1/040/531.htm",
    "t": "2026-12-11 08:24:37",
    "title": "123 云盘回应免费用户呼声：每月赠送 20GB 文件首传流量，每日 2~9 点可取回私人文件"
-  },
-  {
-   "ai": {
-    "amount": "免费工具",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Mearl"
-   },
-   "d": "12-11 14:46",
-   "link": "https://meta.appinn.net/t/topic/98373",
-   "t": "2026-12-11 07:26:10",
-   "title": "【开发者自荐】Mearl - 开源免费的 AI Agent 浏览器、桌面与手机控制工具[Chrome/macOS/Win/Linux]"
   }
  ]
 }

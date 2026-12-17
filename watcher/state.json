@@ -159,10 +159,40 @@
    "id": "linux.do-福利羊毛板块:34975e61bd41",
    "link": "https://linux.do/t/topic/3380483",
    "title": "GPT6.1和一些其他模型，情况未知，自测吧。hub免费-0.01倍"
+  },
+  {
+   "_age": 0.007030819537037037,
+   "ai": {
+    "amount": "250 token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Coding Agent"
+   },
+   "date": "Thu, 17 Dec 2026 15:19:39 +0000",
+   "date_str": "12-17 23:19",
+   "id": "linux.do-最新:4e3d9b39411a",
+   "link": "https://linux.do/t/topic/3381484",
+   "title": "给 Coding Agent 摘掉眼罩：一个 250 token 的 SessionStart Hook，把本机 rg 使用率从 0 拉到 100%"
   }
  ],
  "digest_date": "2026-12-17",
  "feed": [
+  {
+   "ai": {
+    "amount": "250 token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Coding Agent"
+   },
+   "d": "12-17 23:19",
+   "link": "https://linux.do/t/topic/3381484",
+   "t": "2026-12-17 15:30:45",
+   "title": "给 Coding Agent 摘掉眼罩：一个 250 token 的 SessionStart Hook，把本机 rg 使用率从 0 拉到 100%"
+  },
   {
    "ai": {
     "amount": "30-100测试金",
@@ -988,20 +1018,6 @@
    "link": "https://www.ithome.com/1/040/531.htm",
    "t": "2026-12-11 08:24:37",
    "title": "123 云盘回应免费用户呼声：每月赠送 20GB 文件首传流量，每日 2~9 点可取回私人文件"
-  },
-  {
-   "ai": {
-    "amount": "免费工具",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Mearl"
-   },
-   "d": "12-11 14:46",
-   "link": "https://meta.appinn.net/t/topic/98373",
-   "t": "2026-12-11 07:26:10",
-   "title": "【开发者自荐】Mearl - 开源免费的 AI Agent 浏览器、桌面与手机控制工具[Chrome/macOS/Win/Linux]"
   }
  ],
  "links": {
@@ -1503,6 +1519,8 @@
   "https://linux.do/t/topic/3381414": "1",
   "https://linux.do/t/topic/3381423": "1",
   "https://linux.do/t/topic/3381460": "1",
+  "https://linux.do/t/topic/3381484": "1",
+  "https://linux.do/t/topic/3381491": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3590,6 +3608,7 @@
   "linux.do-最新:457dee01ff73": "现在Gemini 还有什么优惠或者羊毛渠道吗",
   "linux.do-最新:4b0f44fd3fca": "ChatGPT绝对暗降额度了",
   "linux.do-最新:4b2c4c53b6ae": "MLH 领取您的SpaceXAI促销代码",
+  "linux.do-最新:4e3d9b39411a": "给 Coding Agent 摘掉眼罩：一个 250 token 的 SessionStart Hook，把本机 rg 使用率从 0 拉到 100%",
   "linux.do-最新:4e5075596b9f": "长期使用GPT，培养了及时复盘和测试的习惯，我称之为GPT降智送给我的礼物",
   "linux.do-最新:4f116fe96102": "gemini studio 额度问题",
   "linux.do-最新:50942a1f6834": "chatgpt的免费plus什么卡可以过",
@@ -3657,6 +3676,7 @@
   "linux.do-最新:a797d5bcc69e": "Gemini的额度太少了，实测十一个账号额度如下 :smiling_face_with_tear:",
   "linux.do-最新:a7d0e883d270": "UU 远程 Q&A：文件传输等多项功能免费版可用",
   "linux.do-最新:a84d11b88a91": "opencode go 10刀的GLM5.3额度提升到 200刀, 和 glm coding plan lite 哪个更香",
+  "linux.do-最新:a8647559e1e2": "收到了oai的调查问卷，狠狠批判额度合并",
   "linux.do-最新:ac9d8645b8c7": "新免费api logo征集",
   "linux.do-最新:acdab857c157": "Gemini Ultra 0元羊毛这波，如果放在国内互联网会如何处罚涉事部门？",
   "linux.do-最新:ad26ffdaf3e2": "现2026年11月。在还有什么可以白嫖gemini pro的方式吗？",
