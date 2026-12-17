@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "1个月plus",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "geeksforgeeks"
+   },
+   "d": "12-17 23:45",
+   "link": "https://linux.do/t/topic/3381575",
+   "t": "2026-12-17 16:15:52",
+   "title": "送一个geeksforgeeks渠道的GPT一个月plus链接"
+  },
+  {
+   "ai": {
     "amount": "250 token",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://meta.appinn.net/t/topic/98379",
    "t": "2026-12-11 08:53:11",
    "title": "26款软件免费拿！VideoProc 圣诞狂欢，还有 AI 视频图像增强终身版"
-  },
-  {
-   "ai": {
-    "amount": "20GB每月",
-    "deadline": null,
-    "start": "2026-12-11 00:00",
-    "urgent": false,
-    "value": 80,
-    "vendor": "123 云盘"
-   },
-   "d": "12-11 16:03",
-   "link": "https://www.ithome.com/1/040/531.htm",
-   "t": "2026-12-11 08:24:37",
-   "title": "123 云盘回应免费用户呼声：每月赠送 20GB 文件首传流量，每日 2~9 点可取回私人文件"
   }
  ]
 }

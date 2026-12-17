@@ -175,10 +175,40 @@
    "id": "linux.do-最新:4e3d9b39411a",
    "link": "https://linux.do/t/topic/3381484",
    "title": "给 Coding Agent 摘掉眼罩：一个 250 token 的 SessionStart Hook，把本机 rg 使用率从 0 拉到 100%"
+  },
+  {
+   "_age": 0.019942967511574074,
+   "ai": {
+    "amount": "1个月plus",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "geeksforgeeks"
+   },
+   "date": "Thu, 17 Dec 2026 15:45:27 +0000",
+   "date_str": "12-17 23:45",
+   "id": "linux.do-福利羊毛板块:1e9ff5e545ec",
+   "link": "https://linux.do/t/topic/3381575",
+   "title": "送一个geeksforgeeks渠道的GPT一个月plus链接"
   }
  ],
  "digest_date": "2026-12-17",
  "feed": [
+  {
+   "ai": {
+    "amount": "1个月plus",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "geeksforgeeks"
+   },
+   "d": "12-17 23:45",
+   "link": "https://linux.do/t/topic/3381575",
+   "t": "2026-12-17 16:15:52",
+   "title": "送一个geeksforgeeks渠道的GPT一个月plus链接"
+  },
   {
    "ai": {
     "amount": "250 token",
@@ -1004,20 +1034,6 @@
    "link": "https://meta.appinn.net/t/topic/98379",
    "t": "2026-12-11 08:53:11",
    "title": "26款软件免费拿！VideoProc 圣诞狂欢，还有 AI 视频图像增强终身版"
-  },
-  {
-   "ai": {
-    "amount": "20GB每月",
-    "deadline": null,
-    "start": "2026-12-11 00:00",
-    "urgent": false,
-    "value": 80,
-    "vendor": "123 云盘"
-   },
-   "d": "12-11 16:03",
-   "link": "https://www.ithome.com/1/040/531.htm",
-   "t": "2026-12-11 08:24:37",
-   "title": "123 云盘回应免费用户呼声：每月赠送 20GB 文件首传流量，每日 2~9 点可取回私人文件"
   }
  ],
  "links": {
@@ -1521,6 +1537,8 @@
   "https://linux.do/t/topic/3381460": "1",
   "https://linux.do/t/topic/3381484": "1",
   "https://linux.do/t/topic/3381491": "1",
+  "https://linux.do/t/topic/3381575": "1",
+  "https://linux.do/t/topic/3381612": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2632,6 +2650,8 @@
   "https://www.ithome.com/1/043/731.htm": "1",
   "https://www.ithome.com/1/043/747.htm": "1",
   "https://www.ithome.com/1/043/750.htm": "1",
+  "https://www.ithome.com/1/043/780.htm": "1",
+  "https://www.ithome.com/1/043/782.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3260,6 +3280,7 @@
   "IT之家:b0d5f54780d3": "2026 年度天猫双十一活动将于 10 月 20 日开启，88VIP 用户可自选消费券面额",
   "IT之家:b0e6f5317147": "苹果官宣北京时间 10 月 29 日举行特别活动，有望推出 OLED MacBook Pro / iPad mini 8 等机型",
   "IT之家:b0e930031098": "香港特区明年将推 AI 技能提升计划：为期 18 个月，提供免费网课",
+  "IT之家:b1b95705c0e9": "Epic 游戏商城 2026 圣诞 15 连送第二弹：《沙石镇时光》24 小时内免费领，Steam 国区 98 元",
   "IT之家:b1baf758f2f3": "雷鸟创新发布 GT Max bilibili 限定版 AR 眼镜，同步开启“BLG 不夺冠 · 全退款”活动",
   "IT之家:b1cf16a88aeb": "雷鸟创新：很高兴看到英雄联盟 BLG 战队夺冠，感谢大家对“不夺冠全退款”活动的支持",
   "IT之家:b1eefc8f91ca": "华为 Mate X7、Mate80、Mate70、Pura80 等机型推送鸿蒙 HarmonyOS 7.0.0.111 SP12 版本更新：支持 iPhone 互联，实现消息相互流转",
@@ -3505,6 +3526,7 @@
   "IT之家:fbdc1df94342": "苏宁易购开启 2026 年度双 11 大促：提供“大家电保值换新”、“365 天只换不修”等主题活动",
   "IT之家:fc3ec6b42642": "京东首批全职骑手、快递小哥入住上海徐汇“服务者之家”：免费住宿、最多可节省 2 小时上班通勤时间",
   "IT之家:fc9391623ff0": "OpenAI 宣布全面开放决策 API：基于 GPT‑6 Luna，每百万 token 输入 0.1 美元",
+  "IT之家:fca91e544587": "澎湃 OS 4.0.100.1 Beta 测试版推送，小米 18 Fold「传奇一瞬」、「调色盘」上线",
   "IT之家:fcb411c85abc": "Steam 喜加一：原价 42 元心理恐怖冒险游戏《Asleep：Act 1》免费领",
   "IT之家:fd207ca08fa1": "微信鸿蒙版 App 获 8.0.24.45 尝鲜升级，支持将地址发送至车机导航等",
   "IT之家:fde69bd0a3db": "2026 年国庆假期七天铁路发送旅客超 1.52 亿人次，多项指标创历史新高",
@@ -3751,6 +3773,7 @@
   "linux.do-最新:f4f9a749b59d": "11.13 Codex又送重置了?",
   "linux.do-最新:f597c9073afb": "gemini砍额度",
   "linux.do-最新:f5e9eb8f6a7a": "1024的活动OrcaTerm免费Pro会员到账了",
+  "linux.do-最新:f61a0c51fec2": "做了一个前端UI组件网站，里面有很多免费组件。",
   "linux.do-最新:f65c7ea96d50": "佬们gemini的team免费的5席位是不是周限啊",
   "linux.do-最新:f6b0ddd3eeb9": "Google AI Ultra的额度这么多吗？",
   "linux.do-最新:f750eaf08fc6": "感谢佬友，薅到kiro的羊毛了",
@@ -3794,6 +3817,7 @@
   "linux.do-福利羊毛板块:1d1d840b58ab": "【L站专属福利】限时10天！磐石 API 注册送30测试金，再抽20位佬友每人100测试金！",
   "linux.do-福利羊毛板块:1db6de298d32": "分享一个可以免费进行AI 3d建模的网站",
   "linux.do-福利羊毛板块:1e5b71b4cb0a": "50个 gpt free +了 50个 ，这种没有接码的，不过大伙可以去看看是不是有试用",
+  "linux.do-福利羊毛板块:1e9ff5e545ec": "送一个geeksforgeeks渠道的GPT一个月plus链接",
   "linux.do-福利羊毛板块:2057b25babe1": "免费向量化ai搜索每月10美金",
   "linux.do-福利羊毛板块:238dda6e3e8a": "（无了）抽个奖吧！claude访客通行证可免费使用一周",
   "linux.do-福利羊毛板块:24ed692783e9": "速薅，gpt team 送 500刀积分(Codex可用)",
