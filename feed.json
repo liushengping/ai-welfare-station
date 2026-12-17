@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "30-100测试金",
+    "deadline": "2026-12-27 23:59",
+    "start": "2026-12-17 00:00",
+    "urgent": true,
+    "value": 75,
+    "vendor": "磐石API"
+   },
+   "d": "12-17 22:59",
+   "link": "https://linux.do/t/topic/3381381",
+   "t": "2026-12-17 15:00:56",
+   "title": "【L站专属福利】限时10天！磐石 API 注册送30测试金，再抽20位佬友每人100测试金！"
+  },
+  {
+   "ai": {
     "amount": "5刀",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://meta.appinn.net/t/topic/98373",
    "t": "2026-12-11 07:26:10",
    "title": "【开发者自荐】Mearl - 开源免费的 AI Agent 浏览器、桌面与手机控制工具[Chrome/macOS/Win/Linux]"
-  },
-  {
-   "ai": {
-    "amount": "免费网课",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 30,
-    "vendor": "香港特区"
-   },
-   "d": "12-11 10:44",
-   "link": "https://www.ithome.com/1/040/329.htm",
-   "t": "2026-12-11 07:26:10",
-   "title": "香港特区明年将推 AI 技能提升计划：为期 18 个月，提供免费网课"
   }
  ]
 }

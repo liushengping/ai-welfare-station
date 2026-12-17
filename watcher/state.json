@@ -165,6 +165,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "30-100测试金",
+    "deadline": "2026-12-27 23:59",
+    "start": "2026-12-17 00:00",
+    "urgent": true,
+    "value": 75,
+    "vendor": "磐石API"
+   },
+   "d": "12-17 22:59",
+   "link": "https://linux.do/t/topic/3381381",
+   "t": "2026-12-17 15:00:56",
+   "title": "【L站专属福利】限时10天！磐石 API 注册送30测试金，再抽20位佬友每人100测试金！"
+  },
+  {
+   "ai": {
     "amount": "5刀",
     "deadline": null,
     "start": null,
@@ -988,20 +1002,6 @@
    "link": "https://meta.appinn.net/t/topic/98373",
    "t": "2026-12-11 07:26:10",
    "title": "【开发者自荐】Mearl - 开源免费的 AI Agent 浏览器、桌面与手机控制工具[Chrome/macOS/Win/Linux]"
-  },
-  {
-   "ai": {
-    "amount": "免费网课",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 30,
-    "vendor": "香港特区"
-   },
-   "d": "12-11 10:44",
-   "link": "https://www.ithome.com/1/040/329.htm",
-   "t": "2026-12-11 07:26:10",
-   "title": "香港特区明年将推 AI 技能提升计划：为期 18 个月，提供免费网课"
   }
  ],
  "links": {
@@ -1496,6 +1496,9 @@
   "https://linux.do/t/topic/3381101": "1",
   "https://linux.do/t/topic/3381104": "1",
   "https://linux.do/t/topic/3381224": "1",
+  "https://linux.do/t/topic/3381337": "1",
+  "https://linux.do/t/topic/3381381": "1",
+  "https://linux.do/t/topic/3381384": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3614,6 +3617,7 @@
   "linux.do-最新:76ad903eb061": "6.2 Astra发布了，会重置额度吗",
   "linux.do-最新:78c0a879b340": "codex 旧推理 token 计算重复导致提前压缩",
   "linux.do-最新:7d915a797985": "ds1214的token效率怎么样",
+  "linux.do-最新:8021554742d2": "大佬们 那个 ai 模型能做视频啊 我找好多免费都不行啊",
   "linux.do-最新:807a197a2f54": "越来越多的苏格兰年轻人申领残疾福利金",
   "linux.do-最新:81551543b5fe": "gemini pro（包括jio）的Neon每周有10-20亿token（实测估算）",
   "linux.do-最新:8220048d3798": "token，token，token，蹬完了",
@@ -3759,6 +3763,7 @@
   "linux.do-福利羊毛板块:1bc62b96147c": "[Adal AI] Adal AI Agent 试运营，自研 AI Agent，注册就送 2$",
   "linux.do-福利羊毛板块:1c8bd344e201": "几年的free老号A\\支付即kyc",
   "linux.do-福利羊毛板块:1ca4587fd8ba": "【PM公益站】Free组上线一堆高端模型",
+  "linux.do-福利羊毛板块:1d1d840b58ab": "【L站专属福利】限时10天！磐石 API 注册送30测试金，再抽20位佬友每人100测试金！",
   "linux.do-福利羊毛板块:1db6de298d32": "分享一个可以免费进行AI 3d建模的网站",
   "linux.do-福利羊毛板块:1e5b71b4cb0a": "50个 gpt free +了 50个 ，这种没有接码的，不过大伙可以去看看是不是有试用",
   "linux.do-福利羊毛板块:2057b25babe1": "免费向量化ai搜索每月10美金",
@@ -3783,6 +3788,7 @@
   "linux.do-福利羊毛板块:33033c6f31f8": "免费试用Canva可画高级版45天",
   "linux.do-福利羊毛板块:345e0f647129": "Muse 抽拉满 token",
   "linux.do-福利羊毛板块:34975e61bd41": "GPT6.1和一些其他模型，情况未知，自测吧。hub免费-0.01倍",
+  "linux.do-福利羊毛板块:34d962c311c8": "免费送一个云悠洛杉矶4837ISP-TCVM - Mini NTT伪家宽",
   "linux.do-福利羊毛板块:352ca9e28b30": "deepseek api176元额度发不出来(已结束)",
   "linux.do-福利羊毛板块:35c5d97c75c0": "假如blg夺冠，b站138送一年大会员年卡",
   "linux.do-福利羊毛板块:36d7b5c3e8a9": "开源项目可以白嫖GPT-6.3 Astra 6 个月?",
