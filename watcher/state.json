@@ -1,39 +1,6 @@
 {
- "digest": [
-  {
-   "_age": 0.13658833024305556,
-   "ai": {
-    "amount": "辅助驾驶系统终身免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "一汽红旗"
-   },
-   "date": "Wed, 16 Dec 2026 12:27:58 GMT",
-   "date_str": "12-16 20:27",
-   "id": "IT之家:ec2bb25348c9",
-   "link": "https://www.ithome.com/1/043/132.htm",
-   "title": "一汽红旗官宣：天工全系在售车型组合辅助驾驶系统终身免费"
-  },
-  {
-   "_age": 0.14026888592592593,
-   "ai": {
-    "amount": "1321 Token/s",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "清程极智"
-   },
-   "date": "Wed, 16 Dec 2026 12:22:40 GMT",
-   "date_str": "12-16 20:22",
-   "id": "IT之家:092895b34f4d",
-   "link": "https://www.ithome.com/1/043/130.htm",
-   "title": "单请求 1321 Token/s，清程极智首发华为昇腾 950DT + DeepSeek-V4.1-Flash 超高速推理方案"
-  }
- ],
- "digest_date": "2026-12-16",
+ "digest": [],
+ "digest_date": "2026-12-17",
  "feed": [
   {
    "ai": {
@@ -901,6 +868,7 @@
   "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api": "1",
   "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga": "1",
   "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga": "1",
+  "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga": "1",
   "https://botkeep.cloud/app/affiliation?invite=C566780F828ECB33": "1",
   "https://cloud.siliconflow.cn": "1",
   "https://cloud.siliconflow.cn/account/ak": "1",
@@ -2400,6 +2368,7 @@
   "https://www.ithome.com/1/043/132.htm": "1",
   "https://www.ithome.com/1/043/139.htm": "1",
   "https://www.ithome.com/1/043/180.htm": "1",
+  "https://www.ithome.com/1/043/228.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2417,6 +2386,7 @@
   "GitHub-Changelog:a714ce65a96a": "GitHub Desktop adds short-lived authentication tokens",
   "GitHub-Changelog:a82262dc94a4": "Stateless GitHub App installation tokens rolled out",
   "GitHub-Changelog:aec31e854409": "New GitHub Apps and OAuth apps require expiring user tokens",
+  "GitHub-Changelog:c275e8444d1d": "GitHub CLI: Expiring tokens by default for new sign-ins",
   "HuggingFace-博客:00d47c7482b5": "How to train a new language model from scratch using Transformers and Tokenizers",
   "HuggingFace-博客:074e0c198686": "Introducing the LiveCodeBench Leaderboard - Holistic and Contamination-Free Evaluation of Code LLMs",
   "HuggingFace-博客:1d66f35fb06c": "Keep the Tokens Flowing: Lessons from 16 Open-Source RL Libraries",
@@ -3084,6 +3054,7 @@
   "IT之家:c619adbdbced": "Steam 喜加一：地下城 RPG《Endor Awakens：Roguelite DRPG》转付费前免费领",
   "IT之家:c6bb8f01ffa5": "R 星联手 Twitch、Kick 送出《GTA 6》兑换码：每天需观看直播 3 小时抽奖，包含 100 美元终极版",
   "IT之家:c6bf0ba468b7": "爱好者自制天气时钟：基于 Freenove FNK0103S 开发板、可选装人在传感器",
+  "IT之家:c734457cd068": "员工“刷 Token”太烧钱，曝 Meta 拟限制员工 AI Token 月用量",
   "IT之家:c76041593829": "一汽丰田 2027 款普拉多上市：限时焕新价 40.98~55.98 万元",
   "IT之家:c7a5b8417370": "V社为 SteamVR 推送界面更新，引入 Steam Deck 风格 UI",
   "IT之家:c7c59e2277f9": "原生支持 3D 高斯泼溅，免费开源 3D 创作软件 Blender 5.3 发布",
