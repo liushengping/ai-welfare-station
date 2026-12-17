@@ -2,6 +2,90 @@
  "items": [
   {
    "ai": {
+    "amount": "50元",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "RelayRouter"
+   },
+   "d": "12-17 11:34",
+   "link": "https://linux.do/t/topic/3377333",
+   "t": "2026-12-17 07:39:12",
+   "title": "【RelayRouter】留 ID 送最高价值人民币 50 元额度｜GPT-6.3 Astra 比 OpenAI 官方最高优惠 96%、deepseek-v4.1-flash-1214 最高优惠 50%｜送 CDK 持续补量 | 年终狂欢节：国产 AI 模型最高省 25%"
+  },
+  {
+   "ai": {
+    "amount": "5$",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 85,
+    "vendor": "ChongChe Api"
+   },
+   "d": "12-17 10:41",
+   "link": "https://linux.do/t/topic/3376784",
+   "t": "2026-12-17 07:39:12",
+   "title": "【富可敌国 】ChongChe Api ｜ DS,CC,GPT 0.1x起 L站用户注册留言送5$ 每天前100多2$ 【可对公，可开票】"
+  },
+  {
+   "ai": {
+    "amount": "2w+",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "GPT"
+   },
+   "d": "12-17 14:35",
+   "link": "https://linux.do/t/topic/3378460",
+   "t": "2026-12-17 07:39:12",
+   "title": "（十七公益）17号free生图GPT 2w+"
+  },
+  {
+   "ai": {
+    "amount": "100t",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "机场订阅"
+   },
+   "d": "12-17 00:24",
+   "link": "https://linux.do/t/topic/3375100",
+   "t": "2026-12-17 07:39:12",
+   "title": "前2送100t的机场订阅(同一个/临期)"
+  },
+  {
+   "ai": {
+    "amount": "500刀积分",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 75,
+    "vendor": "gpt team"
+   },
+   "d": "12-17 09:54",
+   "link": "https://linux.do/t/topic/3376429",
+   "t": "2026-12-17 07:39:12",
+   "title": "速薅，gpt team 送 500刀积分(Codex可用)"
+  },
+  {
+   "ai": {
+    "amount": "10亿token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Muse"
+   },
+   "d": "12-17 14:16",
+   "link": "https://linux.do/t/topic/3378291",
+   "t": "2026-12-17 07:39:12",
+   "title": "再送两个Muse 10亿token号"
+  },
+  {
+   "ai": {
     "amount": "辅助驾驶系统终身免费",
     "deadline": null,
     "start": null,
@@ -755,90 +839,6 @@
    "link": "https://www.ithome.com/1/037/503.htm",
    "t": "2026-12-05 09:58:05",
    "title": "阿里千问 AI 眼镜 N1 系列 OTA 1.8.0 版本推送，新增通话 / 媒体录音等"
-  },
-  {
-   "ai": {
-    "amount": "免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "DigiFlowery"
-   },
-   "d": "12-04 17:33",
-   "link": "https://meta.appinn.net/t/topic/97719",
-   "t": "2026-12-04 09:43:23",
-   "title": "【开发者自荐】DigiFlowery：免费在线送数字花束，做成链接发给对方"
-  },
-  {
-   "ai": {
-    "amount": "免费开源",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "ClipLeaf"
-   },
-   "d": "12-04 16:40",
-   "link": "https://meta.appinn.net/t/topic/97712",
-   "t": "2026-12-04 08:46:08",
-   "title": "【开发者自荐】ClipLeaf：免费开源的本地剪贴板，粘进 Word / PPT 一键去格式"
-  },
-  {
-   "ai": {
-    "amount": "35张",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "椒图AI"
-   },
-   "d": "12-02 15:04",
-   "link": "https://meta.appinn.net/t/topic/97521",
-   "t": "2026-12-02 12:11:18",
-   "title": "椒图AI - 发现一个 AI 生图宝藏网站，新用户直接白嫖35张，每天再送 15 张"
-  },
-  {
-   "ai": {
-    "amount": "免费工具箱",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "技艺宝盒"
-   },
-   "d": "12-02 11:13",
-   "link": "https://meta.appinn.net/t/topic/97491",
-   "t": "2026-12-02 12:11:18",
-   "title": "【开发者自荐】技艺宝盒 V2 - 免费的 Unity / UE 本地游戏开发工具箱：导入体检、一键修粉与报错排查"
-  },
-  {
-   "ai": {
-    "amount": "免费生成器",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "CopyCraft"
-   },
-   "d": "12-02 10:03",
-   "link": "https://meta.appinn.net/t/topic/97483",
-   "t": "2026-12-02 12:11:18",
-   "title": "【开发者自荐】CopyCraft 字帖工坊：免费开源的本地字帖生成器，支持 Web / macOS / Windows / Linux"
-  },
-  {
-   "ai": {
-    "amount": "12款小工具",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "TAPATCH"
-   },
-   "d": "12-02 09:04",
-   "link": "https://meta.appinn.net/t/topic/97477",
-   "t": "2026-12-02 12:11:18",
-   "title": "【开发者自荐】TAPATCH：用 AI 写的 12 款免费 Windows 小工具"
   }
  ]
 }
