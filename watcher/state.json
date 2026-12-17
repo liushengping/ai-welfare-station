@@ -47,10 +47,174 @@
    "id": "linux.do-福利羊毛板块:2d270147f397",
    "link": "https://linux.do/t/topic/3378291",
    "title": "再送两个Muse 10亿token号"
+  },
+  {
+   "_age": 0.03236293174768518,
+   "ai": {
+    "amount": "X Money免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "马斯克"
+   },
+   "date": "Thu, 17 Dec 2026 10:37:29 GMT",
+   "date_str": "12-17 18:37",
+   "id": "IT之家:9335088d06ec",
+   "link": "https://www.ithome.com/1/043/649.htm",
+   "title": "马斯克“超级应用”关键一步：X Money 面向全美用户免费开放"
+  },
+  {
+   "_age": 0.0493420987962963,
+   "ai": {
+    "amount": "DeepSeek V4 Pro模型免费部署",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 8,
+    "vendor": "Pluralis"
+   },
+   "date": "Thu, 17 Dec 2026 10:13:02 GMT",
+   "date_str": "12-17 18:13",
+   "id": "IT之家:0077ed18ba41",
+   "link": "https://www.ithome.com/1/043/642.htm",
+   "title": "化零为整：Pluralis 跨 7 国公网部署 DeepSeek V4 Pro 模型，中位速度 17.8 Token/s"
+  },
+  {
+   "_age": 0.03516626408564815,
+   "ai": {
+    "amount": "全平台笔记软件免费领会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 6,
+    "vendor": "Craft"
+   },
+   "date": "Thu, 17 Dec 2026 10:33:27 +0000",
+   "date_str": "12-17 18:33",
+   "id": "linux.do-福利羊毛板块:4d821c8d9c3f",
+   "link": "https://linux.do/t/topic/3380137",
+   "title": "欧洲年费500+的全平台笔记软件 Craft，.cn 教育邮箱免费领会员"
+  },
+  {
+   "_age": 0.04134441337962963,
+   "ai": {
+    "amount": "TAD套件免费转移",
+    "deadline": "2027-03-31 23:59",
+    "start": null,
+    "urgent": false,
+    "value": 5,
+    "vendor": "特斯拉"
+   },
+   "date": "Thu, 17 Dec 2026 10:24:33 GMT",
+   "date_str": "12-17 18:24",
+   "id": "IT之家:4331f8eeda34",
+   "link": "https://www.ithome.com/1/043/646.htm",
+   "title": "特斯拉 TAD 辅助驾驶套件 2027 年 3 月 31 日前可免费转移至新车，覆盖 Model S/3/X/Y"
+  },
+  {
+   "_age": 0.03065237502314815,
+   "ai": {
+    "amount": "go模型免费分享",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 5,
+    "vendor": "commandcode"
+   },
+   "date": "Thu, 17 Dec 2026 10:39:57 +0000",
+   "date_str": "12-17 18:39",
+   "id": "linux.do-福利羊毛板块:09754691fc8c",
+   "link": "https://linux.do/t/topic/3380167",
+   "title": "commandcode go不用了免费分享了要的自取"
   }
  ],
  "digest_date": "2026-12-17",
  "feed": [
+  {
+   "ai": {
+    "amount": "X Money免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "马斯克"
+   },
+   "d": "12-17 18:37",
+   "link": "https://www.ithome.com/1/043/649.htm",
+   "t": "2026-12-17 11:24:36",
+   "title": "马斯克“超级应用”关键一步：X Money 面向全美用户免费开放"
+  },
+  {
+   "ai": {
+    "amount": "DeepSeek V4 Pro模型免费部署",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 8,
+    "vendor": "Pluralis"
+   },
+   "d": "12-17 18:13",
+   "link": "https://www.ithome.com/1/043/642.htm",
+   "t": "2026-12-17 11:24:36",
+   "title": "化零为整：Pluralis 跨 7 国公网部署 DeepSeek V4 Pro 模型，中位速度 17.8 Token/s"
+  },
+  {
+   "ai": {
+    "amount": "4核8G KVM免费抽奖",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 7,
+    "vendor": "FlopBay × TPSRouter"
+   },
+   "d": "12-17 18:57",
+   "link": "https://linux.do/t/topic/3380247",
+   "t": "2026-12-17 11:24:36",
+   "title": "【富可敌国】【抽奖中！】【FlopBay × TPSRouter】再抽 3 台 4 核 8G 独立 KVM｜6.3 Astra 0.1x｜新老用户白嫖 6 刀"
+  },
+  {
+   "ai": {
+    "amount": "全平台笔记软件免费领会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 6,
+    "vendor": "Craft"
+   },
+   "d": "12-17 18:33",
+   "link": "https://linux.do/t/topic/3380137",
+   "t": "2026-12-17 11:24:36",
+   "title": "欧洲年费500+的全平台笔记软件 Craft，.cn 教育邮箱免费领会员"
+  },
+  {
+   "ai": {
+    "amount": "TAD套件免费转移",
+    "deadline": "2027-03-31 23:59",
+    "start": null,
+    "urgent": false,
+    "value": 5,
+    "vendor": "特斯拉"
+   },
+   "d": "12-17 18:24",
+   "link": "https://www.ithome.com/1/043/646.htm",
+   "t": "2026-12-17 11:24:36",
+   "title": "特斯拉 TAD 辅助驾驶套件 2027 年 3 月 31 日前可免费转移至新车，覆盖 Model S/3/X/Y"
+  },
+  {
+   "ai": {
+    "amount": "go模型免费分享",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 5,
+    "vendor": "commandcode"
+   },
+   "d": "12-17 18:39",
+   "link": "https://linux.do/t/topic/3380167",
+   "t": "2026-12-17 11:24:36",
+   "title": "commandcode go不用了免费分享了要的自取"
+  },
   {
    "ai": {
     "amount": "50元",
@@ -806,90 +970,6 @@
    "link": "https://meta.appinn.net/t/topic/98137",
    "t": "2026-12-09 09:06:21",
    "title": "刻豆 Tickumo：免费开源的 Windows 任务栏日历，支持农历、调休、日程提醒"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-08 21:13",
-   "link": "https://www.ithome.com/1/038/901.htm",
-   "t": "2026-12-08 13:30:18",
-   "title": "Epic 喜加一：科幻沙盒射击游戏《Julai》免费领"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-08 21:10",
-   "link": "https://www.ithome.com/1/038/899.htm",
-   "t": "2026-12-08 13:30:18",
-   "title": "IT之家对话 AMD 高管蒂库：云端 AI 算力不是唯一答案，本地能分担四成 Token，本地跑大模型拼的不只是带宽"
-  },
-  {
-   "ai": {
-    "amount": "null",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "ImageTools"
-   },
-   "d": "12-07 13:05",
-   "link": "https://meta.appinn.net/t/topic/97932",
-   "t": "2026-12-07 05:47:11",
-   "title": "【开发者自荐】ImageTools - 浏览器本地运行的免费在线图片压缩、格式转换与 AI 抠图工具"
-  },
-  {
-   "ai": {
-    "amount": "生成式AI免费使用权",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "韩国政府"
-   },
-   "d": "12-06 21:57",
-   "link": "https://www.ithome.com/1/037/778.htm",
-   "t": "2026-12-06 14:36:53",
-   "title": "韩国将向大学生提供生成式 AI 付费服务的免费使用权"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-06 14:52",
-   "link": "https://www.ithome.com/1/037/679.htm",
-   "t": "2026-12-06 07:03:47",
-   "title": "谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-05 17:51",
-   "link": "https://www.ithome.com/1/037/503.htm",
-   "t": "2026-12-05 09:58:05",
-   "title": "阿里千问 AI 眼镜 N1 系列 OTA 1.8.0 版本推送，新增通话 / 媒体录音等"
   }
  ],
  "links": {
@@ -1359,6 +1439,10 @@
   "https://linux.do/t/topic/3379593": "1",
   "https://linux.do/t/topic/3379715": "1",
   "https://linux.do/t/topic/3379789": "1",
+  "https://linux.do/t/topic/3380137": "1",
+  "https://linux.do/t/topic/3380167": "1",
+  "https://linux.do/t/topic/3380174": "1",
+  "https://linux.do/t/topic/3380247": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2461,6 +2545,11 @@
   "https://www.ithome.com/1/043/517.htm": "1",
   "https://www.ithome.com/1/043/566.htm": "1",
   "https://www.ithome.com/1/043/573.htm": "1",
+  "https://www.ithome.com/1/043/641.htm": "1",
+  "https://www.ithome.com/1/043/642.htm": "1",
+  "https://www.ithome.com/1/043/646.htm": "1",
+  "https://www.ithome.com/1/043/649.htm": "1",
+  "https://www.ithome.com/1/043/680.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2498,6 +2587,7 @@
   "IT之家:0044231e5b08": "B站“BLG 夺冠时刻”赠送 7 天大会员活动被挤爆，多名用户反馈仍抢不到",
   "IT之家:0048652c0e82": "荣耀 Magic6 系列手机「AI 随心握」功能推送，升级至 110 版本可体验",
   "IT之家:005c53a22239": "武汉通回应苹果免费开卡、安卓端收费 15 元：安卓系统手机品牌众多，接入适配成本更高",
+  "IT之家:0077ed18ba41": "化零为整：Pluralis 跨 7 国公网部署 DeepSeek V4 Pro 模型，中位速度 17.8 Token/s",
   "IT之家:0118f1977bcb": "市场监管总局提醒：汽车生产企业对车辆实施召回均为免费，不会收取任何费用",
   "IT之家:021043be6fde": "新款马自达 EZ-60 激光版上市，限时价 11.39 万元起",
   "IT之家:021960ec0a29": "为防《GTA 6》被破解移植，索尼紧急推送 PS5 固件 14.23 封堵漏洞",
@@ -2720,6 +2810,7 @@
   "IT之家:42a70127a66b": "Steam 喜加一：开放世界生存游戏《Ruins to Fortress》转付费前免费领",
   "IT之家:42b2a70fc3d8": "消息称三星 Galaxy AI 将收费：每月 4.99 美元，免费功能也设使用上限",
   "IT之家:43000f67681e": "小米手表 5 推送 OS 3.0.196.0 固件更新，优化微信消息接收",
+  "IT之家:4331f8eeda34": "特斯拉 TAD 辅助驾驶套件 2027 年 3 月 31 日前可免费转移至新车，覆盖 Model S/3/X/Y",
   "IT之家:434b313d10ac": "小米米家石墨烯暖风机 C 开售：80° 广角摆头送风、2000W 功率，政府补贴价 199 元",
   "IT之家:43cc58c33bf7": "华为官宣小艺 Work 上线：首次使用 31 天限时免费享 1000 AI 点",
   "IT之家:43eeca39bfa8": "美运营商 Verizon 为苹果 iPhone Duo 预购延迟发货致歉，向受影响顾客赠送 100 美元礼品卡",
@@ -2780,6 +2871,7 @@
   "IT之家:56ec5d8279ab": "索尼 Xperia 10 VIII/10 VII 手机推送 Android 17 更新，无缘安卓 iOS 文件互传功能",
   "IT之家:57398d462b18": "网友称自己华硕游戏本送修百思买后 4TB SSD 被调包为 1TB，已向警方报案维权",
   "IT之家:573beac494fc": "蔚来 firefly 萤火虫 aster 紫菀 2.1.0 开启推送：新增有麦 K 歌，升级 Lumo GPT 体验",
+  "IT之家:57757e13a864": "小米推送澎湃 OS 4.0.100.1 Beta 测试版升级：录屏上岛、双卡信号堆叠等功能上线",
   "IT之家:577665d977f5": "《空洞骑士：丝之歌》首个大型扩展「悲恸之海」12 月 11 日免费发布",
   "IT之家:57766dc8e910": "联想为摩托罗拉 Edge 70 手机推送正式版安卓 17 系统更新，暂缺失景深锁屏壁纸功能",
   "IT之家:5787959560e4": "网易云音乐官宣鸿蒙版适配碰一碰、隔空传送等华为鸿蒙专属特色功能",
@@ -2973,6 +3065,7 @@
   "IT之家:8de976cb717a": "苹果 iOS 27 正式版前瞻：升级 Siri AI、优化液态玻璃设计、隔空投送提速 80%",
   "IT之家:8f5244c681cd": "上汽大通 2027 款大家 9 正式上市，限时权益价 23.99 万元起",
   "IT之家:8fe92c42ed23": "苹果推送 watchOS 27.0.1 更新：修复 Apple Watch Series 12/Ultra 4 随机重启故障",
+  "IT之家:8ffcdb91de42": "盖瑞模组《Garry's Mod》正统续作《s&box》转为免费，Steam Deck 游玩帧率暴涨 76%",
   "IT之家:900a3bc43a60": "OpenCode 启动 Cheepseek 第四阶段：10 美元订阅享 100 美元 DeepSeek V4.1 Flash 额度",
   "IT之家:90a0b9daa2b5": "Epic 喜加一：《深渊之印》免费领取",
   "IT之家:915f4bb6943c": "德国电信推出通话 AI 翻译功能：支持 17 种语言、免费至明年 6 月",
@@ -2985,6 +3078,7 @@
   "IT之家:923f3000f5e6": "联发科技陈冠州：Token 经济时代来临，智能体将引爆 Token 消耗 & 市场规模",
   "IT之家:929fc0e6d8de": "索尼 Xperia 1 VII 手机推送安卓 17 更新：升级快速设置面板等",
   "IT之家:92cd70254a48": "埃安 Ray7 新品发布会 12 月 16 日开启，现款车型上市限时价 11.47 万元起",
+  "IT之家:9335088d06ec": "马斯克“超级应用”关键一步：X Money 面向全美用户免费开放",
   "IT之家:9369c7bfddf7": "预填充吞吐超 330 Token/s：高通携手阶跃等为第六代骁龙 8 超级至尊版端侧适配 300 亿参数 AI 模型",
   "IT之家:93b4fb72eddf": "河南两部门印发物流网建设实施方案：将探索布局低空物流通道、推动无人车规模化配送",
   "IT之家:93bbc08cb503": "互传联盟推出“碰一碰互传技术标准”：荣耀、OPPO、vivo、小米联调，10 月中旬起陆续推送",
@@ -3569,6 +3663,7 @@
   "linux.do-福利羊毛板块:06107aaef424": "（已拉闸）对于Devin羊毛没有mac设备，iPhone注册无法接码的解决方案",
   "linux.do-福利羊毛板块:078d7ed8cd46": "【Crab AI 福利第6弹】再送 10,000+ 刀 OpenAI 官渠- standard渠道额度｜🥚鸡蛋不烧心｜回帖留 UID 领 5 刀，新用户入群至高 10 刀｜Plus 代充低至 115 元/月｜全渠道稳定运营",
   "linux.do-福利羊毛板块:07d64c5bde57": "telnyx注册送25刀 白嫖美国手机号接码 还有K3 GLM5.3",
+  "linux.do-福利羊毛板块:09754691fc8c": "commandcode go不用了免费分享了要的自取",
   "linux.do-福利羊毛板块:09cb5f50a806": "说几个关于开通gemini 5x/20x ultra大家可能忽略的福利",
   "linux.do-福利羊毛板块:0a41761bc04d": "#【富可敌国 | orcai中转站】 重磅回归｜CCKiro & GPT 全线 0.5 倍率｜进群即送 $7",
   "linux.do-福利羊毛板块:0e8588e17101": "AI福利，GPT  6.3，速来使用",
@@ -3637,6 +3732,7 @@
   "linux.do-福利羊毛板块:4d09035a8909": "BLG夺冠 bilibili赠送大会员7天",
   "linux.do-福利羊毛板块:4d3831e0abb1": "免费的glm-5.3",
   "linux.do-福利羊毛板块:4d605a829f8f": "送一个OpenAI 和印度编程教育平台 GeeksforGeeks的PLUS链接",
+  "linux.do-福利羊毛板块:4d821c8d9c3f": "欧洲年费500+的全平台笔记软件 Craft，.cn 教育邮箱免费领会员",
   "linux.do-福利羊毛板块:4ed923a1b164": "豆包除了教师还有医护活动",
   "linux.do-福利羊毛板块:4f600d40691b": "再送一个muse号，已经有的佬点麻烦让给没有的",
   "linux.do-福利羊毛板块:4f7a7662ece9": "建行速领取滴滴11.01-11卷*2，可以薅实物",
@@ -3683,6 +3779,7 @@
   "linux.do-福利羊毛板块:79f745f66c7e": "《公益推广》Gemini GPT key额度5000",
   "linux.do-福利羊毛板块:7ba509712085": "【富可敌国】VelaMost双十一活动层层加码！佬友专属评论ID送$5，注册自动到账$2，加qq群再送$2！充100送100！快来薅羊毛！",
   "linux.do-福利羊毛板块:7bd07492a5a8": "浙江中行手机银行小羊毛",
+  "linux.do-福利羊毛板块:7be7eddcae84": "【富可敌国】【抽奖中！】【FlopBay × TPSRouter】再抽 3 台 4 核 8G 独立 KVM｜6.3 Astra 0.1x｜新老用户白嫖 6 刀",
   "linux.do-福利羊毛板块:7c292ff4ed27": "【已领完】【福利】Muse 账号赠送，自带独立查码页（第 1 批 53 个）",
   "linux.do-福利羊毛板块:7c3ea048f3b9": "Epic 喜加二：《天空奇兵》《星界战士》游戏免费领取",
   "linux.do-福利羊毛板块:7ccf1847852b": "找的哈基米的渠道，目前额度无限制",
@@ -3744,6 +3841,7 @@
   "linux.do-福利羊毛板块:bad7a92192b3": "跟风送几个muse号",
   "linux.do-福利羊毛板块:bdd2aa84a226": "请问现在还有免费薅gemini ultra的方法么",
   "linux.do-福利羊毛板块:bf3ad9ac348b": "Google给Scientist送了6个月Antigravity Ultra",
+  "linux.do-福利羊毛板块:c182b5ad40f7": "新号福利奶茶",
   "linux.do-福利羊毛板块:c19dad5b59bd": "深夜福利2000刀key，可以用模型gpt",
   "linux.do-福利羊毛板块:c42de39ed72c": "【福利】动态流量用不完，给大家免费送点",
   "linux.do-福利羊毛板块:c4ede714bd0a": "美团小羊毛，等级不同领取的福利不同",

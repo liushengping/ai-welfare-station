@@ -2,6 +2,90 @@
  "items": [
   {
    "ai": {
+    "amount": "X Money免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "马斯克"
+   },
+   "d": "12-17 18:37",
+   "link": "https://www.ithome.com/1/043/649.htm",
+   "t": "2026-12-17 11:24:36",
+   "title": "马斯克“超级应用”关键一步：X Money 面向全美用户免费开放"
+  },
+  {
+   "ai": {
+    "amount": "DeepSeek V4 Pro模型免费部署",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 8,
+    "vendor": "Pluralis"
+   },
+   "d": "12-17 18:13",
+   "link": "https://www.ithome.com/1/043/642.htm",
+   "t": "2026-12-17 11:24:36",
+   "title": "化零为整：Pluralis 跨 7 国公网部署 DeepSeek V4 Pro 模型，中位速度 17.8 Token/s"
+  },
+  {
+   "ai": {
+    "amount": "4核8G KVM免费抽奖",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 7,
+    "vendor": "FlopBay × TPSRouter"
+   },
+   "d": "12-17 18:57",
+   "link": "https://linux.do/t/topic/3380247",
+   "t": "2026-12-17 11:24:36",
+   "title": "【富可敌国】【抽奖中！】【FlopBay × TPSRouter】再抽 3 台 4 核 8G 独立 KVM｜6.3 Astra 0.1x｜新老用户白嫖 6 刀"
+  },
+  {
+   "ai": {
+    "amount": "全平台笔记软件免费领会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 6,
+    "vendor": "Craft"
+   },
+   "d": "12-17 18:33",
+   "link": "https://linux.do/t/topic/3380137",
+   "t": "2026-12-17 11:24:36",
+   "title": "欧洲年费500+的全平台笔记软件 Craft，.cn 教育邮箱免费领会员"
+  },
+  {
+   "ai": {
+    "amount": "TAD套件免费转移",
+    "deadline": "2027-03-31 23:59",
+    "start": null,
+    "urgent": false,
+    "value": 5,
+    "vendor": "特斯拉"
+   },
+   "d": "12-17 18:24",
+   "link": "https://www.ithome.com/1/043/646.htm",
+   "t": "2026-12-17 11:24:36",
+   "title": "特斯拉 TAD 辅助驾驶套件 2027 年 3 月 31 日前可免费转移至新车，覆盖 Model S/3/X/Y"
+  },
+  {
+   "ai": {
+    "amount": "go模型免费分享",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 5,
+    "vendor": "commandcode"
+   },
+   "d": "12-17 18:39",
+   "link": "https://linux.do/t/topic/3380167",
+   "t": "2026-12-17 11:24:36",
+   "title": "commandcode go不用了免费分享了要的自取"
+  },
+  {
+   "ai": {
     "amount": "50元",
     "deadline": null,
     "start": null,
@@ -755,90 +839,6 @@
    "link": "https://meta.appinn.net/t/topic/98137",
    "t": "2026-12-09 09:06:21",
    "title": "刻豆 Tickumo：免费开源的 Windows 任务栏日历，支持农历、调休、日程提醒"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-08 21:13",
-   "link": "https://www.ithome.com/1/038/901.htm",
-   "t": "2026-12-08 13:30:18",
-   "title": "Epic 喜加一：科幻沙盒射击游戏《Julai》免费领"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-08 21:10",
-   "link": "https://www.ithome.com/1/038/899.htm",
-   "t": "2026-12-08 13:30:18",
-   "title": "IT之家对话 AMD 高管蒂库：云端 AI 算力不是唯一答案，本地能分担四成 Token，本地跑大模型拼的不只是带宽"
-  },
-  {
-   "ai": {
-    "amount": "null",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "ImageTools"
-   },
-   "d": "12-07 13:05",
-   "link": "https://meta.appinn.net/t/topic/97932",
-   "t": "2026-12-07 05:47:11",
-   "title": "【开发者自荐】ImageTools - 浏览器本地运行的免费在线图片压缩、格式转换与 AI 抠图工具"
-  },
-  {
-   "ai": {
-    "amount": "生成式AI免费使用权",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "韩国政府"
-   },
-   "d": "12-06 21:57",
-   "link": "https://www.ithome.com/1/037/778.htm",
-   "t": "2026-12-06 14:36:53",
-   "title": "韩国将向大学生提供生成式 AI 付费服务的免费使用权"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-06 14:52",
-   "link": "https://www.ithome.com/1/037/679.htm",
-   "t": "2026-12-06 07:03:47",
-   "title": "谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-05 17:51",
-   "link": "https://www.ithome.com/1/037/503.htm",
-   "t": "2026-12-05 09:58:05",
-   "title": "阿里千问 AI 眼镜 N1 系列 OTA 1.8.0 版本推送，新增通话 / 媒体录音等"
   }
  ]
 }
