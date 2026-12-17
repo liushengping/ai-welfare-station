@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "500mb流量",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Esim提供商"
+   },
+   "d": "12-17 20:35",
+   "link": "https://linux.do/t/topic/3380656",
+   "t": "2026-12-17 12:50:41",
+   "title": "【无过期，先领了备用】免费领 esim 500mb流量，告诉 ai 目的地可以再领 1g 流量"
+  },
+  {
+   "ai": {
     "amount": "5席位",
     "deadline": "2026-12-17 23:59",
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://www.ithome.com/1/039/132.htm",
    "t": "2026-12-09 09:06:21",
    "title": "全校师生免费用：中国科大“词元计划”Token 消耗总量突破 10 万亿，国内高校第一"
-  },
-  {
-   "ai": {
-    "amount": "免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Mousetroke"
-   },
-   "d": "12-09 16:23",
-   "link": "https://meta.appinn.net/t/topic/98149",
-   "t": "2026-12-09 09:06:21",
-   "title": "Mousetroke：适用于 Windows 的免费开源鼠标手势"
   }
  ]
 }

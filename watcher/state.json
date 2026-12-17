@@ -127,10 +127,40 @@
    "id": "linux.do-福利羊毛板块:09754691fc8c",
    "link": "https://linux.do/t/topic/3380167",
    "title": "commandcode go不用了免费分享了要的自取"
+  },
+  {
+   "_age": 0.01046523195601852,
+   "ai": {
+    "amount": "500mb流量",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Esim提供商"
+   },
+   "date": "Thu, 17 Dec 2026 12:35:16 +0000",
+   "date_str": "12-17 20:35",
+   "id": "linux.do-福利羊毛板块:ad433d3d2fa8",
+   "link": "https://linux.do/t/topic/3380656",
+   "title": "【无过期，先领了备用】免费领 esim 500mb流量，告诉 ai 目的地可以再领 1g 流量"
   }
  ],
  "digest_date": "2026-12-17",
  "feed": [
+  {
+   "ai": {
+    "amount": "500mb流量",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Esim提供商"
+   },
+   "d": "12-17 20:35",
+   "link": "https://linux.do/t/topic/3380656",
+   "t": "2026-12-17 12:50:41",
+   "title": "【无过期，先领了备用】免费领 esim 500mb流量，告诉 ai 目的地可以再领 1g 流量"
+  },
   {
    "ai": {
     "amount": "5席位",
@@ -956,20 +986,6 @@
    "link": "https://www.ithome.com/1/039/132.htm",
    "t": "2026-12-09 09:06:21",
    "title": "全校师生免费用：中国科大“词元计划”Token 消耗总量突破 10 万亿，国内高校第一"
-  },
-  {
-   "ai": {
-    "amount": "免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Mousetroke"
-   },
-   "d": "12-09 16:23",
-   "link": "https://meta.appinn.net/t/topic/98149",
-   "t": "2026-12-09 09:06:21",
-   "title": "Mousetroke：适用于 Windows 的免费开源鼠标手势"
   }
  ],
  "links": {
@@ -1449,6 +1465,9 @@
   "https://linux.do/t/topic/3380458": "1",
   "https://linux.do/t/topic/3380516": "1",
   "https://linux.do/t/topic/3380642": "1",
+  "https://linux.do/t/topic/3380656": "1",
+  "https://linux.do/t/topic/3380668": "1",
+  "https://linux.do/t/topic/3380691": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3543,6 +3562,7 @@
   "linux.do-最新:60de5b35ff5c": "悲，workbuddy的hy3&4结束免费了",
   "linux.do-最新:60ec44fbc57d": "求助，机场节点好多都被谷歌送中了，机场可以自定义配置socket5,怎么办",
   "linux.do-最新:66bee824cc15": "阿斯加特内存能个人送保吗",
+  "linux.do-最新:67ed15b20cff": "马斯克获股份禁售限制豁免，将送持有“特朗普账户”的符合条件儿童每人一股 SpaceX 股票",
   "linux.do-最新:68ba146ed415": "gpt pro100x送的100刀要不要领？会不会封号",
   "linux.do-最新:6ab9e266ca9b": "现在gpt team 6.3 astra多少额度呀",
   "linux.do-最新:6cf4f97da6a0": "Claude Code 开启 Code Mode 一周实测：Token、速度、压缩与体感变化整理",
@@ -3776,6 +3796,7 @@
   "linux.do-福利羊毛板块:698b269e79ed": "[失效]Cursor + Grok Bot 可以免费白嫖一个月",
   "linux.do-福利羊毛板块:69be62d85d9e": "b站免费大会员限时领取",
   "linux.do-福利羊毛板块:6af76bf96c8d": "领今日最大份羊毛-虾蹬联合国全球至尊版 1000份",
+  "linux.do-福利羊毛板块:6b0155a97d49": "Solare 免费领服务器",
   "linux.do-福利羊毛板块:6c4cdad60dad": "Firefox火狐浏览器内置免费VPN更新支持无限流量",
   "linux.do-福利羊毛板块:6d9194fa10f1": "【快跑AI】 Qwen Audio 系列多款音频模型 72 折 已上线 注册送10$",
   "linux.do-福利羊毛板块:70172dfd0ad8": "【富可敌国】回帖送 1,000 万 Token（晒实测图再送 5,000 万）：国产大厂直供 128K+ 实测前缀保留 99.98%，防吞缓存",
@@ -3841,6 +3862,7 @@
   "linux.do-福利羊毛板块:aba115bf13e6": "GLM编程计划似乎可以免费调用付费服务了？",
   "linux.do-福利羊毛板块:ac05c4182847": "【富可敌国】【OpenLux】11/22｜Qwen4-Max、Seedance 2.5 Flash等上新，留 ID 送 3.5 元",
   "linux.do-福利羊毛板块:acd282739bf0": "tibo免费送pro了",
+  "linux.do-福利羊毛板块:ad433d3d2fa8": "【无过期，先领了备用】免费领 esim 500mb流量，告诉 ai 目的地可以再领 1g 流量",
   "linux.do-福利羊毛板块:addb658eb2a0": "gpt退款流羊毛",
   "linux.do-福利羊毛板块:ae94c67be360": "已失效 免费1个月vps",
   "linux.do-福利羊毛板块:af854df84f52": "【RelayFor】6Luna不限量，不降汁免费压测",
