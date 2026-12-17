@@ -191,10 +191,40 @@
    "id": "linux.do-福利羊毛板块:1e9ff5e545ec",
    "link": "https://linux.do/t/topic/3381575",
    "title": "送一个geeksforgeeks渠道的GPT一个月plus链接"
+  },
+  {
+   "_age": 0.0003735614930555556,
+   "ai": {
+    "amount": "GPT",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "国模"
+   },
+   "date": "Thu, 17 Dec 2026 18:15:41 +0000",
+   "date_str": "12-18 02:15",
+   "id": "linux.do-福利羊毛板块:e9602d05ebab",
+   "link": "https://linux.do/t/topic/3381943",
+   "title": "夜猫子福利 国模 GPT 都有"
   }
  ],
  "digest_date": "2026-12-17",
  "feed": [
+  {
+   "ai": {
+    "amount": "GPT",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "国模"
+   },
+   "d": "12-18 02:15",
+   "link": "https://linux.do/t/topic/3381943",
+   "t": "2026-12-17 18:17:14",
+   "title": "夜猫子福利 国模 GPT 都有"
+  },
   {
    "ai": {
     "amount": "1个月plus",
@@ -1020,20 +1050,6 @@
    "link": "https://www.ithome.com/1/040/897.htm",
    "t": "2026-12-12 05:44:08",
    "title": "AI 额度已重置：OpenAI 欢庆 GPT-6.3 Astra 发布，ChatGPT Plus 等享 3x 额度"
-  },
-  {
-   "ai": {
-    "amount": "AI视频图像增强终身版",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "VideoProc"
-   },
-   "d": "12-11 16:50",
-   "link": "https://meta.appinn.net/t/topic/98379",
-   "t": "2026-12-11 08:53:11",
-   "title": "26款软件免费拿！VideoProc 圣诞狂欢，还有 AI 视频图像增强终身版"
   }
  ],
  "links": {
@@ -1547,6 +1563,7 @@
   "https://linux.do/t/topic/3381896": "1",
   "https://linux.do/t/topic/3381900": "1",
   "https://linux.do/t/topic/3381913": "1",
+  "https://linux.do/t/topic/3381943": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4030,6 +4047,7 @@
   "linux.do-福利羊毛板块:e27d9a1066e1": "深夜福利，发100个额度盲盒",
   "linux.do-福利羊毛板块:e76869ca0c75": "Workbuddy AI国际版DeepSeek-V4.1-Flash 免费",
   "linux.do-福利羊毛板块:e82cb0bdbaac": "链趣公益站注册送20积分 每天签到10积分 L站登录方式在修复",
+  "linux.do-福利羊毛板块:e9602d05ebab": "夜猫子福利 国模 GPT 都有",
   "linux.do-福利羊毛板块:ea4440f1150d": "送177个muse 回馈一下各位L站佬的帮助（可以关注一下，随时补）",
   "linux.do-福利羊毛板块:eb7193e6bc68": "AMD玩具羊毛级别免费API和云GPU",
   "linux.do-福利羊毛板块:ed9648d2089b": "嘉立创发福利了！",
