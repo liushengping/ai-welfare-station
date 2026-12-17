@@ -165,6 +165,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "免费额度",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "嘉立创"
+   },
+   "d": "12-17 21:23",
+   "link": "https://linux.do/t/topic/3380908",
+   "t": "2026-12-17 13:33:50",
+   "title": "嘉立创发福利了！"
+  },
+  {
+   "ai": {
     "amount": "277亿token",
     "deadline": null,
     "start": null,
@@ -988,20 +1002,6 @@
    "link": "https://siliconflow.feishu.cn/share/base/form/shrcnDiK9EIkGN3sK0PepqN1Ppb?hide_subject_id=1&amp;hide_passport_id=1&amp;hide_phone=1&amp;hide_email=1",
    "t": "2026-12-10 04:48:35",
    "title": "ticket"
-  },
-  {
-   "ai": {
-    "amount": "空间",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Meta"
-   },
-   "d": "12-10 11:32",
-   "link": "https://meta.appinn.net/t/topic/98251",
-   "t": "2026-12-10 03:36:15",
-   "title": "115按注册时间送空间，有账号的记得去领"
   }
  ],
  "links": {
@@ -1488,6 +1488,7 @@
   "https://linux.do/t/topic/3380825": "1",
   "https://linux.do/t/topic/3380843": "1",
   "https://linux.do/t/topic/3380855": "1",
+  "https://linux.do/t/topic/3380908": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3939,6 +3940,7 @@
   "linux.do-福利羊毛板块:e82cb0bdbaac": "链趣公益站注册送20积分 每天签到10积分 L站登录方式在修复",
   "linux.do-福利羊毛板块:ea4440f1150d": "送177个muse 回馈一下各位L站佬的帮助（可以关注一下，随时补）",
   "linux.do-福利羊毛板块:eb7193e6bc68": "AMD玩具羊毛级别免费API和云GPU",
+  "linux.do-福利羊毛板块:ed9648d2089b": "嘉立创发福利了！",
   "linux.do-福利羊毛板块:ee38d0470607": "krak card英国 10英镑奖励活动最新规则 加好友互转贴",
   "linux.do-福利羊毛板块:ef0fde005c6f": "【富可敌国】PQH中转站｜GPT Pro 0.15x、CCMax 0.8x起，新用户可领$5体验额度｜支持Claude Code、Codex及多种模型统一接入，团队采购以及定制化服务可以进一步沟通。",
   "linux.do-福利羊毛板块:efe9cc4801ea": "免费 .com 白嫖成功",
