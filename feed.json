@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "-0.01倍",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "GPT6.1"
+   },
+   "d": "12-17 19:54",
+   "link": "https://linux.do/t/topic/3380483",
+   "t": "2026-12-17 13:05:03",
+   "title": "GPT6.1和一些其他模型，情况未知，自测吧。hub免费-0.01倍"
+  },
+  {
+   "ai": {
     "amount": "500mb流量",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://www.ithome.com/1/039/666.htm",
    "t": "2026-12-10 03:06:48",
    "title": "豆包工作宣布面向全国教师赠送 6 个月会员，每人价值 1000 元"
-  },
-  {
-   "ai": {
-    "amount": "10 万亿 Token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "中国科大"
-   },
-   "d": "12-09 14:04",
-   "link": "https://www.ithome.com/1/039/132.htm",
-   "t": "2026-12-09 09:06:21",
-   "title": "全校师生免费用：中国科大“词元计划”Token 消耗总量突破 10 万亿，国内高校第一"
   }
  ]
 }
