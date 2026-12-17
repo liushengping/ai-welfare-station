@@ -165,6 +165,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "5刀",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "富可敌国"
+   },
+   "d": "12-17 21:41",
+   "link": "https://linux.do/t/topic/3380997",
+   "t": "2026-12-17 13:48:10",
+   "title": "【富可敌国】万川 API 回归 L 站｜新老用户回帖进群领 5 刀｜充值 9 折至元旦｜GPT 福利版 ×0.08、国模特惠版 ×0.1、Claude Kiro ×0.4、Claude CC Max 正价版 ×1.3｜可对公、可开票"
+  },
+  {
+   "ai": {
     "amount": "免费额度",
     "deadline": null,
     "start": null,
@@ -988,20 +1002,6 @@
    "link": "https://www.ithome.com/1/040/329.htm",
    "t": "2026-12-11 07:26:10",
    "title": "香港特区明年将推 AI 技能提升计划：为期 18 个月，提供免费网课"
-  },
-  {
-   "ai": {
-    "amount": "免费额度/邀请码",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "SiliconFlow"
-   },
-   "d": "",
-   "link": "https://siliconflow.feishu.cn/share/base/form/shrcnDiK9EIkGN3sK0PepqN1Ppb?hide_subject_id=1&amp;hide_passport_id=1&amp;hide_phone=1&amp;hide_email=1",
-   "t": "2026-12-10 04:48:35",
-   "title": "ticket"
   }
  ],
  "links": {
@@ -1489,6 +1489,7 @@
   "https://linux.do/t/topic/3380843": "1",
   "https://linux.do/t/topic/3380855": "1",
   "https://linux.do/t/topic/3380908": "1",
+  "https://linux.do/t/topic/3380997": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3921,6 +3922,7 @@
   "linux.do-福利羊毛板块:d567ce0d16e3": "腾讯羊毛，1小时左右100元，18号结束",
   "linux.do-福利羊毛板块:d650b73400c8": "移动APP，底部的灵犀助手，发送“羊汤好鲜美”，送0.5元话费券。",
   "linux.do-福利羊毛板块:d75ff3f0d740": "【富可敌国 】ChongChe Api ｜ DS,CC,GPT 0.1x起 L站用户注册留言送5$ 每天前100多2$ 【可对公，可开票】",
+  "linux.do-福利羊毛板块:d7b7f57e1bca": "【富可敌国】万川 API 回归 L 站｜新老用户回帖进群领 5 刀｜充值 9 折至元旦｜GPT 福利版 ×0.08、国模特惠版 ×0.1、Claude Kiro ×0.4、Claude CC Max 正价版 ×1.3｜可对公、可开票",
   "linux.do-福利羊毛板块:d7dc9b11623f": "【富可敌国】GPT 承压期间的备用方案 | ZeroCat 国模限时直降 0.15x 起 | 评论国模免费用",
   "linux.do-福利羊毛板块:d8aad624dfa1": "腾讯突然上线智囊团，认证就送100块！",
   "linux.do-福利羊毛板块:d915a73b3f4b": "【10:30 抢】继续送 gpt-astra",

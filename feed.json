@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "5刀",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "富可敌国"
+   },
+   "d": "12-17 21:41",
+   "link": "https://linux.do/t/topic/3380997",
+   "t": "2026-12-17 13:48:10",
+   "title": "【富可敌国】万川 API 回归 L 站｜新老用户回帖进群领 5 刀｜充值 9 折至元旦｜GPT 福利版 ×0.08、国模特惠版 ×0.1、Claude Kiro ×0.4、Claude CC Max 正价版 ×1.3｜可对公、可开票"
+  },
+  {
+   "ai": {
     "amount": "免费额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://www.ithome.com/1/040/329.htm",
    "t": "2026-12-11 07:26:10",
    "title": "香港特区明年将推 AI 技能提升计划：为期 18 个月，提供免费网课"
-  },
-  {
-   "ai": {
-    "amount": "免费额度/邀请码",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "SiliconFlow"
-   },
-   "d": "",
-   "link": "https://siliconflow.feishu.cn/share/base/form/shrcnDiK9EIkGN3sK0PepqN1Ppb?hide_subject_id=1&amp;hide_passport_id=1&amp;hide_phone=1&amp;hide_email=1",
-   "t": "2026-12-10 04:48:35",
-   "title": "ticket"
   }
  ]
 }
