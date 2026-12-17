@@ -133,6 +133,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "5席位",
+    "deadline": "2026-12-17 23:59",
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "gemini"
+   },
+   "d": "12-17 19:47",
+   "link": "https://linux.do/t/topic/3380458",
+   "t": "2026-12-17 11:53:20",
+   "title": "佬们gemini的team免费的5席位是不是周限啊"
+  },
+  {
+   "ai": {
     "amount": "X Money免费",
     "deadline": null,
     "start": null,
@@ -956,20 +970,6 @@
    "link": "https://meta.appinn.net/t/topic/98149",
    "t": "2026-12-09 09:06:21",
    "title": "Mousetroke：适用于 Windows 的免费开源鼠标手势"
-  },
-  {
-   "ai": {
-    "amount": "免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "刻豆"
-   },
-   "d": "12-09 15:01",
-   "link": "https://meta.appinn.net/t/topic/98137",
-   "t": "2026-12-09 09:06:21",
-   "title": "刻豆 Tickumo：免费开源的 Windows 任务栏日历，支持农历、调休、日程提醒"
   }
  ],
  "links": {
@@ -1445,6 +1445,8 @@
   "https://linux.do/t/topic/3380247": "1",
   "https://linux.do/t/topic/3380351": "1",
   "https://linux.do/t/topic/3380356": "1",
+  "https://linux.do/t/topic/3380430": "1",
+  "https://linux.do/t/topic/3380458": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3498,6 +3500,7 @@
   "linux.do-最新:1f5761ade365": "我想问一下我gpt plus 用着用着没思考完就没额度暂停了，那等到时间了还能把截断接上吗",
   "linux.do-最新:1fa600f4a8bf": "cline-pass 一个月额度蹬完，汇报一下用量给大家参考",
   "linux.do-最新:2172edf764c4": "最近token有点剩余了，有什么值得做的吗？",
+  "linux.do-最新:261c429677f7": "有没有感觉gpt合并额度只会更加不耐用了",
   "linux.do-最新:270bc5f51f28": "gpt发放100刀的api额度",
   "linux.do-最新:2a9b57ee5968": "现在还有什么白嫖token的渠道呢",
   "linux.do-最新:2bd21a58d836": "小红书 300块 包3000万token",
@@ -3650,6 +3653,7 @@
   "linux.do-最新:f4f9a749b59d": "11.13 Codex又送重置了?",
   "linux.do-最新:f597c9073afb": "gemini砍额度",
   "linux.do-最新:f5e9eb8f6a7a": "1024的活动OrcaTerm免费Pro会员到账了",
+  "linux.do-最新:f65c7ea96d50": "佬们gemini的team免费的5席位是不是周限啊",
   "linux.do-最新:f6b0ddd3eeb9": "Google AI Ultra的额度这么多吗？",
   "linux.do-最新:f750eaf08fc6": "感谢佬友，薅到kiro的羊毛了",
   "linux.do-最新:f93193fc47a9": "WorkBuddy 美团优惠券是不是额度变低了",

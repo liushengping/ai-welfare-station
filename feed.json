@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "5席位",
+    "deadline": "2026-12-17 23:59",
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "gemini"
+   },
+   "d": "12-17 19:47",
+   "link": "https://linux.do/t/topic/3380458",
+   "t": "2026-12-17 11:53:20",
+   "title": "佬们gemini的team免费的5席位是不是周限啊"
+  },
+  {
+   "ai": {
     "amount": "X Money免费",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://meta.appinn.net/t/topic/98149",
    "t": "2026-12-09 09:06:21",
    "title": "Mousetroke：适用于 Windows 的免费开源鼠标手势"
-  },
-  {
-   "ai": {
-    "amount": "免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "刻豆"
-   },
-   "d": "12-09 15:01",
-   "link": "https://meta.appinn.net/t/topic/98137",
-   "t": "2026-12-09 09:06:21",
-   "title": "刻豆 Tickumo：免费开源的 Windows 任务栏日历，支持农历、调休、日程提醒"
   }
  ]
 }
