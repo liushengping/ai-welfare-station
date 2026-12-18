@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "3个月gemini pro",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "一加15海外版"
+   },
+   "d": "12-19 05:07",
+   "link": "https://linux.do/t/topic/3388288",
+   "t": "2026-12-18 21:18:48",
+   "title": "一加15海外版免费领取3个月gemini pro有大佬研究吗"
+  },
+  {
+   "ai": {
     "amount": "Kimi 3.1 Pro",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3375100",
    "t": "2026-12-17 07:39:12",
    "title": "前2送100t的机场订阅(同一个/临期)"
-  },
-  {
-   "ai": {
-    "amount": "500刀积分",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 75,
-    "vendor": "gpt team"
-   },
-   "d": "12-17 09:54",
-   "link": "https://linux.do/t/topic/3376429",
-   "t": "2026-12-17 07:39:12",
-   "title": "速薅，gpt team 送 500刀积分(Codex可用)"
   }
  ]
 }

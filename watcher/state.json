@@ -431,10 +431,40 @@
    "id": "linux.do-福利羊毛板块:662061bf9fad",
    "link": "https://linux.do/t/topic/3388215",
    "title": "River AI 推出的开源多智能体编程工具 River Pilot 可以免费使用Kimi 3.1 Pro"
+  },
+  {
+   "_age": 0.0069866638310185185,
+   "ai": {
+    "amount": "3个月gemini pro",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "一加15海外版"
+   },
+   "date": "Fri, 18 Dec 2026 21:07:10 +0000",
+   "date_str": "12-19 05:07",
+   "id": "linux.do-福利羊毛板块:c6b9a74f395f",
+   "link": "https://linux.do/t/topic/3388288",
+   "title": "一加15海外版免费领取3个月gemini pro有大佬研究吗"
   }
  ],
  "digest_date": "2026-12-18",
  "feed": [
+  {
+   "ai": {
+    "amount": "3个月gemini pro",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "一加15海外版"
+   },
+   "d": "12-19 05:07",
+   "link": "https://linux.do/t/topic/3388288",
+   "t": "2026-12-18 21:18:48",
+   "title": "一加15海外版免费领取3个月gemini pro有大佬研究吗"
+  },
   {
    "ai": {
     "amount": "Kimi 3.1 Pro",
@@ -1260,20 +1290,6 @@
    "link": "https://linux.do/t/topic/3375100",
    "t": "2026-12-17 07:39:12",
    "title": "前2送100t的机场订阅(同一个/临期)"
-  },
-  {
-   "ai": {
-    "amount": "500刀积分",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 75,
-    "vendor": "gpt team"
-   },
-   "d": "12-17 09:54",
-   "link": "https://linux.do/t/topic/3376429",
-   "t": "2026-12-17 07:39:12",
-   "title": "速薅，gpt team 送 500刀积分(Codex可用)"
   }
  ],
  "links": {
@@ -1889,6 +1905,7 @@
   "https://linux.do/t/topic/3388191": "1",
   "https://linux.do/t/topic/3388215": "1",
   "https://linux.do/t/topic/3388270": "1",
+  "https://linux.do/t/topic/3388288": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4470,6 +4487,7 @@
   "linux.do-福利羊毛板块:c42de39ed72c": "【福利】动态流量用不完，给大家免费送点",
   "linux.do-福利羊毛板块:c4ede714bd0a": "美团小羊毛，等级不同领取的福利不同",
   "linux.do-福利羊毛板块:c5ca2bd098cb": "【FastAIToken】双十一活动：GPT 低至 0.06 倍率 / 混元 5 折 / 充值加赠 双十一福利整理：GPT 0.06 倍率、混元 ¥0.15/M，顺便抽 10 个 ¥158 订阅 佬友们，FastAIToken 双十一活动细则都在这一帖，跑量的可以来看看",
+  "linux.do-福利羊毛板块:c6b9a74f395f": "一加15海外版免费领取3个月gemini pro有大佬研究吗",
   "linux.do-福利羊毛板块:c960d143e0a6": "bing rewards 有抽奖活动,大家可以试一试",
   "linux.do-福利羊毛板块:caaf379498d5": "【富可敌国 | 抽奖】 Adal AI 试运营，纯血官渠，注册就送 $2，福利抽奖，1 * $200，2 * $100，3 * $20",
   "linux.do-福利羊毛板块:cab9ecf385a1": "NBAPI公益站正式接入LinuxDO登录 新用户送10$(很抗用) 不定时发放兑换码福利(不开放充值！纯福利！)",
