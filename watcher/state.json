@@ -271,10 +271,40 @@
    "id": "linux.do-最新:744c48f31f91",
    "link": "https://linux.do/t/topic/3386805",
    "title": "超级大福利，Google 难道没有计费吗"
+  },
+  {
+   "_age": 0.003580822337962963,
+   "ai": {
+    "amount": "25刀额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Arena"
+   },
+   "date": "Fri, 18 Dec 2026 12:54:56 +0000",
+   "date_str": "12-18 20:54",
+   "id": "linux.do-最新:9ed717337a63",
+   "link": "https://linux.do/t/topic/3386972",
+   "title": "Arena API 说送 25 刀额度，我账号余额还是 0，有佬友到账了吗"
   }
  ],
  "digest_date": "2026-12-18",
  "feed": [
+  {
+   "ai": {
+    "amount": "25刀额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Arena"
+   },
+   "d": "12-18 20:54",
+   "link": "https://linux.do/t/topic/3386972",
+   "t": "2026-12-18 13:00:42",
+   "title": "Arena API 说送 25 刀额度，我账号余额还是 0，有佬友到账了吗"
+  },
   {
    "ai": {
     "amount": "1个月",
@@ -1100,20 +1130,6 @@
    "link": "https://linux.do/t/topic/3362083",
    "t": "2026-12-14 16:07:58",
    "title": "【开源推广】WebsiteGPS：给 AI 浏览器 Agent 装上确定性导航与 0-Token 自愈雷达（DOM Token 直降 93%+，零依赖）"
-  },
-  {
-   "ai": {
-    "amount": "100个",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "ChatGpt"
-   },
-   "d": "12-14 23:51",
-   "link": "https://linux.do/t/topic/3362026",
-   "t": "2026-12-14 15:53:30",
-   "title": "ChatGpt Free账号100个，先到先得"
   }
  ],
  "links": {
@@ -1702,6 +1718,7 @@
   "https://linux.do/t/topic/3386914": "1",
   "https://linux.do/t/topic/3386957": "1",
   "https://linux.do/t/topic/3386958": "1",
+  "https://linux.do/t/topic/3386972": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3917,6 +3934,7 @@
   "linux.do-最新:98ead4f7b4b2": "GPT 免费账号的修图效果也还行",
   "linux.do-最新:9984ef163ad4": "GPT的额度突然就被砍了百分之30",
   "linux.do-最新:9ad4f13b30f5": "[开源自荐] 千亿Token在燃烧，全自动影视制作Film Director Skill开源，大家快来当导演",
+  "linux.do-最新:9ed717337a63": "Arena API 说送 25 刀额度，我账号余额还是 0，有佬友到账了吗",
   "linux.do-最新:9f21e9f6fc61": "【开源】很多佬友想要基于现有的圣诞树添加自己的创意，我直接把原版发出来给佬友们省点token",
   "linux.do-最新:9facdf61da7d": "gpt送的api额度你们一般用来干嘛",
   "linux.do-最新:9fe5067b9995": "收到邮件 Google AI Pro再免费一年",

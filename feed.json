@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "25刀额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Arena"
+   },
+   "d": "12-18 20:54",
+   "link": "https://linux.do/t/topic/3386972",
+   "t": "2026-12-18 13:00:42",
+   "title": "Arena API 说送 25 刀额度，我账号余额还是 0，有佬友到账了吗"
+  },
+  {
+   "ai": {
     "amount": "1个月",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3362083",
    "t": "2026-12-14 16:07:58",
    "title": "【开源推广】WebsiteGPS：给 AI 浏览器 Agent 装上确定性导航与 0-Token 自愈雷达（DOM Token 直降 93%+，零依赖）"
-  },
-  {
-   "ai": {
-    "amount": "100个",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "ChatGpt"
-   },
-   "d": "12-14 23:51",
-   "link": "https://linux.do/t/topic/3362026",
-   "t": "2026-12-14 15:53:30",
-   "title": "ChatGpt Free账号100个，先到先得"
   }
  ]
 }
