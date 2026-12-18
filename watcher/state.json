@@ -255,10 +255,40 @@
    "id": "linux.do-福利羊毛板块:5665e7508449",
    "link": "https://linux.do/t/topic/3386671",
    "title": "【富可敌国】淘淘AI - 破甲模型 deepseek-v4.1-flash-1214-cyber，回主帖送5元"
+  },
+  {
+   "_age": 0.00018490621527777776,
+   "ai": {
+    "amount": "免费API/模型",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Google"
+   },
+   "date": "Fri, 18 Dec 2026 12:11:43 +0000",
+   "date_str": "12-18 20:11",
+   "id": "linux.do-最新:744c48f31f91",
+   "link": "https://linux.do/t/topic/3386805",
+   "title": "超级大福利，Google 难道没有计费吗"
   }
  ],
  "digest_date": "2026-12-18",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费API/模型",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Google"
+   },
+   "d": "12-18 20:11",
+   "link": "https://linux.do/t/topic/3386805",
+   "t": "2026-12-18 12:12:36",
+   "title": "超级大福利，Google 难道没有计费吗"
+  },
   {
    "ai": {
     "amount": "5元",
@@ -1084,20 +1114,6 @@
    "link": "https://linux.do/t/topic/3362036",
    "t": "2026-12-14 15:53:30",
    "title": "鸟人站上了1214，额度不多，轻点蹬"
-  },
-  {
-   "ai": {
-    "amount": "25亿Token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Codex"
-   },
-   "d": "12-14 22:21",
-   "link": "https://linux.do/t/topic/3361634",
-   "t": "2026-12-14 14:27:31",
-   "title": "Codex 一天25亿Token ，感谢重置"
   }
  ],
  "links": {
@@ -1678,6 +1694,8 @@
   "https://linux.do/t/topic/3386629": "1",
   "https://linux.do/t/topic/3386671": "1",
   "https://linux.do/t/topic/3386773": "1",
+  "https://linux.do/t/topic/3386803": "1",
+  "https://linux.do/t/topic/3386805": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3852,6 +3870,7 @@
   "linux.do-最新:730a24dbb84d": "免费GPU和服务器焚决，提示词直接给muse即可薅",
   "linux.do-最新:733c7fd05cdc": "google 抽风了？突然要送我一年学生 pro",
   "linux.do-最新:73f01fdf121b": "Gemini任务模式额度更多？",
+  "linux.do-最新:744c48f31f91": "超级大福利，Google 难道没有计费吗",
   "linux.do-最新:7511842ee678": "Openai正在向部分plus和所有team用户推送Dots",
   "linux.do-最新:759f50946091": "AGY 额度持续下降，怎么回事？",
   "linux.do-最新:76ad903eb061": "6.2 Astra发布了，会重置额度吗",
@@ -3943,6 +3962,7 @@
   "linux.do-最新:cc46214318b6": "muse邮箱目前三个字母的还不少，免费用户可开",
   "linux.do-最新:cddcf2cc652c": "各位佬们，有什么工具可以监视Claude，Gemini,chatgpt 的剩余额度",
   "linux.do-最新:ce5202b6d52b": "做了个免费AI模型雷达：每天自动扫 OpenRouter + OpenCode，哪些免费、哪些刚下架、哪些真的能调",
+  "linux.do-最新:cecaa0b9dbbd": "codex有没有什么省额度的妙招？",
   "linux.do-最新:d05456da462b": "聚合查看AI供应商额度,支持 一键导入 magpie/cpa/9router/cc-switch",
   "linux.do-最新:d1637376ec3c": "悲 疑似agy ip被送中了",
   "linux.do-最新:d27388c96c8a": "Gemini Ultra 的第三方额度是不是刷新了？",

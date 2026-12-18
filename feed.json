@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费API/模型",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Google"
+   },
+   "d": "12-18 20:11",
+   "link": "https://linux.do/t/topic/3386805",
+   "t": "2026-12-18 12:12:36",
+   "title": "超级大福利，Google 难道没有计费吗"
+  },
+  {
+   "ai": {
     "amount": "5元",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3362036",
    "t": "2026-12-14 15:53:30",
    "title": "鸟人站上了1214，额度不多，轻点蹬"
-  },
-  {
-   "ai": {
-    "amount": "25亿Token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Codex"
-   },
-   "d": "12-14 22:21",
-   "link": "https://linux.do/t/topic/3361634",
-   "t": "2026-12-14 14:27:31",
-   "title": "Codex 一天25亿Token ，感谢重置"
   }
  ]
 }
