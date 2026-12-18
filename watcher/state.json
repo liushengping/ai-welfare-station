@@ -47,10 +47,84 @@
    "id": "linux.do-最新:2dbcc3e63254",
    "link": "https://linux.do/t/topic/3383871",
    "title": "【开源】可灵极端表演 · Kling Extreme Performance - 16000 tokens 的极致表演"
+  },
+  {
+   "_age": 0.00879210837962963,
+   "ai": {
+    "amount": "1个月chatGPT team",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "bybit"
+   },
+   "date": "Fri, 18 Dec 2026 05:25:17 +0000",
+   "date_str": "12-18 13:25",
+   "id": "linux.do-最新:0a89f40fe88f",
+   "link": "https://linux.do/t/topic/3384040",
+   "title": "使用bybit支付成功白嫖了一个月的chatgpt team"
+  },
+  {
+   "_age": 0.006442571041666667,
+   "ai": {
+    "amount": "5%周额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Gemini"
+   },
+   "date": "Fri, 18 Dec 2026 05:28:40 +0000",
+   "date_str": "12-18 13:28",
+   "id": "linux.do-最新:ca991bac6ca4",
+   "link": "https://linux.do/t/topic/3384054",
+   "title": "实测，Gemini桌面端任务模式5小时额度仅仅是周额度的5%"
   }
  ],
  "digest_date": "2026-12-18",
  "feed": [
+  {
+   "ai": {
+    "amount": "1个月chatGPT team",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "bybit"
+   },
+   "d": "12-18 13:25",
+   "link": "https://linux.do/t/topic/3384040",
+   "t": "2026-12-18 05:39:40",
+   "title": "使用bybit支付成功白嫖了一个月的chatgpt team"
+  },
+  {
+   "ai": {
+    "amount": "10$",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "NBAPI"
+   },
+   "d": "12-18 13:23",
+   "link": "https://linux.do/t/topic/3384027",
+   "t": "2026-12-18 05:39:40",
+   "title": "NBAPI公益站 注册送10$ 不定时发兑换码 上一个贴子被抬走了 再发一个"
+  },
+  {
+   "ai": {
+    "amount": "5%周额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Gemini"
+   },
+   "d": "12-18 13:28",
+   "link": "https://linux.do/t/topic/3384054",
+   "t": "2026-12-18 05:39:40",
+   "title": "实测，Gemini桌面端任务模式5小时额度仅仅是周额度的5%"
+  },
   {
    "ai": {
     "amount": "16000 tokens",
@@ -848,48 +922,6 @@
    "link": "https://linux.do/t/topic/3357083",
    "t": "2026-12-14 02:53:17",
    "title": "【RelayRouter】留 ID 送最高价值人民币 50 元额度｜GPT-6.3 Astra 已上架，最高比 OpenAI 官方优惠 96% | 送 CDK 每日补量"
-  },
-  {
-   "ai": {
-    "amount": "$1体验金",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "富可敌国"
-   },
-   "d": "12-14 10:37",
-   "link": "https://linux.do/t/topic/3357052",
-   "t": "2026-12-14 02:38:49",
-   "title": "【富可敌国】【TeamoRouter】GPT 6.3 Astra 上线 TeamoRouter丨 低至 1.6 折，纯血不降智丨回帖即领$1体验金丨 SLA≥99.8% 可用于生产环境"
-  },
-  {
-   "ai": {
-    "amount": "12月免费pro",
-    "deadline": null,
-    "start": "2026-12-14 00:00",
-    "urgent": false,
-    "value": 100,
-    "vendor": "gemini"
-   },
-   "d": "12-14 10:15",
-   "link": "https://linux.do/t/topic/3356881",
-   "t": "2026-12-14 02:23:48",
-   "title": "gemini 今天突然问我要不要12月免费pro"
-  },
-  {
-   "ai": {
-    "amount": "GPT绘图",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "富可敌国"
-   },
-   "d": "12-14 09:49",
-   "link": "https://linux.do/t/topic/3356707",
-   "t": "2026-12-14 01:54:08",
-   "title": "【富可敌国】之前免费组放了 Luna，这次把 GPT 绘图也加进来了，常规组支持大量生图欢迎体验。Gemini 4 稳定。新注册用户评论再送 ¥3"
   }
  ],
  "links": {
@@ -1430,6 +1462,9 @@
   "https://linux.do/t/topic/3383871": "1",
   "https://linux.do/t/topic/3383961": "1",
   "https://linux.do/t/topic/3383996": "1",
+  "https://linux.do/t/topic/3384027": "1",
+  "https://linux.do/t/topic/3384040": "1",
+  "https://linux.do/t/topic/3384054": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -1656,6 +1691,7 @@
   "https://meta.appinn.net/t/topic/99060": "1",
   "https://meta.appinn.net/t/topic/99099": "1",
   "https://meta.appinn.net/t/topic/99105": "1",
+  "https://meta.appinn.net/t/topic/99113": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
   "https://openai.com/index/ai-effect-on-freelance-work": "1",
@@ -3478,6 +3514,7 @@
   "linux.do-最新:0883840f5ca8": "如何疯狂消耗Gemini 20x 的 Task 额度？？？？是实在是用不完了、任务都做完了才消耗了周限的1%？？？？？",
   "linux.do-最新:08f647b53ad0": "注册WhatsApp无法发送验证码了",
   "linux.do-最新:091675e5a726": "gemini 今天突然问我要不要12月免费pro",
+  "linux.do-最新:0a89f40fe88f": "使用bybit支付成功白嫖了一个月的chatgpt team",
   "linux.do-最新:0abbbbe8b7a8": "刚注册的google账号就被送中了，给大家整个活，告诉google我是中国人，会让我改地址吗",
   "linux.do-最新:0e493a5f34ab": "Orca怎么感觉在偷用户的额度？？？？",
   "linux.do-最新:108cca6669f3": "佬们，咨询一下有没有免费的Windows和macOS应用发布签名的渠道？",
@@ -3646,6 +3683,7 @@
   "linux.do-最新:c7ff2e3d95c9": "今年下半年的羊毛有点多啊",
   "linux.do-最新:c9e3d129e1ca": "域名邮箱批量注册GPT Free账号会有什么风险",
   "linux.do-最新:c9fdec0c0ae6": "讲讲0 成本开通 Infini 虚拟卡，丝滑拿下 ChatGPT Team 首月免费",
+  "linux.do-最新:ca991bac6ca4": "实测，Gemini桌面端任务模式5小时额度仅仅是周额度的5%",
   "linux.do-最新:cb1c5ca36f64": "用Dot让OAI爆了277亿token 6.3 astra的金币",
   "linux.do-最新:cc46214318b6": "muse邮箱目前三个字母的还不少，免费用户可开",
   "linux.do-最新:ce5202b6d52b": "做了个免费AI模型雷达：每天自动扫 OpenRouter + OpenCode，哪些免费、哪些刚下架、哪些真的能调",
@@ -3712,6 +3750,7 @@
   "linux.do-福利羊毛板块:0a41761bc04d": "#【富可敌国 | orcai中转站】 重磅回归｜CCKiro & GPT 全线 0.5 倍率｜进群即送 $7",
   "linux.do-福利羊毛板块:0e8588e17101": "AI福利，GPT  6.3，速来使用",
   "linux.do-福利羊毛板块:0e9177c81249": "【福利】送五个500M动态IP测试，先到先得",
+  "linux.do-福利羊毛板块:0ebf92a65770": "NBAPI公益站 注册送10$ 不定时发兑换码 上一个贴子被抬走了 再发一个",
   "linux.do-福利羊毛板块:0f1d8e346f68": "GLM3亿token周末福利抓紧领啊",
   "linux.do-福利羊毛板块:0fed6609daa4": "众安银行lv2拼团，免费领实体卡、股票返现",
   "linux.do-福利羊毛板块:11a7b9998695": "鸟人站上了1214，额度不多，轻点蹬",
@@ -3990,6 +4029,7 @@
   "小众软件论坛:1b0bca860871": "【开发者自荐】Codex Reset Watch：Codex 额度重置的北京时间倒计时和网页提醒",
   "小众软件论坛:1b0f8ecdeae7": "【开发者自荐】致富模拟器：免费的A股K线训练工具，支持离线回放与模拟交易",
   "小众软件论坛:1b980a93af8f": "NodeWarden - 不用服务器，在 Cloudflare 上免费自建密码管理器【续】",
+  "小众软件论坛:1bc7cd715b83": "Epic 免费游戏 2026-12-18",
   "小众软件论坛:1ee8a478b9ea": "观辰阁：八字排盘、古籍研习网站，招募10位免费内测用户",
   "小众软件论坛:1f067523121b": "Magpie Pulse：把 Claude、Codex 等 AI 额度贴在屏幕边上",
   "小众软件论坛:1fbe6a73f4db": "〖开发者自荐〗Online Video Editor：免费在线剪辑，本地视频无需上传",

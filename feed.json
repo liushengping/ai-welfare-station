@@ -2,6 +2,48 @@
  "items": [
   {
    "ai": {
+    "amount": "1个月chatGPT team",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "bybit"
+   },
+   "d": "12-18 13:25",
+   "link": "https://linux.do/t/topic/3384040",
+   "t": "2026-12-18 05:39:40",
+   "title": "使用bybit支付成功白嫖了一个月的chatgpt team"
+  },
+  {
+   "ai": {
+    "amount": "10$",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "NBAPI"
+   },
+   "d": "12-18 13:23",
+   "link": "https://linux.do/t/topic/3384027",
+   "t": "2026-12-18 05:39:40",
+   "title": "NBAPI公益站 注册送10$ 不定时发兑换码 上一个贴子被抬走了 再发一个"
+  },
+  {
+   "ai": {
+    "amount": "5%周额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Gemini"
+   },
+   "d": "12-18 13:28",
+   "link": "https://linux.do/t/topic/3384054",
+   "t": "2026-12-18 05:39:40",
+   "title": "实测，Gemini桌面端任务模式5小时额度仅仅是周额度的5%"
+  },
+  {
+   "ai": {
     "amount": "16000 tokens",
     "deadline": null,
     "start": null,
@@ -797,48 +839,6 @@
    "link": "https://linux.do/t/topic/3357083",
    "t": "2026-12-14 02:53:17",
    "title": "【RelayRouter】留 ID 送最高价值人民币 50 元额度｜GPT-6.3 Astra 已上架，最高比 OpenAI 官方优惠 96% | 送 CDK 每日补量"
-  },
-  {
-   "ai": {
-    "amount": "$1体验金",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "富可敌国"
-   },
-   "d": "12-14 10:37",
-   "link": "https://linux.do/t/topic/3357052",
-   "t": "2026-12-14 02:38:49",
-   "title": "【富可敌国】【TeamoRouter】GPT 6.3 Astra 上线 TeamoRouter丨 低至 1.6 折，纯血不降智丨回帖即领$1体验金丨 SLA≥99.8% 可用于生产环境"
-  },
-  {
-   "ai": {
-    "amount": "12月免费pro",
-    "deadline": null,
-    "start": "2026-12-14 00:00",
-    "urgent": false,
-    "value": 100,
-    "vendor": "gemini"
-   },
-   "d": "12-14 10:15",
-   "link": "https://linux.do/t/topic/3356881",
-   "t": "2026-12-14 02:23:48",
-   "title": "gemini 今天突然问我要不要12月免费pro"
-  },
-  {
-   "ai": {
-    "amount": "GPT绘图",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "富可敌国"
-   },
-   "d": "12-14 09:49",
-   "link": "https://linux.do/t/topic/3356707",
-   "t": "2026-12-14 01:54:08",
-   "title": "【富可敌国】之前免费组放了 Luna，这次把 GPT 绘图也加进来了，常规组支持大量生图欢迎体验。Gemini 4 稳定。新注册用户评论再送 ¥3"
   }
  ]
 }
