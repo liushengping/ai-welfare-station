@@ -351,10 +351,40 @@
    "id": "linux.do-福利羊毛板块:d22472ab13c2",
    "link": "https://linux.do/t/topic/3387293",
    "title": "localhost.cc 加入PSL的免费二级域名"
+  },
+  {
+   "_age": 0.0014817344444444445,
+   "ai": {
+    "amount": "DeepSeek-V4.1-Flash, GLM-5.4",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "DeepSeek"
+   },
+   "date": "Fri, 18 Dec 2026 14:26:36 +0000",
+   "date_str": "12-18 22:26",
+   "id": "linux.do-福利羊毛板块:6caf84d8bb8d",
+   "link": "https://linux.do/t/topic/3387356",
+   "title": "免费DeepSeek-V4.1-Flash-1214、GLM-5.4"
   }
  ],
  "digest_date": "2026-12-18",
  "feed": [
+  {
+   "ai": {
+    "amount": "DeepSeek-V4.1-Flash, GLM-5.4",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "DeepSeek"
+   },
+   "d": "12-18 22:26",
+   "link": "https://linux.do/t/topic/3387356",
+   "t": "2026-12-18 14:29:42",
+   "title": "免费DeepSeek-V4.1-Flash-1214、GLM-5.4"
+  },
   {
    "ai": {
     "amount": "免费二级域名",
@@ -1180,20 +1210,6 @@
    "link": "https://meta.appinn.net/t/topic/98783",
    "t": "2026-12-15 09:52:37",
    "title": "【开发者自荐】牌友迹：微信小程序打牌记分、管筹码，送 3 个月会员"
-  },
-  {
-   "ai": {
-    "amount": "共享额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "OpenAI"
-   },
-   "d": "12-15 12:04",
-   "link": "https://meta.appinn.net/t/topic/98773",
-   "t": "2026-12-15 09:52:37",
-   "title": "OpenAI 现已合并 Chat 与 Work，两者共享额度"
   }
  ],
  "links": {
@@ -1789,6 +1805,7 @@
   "https://linux.do/t/topic/3387200": "1",
   "https://linux.do/t/topic/3387216": "1",
   "https://linux.do/t/topic/3387293": "1",
+  "https://linux.do/t/topic/3387356": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4252,6 +4269,7 @@
   "linux.do-福利羊毛板块:6af76bf96c8d": "领今日最大份羊毛-虾蹬联合国全球至尊版 1000份",
   "linux.do-福利羊毛板块:6b0155a97d49": "Solare 免费领服务器",
   "linux.do-福利羊毛板块:6c4cdad60dad": "Firefox火狐浏览器内置免费VPN更新支持无限流量",
+  "linux.do-福利羊毛板块:6caf84d8bb8d": "免费DeepSeek-V4.1-Flash-1214、GLM-5.4",
   "linux.do-福利羊毛板块:6d9194fa10f1": "【快跑AI】 Qwen Audio 系列多款音频模型 72 折 已上线 注册送10$",
   "linux.do-福利羊毛板块:70172dfd0ad8": "【富可敌国】回帖送 1,000 万 Token（晒实测图再送 5,000 万）：国产大厂直供 128K+ 实测前缀保留 99.98%，防吞缓存",
   "linux.do-福利羊毛板块:71b8a508f47f": "送两条 ISP，美国的，需要的私聊我就行～",

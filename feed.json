@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "DeepSeek-V4.1-Flash, GLM-5.4",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "DeepSeek"
+   },
+   "d": "12-18 22:26",
+   "link": "https://linux.do/t/topic/3387356",
+   "t": "2026-12-18 14:29:42",
+   "title": "免费DeepSeek-V4.1-Flash-1214、GLM-5.4"
+  },
+  {
+   "ai": {
     "amount": "免费二级域名",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://meta.appinn.net/t/topic/98783",
    "t": "2026-12-15 09:52:37",
    "title": "【开发者自荐】牌友迹：微信小程序打牌记分、管筹码，送 3 个月会员"
-  },
-  {
-   "ai": {
-    "amount": "共享额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "OpenAI"
-   },
-   "d": "12-15 12:04",
-   "link": "https://meta.appinn.net/t/topic/98773",
-   "t": "2026-12-15 09:52:37",
-   "title": "OpenAI 现已合并 Chat 与 Work，两者共享额度"
   }
  ]
 }
