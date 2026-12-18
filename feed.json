@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费二级域名",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "localhost.cc"
+   },
+   "d": "12-18 22:12",
+   "link": "https://linux.do/t/topic/3387293",
+   "t": "2026-12-18 14:18:23",
+   "title": "localhost.cc 加入PSL的免费二级域名"
+  },
+  {
+   "ai": {
     "amount": "《碧海黑帆》豪华版",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://meta.appinn.net/t/topic/98773",
    "t": "2026-12-15 09:52:37",
    "title": "OpenAI 现已合并 Chat 与 Work，两者共享额度"
-  },
-  {
-   "ai": {
-    "amount": "免费使用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "free.upscaler.video"
-   },
-   "d": "",
-   "link": "https://free.upscaler.video/zh/",
-   "t": "2026-12-15 09:52:37",
-   "title": "https://free.upscaler.video/zh/"
   }
  ]
 }

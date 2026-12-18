@@ -335,10 +335,40 @@
    "id": "linux.do-福利羊毛板块:cc42b3ce12e9",
    "link": "https://linux.do/t/topic/3387200",
    "title": "Epic 免费游戏《碧海黑帆》豪华版"
+  },
+  {
+   "_age": 0.003435123923611111,
+   "ai": {
+    "amount": "免费二级域名",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "localhost.cc"
+   },
+   "date": "Fri, 18 Dec 2026 14:12:31 +0000",
+   "date_str": "12-18 22:12",
+   "id": "linux.do-福利羊毛板块:d22472ab13c2",
+   "link": "https://linux.do/t/topic/3387293",
+   "title": "localhost.cc 加入PSL的免费二级域名"
   }
  ],
  "digest_date": "2026-12-18",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费二级域名",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "localhost.cc"
+   },
+   "d": "12-18 22:12",
+   "link": "https://linux.do/t/topic/3387293",
+   "t": "2026-12-18 14:18:23",
+   "title": "localhost.cc 加入PSL的免费二级域名"
+  },
   {
    "ai": {
     "amount": "《碧海黑帆》豪华版",
@@ -1164,20 +1194,6 @@
    "link": "https://meta.appinn.net/t/topic/98773",
    "t": "2026-12-15 09:52:37",
    "title": "OpenAI 现已合并 Chat 与 Work，两者共享额度"
-  },
-  {
-   "ai": {
-    "amount": "免费使用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "free.upscaler.video"
-   },
-   "d": "",
-   "link": "https://free.upscaler.video/zh/",
-   "t": "2026-12-15 09:52:37",
-   "title": "https://free.upscaler.video/zh/"
   }
  ],
  "links": {
@@ -1772,6 +1788,7 @@
   "https://linux.do/t/topic/3387146": "1",
   "https://linux.do/t/topic/3387200": "1",
   "https://linux.do/t/topic/3387216": "1",
+  "https://linux.do/t/topic/3387293": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4342,6 +4359,7 @@
   "linux.do-福利羊毛板块:d1f41211a1d5": "华为云白嫖5个月新加坡 VPS 能做什么？",
   "linux.do-福利羊毛板块:d2169ec42b29": "google赠送每月$10",
   "linux.do-福利羊毛板块:d21816e6de91": "【富可敌国】CUN.AI L站账号注册的登录每天领 $0.50，会员并发升级，首充再送 50%，首充 $66 拿下 GPT，Claude 套餐，累计 $200 额度 | 低至3.3折！内附300张兑换码！",
+  "linux.do-福利羊毛板块:d22472ab13c2": "localhost.cc 加入PSL的免费二级域名",
   "linux.do-福利羊毛板块:d2acd1be33b5": "支付宝国模token 1000Credit 额度",
   "linux.do-福利羊毛板块:d38fe2399213": "免费ds10.17（11.15 16：）网站半宕机",
   "linux.do-福利羊毛板块:d567ce0d16e3": "腾讯羊毛，1小时左右100元，18号结束",
