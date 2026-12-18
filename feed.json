@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "1个月试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "ChatGPT"
+   },
+   "d": "12-18 16:46",
+   "link": "https://linux.do/t/topic/3385576",
+   "t": "2026-12-18 08:51:41",
+   "title": "Chatgpt 免费试用一个月"
+  },
+  {
+   "ai": {
     "amount": "免费小工具",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3361048",
    "t": "2026-12-14 12:30:52",
    "title": "白嫖DeepSeek-V4.1-Flash-1214"
-  },
-  {
-   "ai": {
-    "amount": "muse20亿token",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 90,
-    "vendor": "无"
-   },
-   "d": "12-14 15:37",
-   "link": "https://linux.do/t/topic/3359144",
-   "t": "2026-12-14 12:01:21",
-   "title": "今天继续【抽奖】muse20亿token"
   }
  ]
 }

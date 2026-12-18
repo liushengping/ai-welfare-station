@@ -159,10 +159,40 @@
    "id": "小众软件论坛:9bbc3a745aef",
    "link": "https://meta.appinn.net/t/topic/99138",
    "title": "【开源自荐】FastDelete：专治 Windows 删大文件夹卡半天的免费小工具"
+  },
+  {
+   "_age": 0.003305564884259259,
+   "ai": {
+    "amount": "1个月试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "ChatGPT"
+   },
+   "date": "Fri, 18 Dec 2026 08:46:08 +0000",
+   "date_str": "12-18 16:46",
+   "id": "linux.do-最新:796d05c49339",
+   "link": "https://linux.do/t/topic/3385576",
+   "title": "Chatgpt 免费试用一个月"
   }
  ],
  "digest_date": "2026-12-18",
  "feed": [
+  {
+   "ai": {
+    "amount": "1个月试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "ChatGPT"
+   },
+   "d": "12-18 16:46",
+   "link": "https://linux.do/t/topic/3385576",
+   "t": "2026-12-18 08:51:41",
+   "title": "Chatgpt 免费试用一个月"
+  },
   {
    "ai": {
     "amount": "免费小工具",
@@ -988,20 +1018,6 @@
    "link": "https://linux.do/t/topic/3361048",
    "t": "2026-12-14 12:30:52",
    "title": "白嫖DeepSeek-V4.1-Flash-1214"
-  },
-  {
-   "ai": {
-    "amount": "muse20亿token",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 90,
-    "vendor": "无"
-   },
-   "d": "12-14 15:37",
-   "link": "https://linux.do/t/topic/3359144",
-   "t": "2026-12-14 12:01:21",
-   "title": "今天继续【抽奖】muse20亿token"
   }
  ],
  "links": {
@@ -1566,6 +1582,8 @@
   "https://linux.do/t/topic/3385345": "1",
   "https://linux.do/t/topic/3385422": "1",
   "https://linux.do/t/topic/3385438": "1",
+  "https://linux.do/t/topic/3385576": "1",
+  "https://linux.do/t/topic/3385617": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3626,6 +3644,7 @@
   "linux.do-最新:0a89f40fe88f": "使用bybit支付成功白嫖了一个月的chatgpt team",
   "linux.do-最新:0abbbbe8b7a8": "刚注册的google账号就被送中了，给大家整个活，告诉google我是中国人，会让我改地址吗",
   "linux.do-最新:0e493a5f34ab": "Orca怎么感觉在偷用户的额度？？？？",
+  "linux.do-最新:0f6ba47bbd47": "【开源分享】给佬推荐我平时在mac上用的全免费4MB多的typeless ai语音输入法工具-Tarobird Voice-清语。",
   "linux.do-最新:108cca6669f3": "佬们，咨询一下有没有免费的Windows和macOS应用发布签名的渠道？",
   "linux.do-最新:11232f70fb8a": "GPT是不是又砍额度了?pro200只有 864.50了",
   "linux.do-最新:12498021c08d": "codex额度为什么消耗这么快？看看你的缓存命中吧。",
@@ -3722,6 +3741,7 @@
   "linux.do-最新:759f50946091": "AGY 额度持续下降，怎么回事？",
   "linux.do-最新:76ad903eb061": "6.2 Astra发布了，会重置额度吗",
   "linux.do-最新:78c0a879b340": "codex 旧推理 token 计算重复导致提前压缩",
+  "linux.do-最新:796d05c49339": "Chatgpt 免费试用一个月",
   "linux.do-最新:7d915a797985": "ds1214的token效率怎么样",
   "linux.do-最新:8021554742d2": "大佬们 那个 ai 模型能做视频啊 我找好多免费都不行啊",
   "linux.do-最新:807a197a2f54": "越来越多的苏格兰年轻人申领残疾福利金",
