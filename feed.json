@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费 PDF 编辑器 Darkline",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "OpenCode 母公司"
+   },
+   "d": "12-18 23:12",
+   "link": "https://www.ithome.com/1/044/339.htm",
+   "t": "2026-12-18 15:25:02",
+   "title": "OpenCode 母公司推出开源免费 PDF 编辑器 Darkline：基于 Rust 开发，支持 Windows、macOS 多平台"
+  },
+  {
+   "ai": {
     "amount": "5小时",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://www.ithome.com/1/043/130.htm",
    "t": "2026-12-16 15:44:58",
    "title": "单请求 1321 Token/s，清程极智首发华为昇腾 950DT + DeepSeek-V4.1-Flash 超高速推理方案"
-  },
-  {
-   "ai": {
-    "amount": "Gemini Live高级功能",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "谷歌"
-   },
-   "d": "12-15 23:03",
-   "link": "https://www.ithome.com/1/042/492.htm",
-   "t": "2026-12-15 15:21:40",
-   "title": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作"
   }
  ]
 }

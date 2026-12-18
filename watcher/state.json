@@ -383,10 +383,40 @@
    "id": "linux.do-最新:b0f699a26708",
    "link": "https://linux.do/t/topic/3387447",
    "title": "plus 5 小时额度砍成啥样了，3 倍取消了吗"
+  },
+  {
+   "_age": 0.007742228043981481,
+   "ai": {
+    "amount": "免费 PDF 编辑器 Darkline",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "OpenCode 母公司"
+   },
+   "date": "Fri, 18 Dec 2026 15:12:55 GMT",
+   "date_str": "12-18 23:12",
+   "id": "IT之家:ccc1f30e0aa0",
+   "link": "https://www.ithome.com/1/044/339.htm",
+   "title": "OpenCode 母公司推出开源免费 PDF 编辑器 Darkline：基于 Rust 开发，支持 Windows、macOS 多平台"
   }
  ],
  "digest_date": "2026-12-18",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费 PDF 编辑器 Darkline",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "OpenCode 母公司"
+   },
+   "d": "12-18 23:12",
+   "link": "https://www.ithome.com/1/044/339.htm",
+   "t": "2026-12-18 15:25:02",
+   "title": "OpenCode 母公司推出开源免费 PDF 编辑器 Darkline：基于 Rust 开发，支持 Windows、macOS 多平台"
+  },
   {
    "ai": {
     "amount": "5小时",
@@ -1212,20 +1242,6 @@
    "link": "https://www.ithome.com/1/043/130.htm",
    "t": "2026-12-16 15:44:58",
    "title": "单请求 1321 Token/s，清程极智首发华为昇腾 950DT + DeepSeek-V4.1-Flash 超高速推理方案"
-  },
-  {
-   "ai": {
-    "amount": "Gemini Live高级功能",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "谷歌"
-   },
-   "d": "12-15 23:03",
-   "link": "https://www.ithome.com/1/042/492.htm",
-   "t": "2026-12-15 15:21:40",
-   "title": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作"
   }
  ],
  "links": {
@@ -2961,6 +2977,7 @@
   "https://www.ithome.com/1/044/241.htm": "1",
   "https://www.ithome.com/1/044/304.htm": "1",
   "https://www.ithome.com/1/044/322.htm": "1",
+  "https://www.ithome.com/1/044/339.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3681,6 +3698,7 @@
   "IT之家:cc65a050898c": "谷歌宣布免费升级 Google Fi 超级网络：Pixel 9 系列支持双 5G 网络自动切换和数百万 Wi-Fi 热点",
   "IT之家:ccb23bb79055": "R 星再次向《GTA6》推送游戏更新补丁：版本号 1.002.001，体积 602.5MB",
   "IT之家:ccb612d0eec4": "上汽大众“超能纯电 SUV”ID. ERA 5X 上市，限时 9.99 万-13.99 万元",
+  "IT之家:ccc1f30e0aa0": "OpenCode 母公司推出开源免费 PDF 编辑器 Darkline：基于 Rust 开发，支持 Windows、macOS 多平台",
   "IT之家:cce8a97f25ba": "AMD CES 2027 发布活动定档当地时间 1 月 5 日 10:00",
   "IT之家:ce025dcd2e08": "荣耀与中国移动联合首发 Token 套餐：169 元 / 月起，能用话费支付",
   "IT之家:ce037fe4e4bf": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作",
