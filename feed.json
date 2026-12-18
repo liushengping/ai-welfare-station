@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "0.01倍率gpt补偿",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "飓星API"
+   },
+   "d": "12-18 21:36",
+   "link": "https://linux.do/t/topic/3387146",
+   "t": "2026-12-18 13:39:41",
+   "title": "【富可敌国】飓星API 此帖认错+赔偿，遇到问题绝不推诿。5000元差价补偿+500亿0.01倍率gpt补偿。只求诚信经营，长期发展；欢迎所有用户的监督，也欢迎诚信优质的供应商入驻；顶帖送5刀，欢迎大家来体验"
+  },
+  {
+   "ai": {
     "amount": "鸡蛋",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3362261",
    "t": "2026-12-14 17:05:25",
    "title": "Google AI 学生 12 个月免费试用已生效，请问现在就能取消订阅吗？还是等快到期？"
-  },
-  {
-   "ai": {
-    "amount": "0-Token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "linux.do"
-   },
-   "d": "12-14 23:54",
-   "link": "https://linux.do/t/topic/3362039",
-   "t": "2026-12-14 16:07:58",
-   "title": "免费 .com 白嫖成功"
   }
  ]
 }
