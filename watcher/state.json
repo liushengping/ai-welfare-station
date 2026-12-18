@@ -175,10 +175,84 @@
    "id": "linux.do-最新:796d05c49339",
    "link": "https://linux.do/t/topic/3385576",
    "title": "Chatgpt 免费试用一个月"
+  },
+  {
+   "_age": 0.03970700913194444,
+   "ai": {
+    "amount": "credit",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "chatgpt"
+   },
+   "date": "Fri, 18 Dec 2026 09:18:10 +0000",
+   "date_str": "12-18 17:18",
+   "id": "linux.do-福利羊毛板块:b459c3ea1b0a",
+   "link": "https://linux.do/t/topic/3385851",
+   "title": "chatgpt安装插件获得credit"
+  },
+  {
+   "_age": 0.03543909104166666,
+   "ai": {
+    "amount": "免费系统",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 5,
+    "vendor": "在线客服系统"
+   },
+   "date": "Fri, 18 Dec 2026 09:24:21 +0000",
+   "date_str": "12-18 17:24",
+   "id": "小众软件论坛:edaa900cab34",
+   "link": "https://meta.appinn.net/t/topic/99152",
+   "title": "给你的项目接个免费在线客服系统"
   }
  ],
  "digest_date": "2026-12-18",
  "feed": [
+  {
+   "ai": {
+    "amount": "credit",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "chatgpt"
+   },
+   "d": "12-18 17:18",
+   "link": "https://linux.do/t/topic/3385851",
+   "t": "2026-12-18 10:17:10",
+   "title": "chatgpt安装插件获得credit"
+  },
+  {
+   "ai": {
+    "amount": "免费试用",
+    "deadline": "2026-12-18",
+    "start": "2026-12-18",
+    "urgent": true,
+    "value": 5,
+    "vendor": "gpt plus"
+   },
+   "d": "12-18 17:03",
+   "link": "https://linux.do/t/topic/3385736",
+   "t": "2026-12-18 10:17:10",
+   "title": "gpt plus免费试用1218依旧健在，高风险ip操作gpt免费试用"
+  },
+  {
+   "ai": {
+    "amount": "免费系统",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 5,
+    "vendor": "在线客服系统"
+   },
+   "d": "12-18 17:24",
+   "link": "https://meta.appinn.net/t/topic/99152",
+   "t": "2026-12-18 10:17:10",
+   "title": "给你的项目接个免费在线客服系统"
+  },
   {
    "ai": {
     "amount": "1个月试用",
@@ -976,48 +1050,6 @@
    "link": "https://meta.appinn.net/t/topic/98725",
    "t": "2026-12-14 13:30:06",
    "title": "【开发者自荐】爪爪有记：免费、本地存储的养宠记录小程序"
-  },
-  {
-   "ai": {
-    "amount": "教师免费套餐",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "豆包"
-   },
-   "d": "12-14 21:01",
-   "link": "https://linux.do/t/topic/3361234",
-   "t": "2026-12-14 13:15:02",
-   "title": "豆包教师免费套餐可薅"
-  },
-  {
-   "ai": {
-    "amount": "10天会员",
-    "deadline": "2026-12-24 23:59",
-    "start": "2026-12-14 00:00",
-    "urgent": true,
-    "value": 20,
-    "vendor": "WPS"
-   },
-   "d": "12-14 20:18",
-   "link": "https://linux.do/t/topic/3361028",
-   "t": "2026-12-14 12:30:52",
-   "title": "薅羊毛，十天WPS大会员，已经没了"
-  },
-  {
-   "ai": {
-    "amount": "V4.1-Flash",
-    "deadline": "2026-12-14 23:59",
-    "start": "2026-12-14 00:00",
-    "urgent": true,
-    "value": 10,
-    "vendor": "DeepSeek"
-   },
-   "d": "12-14 20:22",
-   "link": "https://linux.do/t/topic/3361048",
-   "t": "2026-12-14 12:30:52",
-   "title": "白嫖DeepSeek-V4.1-Flash-1214"
   }
  ],
  "links": {
@@ -1584,6 +1616,9 @@
   "https://linux.do/t/topic/3385438": "1",
   "https://linux.do/t/topic/3385576": "1",
   "https://linux.do/t/topic/3385617": "1",
+  "https://linux.do/t/topic/3385630": "1",
+  "https://linux.do/t/topic/3385736": "1",
+  "https://linux.do/t/topic/3385851": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -1812,6 +1847,7 @@
   "https://meta.appinn.net/t/topic/99105": "1",
   "https://meta.appinn.net/t/topic/99113": "1",
   "https://meta.appinn.net/t/topic/99138": "1",
+  "https://meta.appinn.net/t/topic/99152": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
   "https://openai.com/index/ai-effect-on-freelance-work": "1",
@@ -2704,6 +2740,11 @@
   "https://www.ithome.com/1/043/936.htm": "1",
   "https://www.ithome.com/1/044/142.htm": "1",
   "https://www.ithome.com/1/044/148.htm": "1",
+  "https://www.ithome.com/1/044/158.htm": "1",
+  "https://www.ithome.com/1/044/167.htm": "1",
+  "https://www.ithome.com/1/044/196.htm": "1",
+  "https://www.ithome.com/1/044/199.htm": "1",
+  "https://www.ithome.com/1/044/217.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2784,11 +2825,13 @@
   "IT之家:0caddca5614d": "宝马将为 11 月 1 日前生产的多款 2027 款车型免费延长两年脱手驾驶辅助服务，以弥补选装差价",
   "IT之家:0cb3d0ea9494": "微软 Win11 26H1 推送 28120.3302 预览版：开始菜单可调大小等",
   "IT之家:0cd79ad9e8ea": "吉利全新帝豪向上系列车型上市：FlymeAuto2，限时感恩价 5.99 万元起",
+  "IT之家:0d092b7fe8fe": "123 云盘联合创始人致信用户：免费用户基础服务继续保留，在变化中寻找长久运营的平衡点",
   "IT之家:0d22bec7a9b5": "微软为新版 Outlook 新增发送前自动拼写检查功能，经典版添加更多 Copilot 功能",
   "IT之家:0d7bedc509b1": "V社详解 Steam 新品节游戏推荐机制：活动刚开始时随机展示，算法会在两天后启用",
   "IT之家:0d7eb3fa2a1d": "vivo OriginOS 7 近期升级计划公布：悬浮控件、相机界面，本月起分批推送",
   "IT之家:0debeaba975f": "微软 Win11 向部分英特尔 NUC 迷你电脑推送问题驱动，Defender 直接报警",
   "IT之家:0e09866c57fb": "吉利远程星享 M7E 车型上市：限时 11.39 万元，续航 465km 首搭金砖致远电池",
+  "IT之家:0e3586267920": "因高田产品安全隐患，丰田中国召回部分进口雷克萨斯 GX460、IS250 等车型并免费更换空气囊气体发生器",
   "IT之家:0e48ffe0d16e": "腾讯混元：Hy4 系列模型单日 Tokens 调用量首次突破 100 万亿",
   "IT之家:0e651027c902": "比头发丝还细：超细神经探针 Neuropixels 已用于人类大脑研究，首次记录语言刺激下的神经元活动",
   "IT之家:0f30e0f34134": "IBM 将举办系列活动，加速企业后量子密码迁移",
@@ -3429,6 +3472,7 @@
   "IT之家:cf9e5719ab56": "Epic 喜加一：《浮游世界》游戏免费领取",
   "IT之家:d0ab195d3ed8": "豆包工作个人版取消 5 小时额度限制",
   "IT之家:d122821c77d8": "吉利银河战舰 700 上市 12 分钟定单突破 1 万台，新车限时焕新价 16.98 万元起",
+  "IT之家:d135234363d9": "OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案",
   "IT之家:d152e5e70de4": "酷态科 10 号 / 15 号电能基站第三轮 OTA 陆续推送，新增功率界面主题切换、识别 iPhone 18/Duo 等",
   "IT之家:d157c2b87440": "Epic 喜加一：益智问答游戏《Quiztopia : The Ultimate Trivia》免费领",
   "IT之家:d1b16955d388": "小米推出 1999 元米家净水器 3 1600 新品：7 年长效 RO，预售送养生壶",
@@ -3442,6 +3486,7 @@
   "IT之家:d4d52720f18a": "苹果优质售后新案例：免费为 6 年旧款 MacBook Air 升级 M5 新款",
   "IT之家:d539c7ccf31d": "投票：苹果 iOS 27 正式版更新推送，你升级了吗？还满意吗？",
   "IT之家:d5912f0c2b05": "豆包工作接入 DeepSeek V4.1 Flash、Kimi K3.1 Pro 等第三方模型，同步上线额度消耗倍率与限时优惠",
+  "IT之家:d5a75831d249": "上汽大众傅强：智驾确实有成本，选择“免费 + 普惠 + 兜底”，目前不单独收取软件服务费",
   "IT之家:d5d821da8b19": "广汽传祺越 7 两驱激光雷达版上市：1.1 米贯穿屏、1.9 米纯平大床，限时权益价 18.78 万元",
   "IT之家:d5e2ce78c7d2": "欣旺达：全固态电池已完成产品方案与工艺验证，目前正在对接客户开展送样测试",
   "IT之家:d6db9aadd74a": "外媒整理 Epic 游戏商城数据，预测 2026 年度冬季假日免费游戏“每日喜加一”作品类型详情",
@@ -3521,6 +3566,7 @@
   "IT之家:ec8036276969": "iPhone“地震预警”来了：苹果 iOS 27.3 新增中国公共预警系统的警报推送，含地震、台风等",
   "IT之家:ec97a7676b64": "微信鸿蒙电脑版 App 发布 4.1.13.4 版本邀测升级，已支持图片视频发送后可合并展示等功能",
   "IT之家:ecbf1ffdf7c1": "嫦娥六号月壤样本研究发现月球液态水活动痕迹",
+  "IT之家:ecfe9661efc1": "《Fate/EXTRA Record》免费体验版上线，正式版 2027 年 1 月 28 日发行",
   "IT之家:ed025ac21107": "苹果 iOS / iPadOS 27.2 开发者预览版 Beta 4 发布，同步推送第 3 个公测版",
   "IT之家:ed0c5a549ca2": "全球首架空地互联版 C919 大飞机入列东航，万米高空免费上网",
   "IT之家:ed84f8ff08fb": "微软发布 Win11 Beta / Experimental / RP 多版本预览版：含 28020.3532 等多版本推送",
@@ -3946,6 +3992,7 @@
   "linux.do-福利羊毛板块:36d7b5c3e8a9": "开源项目可以白嫖GPT-6.3 Astra 6 个月?",
   "linux.do-福利羊毛板块:373f730ba31d": "【RelayRouter】claude Opus 5.5 低至 1 折起、GPT-6 Astra 4 折｜ 旗舰模型价格表，新人留 ID 送 ¥3.5",
   "linux.do-福利羊毛板块:38e48468da0c": "【YesCode】双11团队套餐永久降价，订阅套餐折上加折，PayGo 折扣包限时开售。",
+  "linux.do-福利羊毛板块:39e3b3df5929": "gpt plus免费试用1218依旧健在，高风险ip操作gpt免费试用",
   "linux.do-福利羊毛板块:39f610c62424": "vercel提供免费deepseek search与fetch",
   "linux.do-福利羊毛板块:3ad399be00e8": "送些claude账号",
   "linux.do-福利羊毛板块:3c624cfbde46": "neoheberg v6免费鸡",
@@ -4042,6 +4089,7 @@
   "linux.do-福利羊毛板块:8b64d73674c4": "如果你是很早一批的谷歌学生认证，现在请检查你的邮箱。继续免费一年",
   "linux.do-福利羊毛板块:8c1ed427b3bf": "（十七公益）17号free生图GPT 2w+",
   "linux.do-福利羊毛板块:8db36adb111d": "【富可敌国】中转站VelaMost双十一钜惠！佬友注册即送$2 评论ID再送$5 加群再送$2！充50送50，充100送100！支持对公",
+  "linux.do-福利羊毛板块:90b0ddf568fd": "海南的发票抽奖活动又开始了",
   "linux.do-福利羊毛板块:91235903a197": "【富可敌国】【抽奖中！】【TPSRouter】爽蹬一整天！6.3astra 上线 × Astra专享 0.1x｜回帖抽 10 刀 API 额度",
   "linux.do-福利羊毛板块:91a2f36f1d67": "智谱7天GLM coding Plan的体验卡，感兴趣可以领取一下哦",
   "linux.do-福利羊毛板块:91f157db22ac": "Cline快到期了 免费分享 已上hub deepseek-v4.1-flash-1017",
@@ -4076,6 +4124,7 @@
   "linux.do-福利羊毛板块:ae94c67be360": "已失效 免费1个月vps",
   "linux.do-福利羊毛板块:af854df84f52": "【RelayFor】6Luna不限量，不降汁免费压测",
   "linux.do-福利羊毛板块:b02bf935dcd2": "【RelayFor】我免费辣",
+  "linux.do-福利羊毛板块:b459c3ea1b0a": "chatgpt安装插件获得credit",
   "linux.do-福利羊毛板块:b5de7ffca769": "14号Free生图GPT （剩余1.5w+额度）",
   "linux.do-福利羊毛板块:b663eeaf7867": "中国移动羊毛",
   "linux.do-福利羊毛板块:b6bcfcc93832": "中国移动羊毛,年度通信人设福利,至少5张流量或者话费卷,什么卷都有,看运气了",
@@ -4366,6 +4415,7 @@
   "小众软件论坛:eae0c39bb8df": "赛博领鸡蛋加餐：E 宝一口气送 13 款小游戏，11 月 9 日凌晨截止",
   "小众软件论坛:eb22e355854f": "《你的城来》（Your City Coming）：每天随机收集全世界的城市的免费 Steam 游戏",
   "小众软件论坛:eb864fc5cf0f": "【开发者自荐】nopaywall：整理免费 AI 额度、免费 API 和付费工具替代品的目录",
+  "小众软件论坛:edaa900cab34": "给你的项目接个免费在线客服系统",
   "小众软件论坛:ee507d32d36f": "开发者自荐｜小巧工具箱：让日常的小需求更容易处理。评论区送码欢迎下载体验！",
   "小众软件论坛:ee747547a9d1": "【开发者自荐】账号星图 Atlas：记清每个邮箱、手机号注册和绑定了哪些 App，网页 + iOS + 安卓三端开源免费",
   "小众软件论坛:eeb71889c41f": "【开发者自荐】不想给 UU 远程开会员？BiuBiuDesk：近百台服务器免费，4K 60 帧也免费",
