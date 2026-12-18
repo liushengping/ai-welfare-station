@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "1个月",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "ChatGPT"
+   },
+   "d": "12-18 20:50",
+   "link": "https://linux.do/t/topic/3386958",
+   "t": "2026-12-18 12:55:02",
+   "title": "chatgpt免费试用一个月plus，付款失败"
+  },
+  {
+   "ai": {
     "amount": "免费API/模型",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3362026",
    "t": "2026-12-14 15:53:30",
    "title": "ChatGpt Free账号100个，先到先得"
-  },
-  {
-   "ai": {
-    "amount": "额度不多",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 50,
-    "vendor": "linux.do"
-   },
-   "d": "12-14 23:53",
-   "link": "https://linux.do/t/topic/3362036",
-   "t": "2026-12-14 15:53:30",
-   "title": "鸟人站上了1214，额度不多，轻点蹬"
   }
  ]
 }

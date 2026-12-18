@@ -277,6 +277,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "1个月",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "ChatGPT"
+   },
+   "d": "12-18 20:50",
+   "link": "https://linux.do/t/topic/3386958",
+   "t": "2026-12-18 12:55:02",
+   "title": "chatgpt免费试用一个月plus，付款失败"
+  },
+  {
+   "ai": {
     "amount": "免费API/模型",
     "deadline": null,
     "start": null,
@@ -1100,20 +1114,6 @@
    "link": "https://linux.do/t/topic/3362026",
    "t": "2026-12-14 15:53:30",
    "title": "ChatGpt Free账号100个，先到先得"
-  },
-  {
-   "ai": {
-    "amount": "额度不多",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 50,
-    "vendor": "linux.do"
-   },
-   "d": "12-14 23:53",
-   "link": "https://linux.do/t/topic/3362036",
-   "t": "2026-12-14 15:53:30",
-   "title": "鸟人站上了1214，额度不多，轻点蹬"
   }
  ],
  "links": {
@@ -1700,6 +1700,8 @@
   "https://linux.do/t/topic/3386826": "1",
   "https://linux.do/t/topic/3386882": "1",
   "https://linux.do/t/topic/3386914": "1",
+  "https://linux.do/t/topic/3386957": "1",
+  "https://linux.do/t/topic/3386958": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3777,6 +3779,7 @@
   "linux.do-最新:04638cfa6b6e": "每周工作完还有剩余的Codex额度，请教怎么不浪费",
   "linux.do-最新:04a2d13a27c1": "Siri ai经常报告额度不足，原因可能是ip不干净导致风控？",
   "linux.do-最新:053a936a7046": "求助，我自己搞了一个公益站的gpt free的池子",
+  "linux.do-最新:05beacdb152d": "chatgpt免费试用一个月plus，付款失败",
   "linux.do-最新:074a574a9dad": "Tibo送pro",
   "linux.do-最新:08195f88e6b9": "muse生成视频额度从每天重置变成7天了",
   "linux.do-最新:0883840f5ca8": "如何疯狂消耗Gemini 20x 的 Task 额度？？？？是实在是用不完了、任务都做完了才消耗了周限的1%？？？？？",
@@ -3859,6 +3862,7 @@
   "linux.do-最新:5b65ae5e936c": "还有福利站可以去吗",
   "linux.do-最新:5b70166f818b": "券商万一免五开户！【联名】[Sidrune AI中转站]低至0.13/刀，评论留id送额度！新老用户都送！",
   "linux.do-最新:5cd3602f5587": "magpie不显示agy额度了，大家现在用的啥？",
+  "linux.do-最新:5e7e72728688": "理论上ChatGPT可以无限白嫖？",
   "linux.do-最新:5ec21ed1ede3": "微软发布的token消耗优化插件TokenEconomizer有佬体验过吗",
   "linux.do-最新:5ed1eb882bc0": "关于sub2上GPT6.3 astra额度",
   "linux.do-最新:5f11ddac8d42": "gemini的team额度有点离谱了，太恐怖了",
