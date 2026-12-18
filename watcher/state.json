@@ -319,10 +319,40 @@
    "id": "linux.do-福利羊毛板块:94b4c77c452c",
    "link": "https://linux.do/t/topic/3387146",
    "title": "【富可敌国】飓星API 此帖认错+赔偿，遇到问题绝不推诿。5000元差价补偿+500亿0.01倍率gpt补偿。只求诚信经营，长期发展；欢迎所有用户的监督，也欢迎诚信优质的供应商入驻；顶帖送5刀，欢迎大家来体验"
+  },
+  {
+   "_age": 0.002860098576388889,
+   "ai": {
+    "amount": "《碧海黑帆》豪华版",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Epic"
+   },
+   "date": "Fri, 18 Dec 2026 13:51:13 +0000",
+   "date_str": "12-18 21:51",
+   "id": "linux.do-福利羊毛板块:cc42b3ce12e9",
+   "link": "https://linux.do/t/topic/3387200",
+   "title": "Epic 免费游戏《碧海黑帆》豪华版"
   }
  ],
  "digest_date": "2026-12-18",
  "feed": [
+  {
+   "ai": {
+    "amount": "《碧海黑帆》豪华版",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Epic"
+   },
+   "d": "12-18 21:51",
+   "link": "https://linux.do/t/topic/3387200",
+   "t": "2026-12-18 13:55:41",
+   "title": "Epic 免费游戏《碧海黑帆》豪华版"
+  },
   {
    "ai": {
     "amount": "0.01倍率gpt补偿",
@@ -1148,20 +1178,6 @@
    "link": "https://free.upscaler.video/zh/",
    "t": "2026-12-15 09:52:37",
    "title": "https://free.upscaler.video/zh/"
-  },
-  {
-   "ai": {
-    "amount": "12个月免费试用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Google AI"
-   },
-   "d": "12-15 00:53",
-   "link": "https://linux.do/t/topic/3362261",
-   "t": "2026-12-14 17:05:25",
-   "title": "Google AI 学生 12 个月免费试用已生效，请问现在就能取消订阅吗？还是等快到期？"
   }
  ],
  "links": {
@@ -1754,6 +1770,7 @@
   "https://linux.do/t/topic/3387014": "1",
   "https://linux.do/t/topic/3387111": "1",
   "https://linux.do/t/topic/3387146": "1",
+  "https://linux.do/t/topic/3387200": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4313,6 +4330,7 @@
   "linux.do-福利羊毛板块:cab9ecf385a1": "NBAPI公益站正式接入LinuxDO登录 新用户送10$(很抗用) 不定时发放兑换码福利(不开放充值！纯福利！)",
   "linux.do-福利羊毛板块:cb7cd5d40e15": "【富可敌国】【TPSRouter】庆祝 6.3astra 上线！「Astra专享」分组仅 0.1x！｜白嫖 6 刀 API 额度｜抽 3 台 4 核 8G 独立 KVM",
   "linux.do-福利羊毛板块:cc009f3b7243": "【富可敌国】Gemini 4 Argon / Carbon / Hydrogen / Neon 稳定调用，GPT / Claude / Grok 等也能用，支持企业开票，新用户评论送 ¥3",
+  "linux.do-福利羊毛板块:cc42b3ce12e9": "Epic 免费游戏《碧海黑帆》豪华版",
   "linux.do-福利羊毛板块:ce476f89c735": "分享一个白嫖500MB eSIM流量的方法，而且永久有效",
   "linux.do-福利羊毛板块:cf58b06f4811": "送1000000刀为止，原 FoxCode 已焕新 RunToken，每天签到领 2～20 元，评论领10元",
   "linux.do-福利羊毛板块:cfbe49ebd3d6": "hub站免费6.1 sol",

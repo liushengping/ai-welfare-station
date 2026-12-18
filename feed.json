@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "《碧海黑帆》豪华版",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Epic"
+   },
+   "d": "12-18 21:51",
+   "link": "https://linux.do/t/topic/3387200",
+   "t": "2026-12-18 13:55:41",
+   "title": "Epic 免费游戏《碧海黑帆》豪华版"
+  },
+  {
+   "ai": {
     "amount": "0.01倍率gpt补偿",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://free.upscaler.video/zh/",
    "t": "2026-12-15 09:52:37",
    "title": "https://free.upscaler.video/zh/"
-  },
-  {
-   "ai": {
-    "amount": "12个月免费试用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Google AI"
-   },
-   "d": "12-15 00:53",
-   "link": "https://linux.do/t/topic/3362261",
-   "t": "2026-12-14 17:05:25",
-   "title": "Google AI 学生 12 个月免费试用已生效，请问现在就能取消订阅吗？还是等快到期？"
   }
  ]
 }
