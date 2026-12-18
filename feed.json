@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Openrouter"
+   },
+   "d": "12-18 15:40",
+   "link": "https://linux.do/t/topic/3385059",
+   "t": "2026-12-18 07:51:44",
+   "title": "【Openrouter】用token回顾你的一年"
+  },
+  {
+   "ai": {
     "amount": "50G/12个月",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3358398",
    "t": "2026-12-14 12:01:21",
    "title": "AMD玩具羊毛级别免费API和云GPU"
-  },
-  {
-   "ai": {
-    "amount": "免费2GB全球eSIM邮箱领",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 75,
-    "vendor": "KnowRoaming"
-   },
-   "d": "12-14 14:02",
-   "link": "https://linux.do/t/topic/3358410",
-   "t": "2026-12-14 12:01:21",
-   "title": "免费 2GB 全球 eSIM，邮箱就能领！ KnowRoaming 活动 https://www.knowroaming.com/zh/traveloffer"
   }
  ]
 }

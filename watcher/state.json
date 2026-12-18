@@ -127,10 +127,40 @@
    "id": "linux.do-福利羊毛板块:07459ce1b11f",
    "link": "https://linux.do/t/topic/3384774",
    "title": "广电免费领12个月50G流量"
+  },
+  {
+   "_age": 0.006498338842592592,
+   "ai": {
+    "amount": "token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Openrouter"
+   },
+   "date": "Fri, 18 Dec 2026 07:40:47 +0000",
+   "date_str": "12-18 15:40",
+   "id": "linux.do-最新:a19f987910a1",
+   "link": "https://linux.do/t/topic/3385059",
+   "title": "【Openrouter】用token回顾你的一年"
   }
  ],
  "digest_date": "2026-12-18",
  "feed": [
+  {
+   "ai": {
+    "amount": "token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Openrouter"
+   },
+   "d": "12-18 15:40",
+   "link": "https://linux.do/t/topic/3385059",
+   "t": "2026-12-18 07:51:44",
+   "title": "【Openrouter】用token回顾你的一年"
+  },
   {
    "ai": {
     "amount": "50G/12个月",
@@ -956,20 +986,6 @@
    "link": "https://linux.do/t/topic/3358398",
    "t": "2026-12-14 12:01:21",
    "title": "AMD玩具羊毛级别免费API和云GPU"
-  },
-  {
-   "ai": {
-    "amount": "免费2GB全球eSIM邮箱领",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 75,
-    "vendor": "KnowRoaming"
-   },
-   "d": "12-14 14:02",
-   "link": "https://linux.do/t/topic/3358410",
-   "t": "2026-12-14 12:01:21",
-   "title": "免费 2GB 全球 eSIM，邮箱就能领！ KnowRoaming 活动 https://www.knowroaming.com/zh/traveloffer"
   }
  ],
  "links": {
@@ -1525,6 +1541,8 @@
   "https://linux.do/t/topic/3384774": "1",
   "https://linux.do/t/topic/3384863": "1",
   "https://linux.do/t/topic/3384940": "1",
+  "https://linux.do/t/topic/3385059": "1",
+  "https://linux.do/t/topic/3385081": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3698,6 +3716,7 @@
   "linux.do-最新:9facdf61da7d": "gpt送的api额度你们一般用来干嘛",
   "linux.do-最新:9fe5067b9995": "收到邮件 Google AI Pro再免费一年",
   "linux.do-最新:a0a6151b1e7a": "服务器快到期了，哪有可以薅的羊毛吗",
+  "linux.do-最新:a19f987910a1": "【Openrouter】用token回顾你的一年",
   "linux.do-最新:a42dcfac6be1": "O/网页版UI改了，是不是快要合并额度了",
   "linux.do-最新:a515758d1757": "GPT降额度的疑问",
   "linux.do-最新:a5af91470dab": "咕咕嘎嘎羊毛订阅掉了怀疑和Google Play 购物验证调整有关",
@@ -3798,6 +3817,7 @@
   "linux.do-最新:f6b0ddd3eeb9": "Google AI Ultra的额度这么多吗？",
   "linux.do-最新:f750eaf08fc6": "感谢佬友，薅到kiro的羊毛了",
   "linux.do-最新:f93193fc47a9": "WorkBuddy 美团优惠券是不是额度变低了",
+  "linux.do-最新:fa66bb758712": "提问，银行、支付宝、信用卡等出的免息活动真香么？",
   "linux.do-最新:fb9593863353": "谷歌员工回应白嫖Gemini Ultra事件",
   "linux.do-最新:fdaefe98e8d7": "谷歌邮箱收到12个月免费学生计划，要不要点。",
   "linux.do-最新:feea6761b2ba": "codex没使用额度消失？",
