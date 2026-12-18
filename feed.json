@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "Kimi 3.1 Pro",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "River AI"
+   },
+   "d": "12-19 03:04",
+   "link": "https://linux.do/t/topic/3388215",
+   "t": "2026-12-18 19:08:14",
+   "title": "River AI 推出的开源多智能体编程工具 River Pilot 可以免费使用Kimi 3.1 Pro"
+  },
+  {
+   "ai": {
     "amount": "免费使用",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3376429",
    "t": "2026-12-17 07:39:12",
    "title": "速薅，gpt team 送 500刀积分(Codex可用)"
-  },
-  {
-   "ai": {
-    "amount": "10亿token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Muse"
-   },
-   "d": "12-17 14:16",
-   "link": "https://linux.do/t/topic/3378291",
-   "t": "2026-12-17 07:39:12",
-   "title": "再送两个Muse 10亿token号"
   }
  ]
 }

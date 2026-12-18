@@ -415,10 +415,40 @@
    "id": "小众软件论坛:b1c8256f5763",
    "link": "https://meta.appinn.net/t/topic/99196",
    "title": "我的搭档9.26 – 一个输入框让 AI 在 Mac 上直接干活（macOS，免费）"
+  },
+  {
+   "_age": 0.0018047200578703703,
+   "ai": {
+    "amount": "Kimi 3.1 Pro",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "River AI"
+   },
+   "date": "Fri, 18 Dec 2026 19:04:42 +0000",
+   "date_str": "12-19 03:04",
+   "id": "linux.do-福利羊毛板块:662061bf9fad",
+   "link": "https://linux.do/t/topic/3388215",
+   "title": "River AI 推出的开源多智能体编程工具 River Pilot 可以免费使用Kimi 3.1 Pro"
   }
  ],
  "digest_date": "2026-12-18",
  "feed": [
+  {
+   "ai": {
+    "amount": "Kimi 3.1 Pro",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "River AI"
+   },
+   "d": "12-19 03:04",
+   "link": "https://linux.do/t/topic/3388215",
+   "t": "2026-12-18 19:08:14",
+   "title": "River AI 推出的开源多智能体编程工具 River Pilot 可以免费使用Kimi 3.1 Pro"
+  },
   {
    "ai": {
     "amount": "免费使用",
@@ -1244,20 +1274,6 @@
    "link": "https://linux.do/t/topic/3376429",
    "t": "2026-12-17 07:39:12",
    "title": "速薅，gpt team 送 500刀积分(Codex可用)"
-  },
-  {
-   "ai": {
-    "amount": "10亿token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Muse"
-   },
-   "d": "12-17 14:16",
-   "link": "https://linux.do/t/topic/3378291",
-   "t": "2026-12-17 07:39:12",
-   "title": "再送两个Muse 10亿token号"
   }
  ],
  "links": {
@@ -1871,6 +1887,7 @@
   "https://linux.do/t/topic/3388105": "1",
   "https://linux.do/t/topic/3388108": "1",
   "https://linux.do/t/topic/3388191": "1",
+  "https://linux.do/t/topic/3388215": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4347,6 +4364,7 @@
   "linux.do-福利羊毛板块:646f212ea708": "白嫖号池 爱优腾 bili 等等",
   "linux.do-福利羊毛板块:6472fc70a964": "【富可敌国】【NewCodex】又来拉新了~注册+评论回复ID赠送3刀，加群再增3刀~新增GPT-6.2系列模型，欢迎体验~~",
   "linux.do-福利羊毛板块:647cf8bf9bee": "移动app灵犀送6元话费",
+  "linux.do-福利羊毛板块:662061bf9fad": "River AI 推出的开源多智能体编程工具 River Pilot 可以免费使用Kimi 3.1 Pro",
   "linux.do-福利羊毛板块:66c9535e3db2": "【富可敌国】【OxWork】抽200 份 49 元标准版 Plus 会员。双十一特惠！注册送等值5元积分。限量 2000 份 99 元套餐额外赠送 500 积分， H3 低至0.03 元/秒起，DeepSeek 高速API 低至五折。",
   "linux.do-福利羊毛板块:6702d2484500": "想问下最近有什么不封号不掉订阅的Gemini羊毛吗",
   "linux.do-福利羊毛板块:69090119e66e": "BLG夺冠，B站送大会员啦",
