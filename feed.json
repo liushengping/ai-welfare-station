@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "5元",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 30,
+    "vendor": "淘淘AI"
+   },
+   "d": "12-18 19:30",
+   "link": "https://linux.do/t/topic/3386671",
+   "t": "2026-12-18 11:34:50",
+   "title": "【富可敌国】淘淘AI - 破甲模型 deepseek-v4.1-flash-1214-cyber，回主帖送5元"
+  },
+  {
+   "ai": {
     "amount": "iPhone Manager",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3361634",
    "t": "2026-12-14 14:27:31",
    "title": "Codex 一天25亿Token ，感谢重置"
-  },
-  {
-   "ai": {
-    "amount": "十天WPS大会员",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "WPS"
-   },
-   "d": "12-14 21:58",
-   "link": "https://linux.do/t/topic/3361501",
-   "t": "2026-12-14 13:58:51",
-   "title": "薅羊毛，十天WPS大会员 (看到大佬发，我也发一个)"
   }
  ]
 }
