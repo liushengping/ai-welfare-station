@@ -287,10 +287,40 @@
    "id": "linux.do-最新:9ed717337a63",
    "link": "https://linux.do/t/topic/3386972",
    "title": "Arena API 说送 25 刀额度，我账号余额还是 0，有佬友到账了吗"
+  },
+  {
+   "_age": 0.0007892055092592592,
+   "ai": {
+    "amount": "鸡蛋",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "智谱"
+   },
+   "date": "Fri, 18 Dec 2026 13:26:38 +0000",
+   "date_str": "12-18 21:26",
+   "id": "linux.do-最新:90477a0f81ef",
+   "link": "https://linux.do/t/topic/3387111",
+   "title": "智谱送鸡蛋了"
   }
  ],
  "digest_date": "2026-12-18",
  "feed": [
+  {
+   "ai": {
+    "amount": "鸡蛋",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "智谱"
+   },
+   "d": "12-18 21:26",
+   "link": "https://linux.do/t/topic/3387111",
+   "t": "2026-12-18 13:28:41",
+   "title": "智谱送鸡蛋了"
+  },
   {
    "ai": {
     "amount": "25刀额度",
@@ -1116,20 +1146,6 @@
    "link": "https://linux.do/t/topic/3362039",
    "t": "2026-12-14 16:07:58",
    "title": "免费 .com 白嫖成功"
-  },
-  {
-   "ai": {
-    "amount": "0-Token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "WebsiteGPS"
-   },
-   "d": "12-15 00:04",
-   "link": "https://linux.do/t/topic/3362083",
-   "t": "2026-12-14 16:07:58",
-   "title": "【开源推广】WebsiteGPS：给 AI 浏览器 Agent 装上确定性导航与 0-Token 自愈雷达（DOM Token 直降 93%+，零依赖）"
   }
  ],
  "links": {
@@ -1720,6 +1736,7 @@
   "https://linux.do/t/topic/3386958": "1",
   "https://linux.do/t/topic/3386972": "1",
   "https://linux.do/t/topic/3387014": "1",
+  "https://linux.do/t/topic/3387111": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3926,6 +3943,7 @@
   "linux.do-最新:8cf25233d4a6": "百度官方也弄中转站了（大模型交易平台词元所，日均调用Token超7000亿）",
   "linux.do-最新:8dc74ad9bb89": "gpt chat 和 work 合并的话 free 号额度会不会变高",
   "linux.do-最新:90030b969104": "【开源推广】WebsiteGPS：给 AI 浏览器 Agent 装上确定性导航与 0-Token 自愈雷达（DOM Token 直降 93%+，零依赖）",
+  "linux.do-最新:90477a0f81ef": "智谱送鸡蛋了",
   "linux.do-最新:90687cd630fb": "内塔尼亚胡下台后，号召民众反对新政府，反对游行演变为暴力活动",
   "linux.do-最新:92735762d3a7": "腾讯服务器拼团，我已开团拼团成功送3个月时长",
   "linux.do-最新:952f8b1ee9d2": "Codex 一天25亿Token ，感谢重置",

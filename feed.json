@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "鸡蛋",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "智谱"
+   },
+   "d": "12-18 21:26",
+   "link": "https://linux.do/t/topic/3387111",
+   "t": "2026-12-18 13:28:41",
+   "title": "智谱送鸡蛋了"
+  },
+  {
+   "ai": {
     "amount": "25刀额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3362039",
    "t": "2026-12-14 16:07:58",
    "title": "免费 .com 白嫖成功"
-  },
-  {
-   "ai": {
-    "amount": "0-Token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "WebsiteGPS"
-   },
-   "d": "12-15 00:04",
-   "link": "https://linux.do/t/topic/3362083",
-   "t": "2026-12-14 16:07:58",
-   "title": "【开源推广】WebsiteGPS：给 AI 浏览器 Agent 装上确定性导航与 0-Token 自愈雷达（DOM Token 直降 93%+，零依赖）"
   }
  ]
 }
