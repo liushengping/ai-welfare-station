@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "1年会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Google"
+   },
+   "d": "12-18 15:03",
+   "link": "https://linux.do/t/topic/3384722",
+   "t": "2026-12-18 07:06:39",
+   "title": "收到邮件 Google AI Pro再免费一年"
+  },
+  {
+   "ai": {
+    "amount": "1000 Credit",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "支付宝"
+   },
+   "d": "12-18 15:05",
+   "link": "https://linux.do/t/topic/3384742",
+   "t": "2026-12-18 07:06:39",
+   "title": "支付宝国模token 1000Credit 额度"
+  },
+  {
+   "ai": {
     "amount": "1个月chatGPT team",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3360578",
    "t": "2026-12-14 12:01:21",
    "title": "Gigsky × Visa 免费领取esim流量卡 中国可用"
-  },
-  {
-   "ai": {
-    "amount": "剩余1.5w+额度",
-    "deadline": null,
-    "start": "2026-12-14 00:00:00",
-    "urgent": true,
-    "value": 80,
-    "vendor": "Free生图GPT"
-   },
-   "d": "12-14 11:02",
-   "link": "https://linux.do/t/topic/3357256",
-   "t": "2026-12-14 03:07:55",
-   "title": "14号Free生图GPT （剩余1.5w+额度）"
-  },
-  {
-   "ai": {
-    "amount": "最高价值人民币 50 元额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "RelayRouter"
-   },
-   "d": "12-14 10:41",
-   "link": "https://linux.do/t/topic/3357083",
-   "t": "2026-12-14 02:53:17",
-   "title": "【RelayRouter】留 ID 送最高价值人民币 50 元额度｜GPT-6.3 Astra 已上架，最高比 OpenAI 官方优惠 96% | 送 CDK 每日补量"
   }
  ]
 }

@@ -79,10 +79,70 @@
    "id": "linux.do-最新:ca991bac6ca4",
    "link": "https://linux.do/t/topic/3384054",
    "title": "实测，Gemini桌面端任务模式5小时额度仅仅是周额度的5%"
+  },
+  {
+   "_age": 0.0015635357870370371,
+   "ai": {
+    "amount": "1年会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Google"
+   },
+   "date": "Fri, 18 Dec 2026 07:03:52 +0000",
+   "date_str": "12-18 15:03",
+   "id": "linux.do-最新:9fe5067b9995",
+   "link": "https://linux.do/t/topic/3384722",
+   "title": "收到邮件 Google AI Pro再免费一年"
+  },
+  {
+   "_age": 0.00038240299768518523,
+   "ai": {
+    "amount": "1000 Credit",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "支付宝"
+   },
+   "date": "Fri, 18 Dec 2026 07:05:34 +0000",
+   "date_str": "12-18 15:05",
+   "id": "linux.do-福利羊毛板块:d2acd1be33b5",
+   "link": "https://linux.do/t/topic/3384742",
+   "title": "支付宝国模token 1000Credit 额度"
   }
  ],
  "digest_date": "2026-12-18",
  "feed": [
+  {
+   "ai": {
+    "amount": "1年会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Google"
+   },
+   "d": "12-18 15:03",
+   "link": "https://linux.do/t/topic/3384722",
+   "t": "2026-12-18 07:06:39",
+   "title": "收到邮件 Google AI Pro再免费一年"
+  },
+  {
+   "ai": {
+    "amount": "1000 Credit",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "支付宝"
+   },
+   "d": "12-18 15:05",
+   "link": "https://linux.do/t/topic/3384742",
+   "t": "2026-12-18 07:06:39",
+   "title": "支付宝国模token 1000Credit 额度"
+  },
   {
    "ai": {
     "amount": "1个月chatGPT team",
@@ -894,34 +954,6 @@
    "link": "https://linux.do/t/topic/3360578",
    "t": "2026-12-14 12:01:21",
    "title": "Gigsky × Visa 免费领取esim流量卡 中国可用"
-  },
-  {
-   "ai": {
-    "amount": "剩余1.5w+额度",
-    "deadline": null,
-    "start": "2026-12-14 00:00:00",
-    "urgent": true,
-    "value": 80,
-    "vendor": "Free生图GPT"
-   },
-   "d": "12-14 11:02",
-   "link": "https://linux.do/t/topic/3357256",
-   "t": "2026-12-14 03:07:55",
-   "title": "14号Free生图GPT （剩余1.5w+额度）"
-  },
-  {
-   "ai": {
-    "amount": "最高价值人民币 50 元额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "RelayRouter"
-   },
-   "d": "12-14 10:41",
-   "link": "https://linux.do/t/topic/3357083",
-   "t": "2026-12-14 02:53:17",
-   "title": "【RelayRouter】留 ID 送最高价值人民币 50 元额度｜GPT-6.3 Astra 已上架，最高比 OpenAI 官方优惠 96% | 送 CDK 每日补量"
   }
  ],
  "links": {
@@ -1471,6 +1503,9 @@
   "https://linux.do/t/topic/3384419": "1",
   "https://linux.do/t/topic/3384531": "1",
   "https://linux.do/t/topic/3384572": "1",
+  "https://linux.do/t/topic/3384705": "1",
+  "https://linux.do/t/topic/3384722": "1",
+  "https://linux.do/t/topic/3384742": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3641,6 +3676,7 @@
   "linux.do-最新:98ead4f7b4b2": "GPT 免费账号的修图效果也还行",
   "linux.do-最新:9ad4f13b30f5": "[开源自荐] 千亿Token在燃烧，全自动影视制作Film Director Skill开源，大家快来当导演",
   "linux.do-最新:9facdf61da7d": "gpt送的api额度你们一般用来干嘛",
+  "linux.do-最新:9fe5067b9995": "收到邮件 Google AI Pro再免费一年",
   "linux.do-最新:a0a6151b1e7a": "服务器快到期了，哪有可以薅的羊毛吗",
   "linux.do-最新:a42dcfac6be1": "O/网页版UI改了，是不是快要合并额度了",
   "linux.do-最新:a515758d1757": "GPT降额度的疑问",
@@ -3667,6 +3703,7 @@
   "linux.do-最新:b4b767796b39": "GPT合并额度生图是不是出bug了",
   "linux.do-最新:b5711baa72a3": "claude setup-token登录也可以看到限额了",
   "linux.do-最新:b5b29b5141b9": "现在个人用的token订阅, api管理啥的, 是不是magpie最好了",
+  "linux.do-最新:b72fdb88196a": "佬，有什么免费稳定公益站，每天免费蹬，大概每天1亿token就行",
   "linux.do-最新:b74adbe7668d": "Taotoken coding plan的这个DS 4.1是真的慢啊",
   "linux.do-最新:b786039ceea8": "GPT web和codex合并后 拼车怎么划分额度呢？",
   "linux.do-最新:b8b285355a19": "免费Token，无上限",
@@ -3968,6 +4005,7 @@
   "linux.do-福利羊毛板块:d1f41211a1d5": "华为云白嫖5个月新加坡 VPS 能做什么？",
   "linux.do-福利羊毛板块:d2169ec42b29": "google赠送每月$10",
   "linux.do-福利羊毛板块:d21816e6de91": "【富可敌国】CUN.AI L站账号注册的登录每天领 $0.50，会员并发升级，首充再送 50%，首充 $66 拿下 GPT，Claude 套餐，累计 $200 额度 | 低至3.3折！内附300张兑换码！",
+  "linux.do-福利羊毛板块:d2acd1be33b5": "支付宝国模token 1000Credit 额度",
   "linux.do-福利羊毛板块:d38fe2399213": "免费ds10.17（11.15 16：）网站半宕机",
   "linux.do-福利羊毛板块:d567ce0d16e3": "腾讯羊毛，1小时左右100元，18号结束",
   "linux.do-福利羊毛板块:d650b73400c8": "移动APP，底部的灵犀助手，发送“羊汤好鲜美”，送0.5元话费券。",
