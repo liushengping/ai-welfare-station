@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "$10",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "崇澈ChongChe Api"
+   },
+   "d": "12-18 12:34",
+   "link": "https://linux.do/t/topic/3383771",
+   "t": "2026-12-18 04:40:04",
+   "title": "【富可敌国】【崇澈ChongChe Api 】｜99+ 模型 · 倍率 0.1x起 L站新用户最高可领$10额度 【可对公，可开票】"
+  },
+  {
+   "ai": {
+    "amount": "null",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Qwen"
+   },
+   "d": "12-18 12:36",
+   "link": "https://linux.do/t/topic/3383780",
+   "t": "2026-12-18 04:40:04",
+   "title": "【开源推广】把 Qwen4-35B 塞进 8G 显存 / 16G Mac 本地干活：支持多 Agent、控浏览器和免费会议转写"
+  },
+  {
+   "ai": {
     "amount": "7天体验卡",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3356481",
    "t": "2026-12-14 01:24:48",
    "title": "送177个muse 回馈一下各位L站佬的帮助（可以关注一下，随时补）"
-  },
-  {
-   "ai": {
-    "amount": "12个月免费学生计划",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "谷歌"
-   },
-   "d": "12-14 08:55",
-   "link": "https://linux.do/t/topic/3356415",
-   "t": "2026-12-14 01:09:46",
-   "title": "谷歌邮箱收到12个月免费学生计划，要不要点。"
-  },
-  {
-   "ai": {
-    "amount": "免费无限Astra子代理",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "GPT Dot"
-   },
-   "d": "12-13 17:52",
-   "link": "https://linux.do/t/topic/3354104",
-   "t": "2026-12-13 22:03:00",
-   "title": "GPT Dot免费无限Astra子代理"
   }
  ]
 }

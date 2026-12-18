@@ -1,7 +1,68 @@
 {
- "digest": [],
+ "digest": [
+  {
+   "_age": 0.003086273541666667,
+   "ai": {
+    "amount": "$10",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "崇澈ChongChe Api"
+   },
+   "date": "Fri, 18 Dec 2026 04:34:28 +0000",
+   "date_str": "12-18 12:34",
+   "id": "linux.do-福利羊毛板块:f1aae516239b",
+   "link": "https://linux.do/t/topic/3383771",
+   "title": "【富可敌国】【崇澈ChongChe Api 】｜99+ 模型 · 倍率 0.1x起 L站新用户最高可领$10额度 【可对公，可开票】"
+  },
+  {
+   "_age": 0.0016168923842592592,
+   "ai": {
+    "amount": "null",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Qwen"
+   },
+   "date": "Fri, 18 Dec 2026 04:36:35 +0000",
+   "date_str": "12-18 12:36",
+   "id": "linux.do-最新:3ad25e68322d",
+   "link": "https://linux.do/t/topic/3383780",
+   "title": "【开源推广】把 Qwen4-35B 塞进 8G 显存 / 16G Mac 本地干活：支持多 Agent、控浏览器和免费会议转写"
+  }
+ ],
  "digest_date": "2026-12-18",
  "feed": [
+  {
+   "ai": {
+    "amount": "$10",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "崇澈ChongChe Api"
+   },
+   "d": "12-18 12:34",
+   "link": "https://linux.do/t/topic/3383771",
+   "t": "2026-12-18 04:40:04",
+   "title": "【富可敌国】【崇澈ChongChe Api 】｜99+ 模型 · 倍率 0.1x起 L站新用户最高可领$10额度 【可对公，可开票】"
+  },
+  {
+   "ai": {
+    "amount": "null",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Qwen"
+   },
+   "d": "12-18 12:36",
+   "link": "https://linux.do/t/topic/3383780",
+   "t": "2026-12-18 04:40:04",
+   "title": "【开源推广】把 Qwen4-35B 塞进 8G 显存 / 16G Mac 本地干活：支持多 Agent、控浏览器和免费会议转写"
+  },
   {
    "ai": {
     "amount": "7天体验卡",
@@ -813,34 +874,6 @@
    "link": "https://linux.do/t/topic/3356481",
    "t": "2026-12-14 01:24:48",
    "title": "送177个muse 回馈一下各位L站佬的帮助（可以关注一下，随时补）"
-  },
-  {
-   "ai": {
-    "amount": "12个月免费学生计划",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "谷歌"
-   },
-   "d": "12-14 08:55",
-   "link": "https://linux.do/t/topic/3356415",
-   "t": "2026-12-14 01:09:46",
-   "title": "谷歌邮箱收到12个月免费学生计划，要不要点。"
-  },
-  {
-   "ai": {
-    "amount": "免费无限Astra子代理",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "GPT Dot"
-   },
-   "d": "12-13 17:52",
-   "link": "https://linux.do/t/topic/3354104",
-   "t": "2026-12-13 22:03:00",
-   "title": "GPT Dot免费无限Astra子代理"
   }
  ],
  "links": {
@@ -1371,6 +1404,12 @@
   "https://linux.do/t/topic/3383593": "1",
   "https://linux.do/t/topic/3383616": "1",
   "https://linux.do/t/topic/3383617": "1",
+  "https://linux.do/t/topic/3383666": "1",
+  "https://linux.do/t/topic/3383688": "1",
+  "https://linux.do/t/topic/3383760": "1",
+  "https://linux.do/t/topic/3383771": "1",
+  "https://linux.do/t/topic/3383775": "1",
+  "https://linux.do/t/topic/3383780": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2485,6 +2524,7 @@
   "https://www.ithome.com/1/043/750.htm": "1",
   "https://www.ithome.com/1/043/780.htm": "1",
   "https://www.ithome.com/1/043/782.htm": "1",
+  "https://www.ithome.com/1/043/936.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3077,6 +3117,7 @@
   "IT之家:a648aa532505": "消息称 2026 年京东 11.11 双十一活动 10 月 12 日开启，新增“超级服务日”",
   "IT之家:a659c81d6c38": "上汽通用五菱进军无人配送赛道，发布全新车规级无人物流车",
   "IT之家:a686edd20213": "电动 MINI JCW 高能玩家限定系列车型上市，限时礼遇价 25.38 万元",
+  "IT之家:a6ae4c1d5b93": "AI 原生汽车“超级具身智能”登场：首款“纯血豆包车型”赛力斯赛豆科技 AIVA ME7 官宣“生命进化日”活动 12 月 21 日举办",
   "IT之家:a728d8c827cd": "谷歌确认原生“应用锁”功能无法通过 Google Play 推送至旧版安卓设备，需升级至安卓 17 QPR3",
   "IT之家:a72c00ee8a47": "大众安徽与众 08 猎影版 SUV 开启交付，限时权益价 21.99 万起",
   "IT之家:a73fc874ddd0": "华为 × 澳门电讯联合发布 Wi-Fi 感知服务，支持动态感知并识别家庭成员活动状态",
@@ -3456,6 +3497,7 @@
   "linux.do-最新:376f7f907549": "关于workbuddy推送信息给WX的问题",
   "linux.do-最新:37c8d8e704b6": "GPT plus额度不够用",
   "linux.do-最新:3832d7504a28": "Gemini和Antigravity的额度是分开的吗？",
+  "linux.do-最新:3ad25e68322d": "【开源推广】把 Qwen4-35B 塞进 8G 显存 / 16G Mac 本地干活：支持多 Agent、控浏览器和免费会议转写",
   "linux.do-最新:3b10017ff411": "之前注册的免费二级域名打不开官网",
   "linux.do-最新:3c74e3626795": "orca 是不是更费 token 一点？",
   "linux.do-最新:3e5f959a8e65": "11.11 刚入手了小米A75寸电视, 马上到货，佬们有没有推荐的应用可以免费用的，也可以帮我看下买贵了吗，带安装和挂件",
@@ -3466,10 +3508,13 @@
   "linux.do-最新:4267f44e8918": "Gemini 4 Carbon的消耗额度太快吧,你们的怎么样?",
   "linux.do-最新:442265a1ddc2": "ChatGPT Web Chat 额度居然还没有被合并",
   "linux.do-最新:457dee01ff73": "现在Gemini 还有什么优惠或者羊毛渠道吗",
+  "linux.do-最新:494ca2abc374": "我注册了muse，谁给我送10亿token",
   "linux.do-最新:4b0f44fd3fca": "ChatGPT绝对暗降额度了",
   "linux.do-最新:4b2c4c53b6ae": "MLH 领取您的SpaceXAI促销代码",
+  "linux.do-最新:4b9065913ef2": "如何利用多余的token让好兄弟爱上你",
   "linux.do-最新:4d5a4d6eeecf": "【水】mistral刚才开了2席位的team，50刀，里面vibe额度是600刀，api额度60刀，应该是两人共有这么多，我的评价是不如两个pro 额度一样 还更便宜，只许30刀",
   "linux.do-最新:4e2f2325bc23": "羊毛咕咕嘎嘎战报小结",
+  "linux.do-最新:4e3b11a94b5a": "gpt plus额度问题",
   "linux.do-最新:4e3d9b39411a": "给 Coding Agent 摘掉眼罩：一个 250 token 的 SessionStart Hook，把本机 rg 使用率从 0 拉到 100%",
   "linux.do-最新:4e5075596b9f": "长期使用GPT，培养了及时复盘和测试的习惯，我称之为GPT降智送给我的礼物",
   "linux.do-最新:4f116fe96102": "gemini studio 额度问题",
@@ -3842,6 +3887,7 @@
   "linux.do-福利羊毛板块:cab9ecf385a1": "NBAPI公益站正式接入LinuxDO登录 新用户送10$(很抗用) 不定时发放兑换码福利(不开放充值！纯福利！)",
   "linux.do-福利羊毛板块:cb7cd5d40e15": "【富可敌国】【TPSRouter】庆祝 6.3astra 上线！「Astra专享」分组仅 0.1x！｜白嫖 6 刀 API 额度｜抽 3 台 4 核 8G 独立 KVM",
   "linux.do-福利羊毛板块:cc009f3b7243": "【富可敌国】Gemini 4 Argon / Carbon / Hydrogen / Neon 稳定调用，GPT / Claude / Grok 等也能用，支持企业开票，新用户评论送 ¥3",
+  "linux.do-福利羊毛板块:ce476f89c735": "分享一个白嫖500MB eSIM流量的方法，而且永久有效",
   "linux.do-福利羊毛板块:cf58b06f4811": "送1000000刀为止，原 FoxCode 已焕新 RunToken，每天签到领 2～20 元，评论领10元",
   "linux.do-福利羊毛板块:cfbe49ebd3d6": "hub站免费6.1 sol",
   "linux.do-福利羊毛板块:d0404aadeeae": "移动羊毛福利",
@@ -3878,6 +3924,7 @@
   "linux.do-福利羊毛板块:ee38d0470607": "krak card英国 10英镑奖励活动最新规则 加好友互转贴",
   "linux.do-福利羊毛板块:ef0fde005c6f": "【富可敌国】PQH中转站｜GPT Pro 0.15x、CCMax 0.8x起，新用户可领$5体验额度｜支持Claude Code、Codex及多种模型统一接入，团队采购以及定制化服务可以进一步沟通。",
   "linux.do-福利羊毛板块:efe9cc4801ea": "免费 .com 白嫖成功",
+  "linux.do-福利羊毛板块:f1aae516239b": "【富可敌国】【崇澈ChongChe Api 】｜99+ 模型 · 倍率 0.1x起 L站新用户最高可领$10额度 【可对公，可开票】",
   "linux.do-福利羊毛板块:f1c44ccc45c6": "ds羊毛，蹬不动，给能者尝试",
   "linux.do-福利羊毛板块:f2304df5a617": "【富可敌国】星驰公益每天放福利啦 送1000刀 送1000刀 无任何充值",
   "linux.do-福利羊毛板块:f4274f1787ca": "【NEXA】双11特惠分组 不降脂0.11xGPT 0.6x CCMAX神秘渠道 | fable5.2上线 香蕉8分 image2.6 1分 | 1：1充值 | 高智 稳定 5分钟测智 | 谁来都送2体验额度",
