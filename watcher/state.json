@@ -207,10 +207,40 @@
    "id": "小众软件论坛:edaa900cab34",
    "link": "https://meta.appinn.net/t/topic/99152",
    "title": "给你的项目接个免费在线客服系统"
+  },
+  {
+   "_age": 0.003610190150462963,
+   "ai": {
+    "amount": "300亿额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "linux.do"
+   },
+   "date": "Fri, 18 Dec 2026 10:22:56 +0000",
+   "date_str": "12-18 18:22",
+   "id": "linux.do-福利羊毛板块:7a9ec4754859",
+   "link": "https://linux.do/t/topic/3386325",
+   "title": "有老muse 账号的兄弟有福了，3 块钱多，30 次邀请，300 亿额度"
   }
  ],
  "digest_date": "2026-12-18",
  "feed": [
+  {
+   "ai": {
+    "amount": "300亿额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "linux.do"
+   },
+   "d": "12-18 18:22",
+   "link": "https://linux.do/t/topic/3386325",
+   "t": "2026-12-18 10:29:02",
+   "title": "有老muse 账号的兄弟有福了，3 块钱多，30 次邀请，300 亿额度"
+  },
   {
    "ai": {
     "amount": "credit",
@@ -1036,20 +1066,6 @@
    "link": "https://meta.appinn.net/t/topic/98722",
    "t": "2026-12-14 13:30:06",
    "title": "【开发者自荐】Tedcub：像微信群一样使唤本地 AI 队友干活，长对话省 48%–57% Token（MIT 开源）"
-  },
-  {
-   "ai": {
-    "amount": "免费养宠记录小程序",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "爪爪有记"
-   },
-   "d": "12-14 21:06",
-   "link": "https://meta.appinn.net/t/topic/98725",
-   "t": "2026-12-14 13:30:06",
-   "title": "【开发者自荐】爪爪有记：免费、本地存储的养宠记录小程序"
   }
  ],
  "links": {
@@ -1620,6 +1636,7 @@
   "https://linux.do/t/topic/3385736": "1",
   "https://linux.do/t/topic/3385851": "1",
   "https://linux.do/t/topic/3386316": "1",
+  "https://linux.do/t/topic/3386325": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2746,6 +2763,7 @@
   "https://www.ithome.com/1/044/196.htm": "1",
   "https://www.ithome.com/1/044/199.htm": "1",
   "https://www.ithome.com/1/044/217.htm": "1",
+  "https://www.ithome.com/1/044/241.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2929,6 +2947,7 @@
   "IT之家:28fb20a7a671": "“太空观测大礼包”风云三号 H 星、四号 C 星数据产品发布，普通公众也能领取",
   "IT之家:29566b91cda6": "Epic 喜加二：《Astrea Six Sided Oracles》《钢铁指挥官》游戏免费领",
   "IT之家:2a09a17f9bb1": "盘活校园闲置资源：高校将废弃自行车改成共享单车免费骑",
+  "IT之家:2a60ba5e9de4": "长城魏牌 V8X / V9X EV 上市：搭载全球首款龙鳞甲混合固液超充电池，限时权益价 26.98 万元起",
   "IT之家:2a9437f2d51f": "前英特尔 CEO 基辛格押注新 AI 内存：Z2RAM 拟绕开 EUV 光刻，4 年内送样",
   "IT之家:2b5155938b9d": "全国日均 Token 词元调用量较两年前实现千倍级增长",
   "IT之家:2b61a81d253a": "国铁 12306：今年 1 至 8 月全国铁路发送旅客 33.2 亿人次同比增长 3.9%，创历史同期新高",
@@ -4062,6 +4081,7 @@
   "linux.do-福利羊毛板块:7868924c5513": "【Vomni】分享免费抠图，无水印不限次｜上新Claude Fable 5.2、Gemini 4 Carbon｜留 ID 送人民币3.5元额度",
   "linux.do-福利羊毛板块:78a7fec258e5": "zcode周末撒福利了",
   "linux.do-福利羊毛板块:79f745f66c7e": "《公益推广》Gemini GPT key额度5000",
+  "linux.do-福利羊毛板块:7a9ec4754859": "有老muse 账号的兄弟有福了，3 块钱多，30 次邀请，300 亿额度",
   "linux.do-福利羊毛板块:7ba509712085": "【富可敌国】VelaMost双十一活动层层加码！佬友专属评论ID送$5，注册自动到账$2，加qq群再送$2！充100送100！快来薅羊毛！",
   "linux.do-福利羊毛板块:7bd07492a5a8": "浙江中行手机银行小羊毛",
   "linux.do-福利羊毛板块:7be7eddcae84": "【富可敌国】【抽奖中！】【FlopBay × TPSRouter】再抽 3 台 4 核 8G 独立 KVM｜6.3 Astra 0.1x｜新老用户白嫖 6 刀",
