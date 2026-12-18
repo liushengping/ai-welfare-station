@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费使用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "我的搭档"
+   },
+   "d": "12-18 23:58",
+   "link": "https://meta.appinn.net/t/topic/99196",
+   "t": "2026-12-18 16:26:34",
+   "title": "我的搭档9.26 – 一个输入框让 AI 在 Mac 上直接干活（macOS，免费）"
+  },
+  {
+   "ai": {
     "amount": "代理IP",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3378291",
    "t": "2026-12-17 07:39:12",
    "title": "再送两个Muse 10亿token号"
-  },
-  {
-   "ai": {
-    "amount": "辅助驾驶系统终身免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "一汽红旗"
-   },
-   "d": "12-16 20:27",
-   "link": "https://www.ithome.com/1/043/132.htm",
-   "t": "2026-12-16 15:44:58",
-   "title": "一汽红旗官宣：天工全系在售车型组合辅助驾驶系统终身免费"
   }
  ]
 }

@@ -399,10 +399,40 @@
    "id": "IT之家:ccc1f30e0aa0",
    "link": "https://www.ithome.com/1/044/339.htm",
    "title": "OpenCode 母公司推出开源免费 PDF 编辑器 Darkline：基于 Rust 开发，支持 Windows、macOS 多平台"
+  },
+  {
+   "_age": 0.01880673378472222,
+   "ai": {
+    "amount": "免费使用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "我的搭档"
+   },
+   "date": "Fri, 18 Dec 2026 15:58:02 +0000",
+   "date_str": "12-18 23:58",
+   "id": "小众软件论坛:b1c8256f5763",
+   "link": "https://meta.appinn.net/t/topic/99196",
+   "title": "我的搭档9.26 – 一个输入框让 AI 在 Mac 上直接干活（macOS，免费）"
   }
  ],
  "digest_date": "2026-12-18",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费使用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "我的搭档"
+   },
+   "d": "12-18 23:58",
+   "link": "https://meta.appinn.net/t/topic/99196",
+   "t": "2026-12-18 16:26:34",
+   "title": "我的搭档9.26 – 一个输入框让 AI 在 Mac 上直接干活（macOS，免费）"
+  },
   {
    "ai": {
     "amount": "代理IP",
@@ -1228,20 +1258,6 @@
    "link": "https://linux.do/t/topic/3378291",
    "t": "2026-12-17 07:39:12",
    "title": "再送两个Muse 10亿token号"
-  },
-  {
-   "ai": {
-    "amount": "辅助驾驶系统终身免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "一汽红旗"
-   },
-   "d": "12-16 20:27",
-   "link": "https://www.ithome.com/1/043/132.htm",
-   "t": "2026-12-16 15:44:58",
-   "title": "一汽红旗官宣：天工全系在售车型组合辅助驾驶系统终身免费"
   }
  ],
  "links": {
@@ -1845,6 +1861,8 @@
   "https://linux.do/t/topic/3387579": "1",
   "https://linux.do/t/topic/3387647": "1",
   "https://linux.do/t/topic/3387654": "1",
+  "https://linux.do/t/topic/3387736": "1",
+  "https://linux.do/t/topic/3387782": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2077,6 +2095,7 @@
   "https://meta.appinn.net/t/topic/99165": "1",
   "https://meta.appinn.net/t/topic/99171": "1",
   "https://meta.appinn.net/t/topic/99173": "1",
+  "https://meta.appinn.net/t/topic/99196": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
   "https://openai.com/index/ai-effect-on-freelance-work": "1",
@@ -2980,6 +2999,7 @@
   "https://www.ithome.com/1/044/304.htm": "1",
   "https://www.ithome.com/1/044/322.htm": "1",
   "https://www.ithome.com/1/044/339.htm": "1",
+  "https://www.ithome.com/1/044/344.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3533,6 +3553,7 @@
   "IT之家:994bd4653566": "Steam 喜加一：益智游戏《Colleccct》转付费前免费领",
   "IT之家:99ccf3a5f939": "华为 FreeClip 2 耳夹耳机拼色设计上市，限时优惠价 1249 元",
   "IT之家:99d1bb8ff711": "特斯拉 2026 假日更新北美推送：AI4 车型迎来 FSD V15.1.1",
+  "IT之家:99d698bb5853": "Epic 喜加一：《速速上菜！》游戏免费领取",
   "IT之家:99e83bdc1ba9": "索尼 PS Plus 推出新福利：订阅可获得 YouTube Premium 试用资格或硬件产品折扣，玩家并不买账",
   "IT之家:99efc6ebca0f": "腾讯向员工致歉：取消对外部模型额度比例限制，承认前期调研不充分",
   "IT之家:9a0dc4eb7c92": "华为 FreeClip 2 耳夹耳机全新潮玩拼色版预售，1299 元",
@@ -4136,6 +4157,7 @@
   "linux.do-最新:ce5202b6d52b": "做了个免费AI模型雷达：每天自动扫 OpenRouter + OpenCode，哪些免费、哪些刚下架、哪些真的能调",
   "linux.do-最新:cecaa0b9dbbd": "codex有没有什么省额度的妙招？",
   "linux.do-最新:d05456da462b": "聚合查看AI供应商额度,支持 一键导入 magpie/cpa/9router/cc-switch",
+  "linux.do-最新:d0bc482797a5": "Jetbrain 取消非商业许可免费AI额度",
   "linux.do-最新:d1637376ec3c": "悲 疑似agy ip被送中了",
   "linux.do-最新:d27388c96c8a": "Gemini Ultra 的第三方额度是不是刷新了？",
   "linux.do-最新:d3a2eba7d8fe": "大家好，圣诞节送女朋友的礼物选好了吗",
@@ -4276,6 +4298,7 @@
   "linux.do-福利羊毛板块:47c2aa54c8a8": "豆包教师免费套餐可薅",
   "linux.do-福利羊毛板块:47ddbcae4354": "【14:00 抢】送 gpt-astra 额度",
   "linux.do-福利羊毛板块:48ad8b6af9d1": "11月12日免费薅羊毛合集",
+  "linux.do-福利羊毛板块:4b175ebd575e": "北京中国移动有月流量达标活动",
   "linux.do-福利羊毛板块:4c1343d94dd0": "GPT-6.3 Astra 免费申请6个月试试？",
   "linux.do-福利羊毛板块:4c98ac140d1c": "免费48team优惠码 8折优惠码 不限地区",
   "linux.do-福利羊毛板块:4d09035a8909": "BLG夺冠 bilibili赠送大会员7天",
@@ -4639,6 +4662,7 @@
   "小众软件论坛:b04d6a8af130": "〖开发者自荐〗Critivest：一款支持自定义投资策略和自动提醒的免费股票分析工具",
   "小众软件论坛:b066d2ba8dd8": "5000+ 跨行业、纯前端的免费在线工具箱",
   "小众软件论坛:b152682fb5aa": "〖开发者自荐〗ClickPulse：免费开源的键鼠活动统计工具，支持 macOS、Windows 和 Linux",
+  "小众软件论坛:b1c8256f5763": "我的搭档9.26 – 一个输入框让 AI 在 Mac 上直接干活（macOS，免费）",
   "小众软件论坛:b1e327c8ea74": "刚知道Gemini 订阅还会送colab的订阅，可以用A100 GPU",
   "小众软件论坛:b29a23f9eef2": "【开发者自荐】一个免费的 X / Twitter 在线工具箱，提供视频下载、推文导出、Thread 阅读与内容处理等 40+ 个实用工具",
   "小众软件论坛:b363f80f337e": "Epic 免费游戏 2026-9-25",
