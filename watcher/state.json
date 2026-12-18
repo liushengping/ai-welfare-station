@@ -31,10 +31,40 @@
    "id": "linux.do-最新:3ad25e68322d",
    "link": "https://linux.do/t/topic/3383780",
    "title": "【开源推广】把 Qwen4-35B 塞进 8G 显存 / 16G Mac 本地干活：支持多 Agent、控浏览器和免费会议转写"
+  },
+  {
+   "_age": 0.010708177337962962,
+   "ai": {
+    "amount": "16000 tokens",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "可灵"
+   },
+   "date": "Fri, 18 Dec 2026 04:53:14 +0000",
+   "date_str": "12-18 12:53",
+   "id": "linux.do-最新:2dbcc3e63254",
+   "link": "https://linux.do/t/topic/3383871",
+   "title": "【开源】可灵极端表演 · Kling Extreme Performance - 16000 tokens 的极致表演"
   }
  ],
  "digest_date": "2026-12-18",
  "feed": [
+  {
+   "ai": {
+    "amount": "16000 tokens",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "可灵"
+   },
+   "d": "12-18 12:53",
+   "link": "https://linux.do/t/topic/3383871",
+   "t": "2026-12-18 05:09:11",
+   "title": "【开源】可灵极端表演 · Kling Extreme Performance - 16000 tokens 的极致表演"
+  },
   {
    "ai": {
     "amount": "$10",
@@ -860,20 +890,6 @@
    "link": "https://linux.do/t/topic/3356707",
    "t": "2026-12-14 01:54:08",
    "title": "【富可敌国】之前免费组放了 Luna，这次把 GPT 绘图也加进来了，常规组支持大量生图欢迎体验。Gemini 4 稳定。新注册用户评论再送 ¥3"
-  },
-  {
-   "ai": {
-    "amount": "177个",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "muse"
-   },
-   "d": "12-14 09:09",
-   "link": "https://linux.do/t/topic/3356481",
-   "t": "2026-12-14 01:24:48",
-   "title": "送177个muse 回馈一下各位L站佬的帮助（可以关注一下，随时补）"
   }
  ],
  "links": {
@@ -1410,6 +1426,8 @@
   "https://linux.do/t/topic/3383771": "1",
   "https://linux.do/t/topic/3383775": "1",
   "https://linux.do/t/topic/3383780": "1",
+  "https://linux.do/t/topic/3383860": "1",
+  "https://linux.do/t/topic/3383871": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -1635,6 +1653,7 @@
   "https://meta.appinn.net/t/topic/99033": "1",
   "https://meta.appinn.net/t/topic/99060": "1",
   "https://meta.appinn.net/t/topic/99099": "1",
+  "https://meta.appinn.net/t/topic/99105": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
   "https://openai.com/index/ai-effect-on-freelance-work": "1",
@@ -3486,6 +3505,7 @@
   "linux.do-最新:2bd21a58d836": "小红书 300块 包3000万token",
   "linux.do-最新:2c5fd93fbdb6": "Claude applepay 成功续费 额度没变",
   "linux.do-最新:2cd99cb5216e": "gemini目前也没家庭组约束额度的方式 那拼车路线怎么考量的",
+  "linux.do-最新:2dbcc3e63254": "【开源】可灵极端表演 · Kling Extreme Performance - 16000 tokens 的极致表演",
   "linux.do-最新:2e7bad26f6c1": "体感 google 绝对降额度了",
   "linux.do-最新:318810399ccf": "土区plus开了免费的team后回到plus还是原价吗？",
   "linux.do-最新:32ca268c4f71": "类似于今天的ultra羊毛bug，佬们这种大薅羊的处罚是什么呀",
@@ -3796,6 +3816,7 @@
   "linux.do-福利羊毛板块:6c4cdad60dad": "Firefox火狐浏览器内置免费VPN更新支持无限流量",
   "linux.do-福利羊毛板块:6d9194fa10f1": "【快跑AI】 Qwen Audio 系列多款音频模型 72 折 已上线 注册送10$",
   "linux.do-福利羊毛板块:70172dfd0ad8": "【富可敌国】回帖送 1,000 万 Token（晒实测图再送 5,000 万）：国产大厂直供 128K+ 实测前缀保留 99.98%，防吞缓存",
+  "linux.do-福利羊毛板块:71b8a508f47f": "送两条 ISP，美国的，需要的私聊我就行～",
   "linux.do-福利羊毛板块:73d21fb8d63c": "【已无】送个腾讯视频体验 vip",
   "linux.do-福利羊毛板块:74ce61143893": "支付宝羊毛18元消费红包，已亲测，已消费，需要的自行薅",
   "linux.do-福利羊毛板块:75291aaa239f": "君の星辰 双十一特价活动，gpt特惠降至0.05兑换一刀，持续到12日中午",
@@ -4155,6 +4176,7 @@
   "小众软件论坛:eb864fc5cf0f": "【开发者自荐】nopaywall：整理免费 AI 额度、免费 API 和付费工具替代品的目录",
   "小众软件论坛:ee507d32d36f": "开发者自荐｜小巧工具箱：让日常的小需求更容易处理。评论区送码欢迎下载体验！",
   "小众软件论坛:ee747547a9d1": "【开发者自荐】账号星图 Atlas：记清每个邮箱、手机号注册和绑定了哪些 App，网页 + iOS + 安卓三端开源免费",
+  "小众软件论坛:eeb71889c41f": "【开发者自荐】不想给 UU 远程开会员？BiuBiuDesk：近百台服务器免费，4K 60 帧也免费",
   "小众软件论坛:eeec40dda402": "福利｜复旦「学术版 Codex」双十一积分翻倍！",
   "小众软件论坛:ef185c68b100": "IResume-一款美观免费的简历制作工具",
   "小众软件论坛:ef437480ef5c": "Epic 免费游戏 2026-12-4",

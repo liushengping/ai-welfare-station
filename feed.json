@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "16000 tokens",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "可灵"
+   },
+   "d": "12-18 12:53",
+   "link": "https://linux.do/t/topic/3383871",
+   "t": "2026-12-18 05:09:11",
+   "title": "【开源】可灵极端表演 · Kling Extreme Performance - 16000 tokens 的极致表演"
+  },
+  {
+   "ai": {
     "amount": "$10",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3356707",
    "t": "2026-12-14 01:54:08",
    "title": "【富可敌国】之前免费组放了 Luna，这次把 GPT 绘图也加进来了，常规组支持大量生图欢迎体验。Gemini 4 稳定。新注册用户评论再送 ¥3"
-  },
-  {
-   "ai": {
-    "amount": "177个",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "muse"
-   },
-   "d": "12-14 09:09",
-   "link": "https://linux.do/t/topic/3356481",
-   "t": "2026-12-14 01:24:48",
-   "title": "送177个muse 回馈一下各位L站佬的帮助（可以关注一下，随时补）"
   }
  ]
 }
