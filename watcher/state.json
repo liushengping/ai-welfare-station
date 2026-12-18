@@ -143,10 +143,40 @@
    "id": "linux.do-最新:a19f987910a1",
    "link": "https://linux.do/t/topic/3385059",
    "title": "【Openrouter】用token回顾你的一年"
+  },
+  {
+   "_age": 0.00682736380787037,
+   "ai": {
+    "amount": "免费小工具",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "FastDelete"
+   },
+   "date": "Fri, 18 Dec 2026 08:26:07 +0000",
+   "date_str": "12-18 16:26",
+   "id": "小众软件论坛:9bbc3a745aef",
+   "link": "https://meta.appinn.net/t/topic/99138",
+   "title": "【开源自荐】FastDelete：专治 Windows 删大文件夹卡半天的免费小工具"
   }
  ],
  "digest_date": "2026-12-18",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费小工具",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "FastDelete"
+   },
+   "d": "12-18 16:26",
+   "link": "https://meta.appinn.net/t/topic/99138",
+   "t": "2026-12-18 08:36:50",
+   "title": "【开源自荐】FastDelete：专治 Windows 删大文件夹卡半天的免费小工具"
+  },
   {
    "ai": {
     "amount": "GPT6.3 astra额度",
@@ -972,20 +1002,6 @@
    "link": "https://linux.do/t/topic/3359144",
    "t": "2026-12-14 12:01:21",
    "title": "今天继续【抽奖】muse20亿token"
-  },
-  {
-   "ai": {
-    "amount": "ECS免费试用个人300元可用3个月",
-    "deadline": "2027-03-14 23:59",
-    "start": null,
-    "urgent": false,
-    "value": 85,
-    "vendor": "阿里云"
-   },
-   "d": "12-14 15:36",
-   "link": "https://linux.do/t/topic/3359137",
-   "t": "2026-12-14 12:01:21",
-   "title": "阿里云ECS免费试用个人300元可用3个月"
   }
  ],
  "links": {
@@ -1548,6 +1564,8 @@
   "https://linux.do/t/topic/3385289": "1",
   "https://linux.do/t/topic/3385309": "1",
   "https://linux.do/t/topic/3385345": "1",
+  "https://linux.do/t/topic/3385422": "1",
+  "https://linux.do/t/topic/3385438": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -1775,6 +1793,7 @@
   "https://meta.appinn.net/t/topic/99099": "1",
   "https://meta.appinn.net/t/topic/99105": "1",
   "https://meta.appinn.net/t/topic/99113": "1",
+  "https://meta.appinn.net/t/topic/99138": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
   "https://openai.com/index/ai-effect-on-freelance-work": "1",
@@ -3594,6 +3613,7 @@
   "linux.do-最新:0191b95086c6": "Gemini3.8Flash每周7亿Token，100刀，大善人又回来了！",
   "linux.do-最新:01f67a9f1080": "员工“刷 Token”太烧钱，曝 Meta 拟限制员工 AI Token 月用量",
   "linux.do-最新:02e76cd66865": "草我想起来了，Freehand不就是DSH的那个极简模式吗？",
+  "linux.do-最新:02e8abeef32c": "Token plan求推荐",
   "linux.do-最新:038e7c7a0320": "问下各位佬，反重力在hermes里面的额度是每周更新吗？",
   "linux.do-最新:040fda88289a": "我想问怎么解决ChatGPT的免费订阅的哪个银行卡怎么过的",
   "linux.do-最新:04638cfa6b6e": "每周工作完还有剩余的Codex额度，请教怎么不浪费",
@@ -3682,6 +3702,7 @@
   "linux.do-最新:60de5b35ff5c": "悲，workbuddy的hy3&4结束免费了",
   "linux.do-最新:60ec44fbc57d": "求助，机场节点好多都被谷歌送中了，机场可以自定义配置socket5,怎么办",
   "linux.do-最新:63b70ba920cf": "得烧多少token 才能开的起迈巴赫",
+  "linux.do-最新:65356cf4fd50": "最近用gpt做了个微信小程序，额度完全不够用啊！",
   "linux.do-最新:66bee824cc15": "阿斯加特内存能个人送保吗",
   "linux.do-最新:67ed15b20cff": "马斯克获股份禁售限制豁免，将送持有“特朗普账户”的符合条件儿童每人一股 SpaceX 股票",
   "linux.do-最新:68ba146ed415": "gpt pro100x送的100刀要不要领？会不会封号",
@@ -4249,6 +4270,7 @@
   "小众软件论坛:997ce1a8ceee": "想问一下有没有免费的没有水印HTML半动态托管",
   "小众软件论坛:9ab17fbcd3dc": "注册域名有啥优惠活动渠道吗",
   "小众软件论坛:9b83b252a235": "开源免费UI美观单文件,支持渲染Mermaid 和 LaTex 的 MarkDown 本地阅读编辑器",
+  "小众软件论坛:9bbc3a745aef": "【开源自荐】FastDelete：专治 Windows 删大文件夹卡半天的免费小工具",
   "小众软件论坛:9ce3ac38f957": "【开发者自荐】YouTube 缩略图内持续预览 Shorts，调节音量与进度（Chrome / Edge 免费扩展）",
   "小众软件论坛:9e913a6d5799": "Epic 免费游戏 2026-11-20",
   "小众软件论坛:a006e34a52fd": "MicYou for iOS - 老 iPhone 又有新用途：变成电脑麦克风，免费开源",

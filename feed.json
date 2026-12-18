@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费小工具",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "FastDelete"
+   },
+   "d": "12-18 16:26",
+   "link": "https://meta.appinn.net/t/topic/99138",
+   "t": "2026-12-18 08:36:50",
+   "title": "【开源自荐】FastDelete：专治 Windows 删大文件夹卡半天的免费小工具"
+  },
+  {
+   "ai": {
     "amount": "GPT6.3 astra额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3359144",
    "t": "2026-12-14 12:01:21",
    "title": "今天继续【抽奖】muse20亿token"
-  },
-  {
-   "ai": {
-    "amount": "ECS免费试用个人300元可用3个月",
-    "deadline": "2027-03-14 23:59",
-    "start": null,
-    "urgent": false,
-    "value": 85,
-    "vendor": "阿里云"
-   },
-   "d": "12-14 15:36",
-   "link": "https://linux.do/t/topic/3359137",
-   "t": "2026-12-14 12:01:21",
-   "title": "阿里云ECS免费试用个人300元可用3个月"
   }
  ]
 }
