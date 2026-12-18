@@ -149,6 +149,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "GPT6.3 astra额度",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "sub2"
+   },
+   "d": "12-18 16:04",
+   "link": "https://linux.do/t/topic/3385238",
+   "t": "2026-12-18 08:06:47",
+   "title": "关于sub2上GPT6.3 astra额度"
+  },
+  {
+   "ai": {
     "amount": "token",
     "deadline": null,
     "start": null,
@@ -972,20 +986,6 @@
    "link": "https://linux.do/t/topic/3359137",
    "t": "2026-12-14 12:01:21",
    "title": "阿里云ECS免费试用个人300元可用3个月"
-  },
-  {
-   "ai": {
-    "amount": "免费API和云GPU",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "AMD"
-   },
-   "d": "12-14 14:00",
-   "link": "https://linux.do/t/topic/3358398",
-   "t": "2026-12-14 12:01:21",
-   "title": "AMD玩具羊毛级别免费API和云GPU"
   }
  ],
  "links": {
@@ -1543,6 +1543,8 @@
   "https://linux.do/t/topic/3384940": "1",
   "https://linux.do/t/topic/3385059": "1",
   "https://linux.do/t/topic/3385081": "1",
+  "https://linux.do/t/topic/3385125": "1",
+  "https://linux.do/t/topic/3385238": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3667,6 +3669,7 @@
   "linux.do-最新:5b70166f818b": "券商万一免五开户！【联名】[Sidrune AI中转站]低至0.13/刀，评论留id送额度！新老用户都送！",
   "linux.do-最新:5cd3602f5587": "magpie不显示agy额度了，大家现在用的啥？",
   "linux.do-最新:5ec21ed1ede3": "微软发布的token消耗优化插件TokenEconomizer有佬体验过吗",
+  "linux.do-最新:5ed1eb882bc0": "关于sub2上GPT6.3 astra额度",
   "linux.do-最新:5f90a3e97b40": "为什么我的Codex有2000多美刀的额度？",
   "linux.do-最新:60de5b35ff5c": "悲，workbuddy的hy3&4结束免费了",
   "linux.do-最新:60ec44fbc57d": "求助，机场节点好多都被谷歌送中了，机场可以自定义配置socket5,怎么办",
@@ -3674,6 +3677,7 @@
   "linux.do-最新:66bee824cc15": "阿斯加特内存能个人送保吗",
   "linux.do-最新:67ed15b20cff": "马斯克获股份禁售限制豁免，将送持有“特朗普账户”的符合条件儿童每人一股 SpaceX 股票",
   "linux.do-最新:68ba146ed415": "gpt pro100x送的100刀要不要领？会不会封号",
+  "linux.do-最新:69e2b479b355": "做了一个codex monitor桌面悬浮球，用来监视我的token用量，加入飞升系统",
   "linux.do-最新:6ab9e266ca9b": "现在gpt team 6.3 astra多少额度呀",
   "linux.do-最新:6cf4f97da6a0": "Claude Code 开启 Code Mode 一周实测：Token、速度、压缩与体感变化整理",
   "linux.do-最新:6dc0f2e3208a": "gpt plus好像把聊天合并额度了",

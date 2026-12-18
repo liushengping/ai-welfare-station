@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "GPT6.3 astra额度",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "sub2"
+   },
+   "d": "12-18 16:04",
+   "link": "https://linux.do/t/topic/3385238",
+   "t": "2026-12-18 08:06:47",
+   "title": "关于sub2上GPT6.3 astra额度"
+  },
+  {
+   "ai": {
     "amount": "token",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3359137",
    "t": "2026-12-14 12:01:21",
    "title": "阿里云ECS免费试用个人300元可用3个月"
-  },
-  {
-   "ai": {
-    "amount": "免费API和云GPU",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "AMD"
-   },
-   "d": "12-14 14:00",
-   "link": "https://linux.do/t/topic/3358398",
-   "t": "2026-12-14 12:01:21",
-   "title": "AMD玩具羊毛级别免费API和云GPU"
   }
  ]
 }
