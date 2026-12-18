@@ -367,10 +367,40 @@
    "id": "linux.do-福利羊毛板块:6caf84d8bb8d",
    "link": "https://linux.do/t/topic/3387356",
    "title": "免费DeepSeek-V4.1-Flash-1214、GLM-5.4"
+  },
+  {
+   "_age": 0.0002995203587962963,
+   "ai": {
+    "amount": "5小时",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "OpenAI"
+   },
+   "date": "Fri, 18 Dec 2026 14:44:56 +0000",
+   "date_str": "12-18 22:44",
+   "id": "linux.do-最新:b0f699a26708",
+   "link": "https://linux.do/t/topic/3387447",
+   "title": "plus 5 小时额度砍成啥样了，3 倍取消了吗"
   }
  ],
  "digest_date": "2026-12-18",
  "feed": [
+  {
+   "ai": {
+    "amount": "5小时",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "OpenAI"
+   },
+   "d": "12-18 22:44",
+   "link": "https://linux.do/t/topic/3387447",
+   "t": "2026-12-18 14:45:45",
+   "title": "plus 5 小时额度砍成啥样了，3 倍取消了吗"
+  },
   {
    "ai": {
     "amount": "DeepSeek-V4.1-Flash, GLM-5.4",
@@ -1196,20 +1226,6 @@
    "link": "https://www.ithome.com/1/042/492.htm",
    "t": "2026-12-15 15:21:40",
    "title": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作"
-  },
-  {
-   "ai": {
-    "amount": "3个月会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "牌友迹"
-   },
-   "d": "12-15 13:47",
-   "link": "https://meta.appinn.net/t/topic/98783",
-   "t": "2026-12-15 09:52:37",
-   "title": "【开发者自荐】牌友迹：微信小程序打牌记分、管筹码，送 3 个月会员"
   }
  ],
  "links": {
@@ -1806,6 +1822,8 @@
   "https://linux.do/t/topic/3387216": "1",
   "https://linux.do/t/topic/3387293": "1",
   "https://linux.do/t/topic/3387356": "1",
+  "https://linux.do/t/topic/3387446": "1",
+  "https://linux.do/t/topic/3387447": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4053,6 +4071,7 @@
   "linux.do-最新:aeb5205ff172": "TOKEN枯竭时代，逼我走上自部署的心路历程",
   "linux.do-最新:aeb55a0c9697": "薅谷歌羊毛薅到 2029 年了）",
   "linux.do-最新:afbee150a6d8": "智谱的coding plan免费送【7天体验卡】",
+  "linux.do-最新:b0f699a26708": "plus 5 小时额度砍成啥样了，3 倍取消了吗",
   "linux.do-最新:b1d87ddbb728": "日区学生pro推送agent了",
   "linux.do-最新:b362af3f36cc": "怎么确定自己claude是否会封 一个免费的用到现在还正常 是不是冲pro就很大概率被封？（普通梯子环境）",
   "linux.do-最新:b402283833ac": "【开源推广】Pymss Studio：免费开源、跨平台的本地 AI 音乐分轨与混音工具",
@@ -4152,6 +4171,7 @@
   "linux.do-福利羊毛板块:028b4c9fcb89": "【富可敌国】【流光AI】11/17｜混元 Hy4 Flash 上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:050872e74c76": "免费使用gemini 4 Hydrogen ，适合文本对话与分析",
   "linux.do-福利羊毛板块:06107aaef424": "（已拉闸）对于Devin羊毛没有mac设备，iPhone注册无法接码的解决方案",
+  "linux.do-福利羊毛板块:0696ed3eb72a": "发现一个可以领6个月的免费vpn",
   "linux.do-福利羊毛板块:07459ce1b11f": "广电免费领12个月50G流量",
   "linux.do-福利羊毛板块:078d7ed8cd46": "【Crab AI 福利第6弹】再送 10,000+ 刀 OpenAI 官渠- standard渠道额度｜🥚鸡蛋不烧心｜回帖留 UID 领 5 刀，新用户入群至高 10 刀｜Plus 代充低至 115 元/月｜全渠道稳定运营",
   "linux.do-福利羊毛板块:07d64c5bde57": "telnyx注册送25刀 白嫖美国手机号接码 还有K3 GLM5.3",

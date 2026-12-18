@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "5小时",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "OpenAI"
+   },
+   "d": "12-18 22:44",
+   "link": "https://linux.do/t/topic/3387447",
+   "t": "2026-12-18 14:45:45",
+   "title": "plus 5 小时额度砍成啥样了，3 倍取消了吗"
+  },
+  {
+   "ai": {
     "amount": "DeepSeek-V4.1-Flash, GLM-5.4",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://www.ithome.com/1/042/492.htm",
    "t": "2026-12-15 15:21:40",
    "title": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作"
-  },
-  {
-   "ai": {
-    "amount": "3个月会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "牌友迹"
-   },
-   "d": "12-15 13:47",
-   "link": "https://meta.appinn.net/t/topic/98783",
-   "t": "2026-12-15 09:52:37",
-   "title": "【开发者自荐】牌友迹：微信小程序打牌记分、管筹码，送 3 个月会员"
   }
  ]
 }
