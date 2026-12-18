@@ -2,6 +2,90 @@
  "items": [
   {
    "ai": {
+    "amount": "7天体验卡",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "智谱AI"
+   },
+   "d": "12-18 10:30",
+   "link": "https://linux.do/t/topic/3382891",
+   "t": "2026-12-18 04:09:33",
+   "title": "智谱7天GLM coding Plan的体验卡，感兴趣可以领取一下哦"
+  },
+  {
+   "ai": {
+    "amount": "AI Credits",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 85,
+    "vendor": "蚂蚁数科"
+   },
+   "d": "12-18 12:00",
+   "link": "https://linux.do/t/topic/3383593",
+   "t": "2026-12-18 04:09:33",
+   "title": "蚂蚁数科 DTMaaS 免费领 AI Credits，主流模型可用，标准 API 调用"
+  },
+  {
+   "ai": {
+    "amount": "1个月VPN",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "bitdefender"
+   },
+   "d": "12-18 12:07",
+   "link": "https://linux.do/t/topic/3383617",
+   "t": "2026-12-18 04:09:33",
+   "title": "免费领取bitdefender vpn一个月"
+  },
+  {
+   "ai": {
+    "amount": "0元试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 75,
+    "vendor": "iC邮箱"
+   },
+   "d": "12-18 10:49",
+   "link": "https://linux.do/t/topic/3383031",
+   "t": "2026-12-18 04:09:33",
+   "title": "未接码plus0元试用资格号 | iC邮箱｜账密+2fa | AT | G-free普通号"
+  },
+  {
+   "ai": {
+    "amount": "10$(兑换码)",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "NBAPI"
+   },
+   "d": "12-18 11:34",
+   "link": "https://linux.do/t/topic/3383392",
+   "t": "2026-12-18 04:09:33",
+   "title": "NBAPI公益站正式接入LinuxDO登录 新用户送10$(很抗用) 不定时发放兑换码福利(不开放充值！纯福利！)"
+  },
+  {
+   "ai": {
+    "amount": "ISP IP",
+    "deadline": "2026-12-21",
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "IProyal"
+   },
+   "d": "12-18 11:21",
+   "link": "https://linux.do/t/topic/3383292",
+   "t": "2026-12-18 04:09:33",
+   "title": "送一个 IProyal 的 ISP IP，S5 的，21 号过期了"
+  },
+  {
+   "ai": {
     "amount": "一年学生Pro",
     "deadline": null,
     "start": null,
@@ -755,90 +839,6 @@
    "link": "https://linux.do/t/topic/3354104",
    "t": "2026-12-13 22:03:00",
    "title": "GPT Dot免费无限Astra子代理"
-  },
-  {
-   "ai": {
-    "amount": "ChatGPT Team首月免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 85,
-    "vendor": "Infini 虚拟卡"
-   },
-   "d": "12-14 05:41",
-   "link": "https://linux.do/t/topic/3356190",
-   "t": "2026-12-13 22:03:00",
-   "title": "讲讲0 成本开通 Infini 虚拟卡，丝滑拿下 ChatGPT Team 首月免费"
-  },
-  {
-   "ai": {
-    "amount": "6个月免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "GPT-6.3 Astra"
-   },
-   "d": "12-14 01:21",
-   "link": "https://linux.do/t/topic/3355944",
-   "t": "2026-12-13 22:03:00",
-   "title": "GPT-6.3 Astra 免费申请6个月试试？"
-  },
-  {
-   "ai": {
-    "amount": "6刀API额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 75,
-    "vendor": "富可敌国TPSRouter"
-   },
-   "d": "12-13 13:54",
-   "link": "https://linux.do/t/topic/3353032",
-   "t": "2026-12-13 22:03:00",
-   "title": "【富可敌国】【TPSRouter】庆祝 6.3astra 上线！「Astra专享」分组仅 0.1x！｜白嫖 6 刀 API 额度｜抽 3 台 4 核 8G 独立 KVM"
-  },
-  {
-   "ai": {
-    "amount": "免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "deepseek-v4.1-1017"
-   },
-   "d": "12-13 23:12",
-   "link": "https://linux.do/t/topic/3355396",
-   "t": "2026-12-13 22:03:00",
-   "title": "免费 deepseek-v4.1-1017"
-  },
-  {
-   "ai": {
-    "amount": "100额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "keyruo公益站 AI API 中转"
-   },
-   "d": "12-13 16:51",
-   "link": "https://linux.do/t/topic/3353826",
-   "t": "2026-12-13 22:03:00",
-   "title": "keyruo公益站 AI API 中转：Linux.do 登录送 100 额度，可用 GPT-6.3 Astra /6.1sol，再抽 20 位送 300 额度"
-  },
-  {
-   "ai": {
-    "amount": "pro免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "tibo"
-   },
-   "d": "12-13 14:21",
-   "link": "https://linux.do/t/topic/3353153",
-   "t": "2026-12-13 22:03:00",
-   "title": "tibo免费送pro了"
   }
  ]
 }
