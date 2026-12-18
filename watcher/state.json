@@ -111,10 +111,40 @@
    "id": "linux.do-福利羊毛板块:d2acd1be33b5",
    "link": "https://linux.do/t/topic/3384742",
    "title": "支付宝国模token 1000Credit 额度"
+  },
+  {
+   "_age": 0.017942489490740742,
+   "ai": {
+    "amount": "50G/12个月",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "广电"
+   },
+   "date": "Fri, 18 Dec 2026 07:09:18 +0000",
+   "date_str": "12-18 15:09",
+   "id": "linux.do-福利羊毛板块:07459ce1b11f",
+   "link": "https://linux.do/t/topic/3384774",
+   "title": "广电免费领12个月50G流量"
   }
  ],
  "digest_date": "2026-12-18",
  "feed": [
+  {
+   "ai": {
+    "amount": "50G/12个月",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "广电"
+   },
+   "d": "12-18 15:09",
+   "link": "https://linux.do/t/topic/3384774",
+   "t": "2026-12-18 07:36:05",
+   "title": "广电免费领12个月50G流量"
+  },
   {
    "ai": {
     "amount": "1年会员",
@@ -940,20 +970,6 @@
    "link": "https://linux.do/t/topic/3358410",
    "t": "2026-12-14 12:01:21",
    "title": "免费 2GB 全球 eSIM，邮箱就能领！ KnowRoaming 活动 https://www.knowroaming.com/zh/traveloffer"
-  },
-  {
-   "ai": {
-    "amount": "免费领取esim流量卡中国可用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Gigsky × Visa"
-   },
-   "d": "12-14 18:43",
-   "link": "https://linux.do/t/topic/3360578",
-   "t": "2026-12-14 12:01:21",
-   "title": "Gigsky × Visa 免费领取esim流量卡 中国可用"
   }
  ],
  "links": {
@@ -1506,6 +1522,9 @@
   "https://linux.do/t/topic/3384705": "1",
   "https://linux.do/t/topic/3384722": "1",
   "https://linux.do/t/topic/3384742": "1",
+  "https://linux.do/t/topic/3384774": "1",
+  "https://linux.do/t/topic/3384863": "1",
+  "https://linux.do/t/topic/3384940": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3549,6 +3568,7 @@
   "linux.do-最新:01f67a9f1080": "员工“刷 Token”太烧钱，曝 Meta 拟限制员工 AI Token 月用量",
   "linux.do-最新:02e76cd66865": "草我想起来了，Freehand不就是DSH的那个极简模式吗？",
   "linux.do-最新:038e7c7a0320": "问下各位佬，反重力在hermes里面的额度是每周更新吗？",
+  "linux.do-最新:040fda88289a": "我想问怎么解决ChatGPT的免费订阅的哪个银行卡怎么过的",
   "linux.do-最新:04638cfa6b6e": "每周工作完还有剩余的Codex额度，请教怎么不浪费",
   "linux.do-最新:04a2d13a27c1": "Siri ai经常报告额度不足，原因可能是ip不干净导致风控？",
   "linux.do-最新:053a936a7046": "求助，我自己搞了一个公益站的gpt free的池子",
@@ -3754,6 +3774,7 @@
   "linux.do-最新:dfa73f79fad8": "大家有遇到过Grok bot到期变FREE后还能继续用的情况吗",
   "linux.do-最新:e0124891dc68": "听说Devin里面的Claude额度是除了Claude官方以外最多的？",
   "linux.do-最新:e03bed018e21": "codex 之前送的 62500 Credits 年底好像要过期了",
+  "linux.do-最新:e1f97075eeb5": "女友贷款24期送了我最新款iPhone",
   "linux.do-最新:e2c59d662756": "求问：学生认证被杀了后只给 Plus 免费一年，Pro 要 $8.99/月，还有更便宜的路子吗？",
   "linux.do-最新:e307f69f5157": "PLUS 和 TEAM已经推送6.2 都来测测耐用不",
   "linux.do-最新:e53fdbf34a10": "大佬们请问下现在还有哪个地区有新用户免费GPT PLUS",
@@ -3789,6 +3810,7 @@
   "linux.do-福利羊毛板块:028b4c9fcb89": "【富可敌国】【流光AI】11/17｜混元 Hy4 Flash 上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:050872e74c76": "免费使用gemini 4 Hydrogen ，适合文本对话与分析",
   "linux.do-福利羊毛板块:06107aaef424": "（已拉闸）对于Devin羊毛没有mac设备，iPhone注册无法接码的解决方案",
+  "linux.do-福利羊毛板块:07459ce1b11f": "广电免费领12个月50G流量",
   "linux.do-福利羊毛板块:078d7ed8cd46": "【Crab AI 福利第6弹】再送 10,000+ 刀 OpenAI 官渠- standard渠道额度｜🥚鸡蛋不烧心｜回帖留 UID 领 5 刀，新用户入群至高 10 刀｜Plus 代充低至 115 元/月｜全渠道稳定运营",
   "linux.do-福利羊毛板块:07d64c5bde57": "telnyx注册送25刀 白嫖美国手机号接码 还有K3 GLM5.3",
   "linux.do-福利羊毛板块:09754691fc8c": "commandcode go不用了免费分享了要的自取",

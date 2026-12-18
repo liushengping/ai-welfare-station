@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "50G/12个月",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "广电"
+   },
+   "d": "12-18 15:09",
+   "link": "https://linux.do/t/topic/3384774",
+   "t": "2026-12-18 07:36:05",
+   "title": "广电免费领12个月50G流量"
+  },
+  {
+   "ai": {
     "amount": "1年会员",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3358410",
    "t": "2026-12-14 12:01:21",
    "title": "免费 2GB 全球 eSIM，邮箱就能领！ KnowRoaming 活动 https://www.knowroaming.com/zh/traveloffer"
-  },
-  {
-   "ai": {
-    "amount": "免费领取esim流量卡中国可用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Gigsky × Visa"
-   },
-   "d": "12-14 18:43",
-   "link": "https://linux.do/t/topic/3360578",
-   "t": "2026-12-14 12:01:21",
-   "title": "Gigsky × Visa 免费领取esim流量卡 中国可用"
   }
  ]
 }
