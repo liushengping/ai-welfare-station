@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "iPhone Manager",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "DearMob"
+   },
+   "d": "12-18 18:53",
+   "link": "https://meta.appinn.net/t/topic/99165",
+   "t": "2026-12-18 10:57:14",
+   "title": "圣诞限免：免费获得 DearMob iPhone Manager，一键解决 iPhone 手机存储空间不足问题【Windows/Mac】"
+  },
+  {
+   "ai": {
     "amount": "300亿额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3361501",
    "t": "2026-12-14 13:58:51",
    "title": "薅羊毛，十天WPS大会员 (看到大佬发，我也发一个)"
-  },
-  {
-   "ai": {
-    "amount": "长对话省 48%–57% Token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "Tedcub"
-   },
-   "d": "12-14 21:05",
-   "link": "https://meta.appinn.net/t/topic/98722",
-   "t": "2026-12-14 13:30:06",
-   "title": "【开发者自荐】Tedcub：像微信群一样使唤本地 AI 队友干活，长对话省 48%–57% Token（MIT 开源）"
   }
  ]
 }

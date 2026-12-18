@@ -223,10 +223,40 @@
    "id": "linux.do-福利羊毛板块:7a9ec4754859",
    "link": "https://linux.do/t/topic/3386325",
    "title": "有老muse 账号的兄弟有福了，3 块钱多，30 次邀请，300 亿额度"
+  },
+  {
+   "_age": 0.0021412749652777777,
+   "ai": {
+    "amount": "iPhone Manager",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "DearMob"
+   },
+   "date": "Fri, 18 Dec 2026 10:53:15 +0000",
+   "date_str": "12-18 18:53",
+   "id": "小众软件论坛:13aab27ee66f",
+   "link": "https://meta.appinn.net/t/topic/99165",
+   "title": "圣诞限免：免费获得 DearMob iPhone Manager，一键解决 iPhone 手机存储空间不足问题【Windows/Mac】"
   }
  ],
  "digest_date": "2026-12-18",
  "feed": [
+  {
+   "ai": {
+    "amount": "iPhone Manager",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "DearMob"
+   },
+   "d": "12-18 18:53",
+   "link": "https://meta.appinn.net/t/topic/99165",
+   "t": "2026-12-18 10:57:14",
+   "title": "圣诞限免：免费获得 DearMob iPhone Manager，一键解决 iPhone 手机存储空间不足问题【Windows/Mac】"
+  },
   {
    "ai": {
     "amount": "300亿额度",
@@ -1052,20 +1082,6 @@
    "link": "https://linux.do/t/topic/3361501",
    "t": "2026-12-14 13:58:51",
    "title": "薅羊毛，十天WPS大会员 (看到大佬发，我也发一个)"
-  },
-  {
-   "ai": {
-    "amount": "长对话省 48%–57% Token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "Tedcub"
-   },
-   "d": "12-14 21:05",
-   "link": "https://meta.appinn.net/t/topic/98722",
-   "t": "2026-12-14 13:30:06",
-   "title": "【开发者自荐】Tedcub：像微信群一样使唤本地 AI 队友干活，长对话省 48%–57% Token（MIT 开源）"
   }
  ],
  "links": {
@@ -1641,6 +1657,7 @@
   "https://linux.do/t/topic/3386347": "1",
   "https://linux.do/t/topic/3386356": "1",
   "https://linux.do/t/topic/3386360": "1",
+  "https://linux.do/t/topic/3386496": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -1870,6 +1887,7 @@
   "https://meta.appinn.net/t/topic/99113": "1",
   "https://meta.appinn.net/t/topic/99138": "1",
   "https://meta.appinn.net/t/topic/99152": "1",
+  "https://meta.appinn.net/t/topic/99165": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
   "https://openai.com/index/ai-effect-on-freelance-work": "1",
@@ -3902,6 +3920,7 @@
   "linux.do-最新:cddcf2cc652c": "各位佬们，有什么工具可以监视Claude，Gemini,chatgpt 的剩余额度",
   "linux.do-最新:ce5202b6d52b": "做了个免费AI模型雷达：每天自动扫 OpenRouter + OpenCode，哪些免费、哪些刚下架、哪些真的能调",
   "linux.do-最新:d05456da462b": "聚合查看AI供应商额度,支持 一键导入 magpie/cpa/9router/cc-switch",
+  "linux.do-最新:d1637376ec3c": "悲 疑似agy ip被送中了",
   "linux.do-最新:d27388c96c8a": "Gemini Ultra 的第三方额度是不是刷新了？",
   "linux.do-最新:d3a5f8459e85": "muse free现在的模型基本都是muse-wonder",
   "linux.do-最新:d3c4e67c648b": "跨年想买个吹风机送老婆，有没有一千元左右闭眼入的宝藏推荐",
@@ -4248,6 +4267,7 @@
   "小众软件论坛:0d28c019f711": "CloudCone 再次开启50%赠送：充值 5.1 美元，送 2.55 美元",
   "小众软件论坛:12fe8920628c": "NormalMapAI — 免费浏览器本地 AI 法线贴图与 PBR 材质生成器 (normalmapai.com)",
   "小众软件论坛:136310284535": "苹果隔空投送 AirDrop 已被逆向成功，正在被搬到普通电脑上｜omdrop-owl",
+  "小众软件论坛:13aab27ee66f": "圣诞限免：免费获得 DearMob iPhone Manager，一键解决 iPhone 手机存储空间不足问题【Windows/Mac】",
   "小众软件论坛:157271a9eda3": "Mousetroke：适用于 Windows 的免费开源鼠标手势",
   "小众软件论坛:15f1e526eee0": "【效率工具】Kurenai：带粘贴队列的 Mac 剪贴板工具，免费开源",
   "小众软件论坛:18847ed226f1": "【效率工具】FreeKitHub：浏览器本地图片压到目标 KB、PDF 合并，文件不上传",
