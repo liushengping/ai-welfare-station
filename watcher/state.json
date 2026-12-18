@@ -405,6 +405,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "代理IP",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 10,
+    "vendor": "谷歌"
+   },
+   "d": "12-18 23:28",
+   "link": "https://linux.do/t/topic/3387647",
+   "t": "2026-12-18 15:30:27",
+   "title": "可恶的谷歌给我代理ip送中了"
+  },
+  {
+   "ai": {
     "amount": "免费 PDF 编辑器 Darkline",
     "deadline": null,
     "start": null,
@@ -1228,20 +1242,6 @@
    "link": "https://www.ithome.com/1/043/132.htm",
    "t": "2026-12-16 15:44:58",
    "title": "一汽红旗官宣：天工全系在售车型组合辅助驾驶系统终身免费"
-  },
-  {
-   "ai": {
-    "amount": "1321 Token/s",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "清程极智"
-   },
-   "d": "12-16 20:22",
-   "link": "https://www.ithome.com/1/043/130.htm",
-   "t": "2026-12-16 15:44:58",
-   "title": "单请求 1321 Token/s，清程极智首发华为昇腾 950DT + DeepSeek-V4.1-Flash 超高速推理方案"
   }
  ],
  "links": {
@@ -1843,6 +1843,7 @@
   "https://linux.do/t/topic/3387468": "1",
   "https://linux.do/t/topic/3387469": "1",
   "https://linux.do/t/topic/3387579": "1",
+  "https://linux.do/t/topic/3387647": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4166,6 +4167,7 @@
   "linux.do-最新:e9277db812ae": "想接入使用Gemini赠送的10美元赠金，为什么会显示为5000日元？",
   "linux.do-最新:e95566c41af1": "用Gemini 4 Hydrogen周额度消耗好快啊",
   "linux.do-最新:e9d263ca816a": "“天才就是 1% 的灵感加 99% 的 Token”",
+  "linux.do-最新:ea33c3be993a": "可恶的谷歌给我代理ip送中了",
   "linux.do-最新:eb914c2a87ef": "好了，这个星期的额度用完了，可以开开心心休息了。祝大家周末愉快！！！！！！",
   "linux.do-最新:ec3174e0f287": "奇怪，为什么ds1214这次提升这么大，发布好几个小时了，还没有看到各大自媒体的测评推送",
   "linux.do-最新:eec4010228e8": "注册了个muse 请问现在还能白嫖token吗",

@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "代理IP",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 10,
+    "vendor": "谷歌"
+   },
+   "d": "12-18 23:28",
+   "link": "https://linux.do/t/topic/3387647",
+   "t": "2026-12-18 15:30:27",
+   "title": "可恶的谷歌给我代理ip送中了"
+  },
+  {
+   "ai": {
     "amount": "免费 PDF 编辑器 Darkline",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://www.ithome.com/1/043/132.htm",
    "t": "2026-12-16 15:44:58",
    "title": "一汽红旗官宣：天工全系在售车型组合辅助驾驶系统终身免费"
-  },
-  {
-   "ai": {
-    "amount": "1321 Token/s",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "清程极智"
-   },
-   "d": "12-16 20:22",
-   "link": "https://www.ithome.com/1/043/130.htm",
-   "t": "2026-12-16 15:44:58",
-   "title": "单请求 1321 Token/s，清程极智首发华为昇腾 950DT + DeepSeek-V4.1-Flash 超高速推理方案"
   }
  ]
 }
