@@ -383,10 +383,40 @@
    "id": "linux.do-最新:bdd863c20408",
    "link": "https://linux.do/t/topic/3393011",
    "title": "我这是走狗屎运了吗？又能白嫖Gemini Pro一年？"
+  },
+  {
+   "_age": 0.007651033726851852,
+   "ai": {
+    "amount": "GPT额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "GPT"
+   },
+   "date": "Sat, 19 Dec 2026 18:17:36 +0000",
+   "date_str": "12-20 02:17",
+   "id": "linux.do-最新:951dc6945abf",
+   "link": "https://linux.do/t/topic/3393168",
+   "title": "免费帮佬们消耗GPT额度"
   }
  ],
  "digest_date": "2026-12-19",
  "feed": [
+  {
+   "ai": {
+    "amount": "GPT额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "GPT"
+   },
+   "d": "12-20 02:17",
+   "link": "https://linux.do/t/topic/3393168",
+   "t": "2026-12-19 18:29:32",
+   "title": "免费帮佬们消耗GPT额度"
+  },
   {
    "ai": {
     "amount": "Gemini Pro一年",
@@ -1212,20 +1242,6 @@
    "link": "https://linux.do/t/topic/3384040",
    "t": "2026-12-18 05:39:40",
    "title": "使用bybit支付成功白嫖了一个月的chatgpt team"
-  },
-  {
-   "ai": {
-    "amount": "10$",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "NBAPI"
-   },
-   "d": "12-18 13:23",
-   "link": "https://linux.do/t/topic/3384027",
-   "t": "2026-12-18 05:39:40",
-   "title": "NBAPI公益站 注册送10$ 不定时发兑换码 上一个贴子被抬走了 再发一个"
   }
  ],
  "links": {
@@ -1925,6 +1941,8 @@
   "https://linux.do/t/topic/3393011": "1",
   "https://linux.do/t/topic/3393135": "1",
   "https://linux.do/t/topic/3393159": "1",
+  "https://linux.do/t/topic/3393168": "1",
+  "https://linux.do/t/topic/3393179": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4137,6 +4155,7 @@
   "linux.do-最新:494ca2abc374": "我注册了muse，谁给我送10亿token",
   "linux.do-最新:4b0f44fd3fca": "ChatGPT绝对暗降额度了",
   "linux.do-最新:4b2c4c53b6ae": "MLH 领取您的SpaceXAI促销代码",
+  "linux.do-最新:4b785eeeb42b": "几个gmail地区都被送中了，想买个vps自己搭用什么地区的比较好？",
   "linux.do-最新:4b9065913ef2": "如何利用多余的token让好兄弟爱上你",
   "linux.do-最新:4d5a4d6eeecf": "【水】mistral刚才开了2席位的team，50刀，里面vibe额度是600刀，api额度60刀，应该是两人共有这么多，我的评价是不如两个pro 额度一样 还更便宜，只许30刀",
   "linux.do-最新:4e2f2325bc23": "羊毛咕咕嘎嘎战报小结",
@@ -4227,6 +4246,7 @@
   "linux.do-最新:92735762d3a7": "腾讯服务器拼团，我已开团拼团成功送3个月时长",
   "linux.do-最新:94d651b074a9": "freeteam跑6.3astra persistent这么快正常吗？",
   "linux.do-最新:950836688c30": "gpt明天重置了，怎么一晚上花完pro20x 88%周额度",
+  "linux.do-最新:951dc6945abf": "免费帮佬们消耗GPT额度",
   "linux.do-最新:952f8b1ee9d2": "Codex 一天25亿Token ，感谢重置",
   "linux.do-最新:95e52e14f363": "开源推广发帖模板-Codex Usage：纯本地、单文件的 Codex Token 用量与 API 等价成本分析仪表盘（支持 Win / Mac / Linux）",
   "linux.do-最新:971d9cab0ccb": "credit登录提示服务器错误，为哈啊",

@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "GPT额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "GPT"
+   },
+   "d": "12-20 02:17",
+   "link": "https://linux.do/t/topic/3393168",
+   "t": "2026-12-19 18:29:32",
+   "title": "免费帮佬们消耗GPT额度"
+  },
+  {
+   "ai": {
     "amount": "Gemini Pro一年",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3384040",
    "t": "2026-12-18 05:39:40",
    "title": "使用bybit支付成功白嫖了一个月的chatgpt team"
-  },
-  {
-   "ai": {
-    "amount": "10$",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "NBAPI"
-   },
-   "d": "12-18 13:23",
-   "link": "https://linux.do/t/topic/3384027",
-   "t": "2026-12-18 05:39:40",
-   "title": "NBAPI公益站 注册送10$ 不定时发兑换码 上一个贴子被抬走了 再发一个"
   }
  ]
 }
