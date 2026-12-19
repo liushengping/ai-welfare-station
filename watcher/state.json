@@ -303,10 +303,70 @@
    "id": "linux.do-福利羊毛板块:d3daadc826db",
    "link": "https://linux.do/t/topic/3391755",
    "title": "【富可敌国】【LLMlux】12/19｜Gemini Helium、GPT-5.2 Codex 等上新，留 ID 送 3 元"
+  },
+  {
+   "_age": 0.0029932894328703703,
+   "ai": {
+    "amount": "15~19个5h额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Claude"
+   },
+   "date": "Sat, 19 Dec 2026 13:56:15 +0000",
+   "date_str": "12-19 21:56",
+   "id": "linux.do-最新:77e3ae2af0f9",
+   "link": "https://linux.do/t/topic/3392253",
+   "title": "Claude pro周额度有15~19个5h额度，感觉不太合理"
+  },
+  {
+   "_age": 0.004416900775462963,
+   "ai": {
+    "amount": "插件让聪明模型当大脑，便宜模型去干执行",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "开源"
+   },
+   "date": "Sat, 19 Dec 2026 13:54:12 +0000",
+   "date_str": "12-19 21:54",
+   "id": "linux.do-最新:05434f3e889c",
+   "link": "https://linux.do/t/topic/3392241",
+   "title": "【开源】额度老不够，写了个插件让聪明模型当大脑，便宜模型去干执行"
   }
  ],
  "digest_date": "2026-12-19",
  "feed": [
+  {
+   "ai": {
+    "amount": "15~19个5h额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Claude"
+   },
+   "d": "12-19 21:56",
+   "link": "https://linux.do/t/topic/3392253",
+   "t": "2026-12-19 14:01:33",
+   "title": "Claude pro周额度有15~19个5h额度，感觉不太合理"
+  },
+  {
+   "ai": {
+    "amount": "插件让聪明模型当大脑，便宜模型去干执行",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "开源"
+   },
+   "d": "12-19 21:54",
+   "link": "https://linux.do/t/topic/3392241",
+   "t": "2026-12-19 14:01:33",
+   "title": "【开源】额度老不够，写了个插件让聪明模型当大脑，便宜模型去干执行"
+  },
   {
    "ai": {
     "amount": "3元",
@@ -1118,34 +1178,6 @@
    "link": "https://linux.do/t/topic/3383771",
    "t": "2026-12-18 04:40:04",
    "title": "【富可敌国】【崇澈ChongChe Api 】｜99+ 模型 · 倍率 0.1x起 L站新用户最高可领$10额度 【可对公，可开票】"
-  },
-  {
-   "ai": {
-    "amount": "null",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Qwen"
-   },
-   "d": "12-18 12:36",
-   "link": "https://linux.do/t/topic/3383780",
-   "t": "2026-12-18 04:40:04",
-   "title": "【开源推广】把 Qwen4-35B 塞进 8G 显存 / 16G Mac 本地干活：支持多 Agent、控浏览器和免费会议转写"
-  },
-  {
-   "ai": {
-    "amount": "7天体验卡",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "智谱AI"
-   },
-   "d": "12-18 10:30",
-   "link": "https://linux.do/t/topic/3382891",
-   "t": "2026-12-18 04:09:33",
-   "title": "智谱7天GLM coding Plan的体验卡，感兴趣可以领取一下哦"
   }
  ],
  "links": {
@@ -1824,6 +1856,9 @@
   "https://linux.do/t/topic/3391926": "1",
   "https://linux.do/t/topic/3392051": "1",
   "https://linux.do/t/topic/3392143": "1",
+  "https://linux.do/t/topic/3392232": "1",
+  "https://linux.do/t/topic/3392241": "1",
+  "https://linux.do/t/topic/3392253": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3940,6 +3975,7 @@
   "linux.do-最新:04a2d13a27c1": "Siri ai经常报告额度不足，原因可能是ip不干净导致风控？",
   "linux.do-最新:04c14b7c0f60": "GPT 要重置了，额度还没跑完的赶紧跑吧。",
   "linux.do-最新:053a936a7046": "求助，我自己搞了一个公益站的gpt free的池子",
+  "linux.do-最新:05434f3e889c": "【开源】额度老不够，写了个插件让聪明模型当大脑，便宜模型去干执行",
   "linux.do-最新:05beacdb152d": "chatgpt免费试用一个月plus，付款失败",
   "linux.do-最新:05f7af77799e": "超算互联网deepseek 1毛得1亿token",
   "linux.do-最新:074a574a9dad": "Tibo送pro",
@@ -4080,6 +4116,7 @@
   "linux.do-最新:7511842ee678": "Openai正在向部分plus和所有team用户推送Dots",
   "linux.do-最新:759f50946091": "AGY 额度持续下降，怎么回事？",
   "linux.do-最新:76ad903eb061": "6.2 Astra发布了，会重置额度吗",
+  "linux.do-最新:77e3ae2af0f9": "Claude pro周额度有15~19个5h额度，感觉不太合理",
   "linux.do-最新:78c0a879b340": "codex 旧推理 token 计算重复导致提前压缩",
   "linux.do-最新:796d05c49339": "Chatgpt 免费试用一个月",
   "linux.do-最新:7d915a797985": "ds1214的token效率怎么样",
@@ -4107,6 +4144,7 @@
   "linux.do-最新:90687cd630fb": "内塔尼亚胡下台后，号召民众反对新政府，反对游行演变为暴力活动",
   "linux.do-最新:919ce3f75369": "OpenAI Codex 负责人宣布将重置用量额度",
   "linux.do-最新:92735762d3a7": "腾讯服务器拼团，我已开团拼团成功送3个月时长",
+  "linux.do-最新:94d651b074a9": "freeteam跑6.3astra persistent这么快正常吗？",
   "linux.do-最新:950836688c30": "gpt明天重置了，怎么一晚上花完pro20x 88%周额度",
   "linux.do-最新:952f8b1ee9d2": "Codex 一天25亿Token ，感谢重置",
   "linux.do-最新:95e52e14f363": "开源推广发帖模板-Codex Usage：纯本地、单文件的 Codex Token 用量与 API 等价成本分析仪表盘（支持 Win / Mac / Linux）",
