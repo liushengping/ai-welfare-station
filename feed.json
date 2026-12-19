@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "80%",
+    "deadline": "2026-12-19 16:30",
+    "start": null,
+    "urgent": true,
+    "value": 90,
+    "vendor": "GPT"
+   },
+   "d": "12-19 15:18",
+   "link": "https://linux.do/t/topic/3390125",
+   "t": "2026-12-19 07:44:09",
+   "title": "谁闲着呢？快来帮我用用我的TOKEN，就到今天16:30到期，不到一小时到期还有80%没用，快一点用"
+  },
+  {
+   "ai": {
+    "amount": "未提",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 70,
+    "vendor": "GPT"
+   },
+   "d": "12-19 15:31",
+   "link": "https://linux.do/t/topic/3390203",
+   "t": "2026-12-19 07:44:09",
+   "title": "GPT 要重置了，额度还没跑完的赶紧跑吧。"
+  },
+  {
+   "ai": {
     "amount": "Codex 额度",
     "deadline": "2026-12-20 08:00:00",
     "start": "2026-12-20 00:00:00",
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3380855",
    "t": "2026-12-17 13:19:27",
    "title": "用Dot让OAI爆了277亿token 6.3 astra的金币"
-  },
-  {
-   "ai": {
-    "amount": "-0.01倍",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "GPT6.1"
-   },
-   "d": "12-17 19:54",
-   "link": "https://linux.do/t/topic/3380483",
-   "t": "2026-12-17 13:05:03",
-   "title": "GPT6.1和一些其他模型，情况未知，自测吧。hub免费-0.01倍"
-  },
-  {
-   "ai": {
-    "amount": "500mb流量",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "Esim提供商"
-   },
-   "d": "12-17 20:35",
-   "link": "https://linux.do/t/topic/3380656",
-   "t": "2026-12-17 12:50:41",
-   "title": "【无过期，先领了备用】免费领 esim 500mb流量，告诉 ai 目的地可以再领 1g 流量"
   }
  ]
 }

@@ -133,6 +133,34 @@
  "feed": [
   {
    "ai": {
+    "amount": "80%",
+    "deadline": "2026-12-19 16:30",
+    "start": null,
+    "urgent": true,
+    "value": 90,
+    "vendor": "GPT"
+   },
+   "d": "12-19 15:18",
+   "link": "https://linux.do/t/topic/3390125",
+   "t": "2026-12-19 07:44:09",
+   "title": "谁闲着呢？快来帮我用用我的TOKEN，就到今天16:30到期，不到一小时到期还有80%没用，快一点用"
+  },
+  {
+   "ai": {
+    "amount": "未提",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 70,
+    "vendor": "GPT"
+   },
+   "d": "12-19 15:31",
+   "link": "https://linux.do/t/topic/3390203",
+   "t": "2026-12-19 07:44:09",
+   "title": "GPT 要重置了，额度还没跑完的赶紧跑吧。"
+  },
+  {
+   "ai": {
     "amount": "Codex 额度",
     "deadline": "2026-12-20 08:00:00",
     "start": "2026-12-20 00:00:00",
@@ -942,34 +970,6 @@
    "link": "https://linux.do/t/topic/3380855",
    "t": "2026-12-17 13:19:27",
    "title": "用Dot让OAI爆了277亿token 6.3 astra的金币"
-  },
-  {
-   "ai": {
-    "amount": "-0.01倍",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "GPT6.1"
-   },
-   "d": "12-17 19:54",
-   "link": "https://linux.do/t/topic/3380483",
-   "t": "2026-12-17 13:05:03",
-   "title": "GPT6.1和一些其他模型，情况未知，自测吧。hub免费-0.01倍"
-  },
-  {
-   "ai": {
-    "amount": "500mb流量",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "Esim提供商"
-   },
-   "d": "12-17 20:35",
-   "link": "https://linux.do/t/topic/3380656",
-   "t": "2026-12-17 12:50:41",
-   "title": "【无过期，先领了备用】免费领 esim 500mb流量，告诉 ai 目的地可以再领 1g 流量"
   }
  ],
  "links": {
@@ -1611,6 +1611,9 @@
   "https://linux.do/t/topic/3389966": "1",
   "https://linux.do/t/topic/3390027": "1",
   "https://linux.do/t/topic/3390040": "1",
+  "https://linux.do/t/topic/3390119": "1",
+  "https://linux.do/t/topic/3390125": "1",
+  "https://linux.do/t/topic/3390203": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2760,6 +2763,7 @@
   "https://www.ithome.com/1/044/413.htm": "1",
   "https://www.ithome.com/1/044/488.htm": "1",
   "https://www.ithome.com/1/044/489.htm": "1",
+  "https://www.ithome.com/1/044/503.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2956,6 +2960,7 @@
   "IT之家:2c891aa41fb5": "Meta 为 Quest 头显推送 Horizon OS 2.9 公测版更新：全新多任务界面、经典虚拟环境回归、系统级二维码扫描器...",
   "IT之家:2cc41b889be0": "启境 GX7 上市 18 小时大定 15,318 台：广汽携手华为乾崑打造，限时权益价 22.99 万起",
   "IT之家:2d7babe8eb9d": "利用酒店 Wi-Fi 发送约 48 万条钓鱼邮件，日本警方在酒店客房冰箱后发现隐藏电脑",
+  "IT之家:2ec9f1bfd65f": "顺丰同城回应“王自如团队同城急送订单遭掉包”：同一地点两单同时取件导致错送、物品已找回",
   "IT之家:2f15bbb8147f": "日本制造商 Kyodo 推出 Myofree 护眼平板，号称能让 40cm 近距离观看等效 5m 远距离眺望",
   "IT之家:2f59d94327a3": "现价近 7000 欧元的英伟达 RTX 5090 FE 显卡送修后被销毁，平台只愿退原价 2369 欧元",
   "IT之家:2f5c41ee0a60": "微软确认正持续推进 Win11 系统优化：新一批改进明年 1 月向预览成员推送，重点降低 Windows Shell 内存占用",
@@ -3718,6 +3723,7 @@
   "linux.do-最新:040fda88289a": "我想问怎么解决ChatGPT的免费订阅的哪个银行卡怎么过的",
   "linux.do-最新:04638cfa6b6e": "每周工作完还有剩余的Codex额度，请教怎么不浪费",
   "linux.do-最新:04a2d13a27c1": "Siri ai经常报告额度不足，原因可能是ip不干净导致风控？",
+  "linux.do-最新:04c14b7c0f60": "GPT 要重置了，额度还没跑完的赶紧跑吧。",
   "linux.do-最新:053a936a7046": "求助，我自己搞了一个公益站的gpt free的池子",
   "linux.do-最新:05beacdb152d": "chatgpt免费试用一个月plus，付款失败",
   "linux.do-最新:05f7af77799e": "超算互联网deepseek 1毛得1亿token",
@@ -3842,6 +3848,7 @@
   "linux.do-最新:72107551e930": "果真是没有白薅的羊毛，这次还是轮到了",
   "linux.do-最新:730a24dbb84d": "免费GPU和服务器焚决，提示词直接给muse即可薅",
   "linux.do-最新:733c7fd05cdc": "google 抽风了？突然要送我一年学生 pro",
+  "linux.do-最新:736cb860813c": "谷歌ultra 5X不耐用了，好怀念之前20X额度不动的的体验，还有什么其他选择吗？",
   "linux.do-最新:73f01fdf121b": "Gemini任务模式额度更多？",
   "linux.do-最新:744c48f31f91": "超级大福利，Google 难道没有计费吗",
   "linux.do-最新:7511842ee678": "Openai正在向部分plus和所有team用户推送Dots",
@@ -4207,6 +4214,7 @@
   "linux.do-福利羊毛板块:9e80572e3b86": "书生的是不是白嫖不了了，需要补充手机号才能激活每月 token",
   "linux.do-福利羊毛板块:9ecda7f2a25d": "【富可敌国】daNew ai 上线daNew中转，gpt、claude、gemini一应俱全，评论区回复ID，即可送5$，gpt最低0.06",
   "linux.do-福利羊毛板块:a21e0f132441": "（已送出）有个家宽还有10来G流量，来个佬友帮测试下问题",
+  "linux.do-福利羊毛板块:a2348d8e075e": "谁闲着呢？快来帮我用用我的TOKEN，就到今天16:30到期，不到一小时到期还有80%没用，快一点用",
   "linux.do-福利羊毛板块:a2bfff8c6f55": "【LV中转】双十一福利接着来：充值 8.8 折，GPT（不降智）0.08，免费额度也能领！",
   "linux.do-福利羊毛板块:a2da9d7002f9": "ZCode 又送3亿token了",
   "linux.do-福利羊毛板块:a2dea106bda9": "前2送100t的机场订阅(同一个/临期)",
