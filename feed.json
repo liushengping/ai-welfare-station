@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "Codex 额度",
+    "deadline": "2026-12-20 08:00:00",
+    "start": "2026-12-20 00:00:00",
+    "urgent": true,
+    "value": 80,
+    "vendor": "OpenAI"
+   },
+   "d": "12-19 14:31",
+   "link": "https://linux.do/t/topic/3389887",
+   "t": "2026-12-19 06:45:21",
+   "title": "tibo 发文了，明天重置 Codex 额度（北京时间周日早上 8 点前）"
+  },
+  {
+   "ai": {
     "amount": "0元team额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3380656",
    "t": "2026-12-17 12:50:41",
    "title": "【无过期，先领了备用】免费领 esim 500mb流量，告诉 ai 目的地可以再领 1g 流量"
-  },
-  {
-   "ai": {
-    "amount": "5席位",
-    "deadline": "2026-12-17 23:59",
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "gemini"
-   },
-   "d": "12-17 19:47",
-   "link": "https://linux.do/t/topic/3380458",
-   "t": "2026-12-17 11:53:20",
-   "title": "佬们gemini的team免费的5席位是不是周限啊"
   }
  ]
 }
