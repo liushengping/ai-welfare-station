@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "空中 Wi-Fi 免费使用",
+    "deadline": null,
+    "start": "2026-12-19 00:00",
+    "urgent": false,
+    "value": 10,
+    "vendor": "国产大飞机"
+   },
+   "d": "12-19 13:42",
+   "link": "https://www.ithome.com/1/044/488.htm",
+   "t": "2026-12-19 06:00:45",
+   "title": "空中 Wi-Fi 免费用：国产大飞机新开沪澳航线，全球首架空地互联版 C919 执飞首航"
+  },
+  {
+   "ai": {
     "amount": "一个月PLUS会员",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://www.ithome.com/1/043/642.htm",
    "t": "2026-12-17 11:24:36",
    "title": "化零为整：Pluralis 跨 7 国公网部署 DeepSeek V4 Pro 模型，中位速度 17.8 Token/s"
-  },
-  {
-   "ai": {
-    "amount": "4核8G KVM免费抽奖",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 7,
-    "vendor": "FlopBay × TPSRouter"
-   },
-   "d": "12-17 18:57",
-   "link": "https://linux.do/t/topic/3380247",
-   "t": "2026-12-17 11:24:36",
-   "title": "【富可敌国】【抽奖中！】【FlopBay × TPSRouter】再抽 3 台 4 核 8G 独立 KVM｜6.3 Astra 0.1x｜新老用户白嫖 6 刀"
   }
  ]
 }

@@ -79,10 +79,40 @@
    "id": "linux.do-最新:ef8f17e15415",
    "link": "https://linux.do/t/topic/3389634",
    "title": "GPT免费版真是不经用，突然给了一个月免费PLUS"
+  },
+  {
+   "_age": 0.012112240949074076,
+   "ai": {
+    "amount": "空中 Wi-Fi 免费使用",
+    "deadline": null,
+    "start": "2026-12-19 00:00",
+    "urgent": false,
+    "value": 10,
+    "vendor": "国产大飞机"
+   },
+   "date": "Sat, 19 Dec 2026 05:42:21 GMT",
+   "date_str": "12-19 13:42",
+   "id": "IT之家:371eaf3ab4c3",
+   "link": "https://www.ithome.com/1/044/488.htm",
+   "title": "空中 Wi-Fi 免费用：国产大飞机新开沪澳航线，全球首架空地互联版 C919 执飞首航"
   }
  ],
  "digest_date": "2026-12-19",
  "feed": [
+  {
+   "ai": {
+    "amount": "空中 Wi-Fi 免费使用",
+    "deadline": null,
+    "start": "2026-12-19 00:00",
+    "urgent": false,
+    "value": 10,
+    "vendor": "国产大飞机"
+   },
+   "d": "12-19 13:42",
+   "link": "https://www.ithome.com/1/044/488.htm",
+   "t": "2026-12-19 06:00:45",
+   "title": "空中 Wi-Fi 免费用：国产大飞机新开沪澳航线，全球首架空地互联版 C919 执飞首航"
+  },
   {
    "ai": {
     "amount": "一个月PLUS会员",
@@ -908,20 +938,6 @@
    "link": "https://www.ithome.com/1/043/642.htm",
    "t": "2026-12-17 11:24:36",
    "title": "化零为整：Pluralis 跨 7 国公网部署 DeepSeek V4 Pro 模型，中位速度 17.8 Token/s"
-  },
-  {
-   "ai": {
-    "amount": "4核8G KVM免费抽奖",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 7,
-    "vendor": "FlopBay × TPSRouter"
-   },
-   "d": "12-17 18:57",
-   "link": "https://linux.do/t/topic/3380247",
-   "t": "2026-12-17 11:24:36",
-   "title": "【富可敌国】【抽奖中！】【FlopBay × TPSRouter】再抽 3 台 4 核 8G 独立 KVM｜6.3 Astra 0.1x｜新老用户白嫖 6 刀"
   }
  ],
  "links": {
@@ -1552,6 +1568,8 @@
   "https://linux.do/t/topic/3389594": "1",
   "https://linux.do/t/topic/3389626": "1",
   "https://linux.do/t/topic/3389634": "1",
+  "https://linux.do/t/topic/3389664": "1",
+  "https://linux.do/t/topic/3389668": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2699,6 +2717,8 @@
   "https://www.ithome.com/1/044/398.htm": "1",
   "https://www.ithome.com/1/044/401.htm": "1",
   "https://www.ithome.com/1/044/413.htm": "1",
+  "https://www.ithome.com/1/044/488.htm": "1",
+  "https://www.ithome.com/1/044/489.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -2923,6 +2943,7 @@
   "IT之家:365b94f9422a": "IT之家对话 AMD 高管蒂库：云端 AI 算力不是唯一答案，本地能分担四成 Token，本地跑大模型拼的不只是带宽",
   "IT之家:36eba002f519": "亚马逊 Prime Air 送货无人机在美国密歇根州发生坠机事故，意外勾住光纤线路致坠落",
   "IT之家:36ffc68b0322": "奇瑞 2027 款瑞虎 5x 高能版上市，限时优惠价 6.99 万元起",
+  "IT之家:371eaf3ab4c3": "空中 Wi-Fi 免费用：国产大飞机新开沪澳航线，全球首架空地互联版 C919 执飞首航",
   "IT之家:37990133c2d8": "小鹏行业首发「图灵 AI 共驾」，首个落地功能 VLA 自适应减速计划 12 月推送",
   "IT之家:37dd03ba14da": "网易《无限大》不设任何角色卡池：纯外观付费，2027 年 1 月 15 日免费登陆 PC、PS5 和移动端",
   "IT之家:383062cbb55f": "游戏《巴士模拟器 27》上新免费 DLC，内含比亚迪 K9UD、K11U 两款电动车型",
@@ -3203,6 +3224,7 @@
   "IT之家:8989178482ba": "仅面向开发者开放：华为鸿蒙 HarmonyOS 7 (API 26.0.1) Developer Beta 版本推送",
   "IT之家:89bb57940074": "小米 REDMI Book 2027 笔记本电脑发布：6799 元起，首销赠送 20000mAh 充电宝",
   "IT之家:89cd40964541": "索尼 2026 年度 PlayStation 合作伙伴颁奖活动将于 12 月 3 日举办，新增独立创作者等三个奖项",
+  "IT之家:89d0a639e6dc": "寄相机手机却收到电源线：王自如称自家团队的同城急送订单竟遭掉包，顺丰致歉",
   "IT之家:89e465fe26e1": "TCL：2026 年 Token 消耗量超 14 万亿，AI 设计的首款显示器面板已发布",
   "IT之家:8a053807b9e1": "欧洲批准 2.6 亿欧元预算，拟发展自主载人航天能力、送宇航员上太空",
   "IT之家:8a0c70e01ba4": "长城汽车：不法分子冒用欧拉名义向车主发送“重要召回提醒”，警惕诈骗信息",
@@ -3787,6 +3809,7 @@
   "linux.do-最新:8021554742d2": "大佬们 那个 ai 模型能做视频啊 我找好多免费都不行啊",
   "linux.do-最新:807a197a2f54": "越来越多的苏格兰年轻人申领残疾福利金",
   "linux.do-最新:81551543b5fe": "gemini pro（包括jio）的Neon每周有10-20亿token（实测估算）",
+  "linux.do-最新:81aa4eb663ed": "ai额度用完了",
   "linux.do-最新:8220048d3798": "token，token，token，蹬完了",
   "linux.do-最新:8340c822a136": "合并后的ChatGPT网页端似乎还有无限额度",
   "linux.do-最新:84c73773f092": "今天6.3的额度是不是大削了？",
@@ -3883,6 +3906,7 @@
   "linux.do-最新:cecaa0b9dbbd": "codex有没有什么省额度的妙招？",
   "linux.do-最新:d05456da462b": "聚合查看AI供应商额度,支持 一键导入 magpie/cpa/9router/cc-switch",
   "linux.do-最新:d0bc482797a5": "Jetbrain 取消非商业许可免费AI额度",
+  "linux.do-最新:d1204ad1b3ae": "阿里魔搭永久免费8核32G使用的问题",
   "linux.do-最新:d1637376ec3c": "悲 疑似agy ip被送中了",
   "linux.do-最新:d27388c96c8a": "Gemini Ultra 的第三方额度是不是刷新了？",
   "linux.do-最新:d3a2eba7d8fe": "大家好，圣诞节送女朋友的礼物选好了吗",
