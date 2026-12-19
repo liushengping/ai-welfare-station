@@ -271,10 +271,40 @@
    "id": "linux.do-最新:723a188668bf",
    "link": "https://linux.do/t/topic/3391250",
    "title": "发现Grok Bot 通过邀请链接有14天免费试用"
+  },
+  {
+   "_age": 0.0008915216319444444,
+   "ai": {
+    "amount": "Pro会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Pixel"
+   },
+   "date": "Sat, 19 Dec 2026 11:30:40 +0000",
+   "date_str": "12-19 19:30",
+   "id": "linux.do-最新:b80a31c4381b",
+   "link": "https://linux.do/t/topic/3391499",
+   "title": "Pixel开的Pro会员 没有额度的限制？？"
   }
  ],
  "digest_date": "2026-12-19",
  "feed": [
+  {
+   "ai": {
+    "amount": "Pro会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Pixel"
+   },
+   "d": "12-19 19:30",
+   "link": "https://linux.do/t/topic/3391499",
+   "t": "2026-12-19 11:32:38",
+   "title": "Pixel开的Pro会员 没有额度的限制？？"
+  },
   {
    "ai": {
     "amount": "14天免费试用",
@@ -1100,20 +1130,6 @@
    "link": "https://linux.do/t/topic/3383593",
    "t": "2026-12-18 04:09:33",
    "title": "蚂蚁数科 DTMaaS 免费领 AI Credits，主流模型可用，标准 API 调用"
-  },
-  {
-   "ai": {
-    "amount": "1个月VPN",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "bitdefender"
-   },
-   "d": "12-18 12:07",
-   "link": "https://linux.do/t/topic/3383617",
-   "t": "2026-12-18 04:09:33",
-   "title": "免费领取bitdefender vpn一个月"
   }
  ],
  "links": {
@@ -1782,6 +1798,7 @@
   "https://linux.do/t/topic/3391237": "1",
   "https://linux.do/t/topic/3391249": "1",
   "https://linux.do/t/topic/3391250": "1",
+  "https://linux.do/t/topic/3391499": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4111,6 +4128,7 @@
   "linux.do-最新:b72fdb88196a": "佬，有什么免费稳定公益站，每天免费蹬，大概每天1亿token就行",
   "linux.do-最新:b74adbe7668d": "Taotoken coding plan的这个DS 4.1是真的慢啊",
   "linux.do-最新:b786039ceea8": "GPT web和codex合并后 拼车怎么划分额度呢？",
+  "linux.do-最新:b80a31c4381b": "Pixel开的Pro会员 没有额度的限制？？",
   "linux.do-最新:b8b285355a19": "免费Token，无上限",
   "linux.do-最新:b917f3507974": "muse疑似全面推送语音通话",
   "linux.do-最新:b918c3a902e5": "额度好迷啊codex",

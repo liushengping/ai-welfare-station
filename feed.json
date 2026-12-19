@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "Pro会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Pixel"
+   },
+   "d": "12-19 19:30",
+   "link": "https://linux.do/t/topic/3391499",
+   "t": "2026-12-19 11:32:38",
+   "title": "Pixel开的Pro会员 没有额度的限制？？"
+  },
+  {
+   "ai": {
     "amount": "14天免费试用",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3383593",
    "t": "2026-12-18 04:09:33",
    "title": "蚂蚁数科 DTMaaS 免费领 AI Credits，主流模型可用，标准 API 调用"
-  },
-  {
-   "ai": {
-    "amount": "1个月VPN",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "bitdefender"
-   },
-   "d": "12-18 12:07",
-   "link": "https://linux.do/t/topic/3383617",
-   "t": "2026-12-18 04:09:33",
-   "title": "免费领取bitdefender vpn一个月"
   }
  ]
 }
