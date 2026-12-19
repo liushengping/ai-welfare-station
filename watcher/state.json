@@ -287,10 +287,40 @@
    "id": "linux.do-最新:b80a31c4381b",
    "link": "https://linux.do/t/topic/3391499",
    "title": "Pixel开的Pro会员 没有额度的限制？？"
+  },
+  {
+   "_age": 0.011776957951388889,
+   "ai": {
+    "amount": "3元",
+    "deadline": null,
+    "start": "2026-12-19 00:00",
+    "urgent": false,
+    "value": 10,
+    "vendor": "富可敌国"
+   },
+   "date": "Sat, 19 Dec 2026 12:13:55 +0000",
+   "date_str": "12-19 20:13",
+   "id": "linux.do-福利羊毛板块:d3daadc826db",
+   "link": "https://linux.do/t/topic/3391755",
+   "title": "【富可敌国】【LLMlux】12/19｜Gemini Helium、GPT-5.2 Codex 等上新，留 ID 送 3 元"
   }
  ],
  "digest_date": "2026-12-19",
  "feed": [
+  {
+   "ai": {
+    "amount": "3元",
+    "deadline": null,
+    "start": "2026-12-19 00:00",
+    "urgent": false,
+    "value": 10,
+    "vendor": "富可敌国"
+   },
+   "d": "12-19 20:13",
+   "link": "https://linux.do/t/topic/3391755",
+   "t": "2026-12-19 12:31:48",
+   "title": "【富可敌国】【LLMlux】12/19｜Gemini Helium、GPT-5.2 Codex 等上新，留 ID 送 3 元"
+  },
   {
    "ai": {
     "amount": "Pro会员",
@@ -1116,20 +1146,6 @@
    "link": "https://linux.do/t/topic/3382891",
    "t": "2026-12-18 04:09:33",
    "title": "智谱7天GLM coding Plan的体验卡，感兴趣可以领取一下哦"
-  },
-  {
-   "ai": {
-    "amount": "AI Credits",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 85,
-    "vendor": "蚂蚁数科"
-   },
-   "d": "12-18 12:00",
-   "link": "https://linux.do/t/topic/3383593",
-   "t": "2026-12-18 04:09:33",
-   "title": "蚂蚁数科 DTMaaS 免费领 AI Credits，主流模型可用，标准 API 调用"
   }
  ],
  "links": {
@@ -1800,6 +1816,9 @@
   "https://linux.do/t/topic/3391250": "1",
   "https://linux.do/t/topic/3391499": "1",
   "https://linux.do/t/topic/3391511": "1",
+  "https://linux.do/t/topic/3391736": "1",
+  "https://linux.do/t/topic/3391748": "1",
+  "https://linux.do/t/topic/3391755": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3940,6 +3959,7 @@
   "linux.do-最新:14689c1f7b84": "关于gemini ultra家庭组，这个额度是谁抢到的多就用的多吗？",
   "linux.do-最新:155870625fcc": "佬 ，白嫖 Google Ultra 1个月 需要用什么卡呢？",
   "linux.do-最新:15dcf96b8f42": "周末实测 Gemini：一天把 Windows 本地 AI 会议翻译工具移植到了安卓端（免费开源）",
+  "linux.do-最新:17e826b0284b": "Token 套餐求推荐",
   "linux.do-最新:1885d918fc23": "gpt额度购买",
   "linux.do-最新:18caa01d8308": "chat额度不够用的看过来",
   "linux.do-最新:19aad5cd2b3c": "我已暂时实现Token自由——用不完的Gemini",
@@ -4160,6 +4180,7 @@
   "linux.do-最新:c9fdec0c0ae6": "讲讲0 成本开通 Infini 虚拟卡，丝滑拿下 ChatGPT Team 首月免费",
   "linux.do-最新:ca991bac6ca4": "实测，Gemini桌面端任务模式5小时额度仅仅是周额度的5%",
   "linux.do-最新:cb1c5ca36f64": "用Dot让OAI爆了277亿token 6.3 astra的金币",
+  "linux.do-最新:cbfffb97e2b9": "muse额度刷不满了怎么办？有两次佬友帮忙刷，多个只刷成功一个",
   "linux.do-最新:cc46214318b6": "muse邮箱目前三个字母的还不少，免费用户可开",
   "linux.do-最新:cd3cda3c83e0": "deepseek-flash在dsh和codex里面哪个更省token？",
   "linux.do-最新:cddcf2cc652c": "各位佬们，有什么工具可以监视Claude，Gemini,chatgpt 的剩余额度",
@@ -4480,6 +4501,7 @@
   "linux.do-福利羊毛板块:d22472ab13c2": "localhost.cc 加入PSL的免费二级域名",
   "linux.do-福利羊毛板块:d2acd1be33b5": "支付宝国模token 1000Credit 额度",
   "linux.do-福利羊毛板块:d38fe2399213": "免费ds10.17（11.15 16：）网站半宕机",
+  "linux.do-福利羊毛板块:d3daadc826db": "【富可敌国】【LLMlux】12/19｜Gemini Helium、GPT-5.2 Codex 等上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:d567ce0d16e3": "腾讯羊毛，1小时左右100元，18号结束",
   "linux.do-福利羊毛板块:d650b73400c8": "移动APP，底部的灵犀助手，发送“羊汤好鲜美”，送0.5元话费券。",
   "linux.do-福利羊毛板块:d75ff3f0d740": "【富可敌国 】ChongChe Api ｜ DS,CC,GPT 0.1x起 L站用户注册留言送5$ 每天前100多2$ 【可对公，可开票】",

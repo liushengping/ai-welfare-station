@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "3元",
+    "deadline": null,
+    "start": "2026-12-19 00:00",
+    "urgent": false,
+    "value": 10,
+    "vendor": "富可敌国"
+   },
+   "d": "12-19 20:13",
+   "link": "https://linux.do/t/topic/3391755",
+   "t": "2026-12-19 12:31:48",
+   "title": "【富可敌国】【LLMlux】12/19｜Gemini Helium、GPT-5.2 Codex 等上新，留 ID 送 3 元"
+  },
+  {
+   "ai": {
     "amount": "Pro会员",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3382891",
    "t": "2026-12-18 04:09:33",
    "title": "智谱7天GLM coding Plan的体验卡，感兴趣可以领取一下哦"
-  },
-  {
-   "ai": {
-    "amount": "AI Credits",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 85,
-    "vendor": "蚂蚁数科"
-   },
-   "d": "12-18 12:00",
-   "link": "https://linux.do/t/topic/3383593",
-   "t": "2026-12-18 04:09:33",
-   "title": "蚂蚁数科 DTMaaS 免费领 AI Credits，主流模型可用，标准 API 调用"
   }
  ]
 }
