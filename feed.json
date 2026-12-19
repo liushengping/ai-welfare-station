@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "千问"
+   },
+   "d": "12-19 14:07",
+   "link": "https://linux.do/t/topic/3389755",
+   "t": "2026-12-19 06:15:33",
+   "title": "古茗x千问办公电脑版 抽咖啡送会员"
+  },
+  {
+   "ai": {
     "amount": "空中 Wi-Fi 免费使用",
     "deadline": null,
     "start": "2026-12-19 00:00",
@@ -825,20 +839,6 @@
    "link": "https://www.ithome.com/1/043/649.htm",
    "t": "2026-12-17 11:24:36",
    "title": "马斯克“超级应用”关键一步：X Money 面向全美用户免费开放"
-  },
-  {
-   "ai": {
-    "amount": "DeepSeek V4 Pro模型免费部署",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 8,
-    "vendor": "Pluralis"
-   },
-   "d": "12-17 18:13",
-   "link": "https://www.ithome.com/1/043/642.htm",
-   "t": "2026-12-17 11:24:36",
-   "title": "化零为整：Pluralis 跨 7 国公网部署 DeepSeek V4 Pro 模型，中位速度 17.8 Token/s"
   }
  ]
 }
