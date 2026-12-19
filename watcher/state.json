@@ -367,10 +367,40 @@
    "id": "linux.do-最新:baa097064283",
    "link": "https://linux.do/t/topic/3392824",
    "title": "Gemini Team怎么白嫖高级版"
+  },
+  {
+   "_age": 0.009957595717592593,
+   "ai": {
+    "amount": "Gemini Pro一年",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Google"
+   },
+   "date": "Sat, 19 Dec 2026 17:01:37 +0000",
+   "date_str": "12-20 01:01",
+   "id": "linux.do-最新:bdd863c20408",
+   "link": "https://linux.do/t/topic/3393011",
+   "title": "我这是走狗屎运了吗？又能白嫖Gemini Pro一年？"
   }
  ],
  "digest_date": "2026-12-19",
  "feed": [
+  {
+   "ai": {
+    "amount": "Gemini Pro一年",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Google"
+   },
+   "d": "12-20 01:01",
+   "link": "https://linux.do/t/topic/3393011",
+   "t": "2026-12-19 17:16:32",
+   "title": "我这是走狗屎运了吗？又能白嫖Gemini Pro一年？"
+  },
   {
    "ai": {
     "amount": "一年Gemini Pro",
@@ -1196,20 +1226,6 @@
    "link": "https://linux.do/t/topic/3384027",
    "t": "2026-12-18 05:39:40",
    "title": "NBAPI公益站 注册送10$ 不定时发兑换码 上一个贴子被抬走了 再发一个"
-  },
-  {
-   "ai": {
-    "amount": "5%周额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Gemini"
-   },
-   "d": "12-18 13:28",
-   "link": "https://linux.do/t/topic/3384054",
-   "t": "2026-12-18 05:39:40",
-   "title": "实测，Gemini桌面端任务模式5小时额度仅仅是周额度的5%"
   }
  ],
  "links": {
@@ -1906,6 +1922,7 @@
   "https://linux.do/t/topic/3392850": "1",
   "https://linux.do/t/topic/3392892": "1",
   "https://linux.do/t/topic/3392919": "1",
+  "https://linux.do/t/topic/3393011": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4270,6 +4287,7 @@
   "linux.do-最新:bb8716808314": "有佬薅kiro羊毛的时候遇到被要求扣费的情况吗",
   "linux.do-最新:bc62f6aac702": "codex有bug？上午没耗一点额度？",
   "linux.do-最新:bcf9b74e52c6": "gpt plus到期不准备续，这个送的business免费体验能开吗？",
+  "linux.do-最新:bdd863c20408": "我这是走狗屎运了吗？又能白嫖Gemini Pro一年？",
   "linux.do-最新:bee74593f3c5": "关于Trial Pro目前无法使用Gemini-4-Hydrogen，反重力员工做出了后续逐步推送的承诺",
   "linux.do-最新:c00961abd188": "chatgpt的额度怎么兑换到codex的池子中",
   "linux.do-最新:c0a62d3d29f5": "关于免费pro hydrogen 额度消耗",

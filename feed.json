@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "Gemini Pro一年",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Google"
+   },
+   "d": "12-20 01:01",
+   "link": "https://linux.do/t/topic/3393011",
+   "t": "2026-12-19 17:16:32",
+   "title": "我这是走狗屎运了吗？又能白嫖Gemini Pro一年？"
+  },
+  {
+   "ai": {
     "amount": "一年Gemini Pro",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3384027",
    "t": "2026-12-18 05:39:40",
    "title": "NBAPI公益站 注册送10$ 不定时发兑换码 上一个贴子被抬走了 再发一个"
-  },
-  {
-   "ai": {
-    "amount": "5%周额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Gemini"
-   },
-   "d": "12-18 13:28",
-   "link": "https://linux.do/t/topic/3384054",
-   "t": "2026-12-18 05:39:40",
-   "title": "实测，Gemini桌面端任务模式5小时额度仅仅是周额度的5%"
   }
  ]
 }
