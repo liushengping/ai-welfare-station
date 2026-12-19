@@ -2,6 +2,48 @@
  "items": [
   {
    "ai": {
+    "amount": "企业版免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "gemini"
+   },
+   "d": "12-19 18:16",
+   "link": "https://linux.do/t/topic/3391150",
+   "t": "2026-12-19 10:19:43",
+   "title": "注册了个gemini企业版发现能白嫖"
+  },
+  {
+   "ai": {
+    "amount": "100台香港4核4G云服务器",
+    "deadline": null,
+    "start": "2026-12-19 00:00",
+    "urgent": true,
+    "value": 80,
+    "vendor": "GPT"
+   },
+   "d": "12-19 18:11",
+   "link": "https://linux.do/t/topic/3391123",
+   "t": "2026-12-19 10:19:43",
+   "title": "GPT 深度思考，站长深度检讨：17号服务中断的补偿已发，再补偿100台香港4核4G云服务器，0.05 倍率套餐继续开，回帖送 30 刀试用卡！"
+  },
+  {
+   "ai": {
+    "amount": "2000亿token",
+    "deadline": null,
+    "start": "2026-12-19 00:00",
+    "urgent": false,
+    "value": 70,
+    "vendor": "Cyberslots"
+   },
+   "d": "12-19 18:07",
+   "link": "https://linux.do/t/topic/3391110",
+   "t": "2026-12-19 10:19:43",
+   "title": "受够给Agent当搬运工了，2000亿token开源Cyberslots，多agent同台竞技 & claude规划codex执行antigravity审核！躺着就把工作做完了！"
+  },
+  {
+   "ai": {
     "amount": "$10 (新人$5+回帖$5)",
     "deadline": null,
     "start": null,
@@ -797,48 +839,6 @@
    "link": "https://linux.do/t/topic/3383292",
    "t": "2026-12-18 04:09:33",
    "title": "送一个 IProyal 的 ISP IP，S5 的，21 号过期了"
-  },
-  {
-   "ai": {
-    "amount": "一年学生Pro",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Google"
-   },
-   "d": "12-18 05:48",
-   "link": "https://linux.do/t/topic/3382086",
-   "t": "2026-12-17 22:07:06",
-   "title": "google 抽风了？突然要送我一年学生 pro"
-  },
-  {
-   "ai": {
-    "amount": "GPT",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "国模"
-   },
-   "d": "12-18 02:15",
-   "link": "https://linux.do/t/topic/3381943",
-   "t": "2026-12-17 18:17:14",
-   "title": "夜猫子福利 国模 GPT 都有"
-  },
-  {
-   "ai": {
-    "amount": "1个月plus",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "geeksforgeeks"
-   },
-   "d": "12-17 23:45",
-   "link": "https://linux.do/t/topic/3381575",
-   "t": "2026-12-17 16:15:52",
-   "title": "送一个geeksforgeeks渠道的GPT一个月plus链接"
   }
  ]
 }
