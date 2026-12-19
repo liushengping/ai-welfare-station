@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "一年Gemini Pro",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 95,
+    "vendor": "Google"
+   },
+   "d": "12-20 00:04",
+   "link": "https://linux.do/t/topic/3392795",
+   "t": "2026-12-19 16:17:42",
+   "title": "收到谷歌赠送一年Gemini Pro的邮件"
+  },
+  {
+   "ai": {
+    "amount": "高级版/Team版",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Google"
+   },
+   "d": "12-20 00:11",
+   "link": "https://linux.do/t/topic/3392824",
+   "t": "2026-12-19 16:17:42",
+   "title": "Gemini Team怎么白嫖高级版"
+  },
+  {
+   "ai": {
     "amount": "15~19个5h额度",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3384054",
    "t": "2026-12-18 05:39:40",
    "title": "实测，Gemini桌面端任务模式5小时额度仅仅是周额度的5%"
-  },
-  {
-   "ai": {
-    "amount": "16000 tokens",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "可灵"
-   },
-   "d": "12-18 12:53",
-   "link": "https://linux.do/t/topic/3383871",
-   "t": "2026-12-18 05:09:11",
-   "title": "【开源】可灵极端表演 · Kling Extreme Performance - 16000 tokens 的极致表演"
-  },
-  {
-   "ai": {
-    "amount": "$10",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "崇澈ChongChe Api"
-   },
-   "d": "12-18 12:34",
-   "link": "https://linux.do/t/topic/3383771",
-   "t": "2026-12-18 04:40:04",
-   "title": "【富可敌国】【崇澈ChongChe Api 】｜99+ 模型 · 倍率 0.1x起 L站新用户最高可领$10额度 【可对公，可开票】"
   }
  ]
 }

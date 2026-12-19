@@ -335,10 +335,70 @@
    "id": "linux.do-最新:05434f3e889c",
    "link": "https://linux.do/t/topic/3392241",
    "title": "【开源】额度老不够，写了个插件让聪明模型当大脑，便宜模型去干执行"
+  },
+  {
+   "_age": 0.009011744409722224,
+   "ai": {
+    "amount": "一年Gemini Pro",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 95,
+    "vendor": "Google"
+   },
+   "date": "Sat, 19 Dec 2026 16:04:07 +0000",
+   "date_str": "12-20 00:04",
+   "id": "linux.do-最新:2b55d17c789f",
+   "link": "https://linux.do/t/topic/3392795",
+   "title": "收到谷歌赠送一年Gemini Pro的邮件"
+  },
+  {
+   "_age": 0.003953873518518518,
+   "ai": {
+    "amount": "高级版/Team版",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Google"
+   },
+   "date": "Sat, 19 Dec 2026 16:11:24 +0000",
+   "date_str": "12-20 00:11",
+   "id": "linux.do-最新:baa097064283",
+   "link": "https://linux.do/t/topic/3392824",
+   "title": "Gemini Team怎么白嫖高级版"
   }
  ],
  "digest_date": "2026-12-19",
  "feed": [
+  {
+   "ai": {
+    "amount": "一年Gemini Pro",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 95,
+    "vendor": "Google"
+   },
+   "d": "12-20 00:04",
+   "link": "https://linux.do/t/topic/3392795",
+   "t": "2026-12-19 16:17:42",
+   "title": "收到谷歌赠送一年Gemini Pro的邮件"
+  },
+  {
+   "ai": {
+    "amount": "高级版/Team版",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Google"
+   },
+   "d": "12-20 00:11",
+   "link": "https://linux.do/t/topic/3392824",
+   "t": "2026-12-19 16:17:42",
+   "title": "Gemini Team怎么白嫖高级版"
+  },
   {
    "ai": {
     "amount": "15~19个5h额度",
@@ -1150,34 +1210,6 @@
    "link": "https://linux.do/t/topic/3384054",
    "t": "2026-12-18 05:39:40",
    "title": "实测，Gemini桌面端任务模式5小时额度仅仅是周额度的5%"
-  },
-  {
-   "ai": {
-    "amount": "16000 tokens",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "可灵"
-   },
-   "d": "12-18 12:53",
-   "link": "https://linux.do/t/topic/3383871",
-   "t": "2026-12-18 05:09:11",
-   "title": "【开源】可灵极端表演 · Kling Extreme Performance - 16000 tokens 的极致表演"
-  },
-  {
-   "ai": {
-    "amount": "$10",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "崇澈ChongChe Api"
-   },
-   "d": "12-18 12:34",
-   "link": "https://linux.do/t/topic/3383771",
-   "t": "2026-12-18 04:40:04",
-   "title": "【富可敌国】【崇澈ChongChe Api 】｜99+ 模型 · 倍率 0.1x起 L站新用户最高可领$10额度 【可对公，可开票】"
   }
  ],
  "links": {
@@ -1869,6 +1901,8 @@
   "https://linux.do/t/topic/3392750": "1",
   "https://linux.do/t/topic/3392760": "1",
   "https://linux.do/t/topic/3392777": "1",
+  "https://linux.do/t/topic/3392795": "1",
+  "https://linux.do/t/topic/3392824": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4041,6 +4075,7 @@
   "linux.do-最新:270bc5f51f28": "gpt发放100刀的api额度",
   "linux.do-最新:2836b765c799": "当大家在讨论 AI 是否会使人放弃思考时，有着无限额度的 XQC：",
   "linux.do-最新:2a9b57ee5968": "现在还有什么白嫖token的渠道呢",
+  "linux.do-最新:2b55d17c789f": "收到谷歌赠送一年Gemini Pro的邮件",
   "linux.do-最新:2bd21a58d836": "小红书 300块 包3000万token",
   "linux.do-最新:2c5fd93fbdb6": "Claude applepay 成功续费 额度没变",
   "linux.do-最新:2cd99cb5216e": "gemini目前也没家庭组约束额度的方式 那拼车路线怎么考量的",
@@ -4223,6 +4258,7 @@
   "linux.do-最新:b917f3507974": "muse疑似全面推送语音通话",
   "linux.do-最新:b918c3a902e5": "额度好迷啊codex",
   "linux.do-最新:ba5907b8dc28": "gemini pro 有多少刀额度",
+  "linux.do-最新:baa097064283": "Gemini Team怎么白嫖高级版",
   "linux.do-最新:bb3c653a20df": "史上最幽默的重置，提前45分钟刷新额度的反重力",
   "linux.do-最新:bb734aaece1e": "感谢微软送来的macmini！",
   "linux.do-最新:bb8716808314": "有佬薅kiro羊毛的时候遇到被要求扣费的情况吗",
