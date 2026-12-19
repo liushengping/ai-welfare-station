@@ -255,10 +255,40 @@
    "id": "linux.do-最新:919ce3f75369",
    "link": "https://linux.do/t/topic/3391191",
    "title": "OpenAI Codex 负责人宣布将重置用量额度"
+  },
+  {
+   "_age": 0.00762028943287037,
+   "ai": {
+    "amount": "14天免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Grok Bot"
+   },
+   "date": "Sat, 19 Dec 2026 10:37:28 +0000",
+   "date_str": "12-19 18:37",
+   "id": "linux.do-最新:723a188668bf",
+   "link": "https://linux.do/t/topic/3391250",
+   "title": "发现Grok Bot 通过邀请链接有14天免费试用"
   }
  ],
  "digest_date": "2026-12-19",
  "feed": [
+  {
+   "ai": {
+    "amount": "14天免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Grok Bot"
+   },
+   "d": "12-19 18:37",
+   "link": "https://linux.do/t/topic/3391250",
+   "t": "2026-12-19 10:49:23",
+   "title": "发现Grok Bot 通过邀请链接有14天免费试用"
+  },
   {
    "ai": {
     "amount": "限时免费",
@@ -1084,20 +1114,6 @@
    "link": "https://linux.do/t/topic/3383617",
    "t": "2026-12-18 04:09:33",
    "title": "免费领取bitdefender vpn一个月"
-  },
-  {
-   "ai": {
-    "amount": "0元试用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 75,
-    "vendor": "iC邮箱"
-   },
-   "d": "12-18 10:49",
-   "link": "https://linux.do/t/topic/3383031",
-   "t": "2026-12-18 04:09:33",
-   "title": "未接码plus0元试用资格号 | iC邮箱｜账密+2fa | AT | G-free普通号"
   }
  ],
  "links": {
@@ -1763,6 +1779,9 @@
   "https://linux.do/t/topic/3391191": "1",
   "https://linux.do/t/topic/3391209": "1",
   "https://linux.do/t/topic/3391229": "1",
+  "https://linux.do/t/topic/3391237": "1",
+  "https://linux.do/t/topic/3391249": "1",
+  "https://linux.do/t/topic/3391250": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3929,6 +3948,7 @@
   "linux.do-最新:2dcb86b36ee5": "各位佬们有 tg 链接吗 签到领 muse token",
   "linux.do-最新:2e7bad26f6c1": "体感 google 绝对降额度了",
   "linux.do-最新:30f9aa3a35d0": "Thinking Machines 开放免费预览 Inkling Interaction",
+  "linux.do-最新:316109fa500b": "女朋友还有一周就生日了，我该送什么礼物呢？",
   "linux.do-最新:318810399ccf": "土区plus开了免费的team后回到plus还是原价吗？",
   "linux.do-最新:32ca268c4f71": "类似于今天的ultra羊毛bug，佬们这种大薅羊的处罚是什么呀",
   "linux.do-最新:34cffa805b36": "Gemini 20x 前三个月100刀的活动还在嘛？？？",
@@ -4003,6 +4023,7 @@
   "linux.do-最新:6fa713a48954": "token用不完又马上要到期你们会怎么办",
   "linux.do-最新:71094289a7ea": "多余的GPT额度蹬不完定价多少ldc合适",
   "linux.do-最新:72107551e930": "果真是没有白薅的羊毛，这次还是轮到了",
+  "linux.do-最新:723a188668bf": "发现Grok Bot 通过邀请链接有14天免费试用",
   "linux.do-最新:730a24dbb84d": "免费GPU和服务器焚决，提示词直接给muse即可薅",
   "linux.do-最新:733c7fd05cdc": "google 抽风了？突然要送我一年学生 pro",
   "linux.do-最新:736cb860813c": "谷歌ultra 5X不耐用了，好怀念之前20X额度不动的的体验，还有什么其他选择吗？",
@@ -4032,6 +4053,7 @@
   "linux.do-最新:8bcce7118143": "阿里云企业邮箱免费版无法购买",
   "linux.do-最新:8cf25233d4a6": "百度官方也弄中转站了（大模型交易平台词元所，日均调用Token超7000亿）",
   "linux.do-最新:8dc74ad9bb89": "gpt chat 和 work 合并的话 free 号额度会不会变高",
+  "linux.do-最新:8e7347c5ecaa": "O/的羊毛没有那么好薅 日抛plus降智到5.6luna了",
   "linux.do-最新:90030b969104": "【开源推广】WebsiteGPS：给 AI 浏览器 Agent 装上确定性导航与 0-Token 自愈雷达（DOM Token 直降 93%+，零依赖）",
   "linux.do-最新:90477a0f81ef": "智谱送鸡蛋了",
   "linux.do-最新:90687cd630fb": "内塔尼亚胡下台后，号召民众反对新政府，反对游行演变为暴力活动",

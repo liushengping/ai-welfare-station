@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "14天免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Grok Bot"
+   },
+   "d": "12-19 18:37",
+   "link": "https://linux.do/t/topic/3391250",
+   "t": "2026-12-19 10:49:23",
+   "title": "发现Grok Bot 通过邀请链接有14天免费试用"
+  },
+  {
+   "ai": {
     "amount": "限时免费",
     "deadline": "2026-12-29 22:59",
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3383617",
    "t": "2026-12-18 04:09:33",
    "title": "免费领取bitdefender vpn一个月"
-  },
-  {
-   "ai": {
-    "amount": "0元试用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 75,
-    "vendor": "iC邮箱"
-   },
-   "d": "12-18 10:49",
-   "link": "https://linux.do/t/topic/3383031",
-   "t": "2026-12-18 04:09:33",
-   "title": "未接码plus0元试用资格号 | iC邮箱｜账密+2fa | AT | G-free普通号"
   }
  ]
 }
