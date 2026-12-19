@@ -15,10 +15,70 @@
    "id": "linux.do-最新:bcf9b74e52c6",
    "link": "https://linux.do/t/topic/3389248",
    "title": "gpt plus到期不准备续，这个送的business免费体验能开吗？"
+  },
+  {
+   "_age": 0.008847861145833334,
+   "ai": {
+    "amount": "500次兑换码",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "骑万里"
+   },
+   "date": "Sat, 19 Dec 2026 04:05:49 +0000",
+   "date_str": "12-19 12:05",
+   "id": "linux.do-福利羊毛板块:4375320ab99f",
+   "link": "https://linux.do/t/topic/3389266",
+   "title": "【自研 iOS 骑行 App 福利】骑万里上线「实拍图定制 3D 爱车精模」，送 500 次 0 元兑换码（原价 ¥28，直领）"
+  },
+  {
+   "_age": 0.0020205886458333332,
+   "ai": {
+    "amount": "1亿token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "deepseek"
+   },
+   "date": "Sat, 19 Dec 2026 04:15:39 +0000",
+   "date_str": "12-19 12:15",
+   "id": "linux.do-最新:05f7af77799e",
+   "link": "https://linux.do/t/topic/3389317",
+   "title": "超算互联网deepseek 1毛得1亿token"
   }
  ],
  "digest_date": "2026-12-19",
  "feed": [
+  {
+   "ai": {
+    "amount": "500次兑换码",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "骑万里"
+   },
+   "d": "12-19 12:05",
+   "link": "https://linux.do/t/topic/3389266",
+   "t": "2026-12-19 04:19:29",
+   "title": "【自研 iOS 骑行 App 福利】骑万里上线「实拍图定制 3D 爱车精模」，送 500 次 0 元兑换码（原价 ¥28，直领）"
+  },
+  {
+   "ai": {
+    "amount": "1亿token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "deepseek"
+   },
+   "d": "12-19 12:15",
+   "link": "https://linux.do/t/topic/3389317",
+   "t": "2026-12-19 04:19:29",
+   "title": "超算互联网deepseek 1毛得1亿token"
+  },
   {
    "ai": {
     "amount": "Business免费体验",
@@ -830,34 +890,6 @@
    "link": "https://www.ithome.com/1/043/646.htm",
    "t": "2026-12-17 11:24:36",
    "title": "特斯拉 TAD 辅助驾驶套件 2027 年 3 月 31 日前可免费转移至新车，覆盖 Model S/3/X/Y"
-  },
-  {
-   "ai": {
-    "amount": "go模型免费分享",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 5,
-    "vendor": "commandcode"
-   },
-   "d": "12-17 18:39",
-   "link": "https://linux.do/t/topic/3380167",
-   "t": "2026-12-17 11:24:36",
-   "title": "commandcode go不用了免费分享了要的自取"
-  },
-  {
-   "ai": {
-    "amount": "50元",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "RelayRouter"
-   },
-   "d": "12-17 11:34",
-   "link": "https://linux.do/t/topic/3377333",
-   "t": "2026-12-17 07:39:12",
-   "title": "【RelayRouter】留 ID 送最高价值人民币 50 元额度｜GPT-6.3 Astra 比 OpenAI 官方最高优惠 96%、deepseek-v4.1-flash-1214 最高优惠 50%｜送 CDK 持续补量 | 年终狂欢节：国产 AI 模型最高省 25%"
   }
  ],
  "links": {
@@ -1479,6 +1511,8 @@
   "https://linux.do/t/topic/3389165": "1",
   "https://linux.do/t/topic/3389183": "1",
   "https://linux.do/t/topic/3389248": "1",
+  "https://linux.do/t/topic/3389266": "1",
+  "https://linux.do/t/topic/3389317": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2625,6 +2659,7 @@
   "https://www.ithome.com/1/044/384.htm": "1",
   "https://www.ithome.com/1/044/398.htm": "1",
   "https://www.ithome.com/1/044/401.htm": "1",
+  "https://www.ithome.com/1/044/413.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3340,6 +3375,7 @@
   "IT之家:c76041593829": "一汽丰田 2027 款普拉多上市：限时焕新价 40.98~55.98 万元",
   "IT之家:c7a5b8417370": "V社为 SteamVR 推送界面更新，引入 Steam Deck 风格 UI",
   "IT之家:c7c59e2277f9": "原生支持 3D 高斯泼溅，免费开源 3D 创作软件 Blender 5.3 发布",
+  "IT之家:c86ff9909705": "Steam 喜加一：《模拟火车经典版》DLC《The Holiday Express》免费领，无需购买游戏本体也能游玩",
   "IT之家:c89459ce11fe": "《英雄联盟》经典模式将于 2027 年 1 月结束本轮上线，未来计划以活动模式形式回归",
   "IT之家:c96d0810e223": "MiniMax 入驻天猫开设其首家官方旗舰店，开卖 Token 套餐",
   "IT之家:c99ef9955ee4": "iCAR V25 增程方盒子 SUV 上市，限时超级红包价 11.98 万元起",
@@ -3582,6 +3618,7 @@
   "linux.do-最新:04a2d13a27c1": "Siri ai经常报告额度不足，原因可能是ip不干净导致风控？",
   "linux.do-最新:053a936a7046": "求助，我自己搞了一个公益站的gpt free的池子",
   "linux.do-最新:05beacdb152d": "chatgpt免费试用一个月plus，付款失败",
+  "linux.do-最新:05f7af77799e": "超算互联网deepseek 1毛得1亿token",
   "linux.do-最新:074a574a9dad": "Tibo送pro",
   "linux.do-最新:08195f88e6b9": "muse生成视频额度从每天重置变成7天了",
   "linux.do-最新:0883840f5ca8": "如何疯狂消耗Gemini 20x 的 Task 额度？？？？是实在是用不完了、任务都做完了才消耗了周限的1%？？？？？",
@@ -3939,6 +3976,7 @@
   "linux.do-福利羊毛板块:42584e566dcf": "送个Gmail EDU教育邮箱短租",
   "linux.do-福利羊毛板块:42aa19a0b27a": "梳理下目前的谷歌羊毛",
   "linux.do-福利羊毛板块:42b8d3f7a6c9": "不限额度deepseek v4.1 flash，已叠加破甲提示词，速蹬！",
+  "linux.do-福利羊毛板块:4375320ab99f": "【自研 iOS 骑行 App 福利】骑万里上线「实拍图定制 3D 爱车精模」，送 500 次 0 元兑换码（原价 ¥28，直领）",
   "linux.do-福利羊毛板块:440f1f0e2dab": "【富可敌国】【LLMlux】11/29｜Gemini 4 Neon、Gemini 3.8 Flash等上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:462c12af6edc": "免费发放100000张！苏州NFC交通卡可领5折叠加券",
   "linux.do-福利羊毛板块:47c2aa54c8a8": "豆包教师免费套餐可薅",

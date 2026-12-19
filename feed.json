@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "500次兑换码",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "骑万里"
+   },
+   "d": "12-19 12:05",
+   "link": "https://linux.do/t/topic/3389266",
+   "t": "2026-12-19 04:19:29",
+   "title": "【自研 iOS 骑行 App 福利】骑万里上线「实拍图定制 3D 爱车精模」，送 500 次 0 元兑换码（原价 ¥28，直领）"
+  },
+  {
+   "ai": {
+    "amount": "1亿token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "deepseek"
+   },
+   "d": "12-19 12:15",
+   "link": "https://linux.do/t/topic/3389317",
+   "t": "2026-12-19 04:19:29",
+   "title": "超算互联网deepseek 1毛得1亿token"
+  },
+  {
+   "ai": {
     "amount": "Business免费体验",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://www.ithome.com/1/043/646.htm",
    "t": "2026-12-17 11:24:36",
    "title": "特斯拉 TAD 辅助驾驶套件 2027 年 3 月 31 日前可免费转移至新车，覆盖 Model S/3/X/Y"
-  },
-  {
-   "ai": {
-    "amount": "go模型免费分享",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 5,
-    "vendor": "commandcode"
-   },
-   "d": "12-17 18:39",
-   "link": "https://linux.do/t/topic/3380167",
-   "t": "2026-12-17 11:24:36",
-   "title": "commandcode go不用了免费分享了要的自取"
-  },
-  {
-   "ai": {
-    "amount": "50元",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "RelayRouter"
-   },
-   "d": "12-17 11:34",
-   "link": "https://linux.do/t/topic/3377333",
-   "t": "2026-12-17 07:39:12",
-   "title": "【RelayRouter】留 ID 送最高价值人民币 50 元额度｜GPT-6.3 Astra 比 OpenAI 官方最高优惠 96%、deepseek-v4.1-flash-1214 最高优惠 50%｜送 CDK 持续补量 | 年终狂欢节：国产 AI 模型最高省 25%"
   }
  ]
 }
