@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "$10 (新人$5+回帖$5)",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "SoleAPI"
+   },
+   "d": "12-19 17:06",
+   "link": "https://linux.do/t/topic/3390767",
+   "t": "2026-12-19 10:04:32",
+   "title": "【富可敌国】SoleAPI｜Gemini Helium 上线：1M 上下文与 1M 输出，输入 2.25 Credits/M，较官方价省 77% | 新人注册送 $5，回帖加群再送 $5"
+  },
+  {
+   "ai": {
+    "amount": "免费预览",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Thinking Machines"
+   },
+   "d": "12-19 17:37",
+   "link": "https://linux.do/t/topic/3390928",
+   "t": "2026-12-19 10:04:32",
+   "title": "Thinking Machines 开放免费预览 Inkling Interaction"
+  },
+  {
+   "ai": {
     "amount": "M5pro芯片云端虚拟机",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3381575",
    "t": "2026-12-17 16:15:52",
    "title": "送一个geeksforgeeks渠道的GPT一个月plus链接"
-  },
-  {
-   "ai": {
-    "amount": "250 token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Coding Agent"
-   },
-   "d": "12-17 23:19",
-   "link": "https://linux.do/t/topic/3381484",
-   "t": "2026-12-17 15:30:45",
-   "title": "给 Coding Agent 摘掉眼罩：一个 250 token 的 SessionStart Hook，把本机 rg 使用率从 0 拉到 100%"
-  },
-  {
-   "ai": {
-    "amount": "30-100测试金",
-    "deadline": "2026-12-27 23:59",
-    "start": "2026-12-17 00:00",
-    "urgent": true,
-    "value": 75,
-    "vendor": "磐石API"
-   },
-   "d": "12-17 22:59",
-   "link": "https://linux.do/t/topic/3381381",
-   "t": "2026-12-17 15:00:56",
-   "title": "【L站专属福利】限时10天！磐石 API 注册送30测试金，再抽20位佬友每人100测试金！"
   }
  ]
 }

@@ -175,10 +175,70 @@
    "id": "linux.do-最新:f5eb8b6abc62",
    "link": "https://linux.do/t/topic/3390414",
    "title": "震惊!你只需要花 105r，你就能够获得 7 天每天 3 小时共 21 小时的 skydive 额度！额外附赠 21 个Plus周限额"
+  },
+  {
+   "_age": 0.039835171041666666,
+   "ai": {
+    "amount": "$10 (新人$5+回帖$5)",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "SoleAPI"
+   },
+   "date": "Sat, 19 Dec 2026 09:06:19 +0000",
+   "date_str": "12-19 17:06",
+   "id": "linux.do-福利羊毛板块:ec53e285197c",
+   "link": "https://linux.do/t/topic/3390767",
+   "title": "【富可敌国】SoleAPI｜Gemini Helium 上线：1M 上下文与 1M 输出，输入 2.25 Credits/M，较官方价省 77% | 新人注册送 $5，回帖加群再送 $5"
+  },
+  {
+   "_age": 0.01791527212962963,
+   "ai": {
+    "amount": "免费预览",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Thinking Machines"
+   },
+   "date": "Sat, 19 Dec 2026 09:37:53 +0000",
+   "date_str": "12-19 17:37",
+   "id": "linux.do-最新:30f9aa3a35d0",
+   "link": "https://linux.do/t/topic/3390928",
+   "title": "Thinking Machines 开放免费预览 Inkling Interaction"
   }
  ],
  "digest_date": "2026-12-19",
  "feed": [
+  {
+   "ai": {
+    "amount": "$10 (新人$5+回帖$5)",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "SoleAPI"
+   },
+   "d": "12-19 17:06",
+   "link": "https://linux.do/t/topic/3390767",
+   "t": "2026-12-19 10:04:32",
+   "title": "【富可敌国】SoleAPI｜Gemini Helium 上线：1M 上下文与 1M 输出，输入 2.25 Credits/M，较官方价省 77% | 新人注册送 $5，回帖加群再送 $5"
+  },
+  {
+   "ai": {
+    "amount": "免费预览",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Thinking Machines"
+   },
+   "d": "12-19 17:37",
+   "link": "https://linux.do/t/topic/3390928",
+   "t": "2026-12-19 10:04:32",
+   "title": "Thinking Machines 开放免费预览 Inkling Interaction"
+  },
   {
    "ai": {
     "amount": "M5pro芯片云端虚拟机",
@@ -990,34 +1050,6 @@
    "link": "https://linux.do/t/topic/3381575",
    "t": "2026-12-17 16:15:52",
    "title": "送一个geeksforgeeks渠道的GPT一个月plus链接"
-  },
-  {
-   "ai": {
-    "amount": "250 token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Coding Agent"
-   },
-   "d": "12-17 23:19",
-   "link": "https://linux.do/t/topic/3381484",
-   "t": "2026-12-17 15:30:45",
-   "title": "给 Coding Agent 摘掉眼罩：一个 250 token 的 SessionStart Hook，把本机 rg 使用率从 0 拉到 100%"
-  },
-  {
-   "ai": {
-    "amount": "30-100测试金",
-    "deadline": "2026-12-27 23:59",
-    "start": "2026-12-17 00:00",
-    "urgent": true,
-    "value": 75,
-    "vendor": "磐石API"
-   },
-   "d": "12-17 22:59",
-   "link": "https://linux.do/t/topic/3381381",
-   "t": "2026-12-17 15:00:56",
-   "title": "【L站专属福利】限时10天！磐石 API 注册送30测试金，再抽20位佬友每人100测试金！"
   }
  ],
  "links": {
@@ -1671,6 +1703,11 @@
   "https://linux.do/t/topic/3390636": "1",
   "https://linux.do/t/topic/3390641": "1",
   "https://linux.do/t/topic/3390667": "1",
+  "https://linux.do/t/topic/3390767": "1",
+  "https://linux.do/t/topic/3390839": "1",
+  "https://linux.do/t/topic/3390928": "1",
+  "https://linux.do/t/topic/3390933": "1",
+  "https://linux.do/t/topic/3391070": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2821,6 +2858,7 @@
   "https://www.ithome.com/1/044/488.htm": "1",
   "https://www.ithome.com/1/044/489.htm": "1",
   "https://www.ithome.com/1/044/503.htm": "1",
+  "https://www.ithome.com/1/044/547.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3097,6 +3135,7 @@
   "IT之家:43cc58c33bf7": "华为官宣小艺 Work 上线：首次使用 31 天限时免费享 1000 AI 点",
   "IT之家:43eeca39bfa8": "美运营商 Verizon 为苹果 iPhone Duo 预购延迟发货致歉，向受影响顾客赠送 100 美元礼品卡",
   "IT之家:4407bde7898b": "中国嫦娥六号月背月壤样品赠送联合国，将在维也纳永久展出",
+  "IT之家:440bb32d46af": "创历史同期新高！今年 1 至 11 月全国铁路发送旅客 45 亿人次，同比增长 5.1%",
   "IT之家:4485532d84ea": "苹果首度为 Mac 引入灵动岛：支持显示音乐播放、实时活动等，Siri AI 多了个入口",
   "IT之家:453c93b930bd": "上海警方：两人使用“外挂”软件代拍演出活动门票非法牟利，被依法刑拘",
   "IT之家:46d13b089afd": "央视披露非正规火车票抢票工具四大套路：“极速加速”不提速、“余票监控”不靠谱、“免费候补”收费卖",
@@ -3833,6 +3872,7 @@
   "linux.do-最新:2dbcc3e63254": "【开源】可灵极端表演 · Kling Extreme Performance - 16000 tokens 的极致表演",
   "linux.do-最新:2dcb86b36ee5": "各位佬们有 tg 链接吗 签到领 muse token",
   "linux.do-最新:2e7bad26f6c1": "体感 google 绝对降额度了",
+  "linux.do-最新:30f9aa3a35d0": "Thinking Machines 开放免费预览 Inkling Interaction",
   "linux.do-最新:318810399ccf": "土区plus开了免费的team后回到plus还是原价吗？",
   "linux.do-最新:32ca268c4f71": "类似于今天的ultra羊毛bug，佬们这种大薅羊的处罚是什么呀",
   "linux.do-最新:34cffa805b36": "Gemini 20x 前三个月100刀的活动还在嘛？？？",
@@ -4012,6 +4052,7 @@
   "linux.do-最新:c58753840c3f": "claude网页端灰度了全新的额度界面",
   "linux.do-最新:c6564819c1e0": "codex 更新后额度消耗怎么变的越来快了",
   "linux.do-最新:c7ff2e3d95c9": "今年下半年的羊毛有点多啊",
+  "linux.do-最新:c888109d5863": "请问gpt是不是今天额度又大削了？",
   "linux.do-最新:c9e3d129e1ca": "域名邮箱批量注册GPT Free账号会有什么风险",
   "linux.do-最新:c9fdec0c0ae6": "讲讲0 成本开通 Infini 虚拟卡，丝滑拿下 ChatGPT Team 首月免费",
   "linux.do-最新:ca991bac6ca4": "实测，Gemini桌面端任务模式5小时额度仅仅是周额度的5%",
@@ -4100,6 +4141,7 @@
   "linux.do-福利羊毛板块:09754691fc8c": "commandcode go不用了免费分享了要的自取",
   "linux.do-福利羊毛板块:09cb5f50a806": "说几个关于开通gemini 5x/20x ultra大家可能忽略的福利",
   "linux.do-福利羊毛板块:0a41761bc04d": "#【富可敌国 | orcai中转站】 重磅回归｜CCKiro & GPT 全线 0.5 倍率｜进群即送 $7",
+  "linux.do-福利羊毛板块:0cdd0d4678e5": "支付宝财富黑卡福利",
   "linux.do-福利羊毛板块:0e8588e17101": "AI福利，GPT  6.3，速来使用",
   "linux.do-福利羊毛板块:0e9177c81249": "【福利】送五个500M动态IP测试，先到先得",
   "linux.do-福利羊毛板块:0ebf92a65770": "NBAPI公益站 注册送10$ 不定时发兑换码 上一个贴子被抬走了 再发一个",
@@ -4186,6 +4228,7 @@
   "linux.do-福利羊毛板块:50f247ddd3f4": "【门槛有点高，用处不大】【coursera】免费领 3 个月 Gemini Pro",
   "linux.do-福利羊毛板块:51028da9a5fe": "【双十一抽奖】拿出 600 美刀额度，请 22 位佬友用模型",
   "linux.do-福利羊毛板块:5150b28bcfea": "【富可敌国】VelaMost老板不过了！充50送50 充100送100还可双档位一起领！注册$2，评论ID再送$5，进群再送$2！",
+  "linux.do-福利羊毛板块:5317bb12aa2f": "求助，免费的gemini 5X team羊毛，到底怎么才能不验卡啊？",
   "linux.do-福利羊毛板块:533047283d91": "新人入站一个月 来给前辈们送几个纯公益emby服注册",
   "linux.do-福利羊毛板块:537382862c12": "白嫖咪咕会员1年方法",
   "linux.do-福利羊毛板块:53e78c48f437": "阿里云的11月定制杯垫还有库存可领取",
@@ -4359,6 +4402,7 @@
   "linux.do-福利羊毛板块:ea4440f1150d": "送177个muse 回馈一下各位L站佬的帮助（可以关注一下，随时补）",
   "linux.do-福利羊毛板块:eb7193e6bc68": "AMD玩具羊毛级别免费API和云GPU",
   "linux.do-福利羊毛板块:eb832c32ba62": "送50个谷歌账号 几个月前买的",
+  "linux.do-福利羊毛板块:ec53e285197c": "【富可敌国】SoleAPI｜Gemini Helium 上线：1M 上下文与 1M 输出，输入 2.25 Credits/M，较官方价省 77% | 新人注册送 $5，回帖加群再送 $5",
   "linux.do-福利羊毛板块:ed9648d2089b": "嘉立创发福利了！",
   "linux.do-福利羊毛板块:ee38d0470607": "krak card英国 10英镑奖励活动最新规则 加好友互转贴",
   "linux.do-福利羊毛板块:ef0fde005c6f": "【富可敌国】PQH中转站｜GPT Pro 0.15x、CCMax 0.8x起，新用户可领$5体验额度｜支持Claude Code、Codex及多种模型统一接入，团队采购以及定制化服务可以进一步沟通。",
