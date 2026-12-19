@@ -1,7 +1,38 @@
 {
- "digest": [],
+ "digest": [
+  {
+   "_age": 0.0009554266898148149,
+   "ai": {
+    "amount": "Business免费体验",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "OpenAI"
+   },
+   "date": "Sat, 19 Dec 2026 04:02:27 +0000",
+   "date_str": "12-19 12:02",
+   "id": "linux.do-最新:bcf9b74e52c6",
+   "link": "https://linux.do/t/topic/3389248",
+   "title": "gpt plus到期不准备续，这个送的business免费体验能开吗？"
+  }
+ ],
  "digest_date": "2026-12-19",
  "feed": [
+  {
+   "ai": {
+    "amount": "Business免费体验",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "OpenAI"
+   },
+   "d": "12-19 12:02",
+   "link": "https://linux.do/t/topic/3389248",
+   "t": "2026-12-19 04:04:30",
+   "title": "gpt plus到期不准备续，这个送的business免费体验能开吗？"
+  },
   {
    "ai": {
     "amount": "GPT6.3Astra",
@@ -827,20 +858,6 @@
    "link": "https://linux.do/t/topic/3377333",
    "t": "2026-12-17 07:39:12",
    "title": "【RelayRouter】留 ID 送最高价值人民币 50 元额度｜GPT-6.3 Astra 比 OpenAI 官方最高优惠 96%、deepseek-v4.1-flash-1214 最高优惠 50%｜送 CDK 持续补量 | 年终狂欢节：国产 AI 模型最高省 25%"
-  },
-  {
-   "ai": {
-    "amount": "5$",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 85,
-    "vendor": "ChongChe Api"
-   },
-   "d": "12-17 10:41",
-   "link": "https://linux.do/t/topic/3376784",
-   "t": "2026-12-17 07:39:12",
-   "title": "【富可敌国 】ChongChe Api ｜ DS,CC,GPT 0.1x起 L站用户注册留言送5$ 每天前100多2$ 【可对公，可开票】"
   }
  ],
  "links": {
@@ -1461,6 +1478,7 @@
   "https://linux.do/t/topic/3388968": "1",
   "https://linux.do/t/topic/3389165": "1",
   "https://linux.do/t/topic/3389183": "1",
+  "https://linux.do/t/topic/3389248": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -1719,6 +1737,7 @@
   "https://t.me/+PJ2kk5PsevUxMTc1": "1",
   "https://t.me/+PqtxS2kKSyRmMTc8": "1",
   "https://t.me/+UzXXtQQdCKc0ODM9": "1",
+  "https://t.me/+WcZlJjL4O61lMTdk": "1",
   "https://t.me/+Yj41Jl-e1tkxZGZl": "1",
   "https://t.me/+czMN-VSki2NiMzU1": "1",
   "https://t.me/+hqfWob3W77U5OGQ0": "1",
@@ -3538,6 +3557,7 @@
   "TG-白嫖分享社:529489aef1a3": "AI Leak — Free AI Resources",
   "TG-白嫖分享社:5b819bebf58a": "https://developer.amd.com.cn/radeon/tokenfactory",
   "TG-白嫖分享社:74ea5a0d0597": "请通过 Botkeep 官方网站查看活动详情及领取入口。",
+  "TG-白嫖分享社:7e8e13b60b7a": "不是白嫖，这叫借鉴（备用）",
   "TG-白嫖分享社:7f67c8d0942b": "不是白嫖，这叫借鉴（备用）",
   "TG-白嫖分享社:978a805f497f": "严选君综合福利社",
   "TG-白嫖分享社:a96032a6a4bb": "山茶花の机场频道｜免费机场推荐",
@@ -3758,6 +3778,7 @@
   "linux.do-最新:bb734aaece1e": "感谢微软送来的macmini！",
   "linux.do-最新:bb8716808314": "有佬薅kiro羊毛的时候遇到被要求扣费的情况吗",
   "linux.do-最新:bc62f6aac702": "codex有bug？上午没耗一点额度？",
+  "linux.do-最新:bcf9b74e52c6": "gpt plus到期不准备续，这个送的business免费体验能开吗？",
   "linux.do-最新:bee74593f3c5": "关于Trial Pro目前无法使用Gemini-4-Hydrogen，反重力员工做出了后续逐步推送的承诺",
   "linux.do-最新:c00961abd188": "chatgpt的额度怎么兑换到codex的池子中",
   "linux.do-最新:c0a62d3d29f5": "关于免费pro hydrogen 额度消耗",

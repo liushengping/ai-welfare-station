@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "Business免费体验",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "OpenAI"
+   },
+   "d": "12-19 12:02",
+   "link": "https://linux.do/t/topic/3389248",
+   "t": "2026-12-19 04:04:30",
+   "title": "gpt plus到期不准备续，这个送的business免费体验能开吗？"
+  },
+  {
+   "ai": {
     "amount": "GPT6.3Astra",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3377333",
    "t": "2026-12-17 07:39:12",
    "title": "【RelayRouter】留 ID 送最高价值人民币 50 元额度｜GPT-6.3 Astra 比 OpenAI 官方最高优惠 96%、deepseek-v4.1-flash-1214 最高优惠 50%｜送 CDK 持续补量 | 年终狂欢节：国产 AI 模型最高省 25%"
-  },
-  {
-   "ai": {
-    "amount": "5$",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 85,
-    "vendor": "ChongChe Api"
-   },
-   "d": "12-17 10:41",
-   "link": "https://linux.do/t/topic/3376784",
-   "t": "2026-12-17 07:39:12",
-   "title": "【富可敌国 】ChongChe Api ｜ DS,CC,GPT 0.1x起 L站用户注册留言送5$ 每天前100多2$ 【可对公，可开票】"
   }
  ]
 }
