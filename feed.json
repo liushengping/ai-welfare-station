@@ -2,6 +2,48 @@
  "items": [
   {
    "ai": {
+    "amount": "M5pro芯片云端虚拟机",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "马大善人"
+   },
+   "d": "12-19 16:07",
+   "link": "https://linux.do/t/topic/3390461",
+   "t": "2026-12-19 08:14:05",
+   "title": "马大善人免费发放M5pro芯片云端虚拟机"
+  },
+  {
+   "ai": {
+    "amount": "三款软件1年授权",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "WonderFox"
+   },
+   "d": "12-19 16:01",
+   "link": "https://linux.do/t/topic/3390417",
+   "t": "2026-12-19 08:14:05",
+   "title": "WonderFox三款软件1年授权送出"
+  },
+  {
+   "ai": {
+    "amount": "7天每天3小时共21小时额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "skydive"
+   },
+   "d": "12-19 16:00",
+   "link": "https://linux.do/t/topic/3390414",
+   "t": "2026-12-19 08:14:05",
+   "title": "震惊!你只需要花 105r，你就能够获得 7 天每天 3 小时共 21 小时的 skydive 额度！额外附赠 21 个Plus周限额"
+  },
+  {
+   "ai": {
     "amount": "80%",
     "deadline": "2026-12-19 16:30",
     "start": null,
@@ -797,48 +839,6 @@
    "link": "https://linux.do/t/topic/3381381",
    "t": "2026-12-17 15:00:56",
    "title": "【L站专属福利】限时10天！磐石 API 注册送30测试金，再抽20位佬友每人100测试金！"
-  },
-  {
-   "ai": {
-    "amount": "5刀",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "富可敌国"
-   },
-   "d": "12-17 21:41",
-   "link": "https://linux.do/t/topic/3380997",
-   "t": "2026-12-17 13:48:10",
-   "title": "【富可敌国】万川 API 回归 L 站｜新老用户回帖进群领 5 刀｜充值 9 折至元旦｜GPT 福利版 ×0.08、国模特惠版 ×0.1、Claude Kiro ×0.4、Claude CC Max 正价版 ×1.3｜可对公、可开票"
-  },
-  {
-   "ai": {
-    "amount": "免费额度",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "嘉立创"
-   },
-   "d": "12-17 21:23",
-   "link": "https://linux.do/t/topic/3380908",
-   "t": "2026-12-17 13:33:50",
-   "title": "嘉立创发福利了！"
-  },
-  {
-   "ai": {
-    "amount": "277亿token",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "OAI"
-   },
-   "d": "12-17 21:14",
-   "link": "https://linux.do/t/topic/3380855",
-   "t": "2026-12-17 13:19:27",
-   "title": "用Dot让OAI爆了277亿token 6.3 astra的金币"
   }
  ]
 }

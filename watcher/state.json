@@ -127,10 +127,100 @@
    "id": "linux.do-福利羊毛板块:9962fb94626a",
    "link": "https://linux.do/t/topic/3389805",
    "title": "谷歌0元team的额度还真不少"
+  },
+  {
+   "_age": 0.003781456516203704,
+   "ai": {
+    "amount": "M5pro芯片云端虚拟机",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "马大善人"
+   },
+   "date": "Sat, 19 Dec 2026 08:07:41 +0000",
+   "date_str": "12-19 16:07",
+   "id": "linux.do-最新:a525324a46ba",
+   "link": "https://linux.do/t/topic/3390461",
+   "title": "马大善人免费发放M5pro芯片云端虚拟机"
+  },
+  {
+   "_age": 0.008235939872685186,
+   "ai": {
+    "amount": "三款软件1年授权",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "WonderFox"
+   },
+   "date": "Sat, 19 Dec 2026 08:01:16 +0000",
+   "date_str": "12-19 16:01",
+   "id": "linux.do-福利羊毛板块:79190febebea",
+   "link": "https://linux.do/t/topic/3390417",
+   "title": "WonderFox三款软件1年授权送出"
+  },
+  {
+   "_age": 0.009001364537037038,
+   "ai": {
+    "amount": "7天每天3小时共21小时额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "skydive"
+   },
+   "date": "Sat, 19 Dec 2026 08:00:10 +0000",
+   "date_str": "12-19 16:00",
+   "id": "linux.do-最新:f5eb8b6abc62",
+   "link": "https://linux.do/t/topic/3390414",
+   "title": "震惊!你只需要花 105r，你就能够获得 7 天每天 3 小时共 21 小时的 skydive 额度！额外附赠 21 个Plus周限额"
   }
  ],
  "digest_date": "2026-12-19",
  "feed": [
+  {
+   "ai": {
+    "amount": "M5pro芯片云端虚拟机",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "马大善人"
+   },
+   "d": "12-19 16:07",
+   "link": "https://linux.do/t/topic/3390461",
+   "t": "2026-12-19 08:14:05",
+   "title": "马大善人免费发放M5pro芯片云端虚拟机"
+  },
+  {
+   "ai": {
+    "amount": "三款软件1年授权",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "WonderFox"
+   },
+   "d": "12-19 16:01",
+   "link": "https://linux.do/t/topic/3390417",
+   "t": "2026-12-19 08:14:05",
+   "title": "WonderFox三款软件1年授权送出"
+  },
+  {
+   "ai": {
+    "amount": "7天每天3小时共21小时额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "skydive"
+   },
+   "d": "12-19 16:00",
+   "link": "https://linux.do/t/topic/3390414",
+   "t": "2026-12-19 08:14:05",
+   "title": "震惊!你只需要花 105r，你就能够获得 7 天每天 3 小时共 21 小时的 skydive 额度！额外附赠 21 个Plus周限额"
+  },
   {
    "ai": {
     "amount": "80%",
@@ -928,48 +1018,6 @@
    "link": "https://linux.do/t/topic/3381381",
    "t": "2026-12-17 15:00:56",
    "title": "【L站专属福利】限时10天！磐石 API 注册送30测试金，再抽20位佬友每人100测试金！"
-  },
-  {
-   "ai": {
-    "amount": "5刀",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "富可敌国"
-   },
-   "d": "12-17 21:41",
-   "link": "https://linux.do/t/topic/3380997",
-   "t": "2026-12-17 13:48:10",
-   "title": "【富可敌国】万川 API 回归 L 站｜新老用户回帖进群领 5 刀｜充值 9 折至元旦｜GPT 福利版 ×0.08、国模特惠版 ×0.1、Claude Kiro ×0.4、Claude CC Max 正价版 ×1.3｜可对公、可开票"
-  },
-  {
-   "ai": {
-    "amount": "免费额度",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "嘉立创"
-   },
-   "d": "12-17 21:23",
-   "link": "https://linux.do/t/topic/3380908",
-   "t": "2026-12-17 13:33:50",
-   "title": "嘉立创发福利了！"
-  },
-  {
-   "ai": {
-    "amount": "277亿token",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "OAI"
-   },
-   "d": "12-17 21:14",
-   "link": "https://linux.do/t/topic/3380855",
-   "t": "2026-12-17 13:19:27",
-   "title": "用Dot让OAI爆了277亿token 6.3 astra的金币"
   }
  ],
  "links": {
@@ -1614,6 +1662,10 @@
   "https://linux.do/t/topic/3390119": "1",
   "https://linux.do/t/topic/3390125": "1",
   "https://linux.do/t/topic/3390203": "1",
+  "https://linux.do/t/topic/3390353": "1",
+  "https://linux.do/t/topic/3390414": "1",
+  "https://linux.do/t/topic/3390417": "1",
+  "https://linux.do/t/topic/3390461": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3740,6 +3792,7 @@
   "linux.do-最新:0f6ba47bbd47": "【开源分享】给佬推荐我平时在mac上用的全免费4MB多的typeless ai语音输入法工具-Tarobird Voice-清语。",
   "linux.do-最新:108cca6669f3": "佬们，咨询一下有没有免费的Windows和macOS应用发布签名的渠道？",
   "linux.do-最新:11232f70fb8a": "GPT是不是又砍额度了?pro200只有 864.50了",
+  "linux.do-最新:1170ff2392af": "DOT信息推送没翻墙手机疑问",
   "linux.do-最新:12498021c08d": "codex额度为什么消耗这么快？看看你的缓存命中吧。",
   "linux.do-最新:12bf9d277f52": "震惊瘫坐!6.3astra居然能直接通过多轮Epic司凤级人机验证领取免费游戏!!!",
   "linux.do-最新:12f4e3578a29": "Gemini 的额度怎么样可以反代出来啊，agy 不够的时候可以用用",
@@ -3895,6 +3948,7 @@
   "linux.do-最新:a4137050d6a6": "我的muse被封了有没有什么方法解封310亿额度的",
   "linux.do-最新:a42dcfac6be1": "O/网页版UI改了，是不是快要合并额度了",
   "linux.do-最新:a515758d1757": "GPT降额度的疑问",
+  "linux.do-最新:a525324a46ba": "马大善人免费发放M5pro芯片云端虚拟机",
   "linux.do-最新:a5a82df4a287": "令人费解的是，GPT免费用户可以用到luna模型，而订阅用户额度耗尽后只能使用instant？",
   "linux.do-最新:a5af91470dab": "咕咕嘎嘎羊毛订阅掉了怀疑和Google Play 购物验证调整有关",
   "linux.do-最新:a5e28444a50e": "gemini 5x 额度太少了",
@@ -4008,6 +4062,7 @@
   "linux.do-最新:f4f9a749b59d": "11.13 Codex又送重置了?",
   "linux.do-最新:f597c9073afb": "gemini砍额度",
   "linux.do-最新:f5e9eb8f6a7a": "1024的活动OrcaTerm免费Pro会员到账了",
+  "linux.do-最新:f5eb8b6abc62": "震惊!你只需要花 105r，你就能够获得 7 天每天 3 小时共 21 小时的 skydive 额度！额外附赠 21 个Plus周限额",
   "linux.do-最新:f61a0c51fec2": "做了一个前端UI组件网站，里面有很多免费组件。",
   "linux.do-最新:f65c7ea96d50": "佬们gemini的team免费的5席位是不是周限啊",
   "linux.do-最新:f6b0ddd3eeb9": "Google AI Ultra的额度这么多吗？",
@@ -4164,6 +4219,7 @@
   "linux.do-福利羊毛板块:7844b65de825": "【富可敌国】【LLMlux】12/14｜GPT-6.3 Astra、MAGI-2 上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:7868924c5513": "【Vomni】分享免费抠图，无水印不限次｜上新Claude Fable 5.2、Gemini 4 Carbon｜留 ID 送人民币3.5元额度",
   "linux.do-福利羊毛板块:78a7fec258e5": "zcode周末撒福利了",
+  "linux.do-福利羊毛板块:79190febebea": "WonderFox三款软件1年授权送出",
   "linux.do-福利羊毛板块:79f745f66c7e": "《公益推广》Gemini GPT key额度5000",
   "linux.do-福利羊毛板块:7a9ec4754859": "有老muse 账号的兄弟有福了，3 块钱多，30 次邀请，300 亿额度",
   "linux.do-福利羊毛板块:7ba509712085": "【富可敌国】VelaMost双十一活动层层加码！佬友专属评论ID送$5，注册自动到账$2，加qq群再送$2！充100送100！快来薅羊毛！",
