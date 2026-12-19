@@ -399,10 +399,40 @@
    "id": "linux.do-最新:951dc6945abf",
    "link": "https://linux.do/t/topic/3393168",
    "title": "免费帮佬们消耗GPT额度"
+  },
+  {
+   "_age": 0.02447971795138889,
+   "ai": {
+    "amount": "免费Token/额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "DeepSeek"
+   },
+   "date": "Sat, 19 Dec 2026 20:14:20 +0000",
+   "date_str": "12-20 04:14",
+   "id": "linux.do-最新:cdef7d69ae98",
+   "link": "https://linux.do/t/topic/3393302",
+   "title": "夜，越熬越晚，TOKEN是毒啊"
   }
  ],
  "digest_date": "2026-12-19",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费Token/额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "DeepSeek"
+   },
+   "d": "12-20 04:14",
+   "link": "https://linux.do/t/topic/3393302",
+   "t": "2026-12-19 20:50:18",
+   "title": "夜，越熬越晚，TOKEN是毒啊"
+  },
   {
    "ai": {
     "amount": "GPT额度",
@@ -1228,20 +1258,6 @@
    "link": "https://linux.do/t/topic/3384742",
    "t": "2026-12-18 07:06:39",
    "title": "支付宝国模token 1000Credit 额度"
-  },
-  {
-   "ai": {
-    "amount": "1个月chatGPT team",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "bybit"
-   },
-   "d": "12-18 13:25",
-   "link": "https://linux.do/t/topic/3384040",
-   "t": "2026-12-18 05:39:40",
-   "title": "使用bybit支付成功白嫖了一个月的chatgpt team"
   }
  ],
  "links": {
