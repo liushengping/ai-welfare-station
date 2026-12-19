@@ -239,10 +239,54 @@
    "id": "linux.do-最新:db005d80c06b",
    "link": "https://linux.do/t/topic/3391110",
    "title": "受够给Agent当搬运工了，2000亿token开源Cyberslots，多agent同台竞技 & claude规划codex执行antigravity审核！躺着就把工作做完了！"
+  },
+  {
+   "_age": 0.007389258680555556,
+   "ai": {
+    "amount": "重置用量额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "OpenAI"
+   },
+   "date": "Sat, 19 Dec 2026 10:23:08 +0000",
+   "date_str": "12-19 18:23",
+   "id": "linux.do-最新:919ce3f75369",
+   "link": "https://linux.do/t/topic/3391191",
+   "title": "OpenAI Codex 负责人宣布将重置用量额度"
   }
  ],
  "digest_date": "2026-12-19",
  "feed": [
+  {
+   "ai": {
+    "amount": "限时免费",
+    "deadline": "2026-12-29 22:59",
+    "start": null,
+    "urgent": true,
+    "value": 95,
+    "vendor": "Fab"
+   },
+   "d": "12-19 18:24",
+   "link": "https://meta.appinn.net/t/topic/99251",
+   "t": "2026-12-19 10:34:23",
+   "title": "Fab 限时免费（截至北京时间 12 月 29 日晚上 10 点 59 分）"
+  },
+  {
+   "ai": {
+    "amount": "重置用量额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "OpenAI"
+   },
+   "d": "12-19 18:23",
+   "link": "https://linux.do/t/topic/3391191",
+   "t": "2026-12-19 10:34:23",
+   "title": "OpenAI Codex 负责人宣布将重置用量额度"
+  },
   {
    "ai": {
     "amount": "企业版免费",
@@ -1054,34 +1098,6 @@
    "link": "https://linux.do/t/topic/3383031",
    "t": "2026-12-18 04:09:33",
    "title": "未接码plus0元试用资格号 | iC邮箱｜账密+2fa | AT | G-free普通号"
-  },
-  {
-   "ai": {
-    "amount": "10$(兑换码)",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "NBAPI"
-   },
-   "d": "12-18 11:34",
-   "link": "https://linux.do/t/topic/3383392",
-   "t": "2026-12-18 04:09:33",
-   "title": "NBAPI公益站正式接入LinuxDO登录 新用户送10$(很抗用) 不定时发放兑换码福利(不开放充值！纯福利！)"
-  },
-  {
-   "ai": {
-    "amount": "ISP IP",
-    "deadline": "2026-12-21",
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "IProyal"
-   },
-   "d": "12-18 11:21",
-   "link": "https://linux.do/t/topic/3383292",
-   "t": "2026-12-18 04:09:33",
-   "title": "送一个 IProyal 的 ISP IP，S5 的，21 号过期了"
   }
  ],
  "links": {
@@ -1744,6 +1760,9 @@
   "https://linux.do/t/topic/3391123": "1",
   "https://linux.do/t/topic/3391150": "1",
   "https://linux.do/t/topic/3391162": "1",
+  "https://linux.do/t/topic/3391191": "1",
+  "https://linux.do/t/topic/3391209": "1",
+  "https://linux.do/t/topic/3391229": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -1977,6 +1996,7 @@
   "https://meta.appinn.net/t/topic/99171": "1",
   "https://meta.appinn.net/t/topic/99173": "1",
   "https://meta.appinn.net/t/topic/99196": "1",
+  "https://meta.appinn.net/t/topic/99251": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/business/customer-stories/qodo": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
@@ -3964,6 +3984,7 @@
   "linux.do-最新:60448349b843": "od完反重力team额度后",
   "linux.do-最新:60de5b35ff5c": "悲，workbuddy的hy3&4结束免费了",
   "linux.do-最新:60ec44fbc57d": "求助，机场节点好多都被谷歌送中了，机场可以自定义配置socket5,怎么办",
+  "linux.do-最新:6386ff65b554": "想问一下codex的gpt6.3使用额度很快， 是什么原因？",
   "linux.do-最新:63b70ba920cf": "得烧多少token 才能开的起迈巴赫",
   "linux.do-最新:65356cf4fd50": "最近用gpt做了个微信小程序，额度完全不够用啊！",
   "linux.do-最新:66bee824cc15": "阿斯加特内存能个人送保吗",
@@ -4014,6 +4035,7 @@
   "linux.do-最新:90030b969104": "【开源推广】WebsiteGPS：给 AI 浏览器 Agent 装上确定性导航与 0-Token 自愈雷达（DOM Token 直降 93%+，零依赖）",
   "linux.do-最新:90477a0f81ef": "智谱送鸡蛋了",
   "linux.do-最新:90687cd630fb": "内塔尼亚胡下台后，号召民众反对新政府，反对游行演变为暴力活动",
+  "linux.do-最新:919ce3f75369": "OpenAI Codex 负责人宣布将重置用量额度",
   "linux.do-最新:92735762d3a7": "腾讯服务器拼团，我已开团拼团成功送3个月时长",
   "linux.do-最新:950836688c30": "gpt明天重置了，怎么一晚上花完pro20x 88%周额度",
   "linux.do-最新:952f8b1ee9d2": "Codex 一天25亿Token ，感谢重置",
@@ -4045,6 +4067,7 @@
   "linux.do-最新:a84d11b88a91": "opencode go 10刀的GLM5.3额度提升到 200刀, 和 glm coding plan lite 哪个更香",
   "linux.do-最新:a8647559e1e2": "收到了oai的调查问卷，狠狠批判额度合并",
   "linux.do-最新:abb6c8547104": "分享一个自建网关！可以给你的小伙伴们分发你的订阅用不完的额度！",
+  "linux.do-最新:abff696d1e16": "免费域名搞定，还是MUSE靠谱啊 ，我正式宣布破了甲的MUSE无敌！！！",
   "linux.do-最新:ac9d8645b8c7": "新免费api logo征集",
   "linux.do-最新:acd66abf3542": "Chatgpt Plus用临时对话好像好像不扣额度？",
   "linux.do-最新:acdab857c157": "Gemini Ultra 0元羊毛这波，如果放在国内互联网会如何处罚涉事部门？",
@@ -4525,6 +4548,7 @@
   "小众软件论坛:321fb14be2b6": "【开发者自荐】涟漪：免费的安卓自律和管孩子手机工具，有严格模式、防卸载、可设 0 分钟",
   "小众软件论坛:323bb3a21fe5": "【开发者自荐】DigiFlowery：免费在线送数字花束，做成链接发给对方",
   "小众软件论坛:32c541f0e9fd": "AutoPrinter – 按当前窗口自动切换默认打印机的超小巧后台工具（Windows·免费）",
+  "小众软件论坛:331d8e4c66fd": "Fab 限时免费（截至北京时间 12 月 29 日晚上 10 点 59 分）",
   "小众软件论坛:33d0f82457ea": "VideoProc Converter AI V7.8 周年庆限时赠送！AI 视频增强、图片修复与 4K/10K 放大工具免费领",
   "小众软件论坛:35343c4dd946": "Ant Clean Mac：支持查看扫描明细的免费 Mac 清理工具",
   "小众软件论坛:3534429de492": "PecoFence：免费开源的 Windows 11 桌面整理工具",

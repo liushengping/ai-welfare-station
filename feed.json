@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "限时免费",
+    "deadline": "2026-12-29 22:59",
+    "start": null,
+    "urgent": true,
+    "value": 95,
+    "vendor": "Fab"
+   },
+   "d": "12-19 18:24",
+   "link": "https://meta.appinn.net/t/topic/99251",
+   "t": "2026-12-19 10:34:23",
+   "title": "Fab 限时免费（截至北京时间 12 月 29 日晚上 10 点 59 分）"
+  },
+  {
+   "ai": {
+    "amount": "重置用量额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "OpenAI"
+   },
+   "d": "12-19 18:23",
+   "link": "https://linux.do/t/topic/3391191",
+   "t": "2026-12-19 10:34:23",
+   "title": "OpenAI Codex 负责人宣布将重置用量额度"
+  },
+  {
+   "ai": {
     "amount": "企业版免费",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3383031",
    "t": "2026-12-18 04:09:33",
    "title": "未接码plus0元试用资格号 | iC邮箱｜账密+2fa | AT | G-free普通号"
-  },
-  {
-   "ai": {
-    "amount": "10$(兑换码)",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "NBAPI"
-   },
-   "d": "12-18 11:34",
-   "link": "https://linux.do/t/topic/3383392",
-   "t": "2026-12-18 04:09:33",
-   "title": "NBAPI公益站正式接入LinuxDO登录 新用户送10$(很抗用) 不定时发放兑换码福利(不开放充值！纯福利！)"
-  },
-  {
-   "ai": {
-    "amount": "ISP IP",
-    "deadline": "2026-12-21",
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "IProyal"
-   },
-   "d": "12-18 11:21",
-   "link": "https://linux.do/t/topic/3383292",
-   "t": "2026-12-18 04:09:33",
-   "title": "送一个 IProyal 的 ISP IP，S5 的，21 号过期了"
   }
  ]
 }
