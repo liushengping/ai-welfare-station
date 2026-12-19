@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "GPT6.3Astra",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 30,
+    "vendor": "Arena"
+   },
+   "d": "12-19 09:54",
+   "link": "https://linux.do/t/topic/3388665",
+   "t": "2026-12-19 03:35:04",
+   "title": "【Arena】GPT6.3Astra限时72小时免费使用"
+  },
+  {
+   "ai": {
+    "amount": "25 刀",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "Arena API"
+   },
+   "d": "12-19 11:04",
+   "link": "https://linux.do/t/topic/3388968",
+   "t": "2026-12-19 03:35:04",
+   "title": "[Arena API]赠送 25 刀～佬友查收邮箱～"
+  },
+  {
+   "ai": {
     "amount": "3个月gemini pro",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3376784",
    "t": "2026-12-17 07:39:12",
    "title": "【富可敌国 】ChongChe Api ｜ DS,CC,GPT 0.1x起 L站用户注册留言送5$ 每天前100多2$ 【可对公，可开票】"
-  },
-  {
-   "ai": {
-    "amount": "2w+",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "GPT"
-   },
-   "d": "12-17 14:35",
-   "link": "https://linux.do/t/topic/3378460",
-   "t": "2026-12-17 07:39:12",
-   "title": "（十七公益）17号free生图GPT 2w+"
-  },
-  {
-   "ai": {
-    "amount": "100t",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "机场订阅"
-   },
-   "d": "12-17 00:24",
-   "link": "https://linux.do/t/topic/3375100",
-   "t": "2026-12-17 07:39:12",
-   "title": "前2送100t的机场订阅(同一个/临期)"
   }
  ]
 }
