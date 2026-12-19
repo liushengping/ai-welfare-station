@@ -47,10 +47,40 @@
    "id": "linux.do-最新:05f7af77799e",
    "link": "https://linux.do/t/topic/3389317",
    "title": "超算互联网deepseek 1毛得1亿token"
+  },
+  {
+   "_age": 0.001847431585648148,
+   "ai": {
+    "amount": "200万 token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Inferway"
+   },
+   "date": "Sat, 19 Dec 2026 04:59:36 +0000",
+   "date_str": "12-19 12:59",
+   "id": "linux.do-福利羊毛板块:c3168f49c88f",
+   "link": "https://linux.do/t/topic/3389471",
+   "title": "免费 API：Inferway 每天送 200 万 token"
   }
  ],
  "digest_date": "2026-12-19",
  "feed": [
+  {
+   "ai": {
+    "amount": "200万 token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Inferway"
+   },
+   "d": "12-19 12:59",
+   "link": "https://linux.do/t/topic/3389471",
+   "t": "2026-12-19 05:02:31",
+   "title": "免费 API：Inferway 每天送 200 万 token"
+  },
   {
    "ai": {
     "amount": "500次兑换码",
@@ -876,20 +906,6 @@
    "link": "https://linux.do/t/topic/3380137",
    "t": "2026-12-17 11:24:36",
    "title": "欧洲年费500+的全平台笔记软件 Craft，.cn 教育邮箱免费领会员"
-  },
-  {
-   "ai": {
-    "amount": "TAD套件免费转移",
-    "deadline": "2027-03-31 23:59",
-    "start": null,
-    "urgent": false,
-    "value": 5,
-    "vendor": "特斯拉"
-   },
-   "d": "12-17 18:24",
-   "link": "https://www.ithome.com/1/043/646.htm",
-   "t": "2026-12-17 11:24:36",
-   "title": "特斯拉 TAD 辅助驾驶套件 2027 年 3 月 31 日前可免费转移至新车，覆盖 Model S/3/X/Y"
   }
  ],
  "links": {
@@ -1515,6 +1531,8 @@
   "https://linux.do/t/topic/3389317": "1",
   "https://linux.do/t/topic/3389399": "1",
   "https://linux.do/t/topic/3389426": "1",
+  "https://linux.do/t/topic/3389440": "1",
+  "https://linux.do/t/topic/3389471": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3780,6 +3798,7 @@
   "linux.do-最新:a4137050d6a6": "我的muse被封了有没有什么方法解封310亿额度的",
   "linux.do-最新:a42dcfac6be1": "O/网页版UI改了，是不是快要合并额度了",
   "linux.do-最新:a515758d1757": "GPT降额度的疑问",
+  "linux.do-最新:a5a82df4a287": "令人费解的是，GPT免费用户可以用到luna模型，而订阅用户额度耗尽后只能使用instant？",
   "linux.do-最新:a5af91470dab": "咕咕嘎嘎羊毛订阅掉了怀疑和Google Play 购物验证调整有关",
   "linux.do-最新:a5e28444a50e": "gemini 5x 额度太少了",
   "linux.do-最新:a6c2225c9819": "最好的Token 自由时光",
@@ -4122,6 +4141,7 @@
   "linux.do-福利羊毛板块:bf3ad9ac348b": "Google给Scientist送了6个月Antigravity Ultra",
   "linux.do-福利羊毛板块:c182b5ad40f7": "新号福利奶茶",
   "linux.do-福利羊毛板块:c19dad5b59bd": "深夜福利2000刀key，可以用模型gpt",
+  "linux.do-福利羊毛板块:c3168f49c88f": "免费 API：Inferway 每天送 200 万 token",
   "linux.do-福利羊毛板块:c42de39ed72c": "【福利】动态流量用不完，给大家免费送点",
   "linux.do-福利羊毛板块:c4ede714bd0a": "美团小羊毛，等级不同领取的福利不同",
   "linux.do-福利羊毛板块:c5ca2bd098cb": "【FastAIToken】双十一活动：GPT 低至 0.06 倍率 / 混元 5 折 / 充值加赠 双十一福利整理：GPT 0.06 倍率、混元 ¥0.15/M，顺便抽 10 个 ¥158 订阅 佬友们，FastAIToken 双十一活动细则都在这一帖，跑量的可以来看看",
