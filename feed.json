@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "token pass",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Vercel"
+   },
+   "d": "12-20 11:31",
+   "link": "https://linux.do/t/topic/3394006",
+   "t": "2026-12-20 03:32:50",
+   "title": "都没有是吧，那我先来！实测Vercel token pass"
+  },
+  {
+   "ai": {
     "amount": "$5 额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3384774",
    "t": "2026-12-18 07:36:05",
    "title": "广电免费领12个月50G流量"
-  },
-  {
-   "ai": {
-    "amount": "1年会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Google"
-   },
-   "d": "12-18 15:03",
-   "link": "https://linux.do/t/topic/3384722",
-   "t": "2026-12-18 07:06:39",
-   "title": "收到邮件 Google AI Pro再免费一年"
   }
  ]
 }

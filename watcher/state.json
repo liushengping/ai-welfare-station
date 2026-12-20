@@ -15,10 +15,40 @@
    "id": "linux.do-最新:c63f55db2703",
    "link": "https://linux.do/t/topic/3393659",
    "title": "Mixroute 薅羊毛：gpt-6-sol，$5 额度，普通邮箱即可注册"
+  },
+  {
+   "_age": 4.4922106481481484e-05,
+   "ai": {
+    "amount": "token pass",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Vercel"
+   },
+   "date": "Sun, 20 Dec 2026 03:31:51 +0000",
+   "date_str": "12-20 11:31",
+   "id": "linux.do-最新:eaff83f80ede",
+   "link": "https://linux.do/t/topic/3394006",
+   "title": "都没有是吧，那我先来！实测Vercel token pass"
   }
  ],
  "digest_date": "2026-12-20",
  "feed": [
+  {
+   "ai": {
+    "amount": "token pass",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Vercel"
+   },
+   "d": "12-20 11:31",
+   "link": "https://linux.do/t/topic/3394006",
+   "t": "2026-12-20 03:32:50",
+   "title": "都没有是吧，那我先来！实测Vercel token pass"
+  },
   {
    "ai": {
     "amount": "$5 额度",
@@ -844,20 +874,6 @@
    "link": "https://linux.do/t/topic/3384774",
    "t": "2026-12-18 07:36:05",
    "title": "广电免费领12个月50G流量"
-  },
-  {
-   "ai": {
-    "amount": "1年会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Google"
-   },
-   "d": "12-18 15:03",
-   "link": "https://linux.do/t/topic/3384722",
-   "t": "2026-12-18 07:06:39",
-   "title": "收到邮件 Google AI Pro再免费一年"
   }
  ],
  "links": {
@@ -1572,6 +1588,9 @@
   "https://linux.do/t/topic/3393859": "1",
   "https://linux.do/t/topic/3393864": "1",
   "https://linux.do/t/topic/3393885": "1",
+  "https://linux.do/t/topic/3393976": "1",
+  "https://linux.do/t/topic/3393993": "1",
+  "https://linux.do/t/topic/3394006": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3843,6 +3862,7 @@
   "linux.do-最新:71094289a7ea": "多余的GPT额度蹬不完定价多少ldc合适",
   "linux.do-最新:72107551e930": "果真是没有白薅的羊毛，这次还是轮到了",
   "linux.do-最新:723a188668bf": "发现Grok Bot 通过邀请链接有14天免费试用",
+  "linux.do-最新:72c5d7401497": "马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI",
   "linux.do-最新:730a24dbb84d": "免费GPU和服务器焚决，提示词直接给muse即可薅",
   "linux.do-最新:733c7fd05cdc": "google 抽风了？突然要送我一年学生 pro",
   "linux.do-最新:736cb860813c": "谷歌ultra 5X不耐用了，好怀念之前20X额度不动的的体验，还有什么其他选择吗？",
@@ -3959,6 +3979,7 @@
   "linux.do-最新:c32c15631515": "Dario 大善人了？Fable重置 居然也会重置周额度 出 bug 了！",
   "linux.do-最新:c33e815b1c41": "什么意思啊，这是给降额度了？",
   "linux.do-最新:c3d492a6ca5d": "组里一个月200D的AI报销额度，GPT还是Claude",
+  "linux.do-最新:c3f720ae03be": "Agy觉得额度消耗快的，尽快升级到2.42.0这个版本，并重启",
   "linux.do-最新:c4945c1b40f5": "gpt pro 送100刀？",
   "linux.do-最新:c4b0a9dacf49": "随着三方工具可以使用openai订阅额度，后面替代grokbot的最好方案是？",
   "linux.do-最新:c579a5ace1f5": "Gemini网页版额度怎么这么耐蹬？",
@@ -4024,6 +4045,7 @@
   "linux.do-最新:e9d263ca816a": "“天才就是 1% 的灵感加 99% 的 Token”",
   "linux.do-最新:ea33c3be993a": "可恶的谷歌给我代理ip送中了",
   "linux.do-最新:ea4c9cca5220": "法国部署7万名警察，禁止在市中心举行示威活动，抗议生活成本上涨的示威者情绪激动",
+  "linux.do-最新:eaff83f80ede": "都没有是吧，那我先来！实测Vercel token pass",
   "linux.do-最新:eb914c2a87ef": "好了，这个星期的额度用完了，可以开开心心休息了。祝大家周末愉快！！！！！！",
   "linux.do-最新:ec3174e0f287": "奇怪，为什么ds1214这次提升这么大，发布好几个小时了，还没有看到各大自媒体的测评推送",
   "linux.do-最新:eec4010228e8": "注册了个muse 请问现在还能白嫖token吗",
