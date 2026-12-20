@@ -159,10 +159,40 @@
    "id": "linux.do-最新:7e0126820162",
    "link": "https://linux.do/t/topic/3396827",
    "title": "Grok Bot 周额度打满了？别升级，免费重置成功"
+  },
+  {
+   "_age": 0.00387916587962963,
+   "ai": {
+    "amount": "1000免费额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Adaption Labs"
+   },
+   "date": "Sun, 20 Dec 2026 16:23:32 +0000",
+   "date_str": "12-21 00:23",
+   "id": "linux.do-福利羊毛板块:400b42377705",
+   "link": "https://linux.do/t/topic/3397273",
+   "title": "发现一个新平台 Adaption Labs，提供 1000 免费额度，可白嫖 DeepSeek 和 Qwen"
   }
  ],
  "digest_date": "2026-12-20",
  "feed": [
+  {
+   "ai": {
+    "amount": "1000免费额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Adaption Labs"
+   },
+   "d": "12-21 00:23",
+   "link": "https://linux.do/t/topic/3397273",
+   "t": "2026-12-20 16:30:05",
+   "title": "发现一个新平台 Adaption Labs，提供 1000 免费额度，可白嫖 DeepSeek 和 Qwen"
+  },
   {
    "ai": {
     "amount": "无限次数,低价,高质量",
@@ -988,20 +1018,6 @@
    "link": "https://linux.do/t/topic/3387111",
    "t": "2026-12-18 13:28:41",
    "title": "智谱送鸡蛋了"
-  },
-  {
-   "ai": {
-    "amount": "25刀额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Arena"
-   },
-   "d": "12-18 20:54",
-   "link": "https://linux.do/t/topic/3386972",
-   "t": "2026-12-18 13:00:42",
-   "title": "Arena API 说送 25 刀额度，我账号余额还是 0，有佬友到账了吗"
   }
  ],
  "links": {
@@ -1778,6 +1794,9 @@
   "https://linux.do/t/topic/3397091": "1",
   "https://linux.do/t/topic/3397204": "1",
   "https://linux.do/t/topic/3397206": "1",
+  "https://linux.do/t/topic/3397254": "1",
+  "https://linux.do/t/topic/3397273": "1",
+  "https://linux.do/t/topic/3397279": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2941,6 +2960,7 @@
   "https://www.ithome.com/1/044/671.htm": "1",
   "https://www.ithome.com/1/044/683.htm": "1",
   "https://www.ithome.com/1/044/780.htm": "1",
+  "https://www.ithome.com/1/044/841.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3038,6 +3058,7 @@
   "IT之家:105060d5495f": "Anthropic Claude Code 云会话正式上线，Pro / Max 用户可领 100~250 美元额度",
   "IT之家:10949f2d918c": "微信发起公众号小说改编短剧激励活动：作者承制方各享 5% 额外收益，上不封顶",
   "IT之家:1097cad906fb": "比亚迪就大唐轮辋装配问题致歉：系供应商录入失误，提供免费调换",
+  "IT之家:10bdc2f5b208": "Epic 喜加一：《Graveyard Keeper》游戏免费领取",
   "IT之家:10e74920e162": "新一期 ID@XBOX 活动将于当地时间 10 月 20 日举行，涉及 18 款游戏",
   "IT之家:1162f5441463": "思科给 1 位年轻工程师无上限 Token 预算，最终目标 2 年内利用 AI 重写 98% 的遗留代码",
   "IT之家:11d59edd3168": "小米公布澎湃 OS 4 正式版推送计划：10 月 15 日开启首批存量机型推送",
@@ -3901,6 +3922,7 @@
   "linux.do-最新:017134b825cd": "team和plus额度差了三倍嘛？",
   "linux.do-最新:0191b95086c6": "Gemini3.8Flash每周7亿Token，100刀，大善人又回来了！",
   "linux.do-最新:01f67a9f1080": "员工“刷 Token”太烧钱，曝 Meta 拟限制员工 AI Token 月用量",
+  "linux.do-最新:02685de4e3a7": "啥情况啊，没用过5.6luna啊，额度也没撞墙",
   "linux.do-最新:02e76cd66865": "草我想起来了，Freehand不就是DSH的那个极简模式吗？",
   "linux.do-最新:02e8abeef32c": "Token plan求推荐",
   "linux.do-最新:038e7c7a0320": "问下各位佬，反重力在hermes里面的额度是每周更新吗？",
@@ -4264,6 +4286,7 @@
   "linux.do-最新:e03bed018e21": "codex 之前送的 62500 Credits 年底好像要过期了",
   "linux.do-最新:e06650586460": "google ai pro 5G额度太少了，还有什么渠道搞多点吗？",
   "linux.do-最新:e1f97075eeb5": "女友贷款24期送了我最新款iPhone",
+  "linux.do-最新:e29fdc11a577": "Gemini的额度重置",
   "linux.do-最新:e2c59d662756": "求问：学生认证被杀了后只给 Plus 免费一年，Pro 要 $8.99/月，还有更便宜的路子吗？",
   "linux.do-最新:e307f69f5157": "PLUS 和 TEAM已经推送6.2 都来测测耐用不",
   "linux.do-最新:e32f0574cde2": "【开源推广】通过本地工具薅Web端AI的羊毛，AIHelper新增截图及多标签切换",
@@ -4390,6 +4413,7 @@
   "linux.do-福利羊毛板块:39f610c62424": "vercel提供免费deepseek search与fetch",
   "linux.do-福利羊毛板块:3ad399be00e8": "送些claude账号",
   "linux.do-福利羊毛板块:3c624cfbde46": "neoheberg v6免费鸡",
+  "linux.do-福利羊毛板块:400b42377705": "发现一个新平台 Adaption Labs，提供 1000 免费额度，可白嫖 DeepSeek 和 Qwen",
   "linux.do-福利羊毛板块:4025f0a8fd32": "zcode周末福利来了",
   "linux.do-福利羊毛板块:409079a7e2a0": "白嫖DeepSeek-V4.1-Flash-1214",
   "linux.do-福利羊毛板块:41d63c52e309": "薅羊毛，十天WPS大会员，已经没了",

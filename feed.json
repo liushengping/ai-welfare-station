@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "1000免费额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Adaption Labs"
+   },
+   "d": "12-21 00:23",
+   "link": "https://linux.do/t/topic/3397273",
+   "t": "2026-12-20 16:30:05",
+   "title": "发现一个新平台 Adaption Labs，提供 1000 免费额度，可白嫖 DeepSeek 和 Qwen"
+  },
+  {
+   "ai": {
     "amount": "无限次数,低价,高质量",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3387111",
    "t": "2026-12-18 13:28:41",
    "title": "智谱送鸡蛋了"
-  },
-  {
-   "ai": {
-    "amount": "25刀额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Arena"
-   },
-   "d": "12-18 20:54",
-   "link": "https://linux.do/t/topic/3386972",
-   "t": "2026-12-18 13:00:42",
-   "title": "Arena API 说送 25 刀额度，我账号余额还是 0，有佬友到账了吗"
   }
  ]
 }
