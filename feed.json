@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "七天体验卡",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 30,
+    "vendor": "智谱"
+   },
+   "d": "12-20 21:25",
+   "link": "https://linux.do/t/topic/3396462",
+   "t": "2026-12-20 13:31:34",
+   "title": "支付宝搜AI福利社小程序 里面有一些小羊毛 比如智谱七天体验卡"
+  },
+  {
+   "ai": {
     "amount": "注册送积分",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://meta.appinn.net/t/topic/99165",
    "t": "2026-12-18 10:57:14",
    "title": "圣诞限免：免费获得 DearMob iPhone Manager，一键解决 iPhone 手机存储空间不足问题【Windows/Mac】"
-  },
-  {
-   "ai": {
-    "amount": "300亿额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "linux.do"
-   },
-   "d": "12-18 18:22",
-   "link": "https://linux.do/t/topic/3386325",
-   "t": "2026-12-18 10:29:02",
-   "title": "有老muse 账号的兄弟有福了，3 块钱多，30 次邀请，300 亿额度"
   }
  ]
 }
