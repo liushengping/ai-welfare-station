@@ -175,10 +175,40 @@
    "id": "linux.do-福利羊毛板块:400b42377705",
    "link": "https://linux.do/t/topic/3397273",
    "title": "发现一个新平台 Adaption Labs，提供 1000 免费额度，可白嫖 DeepSeek 和 Qwen"
+  },
+  {
+   "_age": 0.0038198951736111114,
+   "ai": {
+    "amount": "3.5元",
+    "deadline": null,
+    "start": "2026-12-20 00:00",
+    "urgent": false,
+    "value": 80,
+    "vendor": "OpenLux"
+   },
+   "date": "Sun, 20 Dec 2026 16:38:39 +0000",
+   "date_str": "12-21 00:38",
+   "id": "linux.do-福利羊毛板块:0f28b89fd46e",
+   "link": "https://linux.do/t/topic/3397317",
+   "title": "【富可敌国】【OpenLux】12/20｜Gemini Helium、jev-1.16.0 等上新，留 ID 送 3.5 元"
   }
  ],
  "digest_date": "2026-12-20",
  "feed": [
+  {
+   "ai": {
+    "amount": "3.5元",
+    "deadline": null,
+    "start": "2026-12-20 00:00",
+    "urgent": false,
+    "value": 80,
+    "vendor": "OpenLux"
+   },
+   "d": "12-21 00:38",
+   "link": "https://linux.do/t/topic/3397317",
+   "t": "2026-12-20 16:45:06",
+   "title": "【富可敌国】【OpenLux】12/20｜Gemini Helium、jev-1.16.0 等上新，留 ID 送 3.5 元"
+  },
   {
    "ai": {
     "amount": "1000免费额度",
@@ -1004,20 +1034,6 @@
    "link": "https://linux.do/t/topic/3387146",
    "t": "2026-12-18 13:39:41",
    "title": "【富可敌国】飓星API 此帖认错+赔偿，遇到问题绝不推诿。5000元差价补偿+500亿0.01倍率gpt补偿。只求诚信经营，长期发展；欢迎所有用户的监督，也欢迎诚信优质的供应商入驻；顶帖送5刀，欢迎大家来体验"
-  },
-  {
-   "ai": {
-    "amount": "鸡蛋",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "智谱"
-   },
-   "d": "12-18 21:26",
-   "link": "https://linux.do/t/topic/3387111",
-   "t": "2026-12-18 13:28:41",
-   "title": "智谱送鸡蛋了"
   }
  ],
  "links": {
@@ -1797,6 +1813,7 @@
   "https://linux.do/t/topic/3397254": "1",
   "https://linux.do/t/topic/3397273": "1",
   "https://linux.do/t/topic/3397279": "1",
+  "https://linux.do/t/topic/3397317": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4353,6 +4370,7 @@
   "linux.do-福利羊毛板块:0e9177c81249": "【福利】送五个500M动态IP测试，先到先得",
   "linux.do-福利羊毛板块:0ebf92a65770": "NBAPI公益站 注册送10$ 不定时发兑换码 上一个贴子被抬走了 再发一个",
   "linux.do-福利羊毛板块:0f1d8e346f68": "GLM3亿token周末福利抓紧领啊",
+  "linux.do-福利羊毛板块:0f28b89fd46e": "【富可敌国】【OpenLux】12/20｜Gemini Helium、jev-1.16.0 等上新，留 ID 送 3.5 元",
   "linux.do-福利羊毛板块:0fed6609daa4": "众安银行lv2拼团，免费领实体卡、股票返现",
   "linux.do-福利羊毛板块:11a4aa80f3cb": "抓包了下gemini team标准版和高级版的额度和共享信息",
   "linux.do-福利羊毛板块:11a7b9998695": "鸟人站上了1214，额度不多，轻点蹬",
