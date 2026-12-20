@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "Gemini Team额度公布",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Google"
+   },
+   "d": "12-20 21:42",
+   "link": "https://linux.do/t/topic/3396561",
+   "t": "2026-12-20 13:46:00",
+   "title": "gemini team的额度大公布了。"
+  },
+  {
+   "ai": {
     "amount": "七天体验卡",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3386671",
    "t": "2026-12-18 11:34:50",
    "title": "【富可敌国】淘淘AI - 破甲模型 deepseek-v4.1-flash-1214-cyber，回主帖送5元"
-  },
-  {
-   "ai": {
-    "amount": "iPhone Manager",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "DearMob"
-   },
-   "d": "12-18 18:53",
-   "link": "https://meta.appinn.net/t/topic/99165",
-   "t": "2026-12-18 10:57:14",
-   "title": "圣诞限免：免费获得 DearMob iPhone Manager，一键解决 iPhone 手机存储空间不足问题【Windows/Mac】"
   }
  ]
 }

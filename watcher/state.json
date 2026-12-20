@@ -111,10 +111,40 @@
    "id": "linux.do-福利羊毛板块:59af891fe599",
    "link": "https://linux.do/t/topic/3396001",
    "title": "蚂蚁maas注册送积分谁有邀请码给一个"
+  },
+  {
+   "_age": 0.0019829383564814815,
+   "ai": {
+    "amount": "Gemini Team额度公布",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Google"
+   },
+   "date": "Sun, 20 Dec 2026 13:42:46 +0000",
+   "date_str": "12-20 21:42",
+   "id": "linux.do-最新:ccd5a80ea28e",
+   "link": "https://linux.do/t/topic/3396561",
+   "title": "gemini team的额度大公布了。"
   }
  ],
  "digest_date": "2026-12-20",
  "feed": [
+  {
+   "ai": {
+    "amount": "Gemini Team额度公布",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Google"
+   },
+   "d": "12-20 21:42",
+   "link": "https://linux.do/t/topic/3396561",
+   "t": "2026-12-20 13:46:00",
+   "title": "gemini team的额度大公布了。"
+  },
   {
    "ai": {
     "amount": "七天体验卡",
@@ -940,20 +970,6 @@
    "link": "https://linux.do/t/topic/3386671",
    "t": "2026-12-18 11:34:50",
    "title": "【富可敌国】淘淘AI - 破甲模型 deepseek-v4.1-flash-1214-cyber，回主帖送5元"
-  },
-  {
-   "ai": {
-    "amount": "iPhone Manager",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "DearMob"
-   },
-   "d": "12-18 18:53",
-   "link": "https://meta.appinn.net/t/topic/99165",
-   "t": "2026-12-18 10:57:14",
-   "title": "圣诞限免：免费获得 DearMob iPhone Manager，一键解决 iPhone 手机存储空间不足问题【Windows/Mac】"
   }
  ],
  "links": {
@@ -1716,6 +1732,7 @@
   "https://linux.do/t/topic/3396193": "1",
   "https://linux.do/t/topic/3396198": "1",
   "https://linux.do/t/topic/3396462": "1",
+  "https://linux.do/t/topic/3396561": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4153,6 +4170,7 @@
   "linux.do-最新:cbfffb97e2b9": "muse额度刷不满了怎么办？有两次佬友帮忙刷，多个只刷成功一个",
   "linux.do-最新:cc46214318b6": "muse邮箱目前三个字母的还不少，免费用户可开",
   "linux.do-最新:cc6b1eecb470": "购买Gemini Team 高级席位的都注意了，所有席位为共享额度",
+  "linux.do-最新:ccd5a80ea28e": "gemini team的额度大公布了。",
   "linux.do-最新:cd3cda3c83e0": "deepseek-flash在dsh和codex里面哪个更省token？",
   "linux.do-最新:cddcf2cc652c": "各位佬们，有什么工具可以监视Claude，Gemini,chatgpt 的剩余额度",
   "linux.do-最新:cdef7d69ae98": "夜，越熬越晚，TOKEN是毒啊",
