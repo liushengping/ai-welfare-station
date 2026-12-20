@@ -79,10 +79,40 @@
    "id": "linux.do-最新:ca7ded5d679e",
    "link": "https://linux.do/t/topic/3394670",
    "title": "【展示】cloudflare-saas-stack 这个免费Agent SaaS 模版怎样用 - 我制作一个应用看看"
+  },
+  {
+   "_age": 0.0091218115625,
+   "ai": {
+    "amount": "100 LDC",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Google Gemini"
+   },
+   "date": "Sun, 20 Dec 2026 07:27:11 +0000",
+   "date_str": "12-20 15:27",
+   "id": "linux.do-最新:b21a6926371e",
+   "link": "https://linux.do/t/topic/3394945",
+   "title": "Gemini team standard额度问题【解决方案奖励100LDC】"
   }
  ],
  "digest_date": "2026-12-20",
  "feed": [
+  {
+   "ai": {
+    "amount": "100 LDC",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Google Gemini"
+   },
+   "d": "12-20 15:27",
+   "link": "https://linux.do/t/topic/3394945",
+   "t": "2026-12-20 07:41:06",
+   "title": "Gemini team standard额度问题【解决方案奖励100LDC】"
+  },
   {
    "ai": {
     "amount": "Agent SaaS 模版",
@@ -908,20 +938,6 @@
    "link": "https://meta.appinn.net/t/topic/99152",
    "t": "2026-12-18 10:17:10",
    "title": "给你的项目接个免费在线客服系统"
-  },
-  {
-   "ai": {
-    "amount": "1个月试用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "ChatGPT"
-   },
-   "d": "12-18 16:46",
-   "link": "https://linux.do/t/topic/3385576",
-   "t": "2026-12-18 08:51:41",
-   "title": "Chatgpt 免费试用一个月"
   }
  ],
  "links": {
@@ -1659,6 +1675,7 @@
   "https://linux.do/t/topic/3394892": "1",
   "https://linux.do/t/topic/3394915": "1",
   "https://linux.do/t/topic/3394920": "1",
+  "https://linux.do/t/topic/3394945": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4026,6 +4043,7 @@
   "linux.do-最新:b0f699a26708": "plus 5 小时额度砍成啥样了，3 倍取消了吗",
   "linux.do-最新:b1d87ddbb728": "日区学生pro推送agent了",
   "linux.do-最新:b211130c098c": "Helium在十项全能限时测试差点斩杀Neon？",
+  "linux.do-最新:b21a6926371e": "Gemini team standard额度问题【解决方案奖励100LDC】",
   "linux.do-最新:b362af3f36cc": "怎么确定自己claude是否会封 一个免费的用到现在还正常 是不是冲pro就很大概率被封？（普通梯子环境）",
   "linux.do-最新:b402283833ac": "【开源推广】Pymss Studio：免费开源、跨平台的本地 AI 音乐分轨与混音工具",
   "linux.do-最新:b4b767796b39": "GPT合并额度生图是不是出bug了",

@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "100 LDC",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Google Gemini"
+   },
+   "d": "12-20 15:27",
+   "link": "https://linux.do/t/topic/3394945",
+   "t": "2026-12-20 07:41:06",
+   "title": "Gemini team standard额度问题【解决方案奖励100LDC】"
+  },
+  {
+   "ai": {
     "amount": "Agent SaaS 模版",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://meta.appinn.net/t/topic/99152",
    "t": "2026-12-18 10:17:10",
    "title": "给你的项目接个免费在线客服系统"
-  },
-  {
-   "ai": {
-    "amount": "1个月试用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "ChatGPT"
-   },
-   "d": "12-18 16:46",
-   "link": "https://linux.do/t/topic/3385576",
-   "t": "2026-12-18 08:51:41",
-   "title": "Chatgpt 免费试用一个月"
   }
  ]
 }
