@@ -63,10 +63,40 @@
    "id": "linux.do-福利羊毛板块:9163036a5373",
    "link": "https://linux.do/t/topic/3394222",
    "title": "领取两周gorkbot 会员"
+  },
+  {
+   "_age": 0.01003099298611111,
+   "ai": {
+    "amount": "Agent SaaS 模版",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "cloudflare"
+   },
+   "date": "Sun, 20 Dec 2026 06:26:32 +0000",
+   "date_str": "12-20 14:26",
+   "id": "linux.do-最新:ca7ded5d679e",
+   "link": "https://linux.do/t/topic/3394670",
+   "title": "【展示】cloudflare-saas-stack 这个免费Agent SaaS 模版怎样用 - 我制作一个应用看看"
   }
  ],
  "digest_date": "2026-12-20",
  "feed": [
+  {
+   "ai": {
+    "amount": "Agent SaaS 模版",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "cloudflare"
+   },
+   "d": "12-20 14:26",
+   "link": "https://linux.do/t/topic/3394670",
+   "t": "2026-12-20 06:41:56",
+   "title": "【展示】cloudflare-saas-stack 这个免费Agent SaaS 模版怎样用 - 我制作一个应用看看"
+  },
   {
    "ai": {
     "amount": "1个月 ChatGPT Plus",
@@ -892,20 +922,6 @@
    "link": "https://linux.do/t/topic/3385576",
    "t": "2026-12-18 08:51:41",
    "title": "Chatgpt 免费试用一个月"
-  },
-  {
-   "ai": {
-    "amount": "免费小工具",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "FastDelete"
-   },
-   "d": "12-18 16:26",
-   "link": "https://meta.appinn.net/t/topic/99138",
-   "t": "2026-12-18 08:36:50",
-   "title": "【开源自荐】FastDelete：专治 Windows 删大文件夹卡半天的免费小工具"
   }
  ],
  "links": {
@@ -1637,6 +1653,7 @@
   "https://linux.do/t/topic/3394492": "1",
   "https://linux.do/t/topic/3394614": "1",
   "https://linux.do/t/topic/3394652": "1",
+  "https://linux.do/t/topic/3394670": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4045,6 +4062,7 @@
   "linux.do-最新:c9e3d129e1ca": "域名邮箱批量注册GPT Free账号会有什么风险",
   "linux.do-最新:c9fdec0c0ae6": "讲讲0 成本开通 Infini 虚拟卡，丝滑拿下 ChatGPT Team 首月免费",
   "linux.do-最新:ca2c4e9533f7": "历尽打磨！免费开源的Nota可以自信的说，我们基本达到Typora手感的水平了！同步测试！",
+  "linux.do-最新:ca7ded5d679e": "【展示】cloudflare-saas-stack 这个免费Agent SaaS 模版怎样用 - 我制作一个应用看看",
   "linux.do-最新:ca991bac6ca4": "实测，Gemini桌面端任务模式5小时额度仅仅是周额度的5%",
   "linux.do-最新:cb11c2cc4bf1": "大家出差住宿标准多少啊，贴钱住宿只能多薅点羊毛了",
   "linux.do-最新:cb1c5ca36f64": "用Dot让OAI爆了277亿token 6.3 astra的金币",

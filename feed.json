@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "Agent SaaS 模版",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "cloudflare"
+   },
+   "d": "12-20 14:26",
+   "link": "https://linux.do/t/topic/3394670",
+   "t": "2026-12-20 06:41:56",
+   "title": "【展示】cloudflare-saas-stack 这个免费Agent SaaS 模版怎样用 - 我制作一个应用看看"
+  },
+  {
+   "ai": {
     "amount": "1个月 ChatGPT Plus",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3385576",
    "t": "2026-12-18 08:51:41",
    "title": "Chatgpt 免费试用一个月"
-  },
-  {
-   "ai": {
-    "amount": "免费小工具",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "FastDelete"
-   },
-   "d": "12-18 16:26",
-   "link": "https://meta.appinn.net/t/topic/99138",
-   "t": "2026-12-18 08:36:50",
-   "title": "【开源自荐】FastDelete：专治 Windows 删大文件夹卡半天的免费小工具"
   }
  ]
 }
