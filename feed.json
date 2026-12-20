@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "1个月 ChatGPT Plus",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 90,
+    "vendor": "OpenAI"
+   },
+   "d": "12-20 13:12",
+   "link": "https://linux.do/t/topic/3394402",
+   "t": "2026-12-20 05:14:12",
+   "title": "亲测到手：参加一场直播，白嫖 1 个月 ChatGPT Plus（GeeksforGeeks × OpenAI）"
+  },
+  {
+   "ai": {
     "amount": "免费鸡场",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://meta.appinn.net/t/topic/99138",
    "t": "2026-12-18 08:36:50",
    "title": "【开源自荐】FastDelete：专治 Windows 删大文件夹卡半天的免费小工具"
-  },
-  {
-   "ai": {
-    "amount": "GPT6.3 astra额度",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "sub2"
-   },
-   "d": "12-18 16:04",
-   "link": "https://linux.do/t/topic/3385238",
-   "t": "2026-12-18 08:06:47",
-   "title": "关于sub2上GPT6.3 astra额度"
   }
  ]
 }

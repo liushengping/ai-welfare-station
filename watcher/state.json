@@ -69,6 +69,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "1个月 ChatGPT Plus",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 90,
+    "vendor": "OpenAI"
+   },
+   "d": "12-20 13:12",
+   "link": "https://linux.do/t/topic/3394402",
+   "t": "2026-12-20 05:14:12",
+   "title": "亲测到手：参加一场直播，白嫖 1 个月 ChatGPT Plus（GeeksforGeeks × OpenAI）"
+  },
+  {
+   "ai": {
     "amount": "免费鸡场",
     "deadline": null,
     "start": null,
@@ -892,20 +906,6 @@
    "link": "https://meta.appinn.net/t/topic/99138",
    "t": "2026-12-18 08:36:50",
    "title": "【开源自荐】FastDelete：专治 Windows 删大文件夹卡半天的免费小工具"
-  },
-  {
-   "ai": {
-    "amount": "GPT6.3 astra额度",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "sub2"
-   },
-   "d": "12-18 16:04",
-   "link": "https://linux.do/t/topic/3385238",
-   "t": "2026-12-18 08:06:47",
-   "title": "关于sub2上GPT6.3 astra额度"
   }
  ],
  "links": {
@@ -1628,6 +1628,9 @@
   "https://linux.do/t/topic/3394220": "1",
   "https://linux.do/t/topic/3394222": "1",
   "https://linux.do/t/topic/3394313": "1",
+  "https://linux.do/t/topic/3394358": "1",
+  "https://linux.do/t/topic/3394374": "1",
+  "https://linux.do/t/topic/3394402": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -1864,6 +1867,7 @@
   "https://meta.appinn.net/t/topic/99251": "1",
   "https://meta.appinn.net/t/topic/99278": "1",
   "https://meta.appinn.net/t/topic/99280": "1",
+  "https://meta.appinn.net/t/topic/99338": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/business/customer-stories/qodo": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
@@ -3880,6 +3884,7 @@
   "linux.do-最新:60448349b843": "od完反重力team额度后",
   "linux.do-最新:60de5b35ff5c": "悲，workbuddy的hy3&4结束免费了",
   "linux.do-最新:60ec44fbc57d": "求助，机场节点好多都被谷歌送中了，机场可以自定义配置socket5,怎么办",
+  "linux.do-最新:6225231ab139": "免费试用一年的Google 学生 Pro 稳吗？",
   "linux.do-最新:62d8bb95074d": "做了个生图生视频的产品，刚上线就被羊毛党一顿薅",
   "linux.do-最新:6386ff65b554": "想问一下codex的gpt6.3使用额度很快， 是什么原因？",
   "linux.do-最新:63b70ba920cf": "得烧多少token 才能开的起迈巴赫",
@@ -4256,6 +4261,7 @@
   "linux.do-福利羊毛板块:71b8a508f47f": "送两条 ISP，美国的，需要的私聊我就行～",
   "linux.do-福利羊毛板块:73d21fb8d63c": "【已无】送个腾讯视频体验 vip",
   "linux.do-福利羊毛板块:74ce61143893": "支付宝羊毛18元消费红包，已亲测，已消费，需要的自行薅",
+  "linux.do-福利羊毛板块:751c8ed17cc8": "Northwest 免费域名注册攻略（实测版）",
   "linux.do-福利羊毛板块:75291aaa239f": "君の星辰 双十一特价活动，gpt特惠降至0.05兑换一刀，持续到12日中午",
   "linux.do-福利羊毛板块:759aaeeb995c": "qwen code 1.x preview + qoder auth 可以领 500 credit",
   "linux.do-福利羊毛板块:75f878905a64": "【富可敌国】PQH｜CCMAX 0注入现签 1.75x，可蒸馏、可溯源、能给管理｜Gemini 4 Hydrogen、Neon 上新｜新用户留 ID 送 $3",
@@ -4340,6 +4346,7 @@
   "linux.do-福利羊毛板块:b5de7ffca769": "14号Free生图GPT （剩余1.5w+额度）",
   "linux.do-福利羊毛板块:b663eeaf7867": "中国移动羊毛",
   "linux.do-福利羊毛板块:b6bcfcc93832": "中国移动羊毛,年度通信人设福利,至少5张流量或者话费卷,什么卷都有,看运气了",
+  "linux.do-福利羊毛板块:b6c50f9029fb": "亲测到手：参加一场直播，白嫖 1 个月 ChatGPT Plus（GeeksforGeeks × OpenAI）",
   "linux.do-福利羊毛板块:b7ebe5ef9d90": "【富可敌国】CUN.AI 【限量200份｜首充低至3.55折】实充 $119 拿下 GPT‑6 / Claude Fable 5.1 的 $335 额度！新用户注册就送5.8刀！内附300张兑换码",
   "linux.do-福利羊毛板块:b86ccfe5dd8d": "cloudflare支持部署更大的 Worker——免费和付费方案均支持高达 64 MiB 的容量。",
   "linux.do-福利羊毛板块:bad7a92192b3": "跟风送几个muse号",
@@ -4584,6 +4591,7 @@
   "小众软件论坛:ac95e9a7f90e": "有人测过WorkBuddy积分加折扣使用DeepSeek与DeepSeek自己API的token费率吗？",
   "小众软件论坛:aca31b97ac5b": "【开源免费】NonsPlayer——简约，多音源，插件化的音乐播放器",
   "小众软件论坛:ae9da9319eca": "【开发者自荐·免费测试版】SsakCut：Windows 视频编辑与保留尺寸的 GIF 体积目标",
+  "小众软件论坛:af7cdd69ec28": "【开源免费自荐】红果助理：原生 Windows 红果短剧第三方客户端",
   "小众软件论坛:b04d6a8af130": "〖开发者自荐〗Critivest：一款支持自定义投资策略和自动提醒的免费股票分析工具",
   "小众软件论坛:b066d2ba8dd8": "5000+ 跨行业、纯前端的免费在线工具箱",
   "小众软件论坛:b152682fb5aa": "〖开发者自荐〗ClickPulse：免费开源的键鼠活动统计工具，支持 macOS、Windows 和 Linux",
