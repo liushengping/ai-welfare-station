@@ -95,10 +95,40 @@
    "id": "linux.do-最新:b21a6926371e",
    "link": "https://linux.do/t/topic/3394945",
    "title": "Gemini team standard额度问题【解决方案奖励100LDC】"
+  },
+  {
+   "_age": 0.006661933460648148,
+   "ai": {
+    "amount": "注册送积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "蚂蚁"
+   },
+   "date": "Sun, 20 Dec 2026 11:53:23 +0000",
+   "date_str": "12-20 19:53",
+   "id": "linux.do-福利羊毛板块:59af891fe599",
+   "link": "https://linux.do/t/topic/3396001",
+   "title": "蚂蚁maas注册送积分谁有邀请码给一个"
   }
  ],
  "digest_date": "2026-12-20",
  "feed": [
+  {
+   "ai": {
+    "amount": "注册送积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "蚂蚁"
+   },
+   "d": "12-20 19:53",
+   "link": "https://linux.do/t/topic/3396001",
+   "t": "2026-12-20 12:03:31",
+   "title": "蚂蚁maas注册送积分谁有邀请码给一个"
+  },
   {
    "ai": {
     "amount": "2000+tokens/s",
@@ -924,20 +954,6 @@
    "link": "https://linux.do/t/topic/3386325",
    "t": "2026-12-18 10:29:02",
    "title": "有老muse 账号的兄弟有福了，3 块钱多，30 次邀请，300 亿额度"
-  },
-  {
-   "ai": {
-    "amount": "credit",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "chatgpt"
-   },
-   "d": "12-18 17:18",
-   "link": "https://linux.do/t/topic/3385851",
-   "t": "2026-12-18 10:17:10",
-   "title": "chatgpt安装插件获得credit"
   }
  ],
  "links": {
@@ -1693,6 +1709,7 @@
   "https://linux.do/t/topic/3395643": "1",
   "https://linux.do/t/topic/3395754": "1",
   "https://linux.do/t/topic/3395809": "1",
+  "https://linux.do/t/topic/3396001": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4327,6 +4344,7 @@
   "linux.do-福利羊毛板块:584a6a8dcc17": "白嫖cursor搞定！上图！用的被佬友唾弃的edu",
   "linux.do-福利羊毛板块:58f742344be6": "mlh联合Grok Premium 免费一个月",
   "linux.do-福利羊毛板块:5965f226247d": "【小程序已无，某团有套餐】霸王茶姬新品买一送一",
+  "linux.do-福利羊毛板块:59af891fe599": "蚂蚁maas注册送积分谁有邀请码给一个",
   "linux.do-福利羊毛板块:5a1bef9c701f": "我的极品muse号的2fa丢了，我决定送给佬友30个muse1B账号😫",
   "linux.do-福利羊毛板块:5e8177874bdd": "京东余额羊毛",
   "linux.do-福利羊毛板块:5f6cac5d99ca": "免费一级域名一年",

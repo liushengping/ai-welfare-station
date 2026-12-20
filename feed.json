@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "注册送积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "蚂蚁"
+   },
+   "d": "12-20 19:53",
+   "link": "https://linux.do/t/topic/3396001",
+   "t": "2026-12-20 12:03:31",
+   "title": "蚂蚁maas注册送积分谁有邀请码给一个"
+  },
+  {
+   "ai": {
     "amount": "2000+tokens/s",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3386325",
    "t": "2026-12-18 10:29:02",
    "title": "有老muse 账号的兄弟有福了，3 块钱多，30 次邀请，300 亿额度"
-  },
-  {
-   "ai": {
-    "amount": "credit",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "chatgpt"
-   },
-   "d": "12-18 17:18",
-   "link": "https://linux.do/t/topic/3385851",
-   "t": "2026-12-18 10:17:10",
-   "title": "chatgpt安装插件获得credit"
   }
  ]
 }
