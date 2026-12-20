@@ -191,10 +191,40 @@
    "id": "linux.do-福利羊毛板块:0f28b89fd46e",
    "link": "https://linux.do/t/topic/3397317",
    "title": "【富可敌国】【OpenLux】12/20｜Gemini Helium、jev-1.16.0 等上新，留 ID 送 3.5 元"
+  },
+  {
+   "_age": 0.009886815185185185,
+   "ai": {
+    "amount": "未说明",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Google"
+   },
+   "date": "Sun, 20 Dec 2026 16:59:09 +0000",
+   "date_str": "12-21 00:59",
+   "id": "linux.do-最新:f917a9380e7e",
+   "link": "https://linux.do/t/topic/3397379",
+   "title": "反重力调用Gemini额度"
   }
  ],
  "digest_date": "2026-12-20",
  "feed": [
+  {
+   "ai": {
+    "amount": "未说明",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Google"
+   },
+   "d": "12-21 00:59",
+   "link": "https://linux.do/t/topic/3397379",
+   "t": "2026-12-20 17:13:54",
+   "title": "反重力调用Gemini额度"
+  },
   {
    "ai": {
     "amount": "3.5元",
@@ -1020,20 +1050,6 @@
    "link": "https://linux.do/t/topic/3387200",
    "t": "2026-12-18 13:55:41",
    "title": "Epic 免费游戏《碧海黑帆》豪华版"
-  },
-  {
-   "ai": {
-    "amount": "0.01倍率gpt补偿",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "飓星API"
-   },
-   "d": "12-18 21:36",
-   "link": "https://linux.do/t/topic/3387146",
-   "t": "2026-12-18 13:39:41",
-   "title": "【富可敌国】飓星API 此帖认错+赔偿，遇到问题绝不推诿。5000元差价补偿+500亿0.01倍率gpt补偿。只求诚信经营，长期发展；欢迎所有用户的监督，也欢迎诚信优质的供应商入驻；顶帖送5刀，欢迎大家来体验"
   }
  ],
  "links": {
@@ -1814,6 +1830,7 @@
   "https://linux.do/t/topic/3397273": "1",
   "https://linux.do/t/topic/3397279": "1",
   "https://linux.do/t/topic/3397317": "1",
+  "https://linux.do/t/topic/3397379": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4338,6 +4355,7 @@
   "linux.do-最新:f65c7ea96d50": "佬们gemini的team免费的5席位是不是周限啊",
   "linux.do-最新:f6b0ddd3eeb9": "Google AI Ultra的额度这么多吗？",
   "linux.do-最新:f750eaf08fc6": "感谢佬友，薅到kiro的羊毛了",
+  "linux.do-最新:f917a9380e7e": "反重力调用Gemini额度",
   "linux.do-最新:f9256c1621dc": "之前咕咕嘎嘎土区20x的号陨落了，同一个号开正价，flow额度还会恢复吗",
   "linux.do-最新:f93193fc47a9": "WorkBuddy 美团优惠券是不是额度变低了",
   "linux.do-最新:fa66bb758712": "提问，银行、支付宝、信用卡等出的免息活动真香么？",

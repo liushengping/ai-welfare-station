@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "未说明",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Google"
+   },
+   "d": "12-21 00:59",
+   "link": "https://linux.do/t/topic/3397379",
+   "t": "2026-12-20 17:13:54",
+   "title": "反重力调用Gemini额度"
+  },
+  {
+   "ai": {
     "amount": "3.5元",
     "deadline": null,
     "start": "2026-12-20 00:00",
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3387200",
    "t": "2026-12-18 13:55:41",
    "title": "Epic 免费游戏《碧海黑帆》豪华版"
-  },
-  {
-   "ai": {
-    "amount": "0.01倍率gpt补偿",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "飓星API"
-   },
-   "d": "12-18 21:36",
-   "link": "https://linux.do/t/topic/3387146",
-   "t": "2026-12-18 13:39:41",
-   "title": "【富可敌国】飓星API 此帖认错+赔偿，遇到问题绝不推诿。5000元差价补偿+500亿0.01倍率gpt补偿。只求诚信经营，长期发展；欢迎所有用户的监督，也欢迎诚信优质的供应商入驻；顶帖送5刀，欢迎大家来体验"
   }
  ]
 }
