@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "15刀额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 15,
+    "vendor": "ollma"
+   },
+   "d": "12-20 22:33",
+   "link": "https://linux.do/t/topic/3396817",
+   "t": "2026-12-20 14:45:17",
+   "title": "ollma 59刀额度 15刀"
+  },
+  {
+   "ai": {
+    "amount": "免费重置额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Grok Bot"
+   },
+   "d": "12-20 22:36",
+   "link": "https://linux.do/t/topic/3396827",
+   "t": "2026-12-20 14:45:17",
+   "title": "Grok Bot 周额度打满了？别升级，免费重置成功"
+  },
+  {
+   "ai": {
     "amount": "Gemini Team额度公布",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3386958",
    "t": "2026-12-18 12:55:02",
    "title": "chatgpt免费试用一个月plus，付款失败"
-  },
-  {
-   "ai": {
-    "amount": "免费API/模型",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "Google"
-   },
-   "d": "12-18 20:11",
-   "link": "https://linux.do/t/topic/3386805",
-   "t": "2026-12-18 12:12:36",
-   "title": "超级大福利，Google 难道没有计费吗"
-  },
-  {
-   "ai": {
-    "amount": "5元",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 30,
-    "vendor": "淘淘AI"
-   },
-   "d": "12-18 19:30",
-   "link": "https://linux.do/t/topic/3386671",
-   "t": "2026-12-18 11:34:50",
-   "title": "【富可敌国】淘淘AI - 破甲模型 deepseek-v4.1-flash-1214-cyber，回主帖送5元"
   }
  ]
 }

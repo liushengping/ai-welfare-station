@@ -127,10 +127,70 @@
    "id": "linux.do-最新:ccd5a80ea28e",
    "link": "https://linux.do/t/topic/3396561",
    "title": "gemini team的额度大公布了。"
+  },
+  {
+   "_age": 0.00691938863425926,
+   "ai": {
+    "amount": "15刀额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 15,
+    "vendor": "ollma"
+   },
+   "date": "Sun, 20 Dec 2026 14:33:45 +0000",
+   "date_str": "12-20 22:33",
+   "id": "linux.do-最新:148b44cd1a83",
+   "link": "https://linux.do/t/topic/3396817",
+   "title": "ollma 59刀额度 15刀"
+  },
+  {
+   "_age": 0.004974943958333333,
+   "ai": {
+    "amount": "免费重置额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Grok Bot"
+   },
+   "date": "Sun, 20 Dec 2026 14:36:33 +0000",
+   "date_str": "12-20 22:36",
+   "id": "linux.do-最新:7e0126820162",
+   "link": "https://linux.do/t/topic/3396827",
+   "title": "Grok Bot 周额度打满了？别升级，免费重置成功"
   }
  ],
  "digest_date": "2026-12-20",
  "feed": [
+  {
+   "ai": {
+    "amount": "15刀额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 15,
+    "vendor": "ollma"
+   },
+   "d": "12-20 22:33",
+   "link": "https://linux.do/t/topic/3396817",
+   "t": "2026-12-20 14:45:17",
+   "title": "ollma 59刀额度 15刀"
+  },
+  {
+   "ai": {
+    "amount": "免费重置额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Grok Bot"
+   },
+   "d": "12-20 22:36",
+   "link": "https://linux.do/t/topic/3396827",
+   "t": "2026-12-20 14:45:17",
+   "title": "Grok Bot 周额度打满了？别升级，免费重置成功"
+  },
   {
    "ai": {
     "amount": "Gemini Team额度公布",
@@ -942,34 +1002,6 @@
    "link": "https://linux.do/t/topic/3386958",
    "t": "2026-12-18 12:55:02",
    "title": "chatgpt免费试用一个月plus，付款失败"
-  },
-  {
-   "ai": {
-    "amount": "免费API/模型",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "Google"
-   },
-   "d": "12-18 20:11",
-   "link": "https://linux.do/t/topic/3386805",
-   "t": "2026-12-18 12:12:36",
-   "title": "超级大福利，Google 难道没有计费吗"
-  },
-  {
-   "ai": {
-    "amount": "5元",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 30,
-    "vendor": "淘淘AI"
-   },
-   "d": "12-18 19:30",
-   "link": "https://linux.do/t/topic/3386671",
-   "t": "2026-12-18 11:34:50",
-   "title": "【富可敌国】淘淘AI - 破甲模型 deepseek-v4.1-flash-1214-cyber，回主帖送5元"
   }
  ],
  "links": {
@@ -1738,6 +1770,9 @@
   "https://linux.do/t/topic/3396737": "1",
   "https://linux.do/t/topic/3396798": "1",
   "https://linux.do/t/topic/3396799": "1",
+  "https://linux.do/t/topic/3396817": "1",
+  "https://linux.do/t/topic/3396827": "1",
+  "https://linux.do/t/topic/3396848": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3896,6 +3931,7 @@
   "linux.do-最新:13d6b20d3e5b": "年底了用同城急送注意，王自如在深圳用顺丰同城被偷了",
   "linux.do-最新:1445222cb62c": "临睡觉看到佬们发 token，一下子熬到现在，洗澡睡觉",
   "linux.do-最新:14689c1f7b84": "关于gemini ultra家庭组，这个额度是谁抢到的多就用的多吗？",
+  "linux.do-最新:148b44cd1a83": "ollma 59刀额度 15刀",
   "linux.do-最新:155870625fcc": "佬 ，白嫖 Google Ultra 1个月 需要用什么卡呢？",
   "linux.do-最新:15bafa9132bc": "创新的软件许可：禁止Claude使用免费获取代码",
   "linux.do-最新:15dcf96b8f42": "周末实测 Gemini：一天把 Windows 本地 AI 会议翻译工具移植到了安卓端（免费开源）",
@@ -4045,6 +4081,7 @@
   "linux.do-最新:7cec49307c06": "gemini额度实在用不完,真心话大冒险",
   "linux.do-最新:7d915a797985": "ds1214的token效率怎么样",
   "linux.do-最新:7df848e9cd63": "google免费学生pro现在能用高级模型了吗",
+  "linux.do-最新:7e0126820162": "Grok Bot 周额度打满了？别升级，免费重置成功",
   "linux.do-最新:7e12e2f29a61": "grok bot线下活动是真活动还是一种“猎奇”的盛会？",
   "linux.do-最新:7edac234ea12": "注册了个gemini企业版发现能白嫖",
   "linux.do-最新:7ee4a75a06c3": "tibo 发文了，明天重置 Codex 额度（北京时间周日早上 8 点前）",
@@ -4560,6 +4597,7 @@
   "linux.do-福利羊毛板块:ec53e285197c": "【富可敌国】SoleAPI｜Gemini Helium 上线：1M 上下文与 1M 输出，输入 2.25 Credits/M，较官方价省 77% | 新人注册送 $5，回帖加群再送 $5",
   "linux.do-福利羊毛板块:ed9648d2089b": "嘉立创发福利了！",
   "linux.do-福利羊毛板块:ee38d0470607": "krak card英国 10英镑奖励活动最新规则 加好友互转贴",
+  "linux.do-福利羊毛板块:eeab13a6977a": "大家都是怎么薅workbuddy的羊毛的",
   "linux.do-福利羊毛板块:ef0fde005c6f": "【富可敌国】PQH中转站｜GPT Pro 0.15x、CCMax 0.8x起，新用户可领$5体验额度｜支持Claude Code、Codex及多种模型统一接入，团队采购以及定制化服务可以进一步沟通。",
   "linux.do-福利羊毛板块:ef94890e087b": "华为云的积分羊毛维护了，不能兑换了",
   "linux.do-福利羊毛板块:efe9cc4801ea": "免费 .com 白嫖成功",
