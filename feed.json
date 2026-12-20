@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "$5 额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Mixroute"
+   },
+   "d": "12-20 09:59",
+   "link": "https://linux.do/t/topic/3393659",
+   "t": "2026-12-20 02:05:30",
+   "title": "Mixroute 薅羊毛：gpt-6-sol，$5 额度，普通邮箱即可注册"
+  },
+  {
+   "ai": {
     "amount": "免费Token/额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3384722",
    "t": "2026-12-18 07:06:39",
    "title": "收到邮件 Google AI Pro再免费一年"
-  },
-  {
-   "ai": {
-    "amount": "1000 Credit",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 40,
-    "vendor": "支付宝"
-   },
-   "d": "12-18 15:05",
-   "link": "https://linux.do/t/topic/3384742",
-   "t": "2026-12-18 07:06:39",
-   "title": "支付宝国模token 1000Credit 额度"
   }
  ]
 }

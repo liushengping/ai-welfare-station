@@ -1,7 +1,38 @@
 {
- "digest": [],
+ "digest": [
+  {
+   "_age": 0.00376387837962963,
+   "ai": {
+    "amount": "$5 额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Mixroute"
+   },
+   "date": "Sun, 20 Dec 2026 01:59:43 +0000",
+   "date_str": "12-20 09:59",
+   "id": "linux.do-最新:c63f55db2703",
+   "link": "https://linux.do/t/topic/3393659",
+   "title": "Mixroute 薅羊毛：gpt-6-sol，$5 额度，普通邮箱即可注册"
+  }
+ ],
  "digest_date": "2026-12-20",
  "feed": [
+  {
+   "ai": {
+    "amount": "$5 额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Mixroute"
+   },
+   "d": "12-20 09:59",
+   "link": "https://linux.do/t/topic/3393659",
+   "t": "2026-12-20 02:05:30",
+   "title": "Mixroute 薅羊毛：gpt-6-sol，$5 额度，普通邮箱即可注册"
+  },
   {
    "ai": {
     "amount": "免费Token/额度",
@@ -827,20 +858,6 @@
    "link": "https://linux.do/t/topic/3384722",
    "t": "2026-12-18 07:06:39",
    "title": "收到邮件 Google AI Pro再免费一年"
-  },
-  {
-   "ai": {
-    "amount": "1000 Credit",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 40,
-    "vendor": "支付宝"
-   },
-   "d": "12-18 15:05",
-   "link": "https://linux.do/t/topic/3384742",
-   "t": "2026-12-18 07:06:39",
-   "title": "支付宝国模token 1000Credit 额度"
   }
  ],
  "links": {
@@ -1550,6 +1567,7 @@
   "https://linux.do/t/topic/3393521": "1",
   "https://linux.do/t/topic/3393554": "1",
   "https://linux.do/t/topic/3393584": "1",
+  "https://linux.do/t/topic/3393659": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3938,6 +3956,7 @@
   "linux.do-最新:c4b0a9dacf49": "随着三方工具可以使用openai订阅额度，后面替代grokbot的最好方案是？",
   "linux.do-最新:c579a5ace1f5": "Gemini网页版额度怎么这么耐蹬？",
   "linux.do-最新:c58753840c3f": "claude网页端灰度了全新的额度界面",
+  "linux.do-最新:c63f55db2703": "Mixroute 薅羊毛：gpt-6-sol，$5 额度，普通邮箱即可注册",
   "linux.do-最新:c6564819c1e0": "codex 更新后额度消耗怎么变的越来快了",
   "linux.do-最新:c796dbaf615d": "找到了个不知道什么原理的GPT无限额度bug",
   "linux.do-最新:c7ff2e3d95c9": "今年下半年的羊毛有点多啊",
