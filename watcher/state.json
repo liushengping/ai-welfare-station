@@ -101,6 +101,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "注册码(几个)",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 60,
+    "vendor": "gpt-image生图站"
+   },
+   "d": "12-20 15:55",
+   "link": "https://linux.do/t/topic/3395065",
+   "t": "2026-12-20 08:10:19",
+   "title": "周日福利-gpt-image生图站发几个注册码"
+  },
+  {
+   "ai": {
     "amount": "100 LDC",
     "deadline": null,
     "start": null,
@@ -924,20 +938,6 @@
    "link": "https://linux.do/t/topic/3385736",
    "t": "2026-12-18 10:17:10",
    "title": "gpt plus免费试用1218依旧健在，高风险ip操作gpt免费试用"
-  },
-  {
-   "ai": {
-    "amount": "免费系统",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 5,
-    "vendor": "在线客服系统"
-   },
-   "d": "12-18 17:24",
-   "link": "https://meta.appinn.net/t/topic/99152",
-   "t": "2026-12-18 10:17:10",
-   "title": "给你的项目接个免费在线客服系统"
   }
  ],
  "links": {
@@ -1677,6 +1677,9 @@
   "https://linux.do/t/topic/3394920": "1",
   "https://linux.do/t/topic/3394945": "1",
   "https://linux.do/t/topic/3395028": "1",
+  "https://linux.do/t/topic/3395065": "1",
+  "https://linux.do/t/topic/3395076": "1",
+  "https://linux.do/t/topic/3395121": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4057,6 +4060,7 @@
   "linux.do-最新:b80a31c4381b": "Pixel开的Pro会员 没有额度的限制？？",
   "linux.do-最新:b899bfdeef9f": "Claude 额度又暗砍了么",
   "linux.do-最新:b8b285355a19": "免费Token，无上限",
+  "linux.do-最新:b8fd7340533e": "有木有白嫖小浣熊ds1214的佬友呀 降智严重呀",
   "linux.do-最新:b917f3507974": "muse疑似全面推送语音通话",
   "linux.do-最新:b918c3a902e5": "额度好迷啊codex",
   "linux.do-最新:ba5907b8dc28": "gemini pro 有多少刀额度",
@@ -4175,6 +4179,7 @@
   "linux.do-最新:fd6fe1364333": "各位佬友们，有无量大，性价比高的ds的token plan平台推荐？",
   "linux.do-最新:fdaefe98e8d7": "谷歌邮箱收到12个月免费学生计划，要不要点。",
   "linux.do-最新:feea6761b2ba": "codex没使用额度消失？",
+  "linux.do-最新:ff139a86f8f4": "内塔尼亚胡呼吁推翻艾森科特政府，特拉维夫的抗议活动再次演变为暴力冲突",
   "linux.do-最新:ff3fc1b70ca3": "想问下各位佬目前GPT 10x Pro的额度怎么样？和Claude对比起来如何？",
   "linux.do-最新:ff4b5822d6fb": "有人用过glm的重置卡吗？会推迟下次额度刷新时间吗？",
   "linux.do-最新:ff7598ac2099": "antigravity额度问题求解",
@@ -4203,6 +4208,7 @@
   "linux.do-福利羊毛板块:12d5a945089d": "EPIC假日特卖第4款免费领取《千年抵抗》【仅24小时】【截止至12月21日0点】",
   "linux.do-福利羊毛板块:134cafb0776d": "【结束等下次】刚才没加公益推广，重新发布一下，公益免费爽蹬GPT",
   "linux.do-福利羊毛板块:14b716f4d9db": "免费麦当劳琵琶腿",
+  "linux.do-福利羊毛板块:14d7a1dbef44": "周日福利-gpt-image生图站发几个注册码",
   "linux.do-福利羊毛板块:14e292b3577d": "【FastAI】AI中转老品牌，B端企业客户长期信赖，合同开票清单支持，C端后台自助开票 | 做全网最稳Claude ccmax | L站注册自动送3$，评论再送3$ |国模Deepsekk/GLM/Kimi/Doubao/Qwen/Hy包满血低价 | 视频生图圈模型（第一主贴）",
   "linux.do-福利羊毛板块:1502b244e97d": "基元律动的羊毛到了",
   "linux.do-福利羊毛板块:16419c5e38be": "免费 2GB 全球 eSIM，邮箱就能领！ KnowRoaming 活动 https://www.knowroaming.com/zh/traveloffer",

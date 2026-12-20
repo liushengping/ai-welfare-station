@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "注册码(几个)",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 60,
+    "vendor": "gpt-image生图站"
+   },
+   "d": "12-20 15:55",
+   "link": "https://linux.do/t/topic/3395065",
+   "t": "2026-12-20 08:10:19",
+   "title": "周日福利-gpt-image生图站发几个注册码"
+  },
+  {
+   "ai": {
     "amount": "100 LDC",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3385736",
    "t": "2026-12-18 10:17:10",
    "title": "gpt plus免费试用1218依旧健在，高风险ip操作gpt免费试用"
-  },
-  {
-   "ai": {
-    "amount": "免费系统",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 5,
-    "vendor": "在线客服系统"
-   },
-   "d": "12-18 17:24",
-   "link": "https://meta.appinn.net/t/topic/99152",
-   "t": "2026-12-18 10:17:10",
-   "title": "给你的项目接个免费在线客服系统"
   }
  ]
 }
