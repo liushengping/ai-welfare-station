@@ -101,6 +101,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "2000+tokens/s",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 30,
+    "vendor": "未知"
+   },
+   "d": "12-20 17:55",
+   "link": "https://linux.do/t/topic/3395524",
+   "t": "2026-12-20 10:08:29",
+   "title": "我嘞个2000+tokens/s"
+  },
+  {
+   "ai": {
     "amount": "注册码(几个)",
     "deadline": null,
     "start": null,
@@ -924,20 +938,6 @@
    "link": "https://linux.do/t/topic/3385851",
    "t": "2026-12-18 10:17:10",
    "title": "chatgpt安装插件获得credit"
-  },
-  {
-   "ai": {
-    "amount": "免费试用",
-    "deadline": "2026-12-18",
-    "start": "2026-12-18",
-    "urgent": true,
-    "value": 5,
-    "vendor": "gpt plus"
-   },
-   "d": "12-18 17:03",
-   "link": "https://linux.do/t/topic/3385736",
-   "t": "2026-12-18 10:17:10",
-   "title": "gpt plus免费试用1218依旧健在，高风险ip操作gpt免费试用"
   }
  ],
  "links": {
@@ -1686,6 +1686,9 @@
   "https://linux.do/t/topic/3395182": "1",
   "https://linux.do/t/topic/3395356": "1",
   "https://linux.do/t/topic/3395389": "1",
+  "https://linux.do/t/topic/3395524": "1",
+  "https://linux.do/t/topic/3395533": "1",
+  "https://linux.do/t/topic/3395546": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3958,6 +3961,7 @@
   "linux.do-最新:69b61d40c949": "最值得让你耗费token造的轮子",
   "linux.do-最新:69e2b479b355": "做了一个codex monitor桌面悬浮球，用来监视我的token用量，加入飞升系统",
   "linux.do-最新:6a145e3ccb85": "Google新号送中换区后一直没有学生优惠，求解答。",
+  "linux.do-最新:6a58e66b9cc8": "我嘞个2000+tokens/s",
   "linux.do-最新:6ab9e266ca9b": "现在gpt team 6.3 astra多少额度呀",
   "linux.do-最新:6cf4f97da6a0": "Claude Code 开启 Code Mode 一周实测：Token、速度、压缩与体感变化整理",
   "linux.do-最新:6dc0f2e3208a": "gpt plus好像把聊天合并额度了",
@@ -3985,6 +3989,7 @@
   "linux.do-最新:796d05c49339": "Chatgpt 免费试用一个月",
   "linux.do-最新:7cec49307c06": "gemini额度实在用不完,真心话大冒险",
   "linux.do-最新:7d915a797985": "ds1214的token效率怎么样",
+  "linux.do-最新:7df848e9cd63": "google免费学生pro现在能用高级模型了吗",
   "linux.do-最新:7e12e2f29a61": "grok bot线下活动是真活动还是一种“猎奇”的盛会？",
   "linux.do-最新:7edac234ea12": "注册了个gemini企业版发现能白嫖",
   "linux.do-最新:7ee4a75a06c3": "tibo 发文了，明天重置 Codex 额度（北京时间周日早上 8 点前）",
@@ -4153,6 +4158,7 @@
   "linux.do-最新:e1f97075eeb5": "女友贷款24期送了我最新款iPhone",
   "linux.do-最新:e2c59d662756": "求问：学生认证被杀了后只给 Plus 免费一年，Pro 要 $8.99/月，还有更便宜的路子吗？",
   "linux.do-最新:e307f69f5157": "PLUS 和 TEAM已经推送6.2 都来测测耐用不",
+  "linux.do-最新:e32f0574cde2": "【开源推广】通过本地工具薅Web端AI的羊毛，AIHelper新增截图及多标签切换",
   "linux.do-最新:e53fdbf34a10": "大佬们请问下现在还有哪个地区有新用户免费GPT PLUS",
   "linux.do-最新:e5bc7cebcb18": "Gemini PRO 只用Neon 5H和周额度能跑多少token",
   "linux.do-最新:e5f2dac06bb8": "往年圣诞节谷歌有哈吉米打折的活动吗？",

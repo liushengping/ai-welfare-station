@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "2000+tokens/s",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 30,
+    "vendor": "未知"
+   },
+   "d": "12-20 17:55",
+   "link": "https://linux.do/t/topic/3395524",
+   "t": "2026-12-20 10:08:29",
+   "title": "我嘞个2000+tokens/s"
+  },
+  {
+   "ai": {
     "amount": "注册码(几个)",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3385851",
    "t": "2026-12-18 10:17:10",
    "title": "chatgpt安装插件获得credit"
-  },
-  {
-   "ai": {
-    "amount": "免费试用",
-    "deadline": "2026-12-18",
-    "start": "2026-12-18",
-    "urgent": true,
-    "value": 5,
-    "vendor": "gpt plus"
-   },
-   "d": "12-18 17:03",
-   "link": "https://linux.do/t/topic/3385736",
-   "t": "2026-12-18 10:17:10",
-   "title": "gpt plus免费试用1218依旧健在，高风险ip操作gpt免费试用"
   }
  ]
 }
