@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "免费鸡场",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "muse"
+   },
+   "d": "12-20 12:26",
+   "link": "https://linux.do/t/topic/3394220",
+   "t": "2026-12-20 04:30:50",
+   "title": "muse真好用，一句话部署自己的免费鸡场"
+  },
+  {
+   "ai": {
+    "amount": "两周会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "gorkbot"
+   },
+   "d": "12-20 12:26",
+   "link": "https://linux.do/t/topic/3394222",
+   "t": "2026-12-20 04:30:50",
+   "title": "领取两周gorkbot 会员"
+  },
+  {
+   "ai": {
     "amount": "token pass",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3385238",
    "t": "2026-12-18 08:06:47",
    "title": "关于sub2上GPT6.3 astra额度"
-  },
-  {
-   "ai": {
-    "amount": "token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "Openrouter"
-   },
-   "d": "12-18 15:40",
-   "link": "https://linux.do/t/topic/3385059",
-   "t": "2026-12-18 07:51:44",
-   "title": "【Openrouter】用token回顾你的一年"
-  },
-  {
-   "ai": {
-    "amount": "50G/12个月",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "广电"
-   },
-   "d": "12-18 15:09",
-   "link": "https://linux.do/t/topic/3384774",
-   "t": "2026-12-18 07:36:05",
-   "title": "广电免费领12个月50G流量"
   }
  ]
 }

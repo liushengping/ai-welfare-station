@@ -31,10 +31,70 @@
    "id": "linux.do-最新:eaff83f80ede",
    "link": "https://linux.do/t/topic/3394006",
    "title": "都没有是吧，那我先来！实测Vercel token pass"
+  },
+  {
+   "_age": 0.00287250380787037,
+   "ai": {
+    "amount": "免费鸡场",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "muse"
+   },
+   "date": "Sun, 20 Dec 2026 04:26:13 +0000",
+   "date_str": "12-20 12:26",
+   "id": "linux.do-最新:d459a75c65d4",
+   "link": "https://linux.do/t/topic/3394220",
+   "title": "muse真好用，一句话部署自己的免费鸡场"
+  },
+  {
+   "_age": 0.002513239664351852,
+   "ai": {
+    "amount": "两周会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "gorkbot"
+   },
+   "date": "Sun, 20 Dec 2026 04:26:44 +0000",
+   "date_str": "12-20 12:26",
+   "id": "linux.do-福利羊毛板块:9163036a5373",
+   "link": "https://linux.do/t/topic/3394222",
+   "title": "领取两周gorkbot 会员"
   }
  ],
  "digest_date": "2026-12-20",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费鸡场",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "muse"
+   },
+   "d": "12-20 12:26",
+   "link": "https://linux.do/t/topic/3394220",
+   "t": "2026-12-20 04:30:50",
+   "title": "muse真好用，一句话部署自己的免费鸡场"
+  },
+  {
+   "ai": {
+    "amount": "两周会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "gorkbot"
+   },
+   "d": "12-20 12:26",
+   "link": "https://linux.do/t/topic/3394222",
+   "t": "2026-12-20 04:30:50",
+   "title": "领取两周gorkbot 会员"
+  },
   {
    "ai": {
     "amount": "token pass",
@@ -846,34 +906,6 @@
    "link": "https://linux.do/t/topic/3385238",
    "t": "2026-12-18 08:06:47",
    "title": "关于sub2上GPT6.3 astra额度"
-  },
-  {
-   "ai": {
-    "amount": "token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "Openrouter"
-   },
-   "d": "12-18 15:40",
-   "link": "https://linux.do/t/topic/3385059",
-   "t": "2026-12-18 07:51:44",
-   "title": "【Openrouter】用token回顾你的一年"
-  },
-  {
-   "ai": {
-    "amount": "50G/12个月",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "广电"
-   },
-   "d": "12-18 15:09",
-   "link": "https://linux.do/t/topic/3384774",
-   "t": "2026-12-18 07:36:05",
-   "title": "广电免费领12个月50G流量"
   }
  ],
  "links": {
@@ -1593,6 +1625,8 @@
   "https://linux.do/t/topic/3394006": "1",
   "https://linux.do/t/topic/3394016": "1",
   "https://linux.do/t/topic/3394053": "1",
+  "https://linux.do/t/topic/3394220": "1",
+  "https://linux.do/t/topic/3394222": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4016,6 +4050,7 @@
   "linux.do-最新:d3c4e67c648b": "跨年想买个吹风机送老婆，有没有一千元左右闭眼入的宝藏推荐",
   "linux.do-最新:d42b126c8484": "老婆生日快到了，佬们一般都送什么呢",
   "linux.do-最新:d43db1cb9fa6": "Gemini20X额度太多 怎么办？",
+  "linux.do-最新:d459a75c65d4": "muse真好用，一句话部署自己的免费鸡场",
   "linux.do-最新:d48d4a1501cc": "Droid额度异常被官方解决了",
   "linux.do-最新:d525040f874d": "话说有佬知道谷歌黑五当天的活动是啥么",
   "linux.do-最新:d6e399d2c29e": "我发现workbuddy也送了个云主机",
@@ -4262,6 +4297,7 @@
   "linux.do-福利羊毛板块:8fa9f1639b9d": "咨询：轻量邮件客户端，本地按月单文件存储 + AI 搜索/发送",
   "linux.do-福利羊毛板块:90b0ddf568fd": "海南的发票抽奖活动又开始了",
   "linux.do-福利羊毛板块:91235903a197": "【富可敌国】【抽奖中！】【TPSRouter】爽蹬一整天！6.3astra 上线 × Astra专享 0.1x｜回帖抽 10 刀 API 额度",
+  "linux.do-福利羊毛板块:9163036a5373": "领取两周gorkbot 会员",
   "linux.do-福利羊毛板块:91a2f36f1d67": "智谱7天GLM coding Plan的体验卡，感兴趣可以领取一下哦",
   "linux.do-福利羊毛板块:91f157db22ac": "Cline快到期了 免费分享 已上hub deepseek-v4.1-flash-1017",
   "linux.do-福利羊毛板块:94b4c77c452c": "【富可敌国】飓星API 此帖认错+赔偿，遇到问题绝不推诿。5000元差价补偿+500亿0.01倍率gpt补偿。只求诚信经营，长期发展；欢迎所有用户的监督，也欢迎诚信优质的供应商入驻；顶帖送5刀，欢迎大家来体验",
