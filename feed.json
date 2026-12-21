@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费账号+Helium",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "谷歌"
+   },
+   "d": "12-21 21:23",
+   "link": "https://linux.do/t/topic/3402812",
+   "t": "2026-12-21 13:26:14",
+   "title": "谷歌Antigravity免费号突然变香：默认给 Helium，新开放了手机遥控和 /swarm 多智能体模式（附防扣费指南）"
+  },
+  {
+   "ai": {
     "amount": "token pass",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3391150",
    "t": "2026-12-19 10:19:43",
    "title": "注册了个gemini企业版发现能白嫖"
-  },
-  {
-   "ai": {
-    "amount": "100台香港4核4G云服务器",
-    "deadline": null,
-    "start": "2026-12-19 00:00",
-    "urgent": true,
-    "value": 80,
-    "vendor": "GPT"
-   },
-   "d": "12-19 18:11",
-   "link": "https://linux.do/t/topic/3391123",
-   "t": "2026-12-19 10:19:43",
-   "title": "GPT 深度思考，站长深度检讨：17号服务中断的补偿已发，再补偿100台香港4核4G云服务器，0.05 倍率套餐继续开，回帖送 30 刀试用卡！"
   }
  ]
 }

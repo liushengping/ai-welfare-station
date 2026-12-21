@@ -223,10 +223,40 @@
    "id": "IT之家:be616929856e",
    "link": "https://www.ithome.com/1/045/197.htm",
    "title": "OPPO A7 Ultra 手机将支持免费个性化镌刻，12 月 24 日发布"
+  },
+  {
+   "_age": 0.0013104194675925926,
+   "ai": {
+    "amount": "免费账号+Helium",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "谷歌"
+   },
+   "date": "Mon, 21 Dec 2026 13:23:35 +0000",
+   "date_str": "12-21 21:23",
+   "id": "linux.do-最新:126df8e9f8d6",
+   "link": "https://linux.do/t/topic/3402812",
+   "title": "谷歌Antigravity免费号突然变香：默认给 Helium，新开放了手机遥控和 /swarm 多智能体模式（附防扣费指南）"
   }
  ],
  "digest_date": "2026-12-21",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费账号+Helium",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "谷歌"
+   },
+   "d": "12-21 21:23",
+   "link": "https://linux.do/t/topic/3402812",
+   "t": "2026-12-21 13:26:14",
+   "title": "谷歌Antigravity免费号突然变香：默认给 Helium，新开放了手机遥控和 /swarm 多智能体模式（附防扣费指南）"
+  },
   {
    "ai": {
     "amount": "token pass",
@@ -1052,20 +1082,6 @@
    "link": "https://linux.do/t/topic/3391150",
    "t": "2026-12-19 10:19:43",
    "title": "注册了个gemini企业版发现能白嫖"
-  },
-  {
-   "ai": {
-    "amount": "100台香港4核4G云服务器",
-    "deadline": null,
-    "start": "2026-12-19 00:00",
-    "urgent": true,
-    "value": 80,
-    "vendor": "GPT"
-   },
-   "d": "12-19 18:11",
-   "link": "https://linux.do/t/topic/3391123",
-   "t": "2026-12-19 10:19:43",
-   "title": "GPT 深度思考，站长深度检讨：17号服务中断的补偿已发，再补偿100台香港4核4G云服务器，0.05 倍率套餐继续开，回帖送 30 刀试用卡！"
   }
  ],
  "links": {
@@ -1905,6 +1921,7 @@
   "https://linux.do/t/topic/3402365": "1",
   "https://linux.do/t/topic/3402537": "1",
   "https://linux.do/t/topic/3402702": "1",
+  "https://linux.do/t/topic/3402812": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4096,6 +4113,7 @@
   "linux.do-最新:11a379fa7b04": "办万事达借记卡小羊毛",
   "linux.do-最新:1209dfabcb7e": "Vercel token pass 偶现漏思考链，输出循环",
   "linux.do-最新:12498021c08d": "codex额度为什么消耗这么快？看看你的缓存命中吧。",
+  "linux.do-最新:126df8e9f8d6": "谷歌Antigravity免费号突然变香：默认给 Helium，新开放了手机遥控和 /swarm 多智能体模式（附防扣费指南）",
   "linux.do-最新:12bf9d277f52": "震惊瘫坐!6.3astra居然能直接通过多轮Epic司凤级人机验证领取免费游戏!!!",
   "linux.do-最新:12f4e3578a29": "Gemini 的额度怎么样可以反代出来啊，agy 不够的时候可以用用",
   "linux.do-最新:12f66bd5fdc5": "有好感的女生过生日送什么礼物合适？",
