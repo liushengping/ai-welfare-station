@@ -335,10 +335,40 @@
    "id": "linux.do-最新:c3b332f43d65",
    "link": "https://linux.do/t/topic/3404222",
    "title": "Claude送贴纸了，但是只有美国"
+  },
+  {
+   "_age": 0.0010185956828703702,
+   "ai": {
+    "amount": "pro重置卡",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Claude"
+   },
+   "date": "Mon, 21 Dec 2026 22:04:01 +0000",
+   "date_str": "12-22 06:04",
+   "id": "linux.do-最新:3a36d4e4fb70",
+   "link": "https://linux.do/t/topic/3404294",
+   "title": "claude 5.6上新送的pro重置卡 现在升级到max 还可以用不？"
   }
  ],
  "digest_date": "2026-12-21",
  "feed": [
+  {
+   "ai": {
+    "amount": "pro重置卡",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Claude"
+   },
+   "d": "12-22 06:04",
+   "link": "https://linux.do/t/topic/3404294",
+   "t": "2026-12-21 22:06:39",
+   "title": "claude 5.6上新送的pro重置卡 现在升级到max 还可以用不？"
+  },
   {
    "ai": {
     "amount": "送86手机/积分",
@@ -1164,20 +1194,6 @@
    "link": "https://linux.do/t/topic/3393302",
    "t": "2026-12-19 20:50:18",
    "title": "夜，越熬越晚，TOKEN是毒啊"
-  },
-  {
-   "ai": {
-    "amount": "GPT额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "GPT"
-   },
-   "d": "12-20 02:17",
-   "link": "https://linux.do/t/topic/3393168",
-   "t": "2026-12-19 18:29:32",
-   "title": "免费帮佬们消耗GPT额度"
   }
  ],
  "links": {
@@ -2044,6 +2060,7 @@
   "https://linux.do/t/topic/3404242": "1",
   "https://linux.do/t/topic/3404282": "1",
   "https://linux.do/t/topic/3404283": "1",
+  "https://linux.do/t/topic/3404294": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4314,6 +4331,7 @@
   "linux.do-最新:376f7f907549": "关于workbuddy推送信息给WX的问题",
   "linux.do-最新:37c8d8e704b6": "GPT plus额度不够用",
   "linux.do-最新:3832d7504a28": "Gemini和Antigravity的额度是分开的吗？",
+  "linux.do-最新:3a36d4e4fb70": "claude 5.6上新送的pro重置卡 现在升级到max 还可以用不？",
   "linux.do-最新:3ad25e68322d": "【开源推广】把 Qwen4-35B 塞进 8G 显存 / 16G Mac 本地干活：支持多 Agent、控浏览器和免费会议转写",
   "linux.do-最新:3b10017ff411": "之前注册的免费二级域名打不开官网",
   "linux.do-最新:3bf807f9be31": "有无 qwen4 免费低价渠道",
