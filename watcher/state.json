@@ -63,10 +63,100 @@
    "id": "linux.do-最新:4863c14b4e9d",
    "link": "https://linux.do/t/topic/3400955",
    "title": "现在还有team免费5席位么"
+  },
+  {
+   "_age": 0.0072647047222222216,
+   "ai": {
+    "amount": "Opus5.5",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Opus"
+   },
+   "date": "Mon, 21 Dec 2026 08:06:38 +0000",
+   "date_str": "12-21 16:06",
+   "id": "linux.do-福利羊毛板块:03341bf11f0b",
+   "link": "https://linux.do/t/topic/3401006",
+   "title": "免费用 Opus5.5（大概）"
+  },
+  {
+   "_age": 0.002994392615740741,
+   "ai": {
+    "amount": "云端 Remote Agents",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Google Antigravity"
+   },
+   "date": "Mon, 21 Dec 2026 08:12:47 +0000",
+   "date_str": "12-21 16:12",
+   "id": "linux.do-最新:5ca97f1c0ffa",
+   "link": "https://linux.do/t/topic/3401068",
+   "title": "Google Antigravity 免费版也开放云端 Remote Agents 了，合上电脑也能挂着跑"
+  },
+  {
+   "_age": 0.0037230378935185185,
+   "ai": {
+    "amount": "token 优惠",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "学生"
+   },
+   "date": "Mon, 21 Dec 2026 08:11:44 +0000",
+   "date_str": "12-21 16:11",
+   "id": "linux.do-福利羊毛板块:4a25de969ea1",
+   "link": "https://linux.do/t/topic/3401058",
+   "title": "年底前检查一下学生的 token 优惠有没有领"
   }
  ],
  "digest_date": "2026-12-21",
  "feed": [
+  {
+   "ai": {
+    "amount": "Opus5.5",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Opus"
+   },
+   "d": "12-21 16:06",
+   "link": "https://linux.do/t/topic/3401006",
+   "t": "2026-12-21 08:18:47",
+   "title": "免费用 Opus5.5（大概）"
+  },
+  {
+   "ai": {
+    "amount": "云端 Remote Agents",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Google Antigravity"
+   },
+   "d": "12-21 16:12",
+   "link": "https://linux.do/t/topic/3401068",
+   "t": "2026-12-21 08:18:47",
+   "title": "Google Antigravity 免费版也开放云端 Remote Agents 了，合上电脑也能挂着跑"
+  },
+  {
+   "ai": {
+    "amount": "token 优惠",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "学生"
+   },
+   "d": "12-21 16:11",
+   "link": "https://linux.do/t/topic/3401058",
+   "t": "2026-12-21 08:18:47",
+   "title": "年底前检查一下学生的 token 优惠有没有领"
+  },
   {
    "ai": {
     "amount": "5席位",
@@ -864,48 +954,6 @@
    "link": "https://linux.do/t/topic/3389755",
    "t": "2026-12-19 06:15:33",
    "title": "古茗x千问办公电脑版 抽咖啡送会员"
-  },
-  {
-   "ai": {
-    "amount": "空中 Wi-Fi 免费使用",
-    "deadline": null,
-    "start": "2026-12-19 00:00",
-    "urgent": false,
-    "value": 10,
-    "vendor": "国产大飞机"
-   },
-   "d": "12-19 13:42",
-   "link": "https://www.ithome.com/1/044/488.htm",
-   "t": "2026-12-19 06:00:45",
-   "title": "空中 Wi-Fi 免费用：国产大飞机新开沪澳航线，全球首架空地互联版 C919 执飞首航"
-  },
-  {
-   "ai": {
-    "amount": "一个月PLUS会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "OpenAI"
-   },
-   "d": "12-19 13:40",
-   "link": "https://linux.do/t/topic/3389634",
-   "t": "2026-12-19 05:45:44",
-   "title": "GPT免费版真是不经用，突然给了一个月免费PLUS"
-  },
-  {
-   "ai": {
-    "amount": "200万 token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "Inferway"
-   },
-   "d": "12-19 12:59",
-   "link": "https://linux.do/t/topic/3389471",
-   "t": "2026-12-19 05:02:31",
-   "title": "免费 API：Inferway 每天送 200 万 token"
   }
  ],
  "links": {
@@ -1720,6 +1768,11 @@
   "https://linux.do/t/topic/3400847": "1",
   "https://linux.do/t/topic/3400868": "1",
   "https://linux.do/t/topic/3400955": "1",
+  "https://linux.do/t/topic/3400981": "1",
+  "https://linux.do/t/topic/3401006": "1",
+  "https://linux.do/t/topic/3401058": "1",
+  "https://linux.do/t/topic/3401068": "1",
+  "https://linux.do/t/topic/3401083": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -1960,6 +2013,7 @@
   "https://meta.appinn.net/t/topic/99355": "1",
   "https://meta.appinn.net/t/topic/99391": "1",
   "https://meta.appinn.net/t/topic/99399": "1",
+  "https://meta.appinn.net/t/topic/99454": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/business/customer-stories/qodo": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
@@ -3880,6 +3934,7 @@
   "linux.do-最新:06a79437d88c": "GPT额度重置了（有个重置卡也要到期了）",
   "linux.do-最新:074a574a9dad": "Tibo送pro",
   "linux.do-最新:074cfbb93db2": "antigravity三周的额度花了2000RMB",
+  "linux.do-最新:080476c67f0c": "请教下 Plus / Business 标准的 5h 与周额度大概多少？另外合并后怎么单独查 Chat 消耗？",
   "linux.do-最新:08195f88e6b9": "muse生成视频额度从每天重置变成7天了",
   "linux.do-最新:0883840f5ca8": "如何疯狂消耗Gemini 20x 的 Task 额度？？？？是实在是用不完了、任务都做完了才消耗了周限的1%？？？？？",
   "linux.do-最新:08f647b53ad0": "注册WhatsApp无法发送验证码了",
@@ -4007,6 +4062,7 @@
   "linux.do-最新:5942e8d8c6ca": "谷歌5x和20x的差距好大啊 5x的额度消耗非常快 20x的用不完",
   "linux.do-最新:5b65ae5e936c": "还有福利站可以去吗",
   "linux.do-最新:5b70166f818b": "券商万一免五开户！【联名】[Sidrune AI中转站]低至0.13/刀，评论留id送额度！新老用户都送！",
+  "linux.do-最新:5ca97f1c0ffa": "Google Antigravity 免费版也开放云端 Remote Agents 了，合上电脑也能挂着跑",
   "linux.do-最新:5cd3602f5587": "magpie不显示agy额度了，大家现在用的啥？",
   "linux.do-最新:5e7e72728688": "理论上ChatGPT可以无限白嫖？",
   "linux.do-最新:5ea0a161515d": "为什么有些谷歌号什么羊毛都薅不了",
@@ -4301,6 +4357,7 @@
   "linux.do-福利羊毛板块:007728a2fe3c": "【福利继续0906】继续发tokens 已上架ldcstore，周日睡醒，评论区random抽几个再送额度吧",
   "linux.do-福利羊毛板块:01308f520012": "9个Muse 10亿号送给大家了",
   "linux.do-福利羊毛板块:028b4c9fcb89": "【富可敌国】【流光AI】11/17｜混元 Hy4 Flash 上新，留 ID 送 3 元",
+  "linux.do-福利羊毛板块:03341bf11f0b": "免费用 Opus5.5（大概）",
   "linux.do-福利羊毛板块:050872e74c76": "免费使用gemini 4 Hydrogen ，适合文本对话与分析",
   "linux.do-福利羊毛板块:052b9d065396": "古茗x千问办公电脑版 抽咖啡送会员",
   "linux.do-福利羊毛板块:06107aaef424": "（已拉闸）对于Devin羊毛没有mac设备，iPhone注册无法接码的解决方案",
@@ -4393,9 +4450,11 @@
   "linux.do-福利羊毛板块:4375320ab99f": "【自研 iOS 骑行 App 福利】骑万里上线「实拍图定制 3D 爱车精模」，送 500 次 0 元兑换码（原价 ¥28，直领）",
   "linux.do-福利羊毛板块:440f1f0e2dab": "【富可敌国】【LLMlux】11/29｜Gemini 4 Neon、Gemini 3.8 Flash等上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:462c12af6edc": "免费发放100000张！苏州NFC交通卡可领5折叠加券",
+  "linux.do-福利羊毛板块:471ca3630fbd": "亚美尼亚 税号 非居民 可邮件 免费申请",
   "linux.do-福利羊毛板块:47c2aa54c8a8": "豆包教师免费套餐可薅",
   "linux.do-福利羊毛板块:47ddbcae4354": "【14:00 抢】送 gpt-astra 额度",
   "linux.do-福利羊毛板块:48ad8b6af9d1": "11月12日免费薅羊毛合集",
+  "linux.do-福利羊毛板块:4a25de969ea1": "年底前检查一下学生的 token 优惠有没有领",
   "linux.do-福利羊毛板块:4b175ebd575e": "北京中国移动有月流量达标活动",
   "linux.do-福利羊毛板块:4c1343d94dd0": "GPT-6.3 Astra 免费申请6个月试试？",
   "linux.do-福利羊毛板块:4c98ac140d1c": "免费48team优惠码 8折优惠码 不限地区",
@@ -4820,6 +4879,7 @@
   "小众软件论坛:c65136640864": "Epic 免费游戏 2026-12-11",
   "小众软件论坛:c6804e8d7a2a": "Win顺：免费开源的 Windows 快速搜索启动器、文本搜索、、剪贴板管理、截图等工具",
   "小众软件论坛:c9229b78d221": "【开发者自荐】Tedcub：像微信群一样使唤本地 AI 队友干活，长对话省 48%–57% Token（MIT 开源）",
+  "小众软件论坛:c930a349cfd5": "Epic 免费游戏 截止 2026-12-22 00:00",
   "小众软件论坛:c9708e2e480d": "宝塔 Nginx 免费防火墙 8.4 存在：代码执行、凭据泄露与源码外传风险",
   "小众软件论坛:cb06ea61555e": "有开发者推出 Free Game Claimer 浏览器扩展，可自动领取各大平台限免游戏",
   "小众软件论坛:cf5438dcb8fb": "【开发者自荐】截墨 Jiemo 一款免费开源无比丝滑的 macOS 截图软件",

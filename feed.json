@@ -2,6 +2,48 @@
  "items": [
   {
    "ai": {
+    "amount": "Opus5.5",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Opus"
+   },
+   "d": "12-21 16:06",
+   "link": "https://linux.do/t/topic/3401006",
+   "t": "2026-12-21 08:18:47",
+   "title": "免费用 Opus5.5（大概）"
+  },
+  {
+   "ai": {
+    "amount": "云端 Remote Agents",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Google Antigravity"
+   },
+   "d": "12-21 16:12",
+   "link": "https://linux.do/t/topic/3401068",
+   "t": "2026-12-21 08:18:47",
+   "title": "Google Antigravity 免费版也开放云端 Remote Agents 了，合上电脑也能挂着跑"
+  },
+  {
+   "ai": {
+    "amount": "token 优惠",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "学生"
+   },
+   "d": "12-21 16:11",
+   "link": "https://linux.do/t/topic/3401058",
+   "t": "2026-12-21 08:18:47",
+   "title": "年底前检查一下学生的 token 优惠有没有领"
+  },
+  {
+   "ai": {
     "amount": "5席位",
     "deadline": null,
     "start": null,
@@ -797,48 +839,6 @@
    "link": "https://linux.do/t/topic/3389755",
    "t": "2026-12-19 06:15:33",
    "title": "古茗x千问办公电脑版 抽咖啡送会员"
-  },
-  {
-   "ai": {
-    "amount": "空中 Wi-Fi 免费使用",
-    "deadline": null,
-    "start": "2026-12-19 00:00",
-    "urgent": false,
-    "value": 10,
-    "vendor": "国产大飞机"
-   },
-   "d": "12-19 13:42",
-   "link": "https://www.ithome.com/1/044/488.htm",
-   "t": "2026-12-19 06:00:45",
-   "title": "空中 Wi-Fi 免费用：国产大飞机新开沪澳航线，全球首架空地互联版 C919 执飞首航"
-  },
-  {
-   "ai": {
-    "amount": "一个月PLUS会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "OpenAI"
-   },
-   "d": "12-19 13:40",
-   "link": "https://linux.do/t/topic/3389634",
-   "t": "2026-12-19 05:45:44",
-   "title": "GPT免费版真是不经用，突然给了一个月免费PLUS"
-  },
-  {
-   "ai": {
-    "amount": "200万 token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "Inferway"
-   },
-   "d": "12-19 12:59",
-   "link": "https://linux.do/t/topic/3389471",
-   "t": "2026-12-19 05:02:31",
-   "title": "免费 API：Inferway 每天送 200 万 token"
   }
  ]
 }
