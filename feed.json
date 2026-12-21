@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "买一送一",
+    "deadline": "2026-12-31 23:59",
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "ChatGPT"
+   },
+   "d": "12-21 13:43",
+   "link": "https://linux.do/t/topic/3399897",
+   "t": "2026-12-21 05:52:11",
+   "title": "【圣诞节活动】ChatGPT Business 买一送一，12月31日截止"
+  },
+  {
+   "ai": {
     "amount": "20字内",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3388665",
    "t": "2026-12-19 03:35:04",
    "title": "【Arena】GPT6.3Astra限时72小时免费使用"
-  },
-  {
-   "ai": {
-    "amount": "25 刀",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 20,
-    "vendor": "Arena API"
-   },
-   "d": "12-19 11:04",
-   "link": "https://linux.do/t/topic/3388968",
-   "t": "2026-12-19 03:35:04",
-   "title": "[Arena API]赠送 25 刀～佬友查收邮箱～"
   }
  ]
 }

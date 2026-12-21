@@ -37,6 +37,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "买一送一",
+    "deadline": "2026-12-31 23:59",
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "ChatGPT"
+   },
+   "d": "12-21 13:43",
+   "link": "https://linux.do/t/topic/3399897",
+   "t": "2026-12-21 05:52:11",
+   "title": "【圣诞节活动】ChatGPT Business 买一送一，12月31日截止"
+  },
+  {
+   "ai": {
     "amount": "20字内",
     "deadline": null,
     "start": null,
@@ -860,20 +874,6 @@
    "link": "https://linux.do/t/topic/3388665",
    "t": "2026-12-19 03:35:04",
    "title": "【Arena】GPT6.3Astra限时72小时免费使用"
-  },
-  {
-   "ai": {
-    "amount": "25 刀",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 20,
-    "vendor": "Arena API"
-   },
-   "d": "12-19 11:04",
-   "link": "https://linux.do/t/topic/3388968",
-   "t": "2026-12-19 03:35:04",
-   "title": "[Arena API]赠送 25 刀～佬友查收邮箱～"
   }
  ],
  "links": {
@@ -1673,6 +1673,7 @@
   "https://linux.do/t/topic/3399580": "1",
   "https://linux.do/t/topic/3399714": "1",
   "https://linux.do/t/topic/3399804": "1",
+  "https://linux.do/t/topic/3399897": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4066,6 +4067,7 @@
   "linux.do-最新:a755db585f1b": "Devin的fable 5.2的额度参考，中等推理强度，约4千万token",
   "linux.do-最新:a757b325d50a": "哈基米学生认证羊毛终于薅到了",
   "linux.do-最新:a797d5bcc69e": "Gemini的额度太少了，实测十一个账号额度如下 :smiling_face_with_tear:",
+  "linux.do-最新:a79f0b628654": "【圣诞节活动】ChatGPT Business 买一送一，12月31日截止",
   "linux.do-最新:a7d0e883d270": "UU 远程 Q&A：文件传输等多项功能免费版可用",
   "linux.do-最新:a84d11b88a91": "opencode go 10刀的GLM5.3额度提升到 200刀, 和 glm coding plan lite 哪个更香",
   "linux.do-最新:a8647559e1e2": "收到了oai的调查问卷，狠狠批判额度合并",
