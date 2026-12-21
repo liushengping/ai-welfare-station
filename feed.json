@@ -2,6 +2,48 @@
  "items": [
   {
    "ai": {
+    "amount": "Opus 5.5",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Claude"
+   },
+   "d": "12-21 16:17",
+   "link": "https://linux.do/t/topic/3401119",
+   "t": "2026-12-21 08:34:32",
+   "title": "Muse的竞争对手？免费用 Claude Opus 5.5"
+  },
+  {
+   "ai": {
+    "amount": "50G流量",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "广电"
+   },
+   "d": "12-21 16:27",
+   "link": "https://linux.do/t/topic/3401220",
+   "t": "2026-12-21 08:34:32",
+   "title": "广电岁末回馈,50G流量免费领取"
+  },
+  {
+   "ai": {
+    "amount": "v0.16",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Ramo"
+   },
+   "d": "12-21 16:18",
+   "link": "https://linux.do/t/topic/3401136",
+   "t": "2026-12-21 08:34:32",
+   "title": "【开源推广】Ramo（千枝）v0.16：纯 Rust 免费开源 Xmind 替代品，实测打开 .xmind 快 8 倍（0.31s vs 2.56s）"
+  },
+  {
+   "ai": {
     "amount": "Opus5.5",
     "deadline": null,
     "start": null,
@@ -797,48 +839,6 @@
    "link": "https://linux.do/t/topic/3390203",
    "t": "2026-12-19 07:44:09",
    "title": "GPT 要重置了，额度还没跑完的赶紧跑吧。"
-  },
-  {
-   "ai": {
-    "amount": "Codex 额度",
-    "deadline": "2026-12-20 08:00:00",
-    "start": "2026-12-20 00:00:00",
-    "urgent": true,
-    "value": 80,
-    "vendor": "OpenAI"
-   },
-   "d": "12-19 14:31",
-   "link": "https://linux.do/t/topic/3389887",
-   "t": "2026-12-19 06:45:21",
-   "title": "tibo 发文了，明天重置 Codex 额度（北京时间周日早上 8 点前）"
-  },
-  {
-   "ai": {
-    "amount": "0元team额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "谷歌"
-   },
-   "d": "12-19 14:19",
-   "link": "https://linux.do/t/topic/3389805",
-   "t": "2026-12-19 06:30:31",
-   "title": "谷歌0元team的额度还真不少"
-  },
-  {
-   "ai": {
-    "amount": "会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "千问"
-   },
-   "d": "12-19 14:07",
-   "link": "https://linux.do/t/topic/3389755",
-   "t": "2026-12-19 06:15:33",
-   "title": "古茗x千问办公电脑版 抽咖啡送会员"
   }
  ]
 }

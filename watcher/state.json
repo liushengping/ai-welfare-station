@@ -111,10 +111,100 @@
    "id": "linux.do-福利羊毛板块:4a25de969ea1",
    "link": "https://linux.do/t/topic/3401058",
    "title": "年底前检查一下学生的 token 优惠有没有领"
+  },
+  {
+   "_age": 0.010418730578703704,
+   "ai": {
+    "amount": "Opus 5.5",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Claude"
+   },
+   "date": "Mon, 21 Dec 2026 08:17:51 +0000",
+   "date_str": "12-21 16:17",
+   "id": "linux.do-福利羊毛板块:dd313ee2f675",
+   "link": "https://linux.do/t/topic/3401119",
+   "title": "Muse的竞争对手？免费用 Claude Opus 5.5"
+  },
+  {
+   "_age": 0.004064563252314815,
+   "ai": {
+    "amount": "50G流量",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "广电"
+   },
+   "date": "Mon, 21 Dec 2026 08:27:00 +0000",
+   "date_str": "12-21 16:27",
+   "id": "linux.do-福利羊毛板块:ee08de11d76f",
+   "link": "https://linux.do/t/topic/3401220",
+   "title": "广电岁末回馈,50G流量免费领取"
+  },
+  {
+   "_age": 0.009655383321759258,
+   "ai": {
+    "amount": "v0.16",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Ramo"
+   },
+   "date": "Mon, 21 Dec 2026 08:18:57 +0000",
+   "date_str": "12-21 16:18",
+   "id": "linux.do-最新:d9d29f67265e",
+   "link": "https://linux.do/t/topic/3401136",
+   "title": "【开源推广】Ramo（千枝）v0.16：纯 Rust 免费开源 Xmind 替代品，实测打开 .xmind 快 8 倍（0.31s vs 2.56s）"
   }
  ],
  "digest_date": "2026-12-21",
  "feed": [
+  {
+   "ai": {
+    "amount": "Opus 5.5",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Claude"
+   },
+   "d": "12-21 16:17",
+   "link": "https://linux.do/t/topic/3401119",
+   "t": "2026-12-21 08:34:32",
+   "title": "Muse的竞争对手？免费用 Claude Opus 5.5"
+  },
+  {
+   "ai": {
+    "amount": "50G流量",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "广电"
+   },
+   "d": "12-21 16:27",
+   "link": "https://linux.do/t/topic/3401220",
+   "t": "2026-12-21 08:34:32",
+   "title": "广电岁末回馈,50G流量免费领取"
+  },
+  {
+   "ai": {
+    "amount": "v0.16",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Ramo"
+   },
+   "d": "12-21 16:18",
+   "link": "https://linux.do/t/topic/3401136",
+   "t": "2026-12-21 08:34:32",
+   "title": "【开源推广】Ramo（千枝）v0.16：纯 Rust 免费开源 Xmind 替代品，实测打开 .xmind 快 8 倍（0.31s vs 2.56s）"
+  },
   {
    "ai": {
     "amount": "Opus5.5",
@@ -912,48 +1002,6 @@
    "link": "https://linux.do/t/topic/3390203",
    "t": "2026-12-19 07:44:09",
    "title": "GPT 要重置了，额度还没跑完的赶紧跑吧。"
-  },
-  {
-   "ai": {
-    "amount": "Codex 额度",
-    "deadline": "2026-12-20 08:00:00",
-    "start": "2026-12-20 00:00:00",
-    "urgent": true,
-    "value": 80,
-    "vendor": "OpenAI"
-   },
-   "d": "12-19 14:31",
-   "link": "https://linux.do/t/topic/3389887",
-   "t": "2026-12-19 06:45:21",
-   "title": "tibo 发文了，明天重置 Codex 额度（北京时间周日早上 8 点前）"
-  },
-  {
-   "ai": {
-    "amount": "0元team额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "谷歌"
-   },
-   "d": "12-19 14:19",
-   "link": "https://linux.do/t/topic/3389805",
-   "t": "2026-12-19 06:30:31",
-   "title": "谷歌0元team的额度还真不少"
-  },
-  {
-   "ai": {
-    "amount": "会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "千问"
-   },
-   "d": "12-19 14:07",
-   "link": "https://linux.do/t/topic/3389755",
-   "t": "2026-12-19 06:15:33",
-   "title": "古茗x千问办公电脑版 抽咖啡送会员"
   }
  ],
  "links": {
@@ -1773,6 +1821,10 @@
   "https://linux.do/t/topic/3401058": "1",
   "https://linux.do/t/topic/3401068": "1",
   "https://linux.do/t/topic/3401083": "1",
+  "https://linux.do/t/topic/3401119": "1",
+  "https://linux.do/t/topic/3401136": "1",
+  "https://linux.do/t/topic/3401220": "1",
+  "https://linux.do/t/topic/3401257": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4130,6 +4182,7 @@
   "linux.do-最新:81551543b5fe": "gemini pro（包括jio）的Neon每周有10-20亿token（实测估算）",
   "linux.do-最新:81aa4eb663ed": "ai额度用完了",
   "linux.do-最新:8220048d3798": "token，token，token，蹬完了",
+  "linux.do-最新:8340a4c5905c": "dot额度光速归零",
   "linux.do-最新:8340c822a136": "合并后的ChatGPT网页端似乎还有无限额度",
   "linux.do-最新:84c73773f092": "今天6.3的额度是不是大削了？",
   "linux.do-最新:84c92f92508a": "GPT team5X premium的额度翻倍了么",
@@ -4285,6 +4338,7 @@
   "linux.do-最新:d5ad0f64ae22": "token用不完了，有没有推荐的项目",
   "linux.do-最新:d6e399d2c29e": "我发现workbuddy也送了个云主机",
   "linux.do-最新:d86daeb03539": "巧了.刚蹬完俩号.谷歌突然把所有额度全重置了",
+  "linux.do-最新:d9d29f67265e": "【开源推广】Ramo（千枝）v0.16：纯 Rust 免费开源 Xmind 替代品，实测打开 .xmind 快 8 倍（0.31s vs 2.56s）",
   "linux.do-最新:da43cd61d09f": "claude 额度是不是大砍了",
   "linux.do-最新:dae9dfb26174": "谷歌反重力jio额度",
   "linux.do-最新:db005d80c06b": "受够给Agent当搬运工了，2000亿token开源Cyberslots，多agent同台竞技 & claude规划codex执行antigravity审核！躺着就把工作做完了！",
@@ -4645,6 +4699,7 @@
   "linux.do-福利羊毛板块:da81ef73387b": "「佬友们检查收件箱」大模型竞技场Arena API平台上线，赠送 50 刀，可用Fable 5.2/Gemini 4 Carbon/6.1 Sol!",
   "linux.do-福利羊毛板块:dac3d61fd682": "阿里云ECS免费试用个人300元可用3个月",
   "linux.do-福利羊毛板块:db5262fad598": "薅羊毛，十天WPS大会员 (看到大佬发，我也发一个)",
+  "linux.do-福利羊毛板块:dd313ee2f675": "Muse的竞争对手？免费用 Claude Opus 5.5",
   "linux.do-福利羊毛板块:ddf14b766786": "第一次发福利羊毛，周六啦给佬友们准备了点token",
   "linux.do-福利羊毛板块:dea2fe1b042f": "【Moonup 双11】今日充值最高加赠 18.2%｜GPT 0.06 倍率｜抽 11 位各送 $50",
   "linux.do-福利羊毛板块:debd0491dfc4": "ZCodex 3亿token 23：00后可用",
@@ -4665,6 +4720,7 @@
   "linux.do-福利羊毛板块:eb832c32ba62": "送50个谷歌账号 几个月前买的",
   "linux.do-福利羊毛板块:ec53e285197c": "【富可敌国】SoleAPI｜Gemini Helium 上线：1M 上下文与 1M 输出，输入 2.25 Credits/M，较官方价省 77% | 新人注册送 $5，回帖加群再送 $5",
   "linux.do-福利羊毛板块:ed9648d2089b": "嘉立创发福利了！",
+  "linux.do-福利羊毛板块:ee08de11d76f": "广电岁末回馈,50G流量免费领取",
   "linux.do-福利羊毛板块:ee38d0470607": "krak card英国 10英镑奖励活动最新规则 加好友互转贴",
   "linux.do-福利羊毛板块:eeab13a6977a": "大家都是怎么薅workbuddy的羊毛的",
   "linux.do-福利羊毛板块:ef0fde005c6f": "【富可敌国】PQH中转站｜GPT Pro 0.15x、CCMax 0.8x起，新用户可领$5体验额度｜支持Claude Code、Codex及多种模型统一接入，团队采购以及定制化服务可以进一步沟通。",
