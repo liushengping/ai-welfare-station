@@ -175,10 +175,54 @@
    "id": "linux.do-福利羊毛板块:e38d3ffed6c2",
    "link": "https://linux.do/t/topic/3401327",
    "title": "【富可敌国】Sidrune AI中转站｜评论送$3，注册再送$3，盖楼抽$10美元现金或$100余额丨Router升级：全站分组价格不变 & 稳定性再上一层楼（爬楼中未完成）"
+  },
+  {
+   "_age": 0.0008954879745370369,
+   "ai": {
+    "amount": "GPT Plus免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "OpenAI"
+   },
+   "date": "Mon, 21 Dec 2026 09:01:49 +0000",
+   "date_str": "12-21 17:01",
+   "id": "linux.do-福利羊毛板块:222b737ec9f5",
+   "link": "https://linux.do/t/topic/3401471",
+   "title": "[求助] 现在 GPT Plus 0元试用怎么开通领取"
   }
  ],
  "digest_date": "2026-12-21",
  "feed": [
+  {
+   "ai": {
+    "amount": "Gemini免费使用一年",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "Google"
+   },
+   "d": "12-21 16:53",
+   "link": "https://linux.do/t/topic/3401404",
+   "t": "2026-12-21 09:03:52",
+   "title": "Gemini给我发消息了：您的学生优惠：可再免费使用 Gemini 一年。"
+  },
+  {
+   "ai": {
+    "amount": "GPT Plus免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "OpenAI"
+   },
+   "d": "12-21 17:01",
+   "link": "https://linux.do/t/topic/3401471",
+   "t": "2026-12-21 09:03:52",
+   "title": "[求助] 现在 GPT Plus 0元试用怎么开通领取"
+  },
   {
    "ai": {
     "amount": "评论/注册送$3，抽奖送$10-$100",
@@ -990,34 +1034,6 @@
    "link": "https://linux.do/t/topic/3390417",
    "t": "2026-12-19 08:14:05",
    "title": "WonderFox三款软件1年授权送出"
-  },
-  {
-   "ai": {
-    "amount": "7天每天3小时共21小时额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "skydive"
-   },
-   "d": "12-19 16:00",
-   "link": "https://linux.do/t/topic/3390414",
-   "t": "2026-12-19 08:14:05",
-   "title": "震惊!你只需要花 105r，你就能够获得 7 天每天 3 小时共 21 小时的 skydive 额度！额外附赠 21 个Plus周限额"
-  },
-  {
-   "ai": {
-    "amount": "80%",
-    "deadline": "2026-12-19 16:30",
-    "start": null,
-    "urgent": true,
-    "value": 90,
-    "vendor": "GPT"
-   },
-   "d": "12-19 15:18",
-   "link": "https://linux.do/t/topic/3390125",
-   "t": "2026-12-19 07:44:09",
-   "title": "谁闲着呢？快来帮我用用我的TOKEN，就到今天16:30到期，不到一小时到期还有80%没用，快一点用"
   }
  ],
  "links": {
@@ -1845,6 +1861,8 @@
   "https://linux.do/t/topic/3401302": "1",
   "https://linux.do/t/topic/3401305": "1",
   "https://linux.do/t/topic/3401327": "1",
+  "https://linux.do/t/topic/3401404": "1",
+  "https://linux.do/t/topic/3401471": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4040,6 +4058,7 @@
   "linux.do-最新:18caa01d8308": "chat额度不够用的看过来",
   "linux.do-最新:18e6e62da64d": "现在GPTPlus额度怎么用这么快",
   "linux.do-最新:18f39f54d7af": "Gemini 额度实测 2300-2400 刀/周",
+  "linux.do-最新:19689eca846f": "Gemini给我发消息了：您的学生优惠：可再免费使用 Gemini 一年。",
   "linux.do-最新:19aad5cd2b3c": "我已暂时实现Token自由——用不完的Gemini",
   "linux.do-最新:1a2316545001": "O÷晚上的tokens速度真是逆天啊",
   "linux.do-最新:1a6f2f9bde64": "问下各位佬gpt订阅到期了里面的credit还能用高级模型吗？",
@@ -4480,6 +4499,7 @@
   "linux.do-福利羊毛板块:1e5b71b4cb0a": "50个 gpt free +了 50个 ，这种没有接码的，不过大伙可以去看看是不是有试用",
   "linux.do-福利羊毛板块:1e9ff5e545ec": "送一个geeksforgeeks渠道的GPT一个月plus链接",
   "linux.do-福利羊毛板块:2057b25babe1": "免费向量化ai搜索每月10美金",
+  "linux.do-福利羊毛板块:222b737ec9f5": "[求助] 现在 GPT Plus 0元试用怎么开通领取",
   "linux.do-福利羊毛板块:238dda6e3e8a": "（无了）抽个奖吧！claude访客通行证可免费使用一周",
   "linux.do-福利羊毛板块:24ed692783e9": "速薅，gpt team 送 500刀积分(Codex可用)",
   "linux.do-福利羊毛板块:25208516f91c": "免费接码一次 muse实测可用（附提示词）",
