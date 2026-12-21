@@ -271,10 +271,40 @@
    "id": "小众软件论坛:5992133f074a",
    "link": "https://meta.appinn.net/t/topic/99496",
    "title": "限免｜Idyoma：和外国人互相教母语、练口语，终身会员免费领"
+  },
+  {
+   "_age": 0.0016554760532407407,
+   "ai": {
+    "amount": "200刀Pro 6个月",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 85,
+    "vendor": "GPT开源项目"
+   },
+   "date": "Mon, 21 Dec 2026 15:34:31 +0000",
+   "date_str": "12-21 23:34",
+   "id": "linux.do-福利羊毛板块:b853562a330f",
+   "link": "https://linux.do/t/topic/3403542",
+   "title": "炸崩了 GPT开源项目免费送6个月200刀Pro，真申请下来了"
   }
  ],
  "digest_date": "2026-12-21",
  "feed": [
+  {
+   "ai": {
+    "amount": "200刀Pro 6个月",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 85,
+    "vendor": "GPT开源项目"
+   },
+   "d": "12-21 23:34",
+   "link": "https://linux.do/t/topic/3403542",
+   "t": "2026-12-21 15:37:38",
+   "title": "炸崩了 GPT开源项目免费送6个月200刀Pro，真申请下来了"
+  },
   {
    "ai": {
     "amount": "终身会员",
@@ -1100,20 +1130,6 @@
    "link": "https://linux.do/t/topic/3391499",
    "t": "2026-12-19 11:32:38",
    "title": "Pixel开的Pro会员 没有额度的限制？？"
-  },
-  {
-   "ai": {
-    "amount": "14天免费试用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Grok Bot"
-   },
-   "d": "12-19 18:37",
-   "link": "https://linux.do/t/topic/3391250",
-   "t": "2026-12-19 10:49:23",
-   "title": "发现Grok Bot 通过邀请链接有14天免费试用"
   }
  ],
  "links": {
@@ -1965,6 +1981,8 @@
   "https://linux.do/t/topic/3403235": "1",
   "https://linux.do/t/topic/3403239": "1",
   "https://linux.do/t/topic/3403293": "1",
+  "https://linux.do/t/topic/3403475": "1",
+  "https://linux.do/t/topic/3403542": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4601,6 +4619,7 @@
   "linux.do-福利羊毛板块:0ebf92a65770": "NBAPI公益站 注册送10$ 不定时发兑换码 上一个贴子被抬走了 再发一个",
   "linux.do-福利羊毛板块:0f1d8e346f68": "GLM3亿token周末福利抓紧领啊",
   "linux.do-福利羊毛板块:0f28b89fd46e": "【富可敌国】【OpenLux】12/20｜Gemini Helium、jev-1.16.0 等上新，留 ID 送 3.5 元",
+  "linux.do-福利羊毛板块:0fdd16dcce7d": "Oracle免费服务器",
   "linux.do-福利羊毛板块:0fed6609daa4": "众安银行lv2拼团，免费领实体卡、股票返现",
   "linux.do-福利羊毛板块:10f1d22785c4": "支付宝ai福利社可以领体验卡",
   "linux.do-福利羊毛板块:10f8f83cbed5": "【RelayRouter】留 ID 送最高价值人民币 50 元额度｜gemini-helium 已上架，最高比官方优惠 85%｜送 CDK 持续补量",
@@ -4834,6 +4853,7 @@
   "linux.do-福利羊毛板块:b6bcfcc93832": "中国移动羊毛,年度通信人设福利,至少5张流量或者话费卷,什么卷都有,看运气了",
   "linux.do-福利羊毛板块:b6c50f9029fb": "亲测到手：参加一场直播，白嫖 1 个月 ChatGPT Plus（GeeksforGeeks × OpenAI）",
   "linux.do-福利羊毛板块:b7ebe5ef9d90": "【富可敌国】CUN.AI 【限量200份｜首充低至3.55折】实充 $119 拿下 GPT‑6 / Claude Fable 5.1 的 $335 额度！新用户注册就送5.8刀！内附300张兑换码",
+  "linux.do-福利羊毛板块:b853562a330f": "炸崩了 GPT开源项目免费送6个月200刀Pro，真申请下来了",
   "linux.do-福利羊毛板块:b86ccfe5dd8d": "cloudflare支持部署更大的 Worker——免费和付费方案均支持高达 64 MiB 的容量。",
   "linux.do-福利羊毛板块:bad7a92192b3": "跟风送几个muse号",
   "linux.do-福利羊毛板块:bdd2aa84a226": "请问现在还有免费薅gemini ultra的方法么",

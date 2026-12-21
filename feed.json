@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "200刀Pro 6个月",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 85,
+    "vendor": "GPT开源项目"
+   },
+   "d": "12-21 23:34",
+   "link": "https://linux.do/t/topic/3403542",
+   "t": "2026-12-21 15:37:38",
+   "title": "炸崩了 GPT开源项目免费送6个月200刀Pro，真申请下来了"
+  },
+  {
+   "ai": {
     "amount": "终身会员",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3391499",
    "t": "2026-12-19 11:32:38",
    "title": "Pixel开的Pro会员 没有额度的限制？？"
-  },
-  {
-   "ai": {
-    "amount": "14天免费试用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Grok Bot"
-   },
-   "d": "12-19 18:37",
-   "link": "https://linux.do/t/topic/3391250",
-   "t": "2026-12-19 10:49:23",
-   "title": "发现Grok Bot 通过邀请链接有14天免费试用"
   }
  ]
 }
