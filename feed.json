@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "token pass",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 20,
+    "vendor": "Vercel"
+   },
+   "d": "12-21 19:39",
+   "link": "https://linux.do/t/topic/3402323",
+   "t": "2026-12-21 11:43:37",
+   "title": "Vercel token pass 偶现漏思考链，输出循环"
+  },
+  {
+   "ai": {
+    "amount": "0.01倍率6.2 sol 6.1 sol astra",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 10,
+    "vendor": "Linux.do"
+   },
+   "d": "12-21 19:39",
+   "link": "https://linux.do/t/topic/3402325",
+   "t": "2026-12-21 11:43:37",
+   "title": "晚间福利 0.01倍率的6.2 sol 6.1 sol 还有astra，速蹬"
+  },
+  {
+   "ai": {
     "amount": "10$",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3391123",
    "t": "2026-12-19 10:19:43",
    "title": "GPT 深度思考，站长深度检讨：17号服务中断的补偿已发，再补偿100台香港4核4G云服务器，0.05 倍率套餐继续开，回帖送 30 刀试用卡！"
-  },
-  {
-   "ai": {
-    "amount": "2000亿token",
-    "deadline": null,
-    "start": "2026-12-19 00:00",
-    "urgent": false,
-    "value": 70,
-    "vendor": "Cyberslots"
-   },
-   "d": "12-19 18:07",
-   "link": "https://linux.do/t/topic/3391110",
-   "t": "2026-12-19 10:19:43",
-   "title": "受够给Agent当搬运工了，2000亿token开源Cyberslots，多agent同台竞技 & claude规划codex执行antigravity审核！躺着就把工作做完了！"
-  },
-  {
-   "ai": {
-    "amount": "$10 (新人$5+回帖$5)",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "SoleAPI"
-   },
-   "d": "12-19 17:06",
-   "link": "https://linux.do/t/topic/3390767",
-   "t": "2026-12-19 10:04:32",
-   "title": "【富可敌国】SoleAPI｜Gemini Helium 上线：1M 上下文与 1M 输出，输入 2.25 Credits/M，较官方价省 77% | 新人注册送 $5，回帖加群再送 $5"
   }
  ]
 }

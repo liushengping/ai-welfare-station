@@ -229,6 +229,34 @@
  "feed": [
   {
    "ai": {
+    "amount": "token pass",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 20,
+    "vendor": "Vercel"
+   },
+   "d": "12-21 19:39",
+   "link": "https://linux.do/t/topic/3402323",
+   "t": "2026-12-21 11:43:37",
+   "title": "Vercel token pass 偶现漏思考链，输出循环"
+  },
+  {
+   "ai": {
+    "amount": "0.01倍率6.2 sol 6.1 sol astra",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 10,
+    "vendor": "Linux.do"
+   },
+   "d": "12-21 19:39",
+   "link": "https://linux.do/t/topic/3402325",
+   "t": "2026-12-21 11:43:37",
+   "title": "晚间福利 0.01倍率的6.2 sol 6.1 sol 还有astra，速蹬"
+  },
+  {
+   "ai": {
     "amount": "10$",
     "deadline": null,
     "start": null,
@@ -1038,34 +1066,6 @@
    "link": "https://linux.do/t/topic/3391123",
    "t": "2026-12-19 10:19:43",
    "title": "GPT 深度思考，站长深度检讨：17号服务中断的补偿已发，再补偿100台香港4核4G云服务器，0.05 倍率套餐继续开，回帖送 30 刀试用卡！"
-  },
-  {
-   "ai": {
-    "amount": "2000亿token",
-    "deadline": null,
-    "start": "2026-12-19 00:00",
-    "urgent": false,
-    "value": 70,
-    "vendor": "Cyberslots"
-   },
-   "d": "12-19 18:07",
-   "link": "https://linux.do/t/topic/3391110",
-   "t": "2026-12-19 10:19:43",
-   "title": "受够给Agent当搬运工了，2000亿token开源Cyberslots，多agent同台竞技 & claude规划codex执行antigravity审核！躺着就把工作做完了！"
-  },
-  {
-   "ai": {
-    "amount": "$10 (新人$5+回帖$5)",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "SoleAPI"
-   },
-   "d": "12-19 17:06",
-   "link": "https://linux.do/t/topic/3390767",
-   "t": "2026-12-19 10:04:32",
-   "title": "【富可敌国】SoleAPI｜Gemini Helium 上线：1M 上下文与 1M 输出，输入 2.25 Credits/M，较官方价省 77% | 新人注册送 $5，回帖加群再送 $5"
   }
  ],
  "links": {
@@ -1900,6 +1900,8 @@
   "https://linux.do/t/topic/3402134": "1",
   "https://linux.do/t/topic/3402160": "1",
   "https://linux.do/t/topic/3402190": "1",
+  "https://linux.do/t/topic/3402323": "1",
+  "https://linux.do/t/topic/3402325": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4088,6 +4090,7 @@
   "linux.do-最新:11232f70fb8a": "GPT是不是又砍额度了?pro200只有 864.50了",
   "linux.do-最新:1170ff2392af": "DOT信息推送没翻墙手机疑问",
   "linux.do-最新:11a379fa7b04": "办万事达借记卡小羊毛",
+  "linux.do-最新:1209dfabcb7e": "Vercel token pass 偶现漏思考链，输出循环",
   "linux.do-最新:12498021c08d": "codex额度为什么消耗这么快？看看你的缓存命中吧。",
   "linux.do-最新:12bf9d277f52": "震惊瘫坐!6.3astra居然能直接通过多轮Epic司凤级人机验证领取免费游戏!!!",
   "linux.do-最新:12f4e3578a29": "Gemini 的额度怎么样可以反代出来啊，agy 不够的时候可以用用",
@@ -4563,6 +4566,7 @@
   "linux.do-福利羊毛板块:2871491707ff": "【RelayRouter】留 ID 送最高价值人民币 50 元额度｜GPT-6.3 Astra 已上架，最高比 OpenAI 官方优惠 96% | 送 CDK 每日补量",
   "linux.do-福利羊毛板块:2896bd7a9075": "【富可敌国】【TeamoRouter】GPT 6.3 Astra 上线 TeamoRouter丨 低至 1.6 折，纯血不降智丨回帖即领$1体验金丨 SLA≥99.8% 可用于生产环境",
   "linux.do-福利羊毛板块:289d1b05610d": "免费领取一年咪咕音乐天籁体验会员",
+  "linux.do-福利羊毛板块:28a429325deb": "晚间福利 0.01倍率的6.2 sol 6.1 sol 还有astra，速蹬",
   "linux.do-福利羊毛板块:28c606a13dcc": "Envato 官方限免活动，免费账号也可以参加，活动期间开放 MiniMax H3 视频生成，不需要购买 Envato 订阅。",
   "linux.do-福利羊毛板块:2b34f4af2f9f": "中国银行 2233 卡活动",
   "linux.do-福利羊毛板块:2d270147f397": "再送两个Muse 10亿token号",
