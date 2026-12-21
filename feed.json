@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "12个月免费",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 90,
+    "vendor": "ChatGPT Business"
+   },
+   "d": "12-21 22:13",
+   "link": "https://linux.do/t/topic/3403066",
+   "t": "2026-12-21 14:24:04",
+   "title": "ChatGPT Business 12 months free 用Muse绑bybit秒过"
+  },
+  {
+   "ai": {
+    "amount": "1亿token",
+    "deadline": null,
+    "start": "2026-12-21 00:00",
+    "urgent": false,
+    "value": 80,
+    "vendor": "七牛"
+   },
+   "d": "12-21 22:20",
+   "link": "https://linux.do/t/topic/3403105",
+   "t": "2026-12-21 14:24:04",
+   "title": "七牛 云Conatus每天1亿token可以使用deepseek以及glm模型"
+  },
+  {
+   "ai": {
     "amount": "免费账号+Helium",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://meta.appinn.net/t/topic/99251",
    "t": "2026-12-19 10:34:23",
    "title": "Fab 限时免费（截至北京时间 12 月 29 日晚上 10 点 59 分）"
-  },
-  {
-   "ai": {
-    "amount": "重置用量额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "OpenAI"
-   },
-   "d": "12-19 18:23",
-   "link": "https://linux.do/t/topic/3391191",
-   "t": "2026-12-19 10:34:23",
-   "title": "OpenAI Codex 负责人宣布将重置用量额度"
-  },
-  {
-   "ai": {
-    "amount": "企业版免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "gemini"
-   },
-   "d": "12-19 18:16",
-   "link": "https://linux.do/t/topic/3391150",
-   "t": "2026-12-19 10:19:43",
-   "title": "注册了个gemini企业版发现能白嫖"
   }
  ]
 }

@@ -239,10 +239,54 @@
    "id": "linux.do-最新:126df8e9f8d6",
    "link": "https://linux.do/t/topic/3402812",
    "title": "谷歌Antigravity免费号突然变香：默认给 Helium，新开放了手机遥控和 /swarm 多智能体模式（附防扣费指南）"
+  },
+  {
+   "_age": 0.0021564909375,
+   "ai": {
+    "amount": "1亿token",
+    "deadline": null,
+    "start": "2026-12-21 00:00",
+    "urgent": false,
+    "value": 80,
+    "vendor": "七牛"
+   },
+   "date": "Mon, 21 Dec 2026 14:20:34 +0000",
+   "date_str": "12-21 22:20",
+   "id": "linux.do-福利羊毛板块:aef92c8a3ec5",
+   "link": "https://linux.do/t/topic/3403105",
+   "title": "七牛 云Conatus每天1亿token可以使用deepseek以及glm模型"
   }
  ],
  "digest_date": "2026-12-21",
  "feed": [
+  {
+   "ai": {
+    "amount": "12个月免费",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 90,
+    "vendor": "ChatGPT Business"
+   },
+   "d": "12-21 22:13",
+   "link": "https://linux.do/t/topic/3403066",
+   "t": "2026-12-21 14:24:04",
+   "title": "ChatGPT Business 12 months free 用Muse绑bybit秒过"
+  },
+  {
+   "ai": {
+    "amount": "1亿token",
+    "deadline": null,
+    "start": "2026-12-21 00:00",
+    "urgent": false,
+    "value": 80,
+    "vendor": "七牛"
+   },
+   "d": "12-21 22:20",
+   "link": "https://linux.do/t/topic/3403105",
+   "t": "2026-12-21 14:24:04",
+   "title": "七牛 云Conatus每天1亿token可以使用deepseek以及glm模型"
+  },
   {
    "ai": {
     "amount": "免费账号+Helium",
@@ -1054,34 +1098,6 @@
    "link": "https://meta.appinn.net/t/topic/99251",
    "t": "2026-12-19 10:34:23",
    "title": "Fab 限时免费（截至北京时间 12 月 29 日晚上 10 点 59 分）"
-  },
-  {
-   "ai": {
-    "amount": "重置用量额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "OpenAI"
-   },
-   "d": "12-19 18:23",
-   "link": "https://linux.do/t/topic/3391191",
-   "t": "2026-12-19 10:34:23",
-   "title": "OpenAI Codex 负责人宣布将重置用量额度"
-  },
-  {
-   "ai": {
-    "amount": "企业版免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "gemini"
-   },
-   "d": "12-19 18:16",
-   "link": "https://linux.do/t/topic/3391150",
-   "t": "2026-12-19 10:19:43",
-   "title": "注册了个gemini企业版发现能白嫖"
   }
  ],
  "links": {
@@ -1924,6 +1940,10 @@
   "https://linux.do/t/topic/3402812": "1",
   "https://linux.do/t/topic/3402864": "1",
   "https://linux.do/t/topic/3403034": "1",
+  "https://linux.do/t/topic/3403064": "1",
+  "https://linux.do/t/topic/3403066": "1",
+  "https://linux.do/t/topic/3403070": "1",
+  "https://linux.do/t/topic/3403105": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4222,6 +4242,7 @@
   "linux.do-最新:5039f11afb63": "Gemini日区学生认证 领免费plus之后还能720日元升Pro吗 又要发新模型 忍不住想试试",
   "linux.do-最新:5084e1f6dea5": "grok bot现在变成neon了，年付的ultra好久没用了，现在bot周额度还有1000刀吗",
   "linux.do-最新:50942a1f6834": "chatgpt的免费plus什么卡可以过",
+  "linux.do-最新:50b05b194a1a": "那个hubspot薅羊毛成功的佬能发下你的hubspot账户与账单页面吗,我怀疑我买的版本已经把gpt bussiness那个去掉了",
   "linux.do-最新:50fbd9a820b8": "gemini team高级版陨落 享年10亿token",
   "linux.do-最新:512b504c5a45": "哈基米5x，使用carbon的token用量是多少",
   "linux.do-最新:51ac00d76340": "Gemini agent 推送情况",
@@ -4447,6 +4468,7 @@
   "linux.do-最新:d05456da462b": "聚合查看AI供应商额度,支持 一键导入 magpie/cpa/9router/cc-switch",
   "linux.do-最新:d0bc482797a5": "Jetbrain 取消非商业许可免费AI额度",
   "linux.do-最新:d1204ad1b3ae": "阿里魔搭永久免费8核32G使用的问题",
+  "linux.do-最新:d132d5810e7b": "【RelayFor】为纪元公益站的佬提供了注册资格，并开放限时解密2rd",
   "linux.do-最新:d1637376ec3c": "悲 疑似agy ip被送中了",
   "linux.do-最新:d27388c96c8a": "Gemini Ultra 的第三方额度是不是刷新了？",
   "linux.do-最新:d3a2eba7d8fe": "大家好，圣诞节送女朋友的礼物选好了吗",
@@ -4756,6 +4778,7 @@
   "linux.do-福利羊毛板块:9c5eb3458ca5": "蚂蚁数科 DTMaaS 免费领 AI Credits，主流模型可用，标准 API 调用",
   "linux.do-福利羊毛板块:9e80572e3b86": "书生的是不是白嫖不了了，需要补充手机号才能激活每月 token",
   "linux.do-福利羊毛板块:9ecda7f2a25d": "【富可敌国】daNew ai 上线daNew中转，gpt、claude、gemini一应俱全，评论区回复ID，即可送5$，gpt最低0.06",
+  "linux.do-福利羊毛板块:a0336cd28783": "ChatGPT Business 12 months free 用Muse绑bybit秒过",
   "linux.do-福利羊毛板块:a21e0f132441": "（已送出）有个家宽还有10来G流量，来个佬友帮测试下问题",
   "linux.do-福利羊毛板块:a2348d8e075e": "谁闲着呢？快来帮我用用我的TOKEN，就到今天16:30到期，不到一小时到期还有80%没用，快一点用",
   "linux.do-福利羊毛板块:a2bfff8c6f55": "【LV中转】双十一福利接着来：充值 8.8 折，GPT（不降智）0.08，免费额度也能领！",
@@ -4775,6 +4798,7 @@
   "linux.do-福利羊毛板块:addb658eb2a0": "gpt退款流羊毛",
   "linux.do-福利羊毛板块:ae41af918b07": "返场加码！岭南通·广佛通0元开卡第二波来袭，4000名额限时抢",
   "linux.do-福利羊毛板块:ae94c67be360": "已失效 免费1个月vps",
+  "linux.do-福利羊毛板块:aef92c8a3ec5": "七牛 云Conatus每天1亿token可以使用deepseek以及glm模型",
   "linux.do-福利羊毛板块:af854df84f52": "【RelayFor】6Luna不限量，不降汁免费压测",
   "linux.do-福利羊毛板块:b02bf935dcd2": "【RelayFor】我免费辣",
   "linux.do-福利羊毛板块:b459c3ea1b0a": "chatgpt安装插件获得credit",
