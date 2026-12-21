@@ -15,10 +15,40 @@
    "id": "linux.do-福利羊毛板块:1d4fef115bc4",
    "link": "https://linux.do/t/topic/3399445",
    "title": "免费领Goodbotes极速版永久特别会员"
+  },
+  {
+   "_age": 0.005787388645833333,
+   "ai": {
+    "amount": "20字内",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 1,
+    "vendor": "Token Harbor"
+   },
+   "date": "Mon, 21 Dec 2026 05:27:51 +0000",
+   "date_str": "12-21 13:27",
+   "id": "linux.do-最新:70b6930b0bc6",
+   "link": "https://linux.do/t/topic/3399804",
+   "title": "Token Harbor试试水"
   }
  ],
  "digest_date": "2026-12-21",
  "feed": [
+  {
+   "ai": {
+    "amount": "20字内",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 1,
+    "vendor": "Token Harbor"
+   },
+   "d": "12-21 13:27",
+   "link": "https://linux.do/t/topic/3399804",
+   "t": "2026-12-21 05:37:07",
+   "title": "Token Harbor试试水"
+  },
   {
    "ai": {
     "amount": "永久特别会员",
@@ -844,20 +874,6 @@
    "link": "https://linux.do/t/topic/3388968",
    "t": "2026-12-19 03:35:04",
    "title": "[Arena API]赠送 25 刀～佬友查收邮箱～"
-  },
-  {
-   "ai": {
-    "amount": "3个月gemini pro",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "一加15海外版"
-   },
-   "d": "12-19 05:07",
-   "link": "https://linux.do/t/topic/3388288",
-   "t": "2026-12-18 21:18:48",
-   "title": "一加15海外版免费领取3个月gemini pro有大佬研究吗"
   }
  ],
  "links": {
@@ -1656,6 +1672,7 @@
   "https://linux.do/t/topic/3399570": "1",
   "https://linux.do/t/topic/3399580": "1",
   "https://linux.do/t/topic/3399714": "1",
+  "https://linux.do/t/topic/3399804": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3966,6 +3983,7 @@
   "linux.do-最新:6ee59502bd7e": "请教一下，自己购买的 API 免费分享给佬友算违规推广吗？",
   "linux.do-最新:6f25b11d6891": "请教下大家 Gemini ultra 的 colab 额度可以怎么出呢？",
   "linux.do-最新:6fa713a48954": "token用不完又马上要到期你们会怎么办",
+  "linux.do-最新:70b6930b0bc6": "Token Harbor试试水",
   "linux.do-最新:71094289a7ea": "多余的GPT额度蹬不完定价多少ldc合适",
   "linux.do-最新:718de967b3c4": "Tibo所谓的额度重置可能只是重置额度的百分比，而不是重置额度的上限",
   "linux.do-最新:72107551e930": "果真是没有白薅的羊毛，这次还是轮到了",
