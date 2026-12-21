@@ -2,6 +2,48 @@
  "items": [
   {
    "ai": {
+    "amount": "10$",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 30,
+    "vendor": "快跑 AI"
+   },
+   "d": "12-21 17:21",
+   "link": "https://linux.do/t/topic/3401619",
+   "t": "2026-12-21 11:27:59",
+   "title": "【快跑 AI】 seedance-2.6-按次 上线！！！4.20 元/次 已上架 注册送10$"
+  },
+  {
+   "ai": {
+    "amount": "1000 万 token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "A6API"
+   },
+   "d": "12-21 17:57",
+   "link": "https://linux.do/t/topic/3401844",
+   "t": "2026-12-21 11:27:59",
+   "title": "【注册送 1000 万 token】A6API：上万商家比价的 API 市场，留言再送 1000 万"
+  },
+  {
+   "ai": {
+    "amount": "免费个性化镌刻",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "OPPO"
+   },
+   "d": "12-21 17:23",
+   "link": "https://www.ithome.com/1/045/197.htm",
+   "t": "2026-12-21 11:27:59",
+   "title": "OPPO A7 Ultra 手机将支持免费个性化镌刻，12 月 24 日发布"
+  },
+  {
+   "ai": {
     "amount": "Gemini免费使用一年",
     "deadline": null,
     "start": null,
@@ -797,48 +839,6 @@
    "link": "https://linux.do/t/topic/3390767",
    "t": "2026-12-19 10:04:32",
    "title": "【富可敌国】SoleAPI｜Gemini Helium 上线：1M 上下文与 1M 输出，输入 2.25 Credits/M，较官方价省 77% | 新人注册送 $5，回帖加群再送 $5"
-  },
-  {
-   "ai": {
-    "amount": "免费预览",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Thinking Machines"
-   },
-   "d": "12-19 17:37",
-   "link": "https://linux.do/t/topic/3390928",
-   "t": "2026-12-19 10:04:32",
-   "title": "Thinking Machines 开放免费预览 Inkling Interaction"
-  },
-  {
-   "ai": {
-    "amount": "M5pro芯片云端虚拟机",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "马大善人"
-   },
-   "d": "12-19 16:07",
-   "link": "https://linux.do/t/topic/3390461",
-   "t": "2026-12-19 08:14:05",
-   "title": "马大善人免费发放M5pro芯片云端虚拟机"
-  },
-  {
-   "ai": {
-    "amount": "三款软件1年授权",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "WonderFox"
-   },
-   "d": "12-19 16:01",
-   "link": "https://linux.do/t/topic/3390417",
-   "t": "2026-12-19 08:14:05",
-   "title": "WonderFox三款软件1年授权送出"
   }
  ]
 }

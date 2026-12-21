@@ -191,10 +191,84 @@
    "id": "linux.do-福利羊毛板块:222b737ec9f5",
    "link": "https://linux.do/t/topic/3401471",
    "title": "[求助] 现在 GPT Plus 0元试用怎么开通领取"
+  },
+  {
+   "_age": 0.06168090732638889,
+   "ai": {
+    "amount": "1000 万 token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "A6API"
+   },
+   "date": "Mon, 21 Dec 2026 09:57:56 +0000",
+   "date_str": "12-21 17:57",
+   "id": "linux.do-福利羊毛板块:e0de2d5c65f7",
+   "link": "https://linux.do/t/topic/3401844",
+   "title": "【注册送 1000 万 token】A6API：上万商家比价的 API 市场，留言再送 1000 万"
+  },
+  {
+   "_age": 0.08535876620370371,
+   "ai": {
+    "amount": "免费个性化镌刻",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "OPPO"
+   },
+   "date": "Mon, 21 Dec 2026 09:23:50 GMT",
+   "date_str": "12-21 17:23",
+   "id": "IT之家:be616929856e",
+   "link": "https://www.ithome.com/1/045/197.htm",
+   "title": "OPPO A7 Ultra 手机将支持免费个性化镌刻，12 月 24 日发布"
   }
  ],
  "digest_date": "2026-12-21",
  "feed": [
+  {
+   "ai": {
+    "amount": "10$",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 30,
+    "vendor": "快跑 AI"
+   },
+   "d": "12-21 17:21",
+   "link": "https://linux.do/t/topic/3401619",
+   "t": "2026-12-21 11:27:59",
+   "title": "【快跑 AI】 seedance-2.6-按次 上线！！！4.20 元/次 已上架 注册送10$"
+  },
+  {
+   "ai": {
+    "amount": "1000 万 token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "A6API"
+   },
+   "d": "12-21 17:57",
+   "link": "https://linux.do/t/topic/3401844",
+   "t": "2026-12-21 11:27:59",
+   "title": "【注册送 1000 万 token】A6API：上万商家比价的 API 市场，留言再送 1000 万"
+  },
+  {
+   "ai": {
+    "amount": "免费个性化镌刻",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "OPPO"
+   },
+   "d": "12-21 17:23",
+   "link": "https://www.ithome.com/1/045/197.htm",
+   "t": "2026-12-21 11:27:59",
+   "title": "OPPO A7 Ultra 手机将支持免费个性化镌刻，12 月 24 日发布"
+  },
   {
    "ai": {
     "amount": "Gemini免费使用一年",
@@ -992,48 +1066,6 @@
    "link": "https://linux.do/t/topic/3390767",
    "t": "2026-12-19 10:04:32",
    "title": "【富可敌国】SoleAPI｜Gemini Helium 上线：1M 上下文与 1M 输出，输入 2.25 Credits/M，较官方价省 77% | 新人注册送 $5，回帖加群再送 $5"
-  },
-  {
-   "ai": {
-    "amount": "免费预览",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Thinking Machines"
-   },
-   "d": "12-19 17:37",
-   "link": "https://linux.do/t/topic/3390928",
-   "t": "2026-12-19 10:04:32",
-   "title": "Thinking Machines 开放免费预览 Inkling Interaction"
-  },
-  {
-   "ai": {
-    "amount": "M5pro芯片云端虚拟机",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "马大善人"
-   },
-   "d": "12-19 16:07",
-   "link": "https://linux.do/t/topic/3390461",
-   "t": "2026-12-19 08:14:05",
-   "title": "马大善人免费发放M5pro芯片云端虚拟机"
-  },
-  {
-   "ai": {
-    "amount": "三款软件1年授权",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "WonderFox"
-   },
-   "d": "12-19 16:01",
-   "link": "https://linux.do/t/topic/3390417",
-   "t": "2026-12-19 08:14:05",
-   "title": "WonderFox三款软件1年授权送出"
   }
  ],
  "links": {
@@ -1863,6 +1895,11 @@
   "https://linux.do/t/topic/3401327": "1",
   "https://linux.do/t/topic/3401404": "1",
   "https://linux.do/t/topic/3401471": "1",
+  "https://linux.do/t/topic/3401619": "1",
+  "https://linux.do/t/topic/3401844": "1",
+  "https://linux.do/t/topic/3402134": "1",
+  "https://linux.do/t/topic/3402160": "1",
+  "https://linux.do/t/topic/3402190": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2104,6 +2141,7 @@
   "https://meta.appinn.net/t/topic/99391": "1",
   "https://meta.appinn.net/t/topic/99399": "1",
   "https://meta.appinn.net/t/topic/99454": "1",
+  "https://meta.appinn.net/t/topic/99463": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/business/customer-stories/qodo": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
@@ -3038,6 +3076,11 @@
   "https://www.ithome.com/1/045/001.htm": "1",
   "https://www.ithome.com/1/045/049.htm": "1",
   "https://www.ithome.com/1/045/102.htm": "1",
+  "https://www.ithome.com/1/045/195.htm": "1",
+  "https://www.ithome.com/1/045/197.htm": "1",
+  "https://www.ithome.com/1/045/201.htm": "1",
+  "https://www.ithome.com/1/045/210.htm": "1",
+  "https://www.ithome.com/1/045/217.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3400,6 +3443,7 @@
   "IT之家:5e11d575c488": "支付宝服务升级：失效银行卡可一键换绑或解绑，内测亲情卡额度提现功能",
   "IT之家:5e190e4c9ad1": "广汽埃安 Ray 7 车型上市：华为 192 线激光雷达、搭文远知行 L4 级 Robotaxi 同源大模型，限时价 11.47 万元起",
   "IT之家:5e366cf669f5": "苹果推送 watchOS 27.2 第二个候选版更新，正式版预估下周到来",
+  "IT之家:5e4aac70f749": "三星 Galaxy Z Flip7 国行版折叠屏推送 One UI 9.0 大版本更新，支持外屏即时简报等",
   "IT之家:5e5ade5fafdb": "谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度",
   "IT之家:5ec4e8bbf0f8": "Linux 7.4 将默认启用 HDMI 2.1 FRL，支持 AMD FreeSync、VRR 与 ALLM",
   "IT之家:5eda91d18977": "微软推送 Win11 26H1 九月可选更新：任务栏可四边贴靠 / 开始菜单支持“小”尺寸",
@@ -3636,6 +3680,7 @@
   "IT之家:a12593f6c064": "代码显示三星正为 One UI 9.5 开发 AI 智能天气提醒功能：可根据用户作息与通勤时间推送通知",
   "IT之家:a14fbe2368cf": "微软发布 Win11 26H2 评估版 ISO 镜像：用于企业 IT 管理员测试新系统，可免费试用 90 天",
   "IT之家:a1ea20a86634": "版本推送时还有新功能：华为 WATCH GT 6 系列手表获“高血糖风险评估”下放",
+  "IT之家:a22a68ed185c": "东风日产逍客 · 荣誉全新级别上市：2.0L 发动机，限时权益价 9.99 万元起",
   "IT之家:a2834c6dfa92": "一次认证 3 个月有效，北京首都机场免费 Wi-Fi 攻略发布",
   "IT之家:a2f1e820337a": "全新梅赛德斯奔驰智混 CLA 上市：限时 19.9 万元起，配豆包 AI 与 Momenta 模型",
   "IT之家:a2f4f60ad8af": "游戏《007：初露锋芒》免费入门版上线，可体验冰岛开篇章节",
@@ -3745,6 +3790,7 @@
   "IT之家:bde1e575bed2": "微软已推送 Win11 26H2 更新：文件管理器更智能、搜索更出色、设置更个性化",
   "IT之家:bdef79bae9dc": "全国首个海洋 Token 工厂落地青岛：算力规模超 800P，AI 像用水用电一样即开即用",
   "IT之家:bdefc1079013": "连续 5 年，今年 1024 程序员节影石 Insta360 再送员工黄金键帽",
+  "IT之家:be616929856e": "OPPO A7 Ultra 手机将支持免费个性化镌刻，12 月 24 日发布",
   "IT之家:beb9439abd0c": "奇瑞 2027 款纵横 G700 车型上市：限时 30.49 万元起，搭载华为乾崑智驾 ADS 5",
   "IT之家:bf25626f3f57": "彭博社称苹果收紧员工 AI 使用预算：部分工程师日额度下降 33%，恐进一步下探至 100 美元",
   "IT之家:c004e4ec5944": "智己推出至高 2 万现金限时优惠，LS8 NEO 纯电将 10 月上市",
@@ -3857,6 +3903,7 @@
   "IT之家:e344367e4402": "大众下调盈利预期，德国数万汽车业工人举行抗议活动",
   "IT之家:e38358e012c0": "育碧商城喜加一：原价 148 元的《荣耀战魂》PC 版免费领",
   "IT之家:e432252a3813": "霸王茶姬回应小程序崩了：代言人郑钦文夺冠，全场饮品“买一送一”活动太火爆",
+  "IT之家:e4399187cc4d": "三星 Galaxy S25 系列国行版推送 One UI 9.0 大版本更新，升级 Android 17 与盖乐世 AI 新功能",
   "IT之家:e4626caeb4c8": "别克至境 E7 焕新版上市：插混纯电续航 235km，限时置换价 14.79 万起",
   "IT之家:e483c3ab98e5": "【限时加补限今日】59 元 / 年：WPS 京东 PLUS 联合会员 11.11 预售",
   "IT之家:e59590d63fca": "Steam 喜加一：休闲游戏《飞越！100KM！山脉！》转付费前免费领",
@@ -3867,6 +3914,7 @@
   "IT之家:e7a448277f95": "亚马逊今年将为配送小哥部署 5000 台智能眼镜：不用手机就能看导航和送货指引",
   "IT之家:e7ca922f78cd": "苹果推送 macOS 27.3 首个开发者预览版：Siri AI 有望扩展支持繁体中文",
   "IT之家:e7d34504a7eb": "Steam 喜加一：铁路模拟驾驶游戏《铁道日本！限定特別版 for ZUIKI MasConPRO》下架前免费领",
+  "IT之家:e7da9857e9e0": "DeepSeek 包揽全球 AI 大模型周调用榜前三，新版本上线首周“吃掉”百万亿 Token",
   "IT之家:e81c6f10c631": "一次性用完 4 个财年“额度”，Oracle 宣布 200 亿美元融资",
   "IT之家:e8353539a54c": "Epic 喜加一：《抱歉我们打烊了》游戏免费领取",
   "IT之家:e8713fb3ebc4": "小鹏 P7+ 黑武士套装上市：全新极夜黑车漆，限时优惠价 6000 元",
@@ -4060,6 +4108,7 @@
   "linux.do-最新:18f39f54d7af": "Gemini 额度实测 2300-2400 刀/周",
   "linux.do-最新:19689eca846f": "Gemini给我发消息了：您的学生优惠：可再免费使用 Gemini 一年。",
   "linux.do-最新:19aad5cd2b3c": "我已暂时实现Token自由——用不完的Gemini",
+  "linux.do-最新:19f8b6e359fb": "ChatGPT新规实施疑似额度计算错误？",
   "linux.do-最新:1a2316545001": "O÷晚上的tokens速度真是逆天啊",
   "linux.do-最新:1a6f2f9bde64": "问下各位佬gpt订阅到期了里面的credit还能用高级模型吗？",
   "linux.do-最新:1b97263995f9": "【开源】不买 VPS，0 元榨干 Cloudflare 9 大免费功能：用 143KB Zig WASM 跑个人 Agent（Erebus + zpi 0.6.0）",
@@ -4169,6 +4218,7 @@
   "linux.do-最新:60ec44fbc57d": "求助，机场节点好多都被谷歌送中了，机场可以自定义配置socket5,怎么办",
   "linux.do-最新:6225231ab139": "免费试用一年的Google 学生 Pro 稳吗？",
   "linux.do-最新:62d8bb95074d": "做了个生图生视频的产品，刚上线就被羊毛党一顿薅",
+  "linux.do-最新:6323b524b5cd": "中国移动办宽带送的路由器可以用吗",
   "linux.do-最新:6386ff65b554": "想问一下codex的gpt6.3使用额度很快， 是什么原因？",
   "linux.do-最新:63b70ba920cf": "得烧多少token 才能开的起迈巴赫",
   "linux.do-最新:65356cf4fd50": "最近用gpt做了个微信小程序，额度完全不够用啊！",
@@ -4263,6 +4313,7 @@
   "linux.do-最新:a19f987910a1": "【Openrouter】用token回顾你的一年",
   "linux.do-最新:a2e28080223c": "感觉今天gpt额度暗削了？",
   "linux.do-最新:a3379b613134": "Modal 绑不了卡，顺便求推荐支持 SSH / CLI 的 24G 免费算力",
+  "linux.do-最新:a3425558a51e": "如果大家有无限token(astra)会拿来做什么 想象力不足了。。",
   "linux.do-最新:a4137050d6a6": "我的muse被封了有没有什么方法解封310亿额度的",
   "linux.do-最新:a42dcfac6be1": "O/网页版UI改了，是不是快要合并额度了",
   "linux.do-最新:a515758d1757": "GPT降额度的疑问",
@@ -4749,6 +4800,8 @@
   "linux.do-福利羊毛板块:dec6840c819b": "送个闲置机场订阅",
   "linux.do-福利羊毛板块:dfdca9e369df": "【富可敌国 】CUN.AI 算力补贴上线！每人每周最高 $18 补贴，让 Coding 多一份底气！L站账号注册就送3.8刀！",
   "linux.do-福利羊毛板块:e043bafba349": "RelayRouter 双十一充值福利：最高省 7%，新人留 ID 领 ¥3.5 体验额度",
+  "linux.do-福利羊毛板块:e098ad4a2a7b": "【快跑 AI】 seedance-2.6-按次 上线！！！4.20 元/次 已上架 注册送10$",
+  "linux.do-福利羊毛板块:e0de2d5c65f7": "【注册送 1000 万 token】A6API：上万商家比价的 API 市场，留言再送 1000 万",
   "linux.do-福利羊毛板块:e15d6ae21726": "EPIC喜+1 | 假日特卖第5款免费领取《守墓人》【仅24小时】【截止至12月22日0点】",
   "linux.do-福利羊毛板块:e179edcfec82": "上头了，不小心花了一百多去抽咸鱼的皮肤装扮，送4份R皮肤",
   "linux.do-福利羊毛板块:e262a543b9bc": "免费 deepseek-v4.1-1017",
@@ -4925,6 +4978,7 @@
   "小众软件论坛:8f5e9c6da8b9": "轻档PDF：免费的在线 PDF 工具，支持页面替换、合并和中文 OCR",
   "小众软件论坛:8fd7be1e0279": "【收集】你电脑里有没有一件\"每个月都要手动重复做一遍\"的操作？我挑几个场景写成免费小工具",
   "小众软件论坛:8ff2d33b6ede": "腾讯云双 12 秒杀：.xyz 域名免费，轻量应用服务器 58 元/年起",
+  "小众软件论坛:91071ecda9ba": "免费虚拟机 VMware Workstation / Fusion Pro 26H2 发布｜附下载",
   "小众软件论坛:9130331dfd76": "Epic 免费游戏 2026-11-27",
   "小众软件论坛:914d5908b230": "【经验分享】别当冤大头！我的每月 20 美元 AI 订阅搭配：一个主力打底，剩下 90% 任务全白嫖！",
   "小众软件论坛:9280f5fa6088": "【开发者自荐】纸序 PDF：不用上传文件、不用登录的免费 PDF编辑器",
