@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "送86手机/积分",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 90,
+    "vendor": "Mistral AI"
+   },
+   "d": "12-22 05:45",
+   "link": "https://linux.do/t/topic/3404283",
+   "t": "2026-12-21 21:51:25",
+   "title": "兄弟们Modal的羊毛86手机薅不到吗？"
+  },
+  {
+   "ai": {
+    "amount": "双倍积分/重置",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "Moonshot AI"
+   },
+   "d": "12-22 05:44",
+   "link": "https://linux.do/t/topic/3404282",
+   "t": "2026-12-21 21:51:25",
+   "title": "艾玛，A÷这回真大方，上新+送双倍+送重置"
+  },
+  {
+   "ai": {
     "amount": "双倍额度",
     "deadline": null,
     "start": "2026-12-22 00:00",
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3393168",
    "t": "2026-12-19 18:29:32",
    "title": "免费帮佬们消耗GPT额度"
-  },
-  {
-   "ai": {
-    "amount": "Gemini Pro一年",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Google"
-   },
-   "d": "12-20 01:01",
-   "link": "https://linux.do/t/topic/3393011",
-   "t": "2026-12-19 17:16:32",
-   "title": "我这是走狗屎运了吗？又能白嫖Gemini Pro一年？"
-  },
-  {
-   "ai": {
-    "amount": "一年Gemini Pro",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 95,
-    "vendor": "Google"
-   },
-   "d": "12-20 00:04",
-   "link": "https://linux.do/t/topic/3392795",
-   "t": "2026-12-19 16:17:42",
-   "title": "收到谷歌赠送一年Gemini Pro的邮件"
   }
  ]
 }

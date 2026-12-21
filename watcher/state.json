@@ -341,6 +341,34 @@
  "feed": [
   {
    "ai": {
+    "amount": "送86手机/积分",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 90,
+    "vendor": "Mistral AI"
+   },
+   "d": "12-22 05:45",
+   "link": "https://linux.do/t/topic/3404283",
+   "t": "2026-12-21 21:51:25",
+   "title": "兄弟们Modal的羊毛86手机薅不到吗？"
+  },
+  {
+   "ai": {
+    "amount": "双倍积分/重置",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "Moonshot AI"
+   },
+   "d": "12-22 05:44",
+   "link": "https://linux.do/t/topic/3404282",
+   "t": "2026-12-21 21:51:25",
+   "title": "艾玛，A÷这回真大方，上新+送双倍+送重置"
+  },
+  {
+   "ai": {
     "amount": "双倍额度",
     "deadline": null,
     "start": "2026-12-22 00:00",
@@ -1150,34 +1178,6 @@
    "link": "https://linux.do/t/topic/3393168",
    "t": "2026-12-19 18:29:32",
    "title": "免费帮佬们消耗GPT额度"
-  },
-  {
-   "ai": {
-    "amount": "Gemini Pro一年",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Google"
-   },
-   "d": "12-20 01:01",
-   "link": "https://linux.do/t/topic/3393011",
-   "t": "2026-12-19 17:16:32",
-   "title": "我这是走狗屎运了吗？又能白嫖Gemini Pro一年？"
-  },
-  {
-   "ai": {
-    "amount": "一年Gemini Pro",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 95,
-    "vendor": "Google"
-   },
-   "d": "12-20 00:04",
-   "link": "https://linux.do/t/topic/3392795",
-   "t": "2026-12-19 16:17:42",
-   "title": "收到谷歌赠送一年Gemini Pro的邮件"
   }
  ],
  "links": {
@@ -2042,6 +2042,8 @@
   "https://linux.do/t/topic/3404215": "1",
   "https://linux.do/t/topic/3404222": "1",
   "https://linux.do/t/topic/3404242": "1",
+  "https://linux.do/t/topic/3404282": "1",
+  "https://linux.do/t/topic/3404283": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4321,6 +4323,7 @@
   "linux.do-最新:3e5f959a8e65": "11.11 刚入手了小米A75寸电视, 马上到货，佬们有没有推荐的应用可以免费用的，也可以帮我看下买贵了吗，带安装和挂件",
   "linux.do-最新:3ef877d4c0ba": "GPT plus 5小时额度用完不能发消息怎么搞？",
   "linux.do-最新:3f2bff9646d1": "【求助】老马送的 grok bot 网速很快，能用来给我当节点刷刷网页视频吗",
+  "linux.do-最新:40585b60d550": "艾玛，A÷这回真大方，上新+送双倍+送重置",
   "linux.do-最新:41854aa7724c": "刚配置了两个账号到cpa,还没开始用，额度就没了。",
   "linux.do-最新:41ec9dd87be2": "Claude free 也被封了",
   "linux.do-最新:4231c248ac1b": "合并额度后太糟心了......plus还值得吗？",
@@ -4515,6 +4518,7 @@
   "linux.do-最新:b5711baa72a3": "claude setup-token登录也可以看到限额了",
   "linux.do-最新:b5b29b5141b9": "现在个人用的token订阅, api管理啥的, 是不是magpie最好了",
   "linux.do-最新:b6b90d6f46ee": "不懂就问，sub2api,你们绑定pro100的额度是多少啊？",
+  "linux.do-最新:b6bf415ac67e": "兄弟们Modal的羊毛86手机薅不到吗？",
   "linux.do-最新:b72fdb88196a": "佬，有什么免费稳定公益站，每天免费蹬，大概每天1亿token就行",
   "linux.do-最新:b74adbe7668d": "Taotoken coding plan的这个DS 4.1是真的慢啊",
   "linux.do-最新:b774fac0496a": "刚刚玩的萌新问问一些薅羊毛渠道",
