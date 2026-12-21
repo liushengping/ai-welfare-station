@@ -47,10 +47,40 @@
    "id": "linux.do-福利羊毛板块:3988a006ce31",
    "link": "https://linux.do/t/topic/3400091",
    "title": "【富可敌国】Xoras AI聚合站：视频模型统一降价！注册就送＄5额度！Seedance2.5：0.4元/秒！HaapyWan：0.25元/秒！"
+  },
+  {
+   "_age": 0.001300638113425926,
+   "ai": {
+    "amount": "5席位",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "linux.do"
+   },
+   "date": "Mon, 21 Dec 2026 08:00:54 +0000",
+   "date_str": "12-21 16:00",
+   "id": "linux.do-最新:4863c14b4e9d",
+   "link": "https://linux.do/t/topic/3400955",
+   "title": "现在还有team免费5席位么"
   }
  ],
  "digest_date": "2026-12-21",
  "feed": [
+  {
+   "ai": {
+    "amount": "5席位",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "linux.do"
+   },
+   "d": "12-21 16:00",
+   "link": "https://linux.do/t/topic/3400955",
+   "t": "2026-12-21 08:03:03",
+   "title": "现在还有team免费5席位么"
+  },
   {
    "ai": {
     "amount": "Codex额度畅用体验卡",
@@ -876,20 +906,6 @@
    "link": "https://linux.do/t/topic/3389471",
    "t": "2026-12-19 05:02:31",
    "title": "免费 API：Inferway 每天送 200 万 token"
-  },
-  {
-   "ai": {
-    "amount": "500次兑换码",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "骑万里"
-   },
-   "d": "12-19 12:05",
-   "link": "https://linux.do/t/topic/3389266",
-   "t": "2026-12-19 04:19:29",
-   "title": "【自研 iOS 骑行 App 福利】骑万里上线「实拍图定制 3D 爱车精模」，送 500 次 0 元兑换码（原价 ¥28，直领）"
   }
  ],
  "links": {
@@ -1702,6 +1718,8 @@
   "https://linux.do/t/topic/3400739": "1",
   "https://linux.do/t/topic/3400845": "1",
   "https://linux.do/t/topic/3400847": "1",
+  "https://linux.do/t/topic/3400868": "1",
+  "https://linux.do/t/topic/3400955": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2875,6 +2893,7 @@
   "https://www.ithome.com/1/044/991.htm": "1",
   "https://www.ithome.com/1/045/001.htm": "1",
   "https://www.ithome.com/1/045/049.htm": "1",
+  "https://www.ithome.com/1/045/102.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3758,6 +3777,7 @@
   "IT之家:f344a5891417": "开通联通 eSIM 送 200G 流量：iPhone Air 京东再破五千，12+256G 8799 → 4972 元",
   "IT之家:f395556964e3": "谷歌首次送先进芯片上天，估算 SpaceX 星舰发射 1800 次才能让太空数据中心“飞起来”",
   "IT之家:f3e7b6a27961": "撼讯为 AMD Radeon RX 7000 系列显卡推送新版固件，包含安全修复",
+  "IT之家:f438c688e3d9": "华为鸿蒙智能手表小艺 Work 官宣上线：工作自动跑起来，支持任务实时推送",
   "IT之家:f459a25e9610": "长安凯程 V919 荣耀版 8 方上市：限时 8.89 万元起，标配宁德时代电芯 CLTC 续航 355km",
   "IT之家:f45ab041deda": "大众安徽与众 08 猎影版 SUV 上市：纯电续航超 700km，限时权益价 21.99 万元起",
   "IT之家:f45f182f32a6": "长安启源 Q06 增推 602 越享+ 版：升级座椅通风加热 + 50W 无线充电，限时权益价 13.59 万元",
@@ -3959,6 +3979,7 @@
   "linux.do-最新:457dee01ff73": "现在Gemini 还有什么优惠或者羊毛渠道吗",
   "linux.do-最新:47ad43dd0a69": "Ollama cloud老套餐额度估计",
   "linux.do-最新:47ea80c387fa": "建议所有自费 Token 上班的 AI 严格遵守",
+  "linux.do-最新:4863c14b4e9d": "现在还有team免费5席位么",
   "linux.do-最新:494ca2abc374": "我注册了muse，谁给我送10亿token",
   "linux.do-最新:4b0f44fd3fca": "ChatGPT绝对暗降额度了",
   "linux.do-最新:4b2c4c53b6ae": "MLH 领取您的SpaceXAI促销代码",
@@ -4123,6 +4144,7 @@
   "linux.do-最新:b00212401644": "ChatGPT 额度全量合并了吗？",
   "linux.do-最新:b014efd956f5": "有没有免费的DS 1214可以白嫖，推荐几个呗，各位大帅",
   "linux.do-最新:b0f699a26708": "plus 5 小时额度砍成啥样了，3 倍取消了吗",
+  "linux.do-最新:b1969e21e0a0": "gpt team周额度最新测试是100刀左右一周，纯用6.3astra",
   "linux.do-最新:b1d87ddbb728": "日区学生pro推送agent了",
   "linux.do-最新:b211130c098c": "Helium在十项全能限时测试差点斩杀Neon？",
   "linux.do-最新:b21a6926371e": "Gemini team standard额度问题【解决方案奖励100LDC】",
