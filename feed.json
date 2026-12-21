@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "永久特别会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "GoodBot"
+   },
+   "d": "12-21 12:18",
+   "link": "https://linux.do/t/topic/3399445",
+   "t": "2026-12-21 04:23:56",
+   "title": "免费领Goodbotes极速版永久特别会员"
+  },
+  {
+   "ai": {
     "amount": "免费可玩",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3388288",
    "t": "2026-12-18 21:18:48",
    "title": "一加15海外版免费领取3个月gemini pro有大佬研究吗"
-  },
-  {
-   "ai": {
-    "amount": "Kimi 3.1 Pro",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "River AI"
-   },
-   "d": "12-19 03:04",
-   "link": "https://linux.do/t/topic/3388215",
-   "t": "2026-12-18 19:08:14",
-   "title": "River AI 推出的开源多智能体编程工具 River Pilot 可以免费使用Kimi 3.1 Pro"
   }
  ]
 }

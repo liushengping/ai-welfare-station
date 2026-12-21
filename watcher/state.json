@@ -1,7 +1,38 @@
 {
- "digest": [],
+ "digest": [
+  {
+   "_age": 0.0036867024537037035,
+   "ai": {
+    "amount": "永久特别会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "GoodBot"
+   },
+   "date": "Mon, 21 Dec 2026 04:18:06 +0000",
+   "date_str": "12-21 12:18",
+   "id": "linux.do-福利羊毛板块:1d4fef115bc4",
+   "link": "https://linux.do/t/topic/3399445",
+   "title": "免费领Goodbotes极速版永久特别会员"
+  }
+ ],
  "digest_date": "2026-12-21",
  "feed": [
+  {
+   "ai": {
+    "amount": "永久特别会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "GoodBot"
+   },
+   "d": "12-21 12:18",
+   "link": "https://linux.do/t/topic/3399445",
+   "t": "2026-12-21 04:23:56",
+   "title": "免费领Goodbotes极速版永久特别会员"
+  },
   {
    "ai": {
     "amount": "免费可玩",
@@ -827,20 +858,6 @@
    "link": "https://linux.do/t/topic/3388288",
    "t": "2026-12-18 21:18:48",
    "title": "一加15海外版免费领取3个月gemini pro有大佬研究吗"
-  },
-  {
-   "ai": {
-    "amount": "Kimi 3.1 Pro",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "River AI"
-   },
-   "d": "12-19 03:04",
-   "link": "https://linux.do/t/topic/3388215",
-   "t": "2026-12-18 19:08:14",
-   "title": "River AI 推出的开源多智能体编程工具 River Pilot 可以免费使用Kimi 3.1 Pro"
   }
  ],
  "links": {
@@ -1633,6 +1650,9 @@
   "https://linux.do/t/topic/3399131": "1",
   "https://linux.do/t/topic/3399176": "1",
   "https://linux.do/t/topic/3399204": "1",
+  "https://linux.do/t/topic/3399346": "1",
+  "https://linux.do/t/topic/3399445": "1",
+  "https://linux.do/t/topic/3399456": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3878,6 +3898,7 @@
   "linux.do-最新:4267f44e8918": "Gemini 4 Carbon的消耗额度太快吧,你们的怎么样?",
   "linux.do-最新:442265a1ddc2": "ChatGPT Web Chat 额度居然还没有被合并",
   "linux.do-最新:457dee01ff73": "现在Gemini 还有什么优惠或者羊毛渠道吗",
+  "linux.do-最新:47ea80c387fa": "建议所有自费 Token 上班的 AI 严格遵守",
   "linux.do-最新:494ca2abc374": "我注册了muse，谁给我送10亿token",
   "linux.do-最新:4b0f44fd3fca": "ChatGPT绝对暗降额度了",
   "linux.do-最新:4b2c4c53b6ae": "MLH 领取您的SpaceXAI促销代码",
@@ -4006,6 +4027,7 @@
   "linux.do-最新:9fe5067b9995": "收到邮件 Google AI Pro再免费一年",
   "linux.do-最新:a0a6151b1e7a": "服务器快到期了，哪有可以薅的羊毛吗",
   "linux.do-最新:a19f987910a1": "【Openrouter】用token回顾你的一年",
+  "linux.do-最新:a2e28080223c": "感觉今天gpt额度暗削了？",
   "linux.do-最新:a3379b613134": "Modal 绑不了卡，顺便求推荐支持 SSH / CLI 的 24G 免费算力",
   "linux.do-最新:a4137050d6a6": "我的muse被封了有没有什么方法解封310亿额度的",
   "linux.do-最新:a42dcfac6be1": "O/网页版UI改了，是不是快要合并额度了",
@@ -4229,6 +4251,7 @@
   "linux.do-福利羊毛板块:1c8bd344e201": "几年的free老号A\\支付即kyc",
   "linux.do-福利羊毛板块:1ca4587fd8ba": "【PM公益站】Free组上线一堆高端模型",
   "linux.do-福利羊毛板块:1d1d840b58ab": "【L站专属福利】限时10天！磐石 API 注册送30测试金，再抽20位佬友每人100测试金！",
+  "linux.do-福利羊毛板块:1d4fef115bc4": "免费领Goodbotes极速版永久特别会员",
   "linux.do-福利羊毛板块:1db6de298d32": "分享一个可以免费进行AI 3d建模的网站",
   "linux.do-福利羊毛板块:1e5b71b4cb0a": "50个 gpt free +了 50个 ，这种没有接码的，不过大伙可以去看看是不是有试用",
   "linux.do-福利羊毛板块:1e9ff5e545ec": "送一个geeksforgeeks渠道的GPT一个月plus链接",
