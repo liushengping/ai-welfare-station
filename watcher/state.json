@@ -159,10 +159,40 @@
    "id": "linux.do-最新:d9d29f67265e",
    "link": "https://linux.do/t/topic/3401136",
    "title": "【开源推广】Ramo（千枝）v0.16：纯 Rust 免费开源 Xmind 替代品，实测打开 .xmind 快 8 倍（0.31s vs 2.56s）"
+  },
+  {
+   "_age": 0.0048274380439814815,
+   "ai": {
+    "amount": "评论/注册送$3，抽奖送$10-$100",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 95,
+    "vendor": "Sidrune AI"
+   },
+   "date": "Mon, 21 Dec 2026 08:41:38 +0000",
+   "date_str": "12-21 16:41",
+   "id": "linux.do-福利羊毛板块:e38d3ffed6c2",
+   "link": "https://linux.do/t/topic/3401327",
+   "title": "【富可敌国】Sidrune AI中转站｜评论送$3，注册再送$3，盖楼抽$10美元现金或$100余额丨Router升级：全站分组价格不变 & 稳定性再上一层楼（爬楼中未完成）"
   }
  ],
  "digest_date": "2026-12-21",
  "feed": [
+  {
+   "ai": {
+    "amount": "评论/注册送$3，抽奖送$10-$100",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 95,
+    "vendor": "Sidrune AI"
+   },
+   "d": "12-21 16:41",
+   "link": "https://linux.do/t/topic/3401327",
+   "t": "2026-12-21 08:49:03",
+   "title": "【富可敌国】Sidrune AI中转站｜评论送$3，注册再送$3，盖楼抽$10美元现金或$100余额丨Router升级：全站分组价格不变 & 稳定性再上一层楼（爬楼中未完成）"
+  },
   {
    "ai": {
     "amount": "Opus 5.5",
@@ -988,20 +1018,6 @@
    "link": "https://linux.do/t/topic/3390125",
    "t": "2026-12-19 07:44:09",
    "title": "谁闲着呢？快来帮我用用我的TOKEN，就到今天16:30到期，不到一小时到期还有80%没用，快一点用"
-  },
-  {
-   "ai": {
-    "amount": "未提",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 70,
-    "vendor": "GPT"
-   },
-   "d": "12-19 15:31",
-   "link": "https://linux.do/t/topic/3390203",
-   "t": "2026-12-19 07:44:09",
-   "title": "GPT 要重置了，额度还没跑完的赶紧跑吧。"
   }
  ],
  "links": {
@@ -1825,6 +1841,10 @@
   "https://linux.do/t/topic/3401136": "1",
   "https://linux.do/t/topic/3401220": "1",
   "https://linux.do/t/topic/3401257": "1",
+  "https://linux.do/t/topic/3401283": "1",
+  "https://linux.do/t/topic/3401302": "1",
+  "https://linux.do/t/topic/3401305": "1",
+  "https://linux.do/t/topic/3401327": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4034,6 +4054,7 @@
   "linux.do-最新:1e2c086d973a": "GPT 合并后，plus额度太不经用了",
   "linux.do-最新:1e7ca694cbc0": "免费使用知网的图书馆大全（可自由探索其他的电子资源哦~也可能对你有帮助",
   "linux.do-最新:1e7fdf7c3d41": "“我薅羊毛咋了，薅羊毛不能问？”",
+  "linux.do-最新:1ee67b5463c2": "codex推送年终总结啦",
   "linux.do-最新:1f5761ade365": "我想问一下我gpt plus 用着用着没思考完就没额度暂停了，那等到时间了还能把截断接上吗",
   "linux.do-最新:1fa600f4a8bf": "cline-pass 一个月额度蹬完，汇报一下用量给大家参考",
   "linux.do-最新:205f69f60dca": "有没有大佬可以割爱一下？我想买个拉满额度的 muse 账号",
@@ -4044,6 +4065,7 @@
   "linux.do-最新:261c429677f7": "有没有感觉gpt合并额度只会更加不耐用了",
   "linux.do-最新:264629616688": "感觉gemini的pro额度比gpt plus要少好多啊",
   "linux.do-最新:270bc5f51f28": "gpt发放100刀的api额度",
+  "linux.do-最新:2736d711a871": "【开源推广】讨论一下，把手里的 Muse过剩的额度变成「AI 燃料」",
   "linux.do-最新:2836b765c799": "当大家在讨论 AI 是否会使人放弃思考时，有着无限额度的 XQC：",
   "linux.do-最新:2a9b57ee5968": "现在还有什么白嫖token的渠道呢",
   "linux.do-最新:2b55d17c789f": "收到谷歌赠送一年Gemini Pro的邮件",
@@ -4351,6 +4373,7 @@
   "linux.do-最新:de306f33cdc2": "请教一下LINUX DO Credit要什么条件才可以进入？",
   "linux.do-最新:de6239d4ab06": "【开源自荐】实测 5 款终端 Coding Agent 后，我用 Zig 0.17 写了个 4.2 MB、2.7 ms 启动的原生 Agent（自带 OS 沙箱 / BM25 省 Token / 纯 Zig 无头浏览器插件）",
   "linux.do-最新:dec41eab5544": "收到了gpt的免费试用，这个需要外卡吗",
+  "linux.do-最新:dedbbda5194b": "Google这个大学生优惠是怎么出来的?我好像不是学生了,但是白嫖了一年Pro",
   "linux.do-最新:deea17cda9ed": "Google AI 学生 12 个月免费试用已生效，请问现在就能取消订阅吗？还是等快到期？",
   "linux.do-最新:dfa73f79fad8": "大家有遇到过Grok bot到期变FREE后还能继续用的情况吗",
   "linux.do-最新:e0124891dc68": "听说Devin里面的Claude额度是除了Claude官方以外最多的？",
@@ -4711,6 +4734,7 @@
   "linux.do-福利羊毛板块:e262a543b9bc": "免费 deepseek-v4.1-1017",
   "linux.do-福利羊毛板块:e270681f1d1e": "qoder国际版SOTA积分领取",
   "linux.do-福利羊毛板块:e27d9a1066e1": "深夜福利，发100个额度盲盒",
+  "linux.do-福利羊毛板块:e38d3ffed6c2": "【富可敌国】Sidrune AI中转站｜评论送$3，注册再送$3，盖楼抽$10美元现金或$100余额丨Router升级：全站分组价格不变 & 稳定性再上一层楼（爬楼中未完成）",
   "linux.do-福利羊毛板块:e76869ca0c75": "Workbuddy AI国际版DeepSeek-V4.1-Flash 免费",
   "linux.do-福利羊毛板块:e82cb0bdbaac": "链趣公益站注册送20积分 每天签到10积分 L站登录方式在修复",
   "linux.do-福利羊毛板块:e9602d05ebab": "夜猫子福利 国模 GPT 都有",

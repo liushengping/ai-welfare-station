@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "评论/注册送$3，抽奖送$10-$100",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 95,
+    "vendor": "Sidrune AI"
+   },
+   "d": "12-21 16:41",
+   "link": "https://linux.do/t/topic/3401327",
+   "t": "2026-12-21 08:49:03",
+   "title": "【富可敌国】Sidrune AI中转站｜评论送$3，注册再送$3，盖楼抽$10美元现金或$100余额丨Router升级：全站分组价格不变 & 稳定性再上一层楼（爬楼中未完成）"
+  },
+  {
+   "ai": {
     "amount": "Opus 5.5",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3390125",
    "t": "2026-12-19 07:44:09",
    "title": "谁闲着呢？快来帮我用用我的TOKEN，就到今天16:30到期，不到一小时到期还有80%没用，快一点用"
-  },
-  {
-   "ai": {
-    "amount": "未提",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 70,
-    "vendor": "GPT"
-   },
-   "d": "12-19 15:31",
-   "link": "https://linux.do/t/topic/3390203",
-   "t": "2026-12-19 07:44:09",
-   "title": "GPT 要重置了，额度还没跑完的赶紧跑吧。"
   }
  ]
 }
