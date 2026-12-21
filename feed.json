@@ -2,6 +2,104 @@
  "items": [
   {
    "ai": {
+    "amount": "免费可玩",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "经典《真人快打》粉丝重制版上线"
+   },
+   "d": "12-21 08:28",
+   "link": "https://www.ithome.com/1/044/866.htm",
+   "t": "2026-12-21 03:40:02",
+   "title": "可用爬虫人直接开打、适配带鱼屏：经典《真人快打》粉丝重制版上线，四平台免费可玩"
+  },
+  {
+   "ai": {
+    "amount": "100G 🍇羊毛",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "linux.do/t/topic/3399204"
+   },
+   "d": "12-21 11:35",
+   "link": "https://linux.do/t/topic/3399204",
+   "t": "2026-12-21 03:40:02",
+   "title": "100G 🍇羊毛"
+  },
+  {
+   "ai": {
+    "amount": "最高价值人民币 50 元额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "RelayRouter"
+   },
+   "d": "12-21 10:45",
+   "link": "https://linux.do/t/topic/3398807",
+   "t": "2026-12-21 03:40:02",
+   "title": "【RelayRouter】留 ID 送最高价值人民币 50 元额度｜gemini-helium 已上架，最高比官方优惠 85%｜送 CDK 持续补量"
+  },
+  {
+   "ai": {
+    "amount": "免费积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "PixAI"
+   },
+   "d": "12-21 10:10",
+   "link": "https://linux.do/t/topic/3398521",
+   "t": "2026-12-21 03:40:02",
+   "title": "PixAI 免费积分 我领取了16万"
+  },
+  {
+   "ai": {
+    "amount": "注册就能用 Gemini Helium Neon Carbon，GPT 绘图和 Luna 免费用，新用户评论再送 ¥3",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "嘀嘀嘀 AI"
+   },
+   "d": "12-21 09:51",
+   "link": "https://linux.do/t/topic/3398365",
+   "t": "2026-12-21 03:40:02",
+   "title": "【富可敌国】嘀嘀嘀 AI 注册就能用 Gemini Helium Neon Carbon，GPT 绘图和 Luna 免费用，新用户评论再送 ¥3"
+  },
+  {
+   "ai": {
+    "amount": "2.6-2W张",
+    "deadline": "2026-12-21 23:59",
+    "start": "2026-12-21 00:00",
+    "urgent": true,
+    "value": 100,
+    "vendor": "GPT生图"
+   },
+   "d": "12-21 09:21",
+   "link": "https://linux.do/t/topic/3398161",
+   "t": "2026-12-21 03:40:02",
+   "title": "12.21周一福利GPT生图2.6-2W张"
+  },
+  {
+   "ai": {
+    "amount": "体验卡",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "支付宝ai福利社"
+   },
+   "d": "12-21 08:42",
+   "link": "https://linux.do/t/topic/3398001",
+   "t": "2026-12-21 03:40:02",
+   "title": "支付宝ai福利社可以领体验卡"
+  },
+  {
+   "ai": {
     "amount": "未说明",
     "deadline": null,
     "start": null,
@@ -741,104 +839,6 @@
    "link": "https://linux.do/t/topic/3388215",
    "t": "2026-12-18 19:08:14",
    "title": "River AI 推出的开源多智能体编程工具 River Pilot 可以免费使用Kimi 3.1 Pro"
-  },
-  {
-   "ai": {
-    "amount": "免费使用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "我的搭档"
-   },
-   "d": "12-18 23:58",
-   "link": "https://meta.appinn.net/t/topic/99196",
-   "t": "2026-12-18 16:26:34",
-   "title": "我的搭档9.26 – 一个输入框让 AI 在 Mac 上直接干活（macOS，免费）"
-  },
-  {
-   "ai": {
-    "amount": "代理IP",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 10,
-    "vendor": "谷歌"
-   },
-   "d": "12-18 23:28",
-   "link": "https://linux.do/t/topic/3387647",
-   "t": "2026-12-18 15:30:27",
-   "title": "可恶的谷歌给我代理ip送中了"
-  },
-  {
-   "ai": {
-    "amount": "免费 PDF 编辑器 Darkline",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "OpenCode 母公司"
-   },
-   "d": "12-18 23:12",
-   "link": "https://www.ithome.com/1/044/339.htm",
-   "t": "2026-12-18 15:25:02",
-   "title": "OpenCode 母公司推出开源免费 PDF 编辑器 Darkline：基于 Rust 开发，支持 Windows、macOS 多平台"
-  },
-  {
-   "ai": {
-    "amount": "5小时",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "OpenAI"
-   },
-   "d": "12-18 22:44",
-   "link": "https://linux.do/t/topic/3387447",
-   "t": "2026-12-18 14:45:45",
-   "title": "plus 5 小时额度砍成啥样了，3 倍取消了吗"
-  },
-  {
-   "ai": {
-    "amount": "DeepSeek-V4.1-Flash, GLM-5.4",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "DeepSeek"
-   },
-   "d": "12-18 22:26",
-   "link": "https://linux.do/t/topic/3387356",
-   "t": "2026-12-18 14:29:42",
-   "title": "免费DeepSeek-V4.1-Flash-1214、GLM-5.4"
-  },
-  {
-   "ai": {
-    "amount": "免费二级域名",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "localhost.cc"
-   },
-   "d": "12-18 22:12",
-   "link": "https://linux.do/t/topic/3387293",
-   "t": "2026-12-18 14:18:23",
-   "title": "localhost.cc 加入PSL的免费二级域名"
-  },
-  {
-   "ai": {
-    "amount": "《碧海黑帆》豪华版",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "Epic"
-   },
-   "d": "12-18 21:51",
-   "link": "https://linux.do/t/topic/3387200",
-   "t": "2026-12-18 13:55:41",
-   "title": "Epic 免费游戏《碧海黑帆》豪华版"
   }
  ]
 }
