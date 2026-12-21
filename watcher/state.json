@@ -303,10 +303,98 @@
    "id": "小众软件论坛:8d108b68d8ac",
    "link": "https://meta.appinn.net/t/topic/99504",
    "title": "Epic 免费游戏 截止 2026-12-23 00:00"
+  },
+  {
+   "_age": 0.10600400461805556,
+   "ai": {
+    "amount": "10000积分",
+    "deadline": "2026-12-31 23:59",
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Kiro"
+   },
+   "date": "Mon, 21 Dec 2026 17:49:50 +0000",
+   "date_str": "12-22 01:49",
+   "id": "linux.do-福利羊毛板块:49f6e6511d35",
+   "link": "https://linux.do/t/topic/3404078",
+   "title": "Kiro 12月31日前订阅赠送10000积分"
+  },
+  {
+   "_age": 0.0208780240625,
+   "ai": {
+    "amount": "贴纸",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Claude"
+   },
+   "date": "Mon, 21 Dec 2026 19:52:25 +0000",
+   "date_str": "12-22 03:52",
+   "id": "linux.do-最新:c3b332f43d65",
+   "link": "https://linux.do/t/topic/3404222",
+   "title": "Claude送贴纸了，但是只有美国"
   }
  ],
  "digest_date": "2026-12-21",
  "feed": [
+  {
+   "ai": {
+    "amount": "双倍额度",
+    "deadline": null,
+    "start": "2026-12-22 00:00",
+    "urgent": true,
+    "value": 90,
+    "vendor": "Opus5.6 + Sonnet5.6"
+   },
+   "d": "12-22 03:43",
+   "link": "https://linux.do/t/topic/3404215",
+   "t": "2026-12-21 20:24:21",
+   "title": "Opus5.6 +Sonnet5.6 上线 A÷送双倍额度+重置【附常用清理提示词】"
+  },
+  {
+   "ai": {
+    "amount": "10000积分",
+    "deadline": "2026-12-31 23:59",
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Kiro"
+   },
+   "d": "12-22 01:49",
+   "link": "https://linux.do/t/topic/3404078",
+   "t": "2026-12-21 20:24:21",
+   "title": "Kiro 12月31日前订阅赠送10000积分"
+  },
+  {
+   "ai": {
+    "amount": "《我在地府打麻将》",
+    "deadline": "2026-12-23 23:59",
+    "start": "2026-12-22 00:00",
+    "urgent": true,
+    "value": 70,
+    "vendor": "EPIC"
+   },
+   "d": "12-22 01:22",
+   "link": "https://linux.do/t/topic/3404009",
+   "t": "2026-12-21 20:24:21",
+   "title": "EPIC喜+1 | 假日特卖第6款免费领取《我在地府打麻将》【仅24小时】【截止至12月23日0点】"
+  },
+  {
+   "ai": {
+    "amount": "贴纸",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Claude"
+   },
+   "d": "12-22 03:52",
+   "link": "https://linux.do/t/topic/3404222",
+   "t": "2026-12-21 20:24:21",
+   "title": "Claude送贴纸了，但是只有美国"
+  },
   {
    "ai": {
     "amount": "免费游戏",
@@ -1090,62 +1178,6 @@
    "link": "https://linux.do/t/topic/3392795",
    "t": "2026-12-19 16:17:42",
    "title": "收到谷歌赠送一年Gemini Pro的邮件"
-  },
-  {
-   "ai": {
-    "amount": "高级版/Team版",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "Google"
-   },
-   "d": "12-20 00:11",
-   "link": "https://linux.do/t/topic/3392824",
-   "t": "2026-12-19 16:17:42",
-   "title": "Gemini Team怎么白嫖高级版"
-  },
-  {
-   "ai": {
-    "amount": "15~19个5h额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Claude"
-   },
-   "d": "12-19 21:56",
-   "link": "https://linux.do/t/topic/3392253",
-   "t": "2026-12-19 14:01:33",
-   "title": "Claude pro周额度有15~19个5h额度，感觉不太合理"
-  },
-  {
-   "ai": {
-    "amount": "插件让聪明模型当大脑，便宜模型去干执行",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "开源"
-   },
-   "d": "12-19 21:54",
-   "link": "https://linux.do/t/topic/3392241",
-   "t": "2026-12-19 14:01:33",
-   "title": "【开源】额度老不够，写了个插件让聪明模型当大脑，便宜模型去干执行"
-  },
-  {
-   "ai": {
-    "amount": "3元",
-    "deadline": null,
-    "start": "2026-12-19 00:00",
-    "urgent": false,
-    "value": 10,
-    "vendor": "富可敌国"
-   },
-   "d": "12-19 20:13",
-   "link": "https://linux.do/t/topic/3391755",
-   "t": "2026-12-19 12:31:48",
-   "title": "【富可敌国】【LLMlux】12/19｜Gemini Helium、GPT-5.2 Codex 等上新，留 ID 送 3 元"
   }
  ],
  "links": {
@@ -2002,6 +2034,13 @@
   "https://linux.do/t/topic/3403609": "1",
   "https://linux.do/t/topic/3403701": "1",
   "https://linux.do/t/topic/3403854": "1",
+  "https://linux.do/t/topic/3403994": "1",
+  "https://linux.do/t/topic/3404009": "1",
+  "https://linux.do/t/topic/3404051": "1",
+  "https://linux.do/t/topic/3404078": "1",
+  "https://linux.do/t/topic/3404208": "1",
+  "https://linux.do/t/topic/3404215": "1",
+  "https://linux.do/t/topic/3404222": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2247,6 +2286,7 @@
   "https://meta.appinn.net/t/topic/99479": "1",
   "https://meta.appinn.net/t/topic/99496": "1",
   "https://meta.appinn.net/t/topic/99504": "1",
+  "https://meta.appinn.net/t/topic/99511": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/business/customer-stories/qodo": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
@@ -4285,6 +4325,7 @@
   "linux.do-最新:4231c248ac1b": "合并额度后太糟心了......plus还值得吗？",
   "linux.do-最新:4267f44e8918": "Gemini 4 Carbon的消耗额度太快吧,你们的怎么样?",
   "linux.do-最新:442265a1ddc2": "ChatGPT Web Chat 额度居然还没有被合并",
+  "linux.do-最新:451dab2e3789": "Claude Opus 5.6 和Sonnet 5.6 现已正式发布（web已正式上线，圣诞节享双倍额度和重置卡）",
   "linux.do-最新:457dee01ff73": "现在Gemini 还有什么优惠或者羊毛渠道吗",
   "linux.do-最新:47ad43dd0a69": "Ollama cloud老套餐额度估计",
   "linux.do-最新:47ea80c387fa": "建议所有自费 Token 上班的 AI 严格遵守",
@@ -4503,6 +4544,7 @@
   "linux.do-最新:c28feda8a433": "[Mistarl实测] mistrarl pro额度、速率、首字各方面实测",
   "linux.do-最新:c32c15631515": "Dario 大善人了？Fable重置 居然也会重置周额度 出 bug 了！",
   "linux.do-最新:c33e815b1c41": "什么意思啊，这是给降额度了？",
+  "linux.do-最新:c3b332f43d65": "Claude送贴纸了，但是只有美国",
   "linux.do-最新:c3d492a6ca5d": "组里一个月200D的AI报销额度，GPT还是Claude",
   "linux.do-最新:c3f720ae03be": "Agy觉得额度消耗快的，尽快升级到2.42.0这个版本，并重启",
   "linux.do-最新:c4945c1b40f5": "gpt pro 送100刀？",
@@ -4529,6 +4571,7 @@
   "linux.do-最新:cd3cda3c83e0": "deepseek-flash在dsh和codex里面哪个更省token？",
   "linux.do-最新:cddcf2cc652c": "各位佬们，有什么工具可以监视Claude，Gemini,chatgpt 的剩余额度",
   "linux.do-最新:cdef7d69ae98": "夜，越熬越晚，TOKEN是毒啊",
+  "linux.do-最新:ce4f87b720e9": "Opus5.6 +Sonnet5.6 上线 A÷送双倍额度+重置【附常用清理提示词】",
   "linux.do-最新:ce5202b6d52b": "做了个免费AI模型雷达：每天自动扫 OpenRouter + OpenCode，哪些免费、哪些刚下架、哪些真的能调",
   "linux.do-最新:cecaa0b9dbbd": "codex有没有什么省额度的妙招？",
   "linux.do-最新:d05456da462b": "聚合查看AI供应商额度,支持 一键导入 magpie/cpa/9router/cc-switch",
@@ -4695,6 +4738,7 @@
   "linux.do-福利羊毛板块:2f66010774c9": "请问哪里有免费的千问大模型的 API 或者公益站呢？",
   "linux.do-福利羊毛板块:2f7f640d3264": "【LV中转】周五了，福利接着送：充值 8.8 折，10 元免费额度别漏领！周末快乐！",
   "linux.do-福利羊毛板块:3096a0074620": "【MoonUp API】 AZ GPT 分组 6.2 模型已同步上线, 倍率0.8x。进群回帖送 5 刀，反馈再送 3 刀",
+  "linux.do-福利羊毛板块:313419c66641": "EPIC喜+1 | 假日特卖第6款免费领取《我在地府打麻将》【仅24小时】【截止至12月23日0点】",
   "linux.do-福利羊毛板块:325c6fdf2183": "华硕咕咕嘎嘎领取成功",
   "linux.do-福利羊毛板块:329ff831f2ab": "（已失效）送一个月x premium",
   "linux.do-福利羊毛板块:33033c6f31f8": "免费试用Canva可画高级版45天",
@@ -4726,6 +4770,7 @@
   "linux.do-福利羊毛板块:47c2aa54c8a8": "豆包教师免费套餐可薅",
   "linux.do-福利羊毛板块:47ddbcae4354": "【14:00 抢】送 gpt-astra 额度",
   "linux.do-福利羊毛板块:48ad8b6af9d1": "11月12日免费薅羊毛合集",
+  "linux.do-福利羊毛板块:49f6e6511d35": "Kiro 12月31日前订阅赠送10000积分",
   "linux.do-福利羊毛板块:4a25de969ea1": "年底前检查一下学生的 token 优惠有没有领",
   "linux.do-福利羊毛板块:4b175ebd575e": "北京中国移动有月流量达标活动",
   "linux.do-福利羊毛板块:4c1343d94dd0": "GPT-6.3 Astra 免费申请6个月试试？",
@@ -4879,6 +4924,7 @@
   "linux.do-福利羊毛板块:b7ebe5ef9d90": "【富可敌国】CUN.AI 【限量200份｜首充低至3.55折】实充 $119 拿下 GPT‑6 / Claude Fable 5.1 的 $335 额度！新用户注册就送5.8刀！内附300张兑换码",
   "linux.do-福利羊毛板块:b853562a330f": "炸崩了 GPT开源项目免费送6个月200刀Pro，真申请下来了",
   "linux.do-福利羊毛板块:b86ccfe5dd8d": "cloudflare支持部署更大的 Worker——免费和付费方案均支持高达 64 MiB 的容量。",
+  "linux.do-福利羊毛板块:b998ffb121fc": "昨夜用了大佬的喵萌邮箱，有感而发，于是连夜搓了一个邮局，用自建邮箱搓了几个muse,抽五个送了，可以长久持有，非日抛号，咋没人评论呢",
   "linux.do-福利羊毛板块:bad7a92192b3": "跟风送几个muse号",
   "linux.do-福利羊毛板块:bdd2aa84a226": "请问现在还有免费薅gemini ultra的方法么",
   "linux.do-福利羊毛板块:be88b4ae56c0": "今天发现之前免费订阅的Google AI Pro 12/18个月都掉了",
@@ -4943,6 +4989,7 @@
   "linux.do-福利羊毛板块:ea4440f1150d": "送177个muse 回馈一下各位L站佬的帮助（可以关注一下，随时补）",
   "linux.do-福利羊毛板块:eb7193e6bc68": "AMD玩具羊毛级别免费API和云GPU",
   "linux.do-福利羊毛板块:eb832c32ba62": "送50个谷歌账号 几个月前买的",
+  "linux.do-福利羊毛板块:ec064def8812": "【已无】送几张GLM的编程体验卡",
   "linux.do-福利羊毛板块:ec53e285197c": "【富可敌国】SoleAPI｜Gemini Helium 上线：1M 上下文与 1M 输出，输入 2.25 Credits/M，较官方价省 77% | 新人注册送 $5，回帖加群再送 $5",
   "linux.do-福利羊毛板块:ed9648d2089b": "嘉立创发福利了！",
   "linux.do-福利羊毛板块:ee08de11d76f": "广电岁末回馈,50G流量免费领取",
@@ -5115,6 +5162,7 @@
   "小众软件论坛:9280f5fa6088": "【开发者自荐】纸序 PDF：不用上传文件、不用登录的免费 PDF编辑器",
   "小众软件论坛:9325459c6be8": "【开发者自荐】apichensi 沉思工具站：140+ 免费在线工具，打开浏览器就能用，免登录、本地处理",
   "小众软件论坛:93764b983da6": "【开发者自荐】MDNote：像记事本一样轻快的 Windows Markdown 编辑器，所见即所得，免费开源",
+  "小众软件论坛:9430ff8fdbde": "什么时候再开展一次【我最喜欢的软件】评比活动？",
   "小众软件论坛:957d8594c62c": "【开发者自荐】Passcord：基于iOS位置推送服务，立志成为第二省电的行程记录 App",
   "小众软件论坛:96c08b2618d9": "安心陪（Anxinpei）—— 先帮大人稳住情绪的 0–18 岁开源育儿 PWA [Web/PWA · 免费开源]",
   "小众软件论坛:984eb77284e0": "【开发者自荐】图瞬 PicInstant — 免费、本地处理的证件照与批量图片工具",

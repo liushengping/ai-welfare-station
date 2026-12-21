@@ -2,6 +2,62 @@
  "items": [
   {
    "ai": {
+    "amount": "双倍额度",
+    "deadline": null,
+    "start": "2026-12-22 00:00",
+    "urgent": true,
+    "value": 90,
+    "vendor": "Opus5.6 + Sonnet5.6"
+   },
+   "d": "12-22 03:43",
+   "link": "https://linux.do/t/topic/3404215",
+   "t": "2026-12-21 20:24:21",
+   "title": "Opus5.6 +Sonnet5.6 上线 A÷送双倍额度+重置【附常用清理提示词】"
+  },
+  {
+   "ai": {
+    "amount": "10000积分",
+    "deadline": "2026-12-31 23:59",
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Kiro"
+   },
+   "d": "12-22 01:49",
+   "link": "https://linux.do/t/topic/3404078",
+   "t": "2026-12-21 20:24:21",
+   "title": "Kiro 12月31日前订阅赠送10000积分"
+  },
+  {
+   "ai": {
+    "amount": "《我在地府打麻将》",
+    "deadline": "2026-12-23 23:59",
+    "start": "2026-12-22 00:00",
+    "urgent": true,
+    "value": 70,
+    "vendor": "EPIC"
+   },
+   "d": "12-22 01:22",
+   "link": "https://linux.do/t/topic/3404009",
+   "t": "2026-12-21 20:24:21",
+   "title": "EPIC喜+1 | 假日特卖第6款免费领取《我在地府打麻将》【仅24小时】【截止至12月23日0点】"
+  },
+  {
+   "ai": {
+    "amount": "贴纸",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Claude"
+   },
+   "d": "12-22 03:52",
+   "link": "https://linux.do/t/topic/3404222",
+   "t": "2026-12-21 20:24:21",
+   "title": "Claude送贴纸了，但是只有美国"
+  },
+  {
+   "ai": {
     "amount": "免费游戏",
     "deadline": "2026-12-23 00:00",
     "start": null,
@@ -783,62 +839,6 @@
    "link": "https://linux.do/t/topic/3392795",
    "t": "2026-12-19 16:17:42",
    "title": "收到谷歌赠送一年Gemini Pro的邮件"
-  },
-  {
-   "ai": {
-    "amount": "高级版/Team版",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "Google"
-   },
-   "d": "12-20 00:11",
-   "link": "https://linux.do/t/topic/3392824",
-   "t": "2026-12-19 16:17:42",
-   "title": "Gemini Team怎么白嫖高级版"
-  },
-  {
-   "ai": {
-    "amount": "15~19个5h额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Claude"
-   },
-   "d": "12-19 21:56",
-   "link": "https://linux.do/t/topic/3392253",
-   "t": "2026-12-19 14:01:33",
-   "title": "Claude pro周额度有15~19个5h额度，感觉不太合理"
-  },
-  {
-   "ai": {
-    "amount": "插件让聪明模型当大脑，便宜模型去干执行",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "开源"
-   },
-   "d": "12-19 21:54",
-   "link": "https://linux.do/t/topic/3392241",
-   "t": "2026-12-19 14:01:33",
-   "title": "【开源】额度老不够，写了个插件让聪明模型当大脑，便宜模型去干执行"
-  },
-  {
-   "ai": {
-    "amount": "3元",
-    "deadline": null,
-    "start": "2026-12-19 00:00",
-    "urgent": false,
-    "value": 10,
-    "vendor": "富可敌国"
-   },
-   "d": "12-19 20:13",
-   "link": "https://linux.do/t/topic/3391755",
-   "t": "2026-12-19 12:31:48",
-   "title": "【富可敌国】【LLMlux】12/19｜Gemini Helium、GPT-5.2 Codex 等上新，留 ID 送 3 元"
   }
  ]
 }
