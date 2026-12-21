@@ -31,10 +31,40 @@
    "id": "linux.do-最新:70b6930b0bc6",
    "link": "https://linux.do/t/topic/3399804",
    "title": "Token Harbor试试水"
+  },
+  {
+   "_age": 0.004572111273148148,
+   "ai": {
+    "amount": "$5",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Xoras AI"
+   },
+   "date": "Mon, 21 Dec 2026 06:14:14 +0000",
+   "date_str": "12-21 14:14",
+   "id": "linux.do-福利羊毛板块:3988a006ce31",
+   "link": "https://linux.do/t/topic/3400091",
+   "title": "【富可敌国】Xoras AI聚合站：视频模型统一降价！注册就送＄5额度！Seedance2.5：0.4元/秒！HaapyWan：0.25元/秒！"
   }
  ],
  "digest_date": "2026-12-21",
  "feed": [
+  {
+   "ai": {
+    "amount": "$5",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Xoras AI"
+   },
+   "d": "12-21 14:14",
+   "link": "https://linux.do/t/topic/3400091",
+   "t": "2026-12-21 06:21:14",
+   "title": "【富可敌国】Xoras AI聚合站：视频模型统一降价！注册就送＄5额度！Seedance2.5：0.4元/秒！HaapyWan：0.25元/秒！"
+  },
   {
    "ai": {
     "amount": "买一送一",
@@ -860,20 +890,6 @@
    "link": "https://linux.do/t/topic/3389248",
    "t": "2026-12-19 04:04:30",
    "title": "gpt plus到期不准备续，这个送的business免费体验能开吗？"
-  },
-  {
-   "ai": {
-    "amount": "GPT6.3Astra",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 30,
-    "vendor": "Arena"
-   },
-   "d": "12-19 09:54",
-   "link": "https://linux.do/t/topic/3388665",
-   "t": "2026-12-19 03:35:04",
-   "title": "【Arena】GPT6.3Astra限时72小时免费使用"
   }
  ],
  "links": {
@@ -1675,6 +1691,7 @@
   "https://linux.do/t/topic/3399804": "1",
   "https://linux.do/t/topic/3399897": "1",
   "https://linux.do/t/topic/3399994": "1",
+  "https://linux.do/t/topic/3400091": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4315,6 +4332,7 @@
   "linux.do-福利羊毛板块:36d7b5c3e8a9": "开源项目可以白嫖GPT-6.3 Astra 6 个月?",
   "linux.do-福利羊毛板块:373f730ba31d": "【RelayRouter】claude Opus 5.5 低至 1 折起、GPT-6 Astra 4 折｜ 旗舰模型价格表，新人留 ID 送 ¥3.5",
   "linux.do-福利羊毛板块:38e48468da0c": "【YesCode】双11团队套餐永久降价，订阅套餐折上加折，PayGo 折扣包限时开售。",
+  "linux.do-福利羊毛板块:3988a006ce31": "【富可敌国】Xoras AI聚合站：视频模型统一降价！注册就送＄5额度！Seedance2.5：0.4元/秒！HaapyWan：0.25元/秒！",
   "linux.do-福利羊毛板块:39e3b3df5929": "gpt plus免费试用1218依旧健在，高风险ip操作gpt免费试用",
   "linux.do-福利羊毛板块:39f610c62424": "vercel提供免费deepseek search与fetch",
   "linux.do-福利羊毛板块:3ad399be00e8": "送些claude账号",

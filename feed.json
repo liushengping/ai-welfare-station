@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "$5",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Xoras AI"
+   },
+   "d": "12-21 14:14",
+   "link": "https://linux.do/t/topic/3400091",
+   "t": "2026-12-21 06:21:14",
+   "title": "【富可敌国】Xoras AI聚合站：视频模型统一降价！注册就送＄5额度！Seedance2.5：0.4元/秒！HaapyWan：0.25元/秒！"
+  },
+  {
+   "ai": {
     "amount": "买一送一",
     "deadline": "2026-12-31 23:59",
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3389248",
    "t": "2026-12-19 04:04:30",
    "title": "gpt plus到期不准备续，这个送的business免费体验能开吗？"
-  },
-  {
-   "ai": {
-    "amount": "GPT6.3Astra",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 30,
-    "vendor": "Arena"
-   },
-   "d": "12-19 09:54",
-   "link": "https://linux.do/t/topic/3388665",
-   "t": "2026-12-19 03:35:04",
-   "title": "【Arena】GPT6.3Astra限时72小时免费使用"
   }
  ]
 }
