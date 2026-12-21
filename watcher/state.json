@@ -255,10 +255,40 @@
    "id": "linux.do-福利羊毛板块:aef92c8a3ec5",
    "link": "https://linux.do/t/topic/3403105",
    "title": "七牛 云Conatus每天1亿token可以使用deepseek以及glm模型"
+  },
+  {
+   "_age": 0.006702635532407407,
+   "ai": {
+    "amount": "终身会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Idyoma"
+   },
+   "date": "Mon, 21 Dec 2026 14:43:16 +0000",
+   "date_str": "12-21 22:43",
+   "id": "小众软件论坛:5992133f074a",
+   "link": "https://meta.appinn.net/t/topic/99496",
+   "title": "限免｜Idyoma：和外国人互相教母语、练口语，终身会员免费领"
   }
  ],
  "digest_date": "2026-12-21",
  "feed": [
+  {
+   "ai": {
+    "amount": "终身会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Idyoma"
+   },
+   "d": "12-21 22:43",
+   "link": "https://meta.appinn.net/t/topic/99496",
+   "t": "2026-12-21 14:53:53",
+   "title": "限免｜Idyoma：和外国人互相教母语、练口语，终身会员免费领"
+  },
   {
    "ai": {
     "amount": "12个月免费",
@@ -1084,20 +1114,6 @@
    "link": "https://linux.do/t/topic/3391250",
    "t": "2026-12-19 10:49:23",
    "title": "发现Grok Bot 通过邀请链接有14天免费试用"
-  },
-  {
-   "ai": {
-    "amount": "限时免费",
-    "deadline": "2026-12-29 22:59",
-    "start": null,
-    "urgent": true,
-    "value": 95,
-    "vendor": "Fab"
-   },
-   "d": "12-19 18:24",
-   "link": "https://meta.appinn.net/t/topic/99251",
-   "t": "2026-12-19 10:34:23",
-   "title": "Fab 限时免费（截至北京时间 12 月 29 日晚上 10 点 59 分）"
   }
  ],
  "links": {
@@ -1946,6 +1962,8 @@
   "https://linux.do/t/topic/3403105": "1",
   "https://linux.do/t/topic/3403182": "1",
   "https://linux.do/t/topic/3403204": "1",
+  "https://linux.do/t/topic/3403235": "1",
+  "https://linux.do/t/topic/3403239": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2189,6 +2207,7 @@
   "https://meta.appinn.net/t/topic/99454": "1",
   "https://meta.appinn.net/t/topic/99463": "1",
   "https://meta.appinn.net/t/topic/99479": "1",
+  "https://meta.appinn.net/t/topic/99496": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/business/customer-stories/qodo": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
@@ -4130,6 +4149,7 @@
   "linux.do-最新:0d970fdddfba": "怎么让Muse自己上NRnetwork拿免费的家宽ip？",
   "linux.do-最新:0e493a5f34ab": "Orca怎么感觉在偷用户的额度？？？？",
   "linux.do-最新:0e4967d35bd8": "Antigravity上下文过长会token爆炸？",
+  "linux.do-最新:0efef1f8b2ef": "看见羊毛，我要忍住",
   "linux.do-最新:0f6ba47bbd47": "【开源分享】给佬推荐我平时在mac上用的全免费4MB多的typeless ai语音输入法工具-Tarobird Voice-清语。",
   "linux.do-最新:108cca6669f3": "佬们，咨询一下有没有免费的Windows和macOS应用发布签名的渠道？",
   "linux.do-最新:11232f70fb8a": "GPT是不是又砍额度了?pro200只有 864.50了",
@@ -4549,6 +4569,7 @@
   "linux.do-最新:fa66bb758712": "提问，银行、支付宝、信用卡等出的免息活动真香么？",
   "linux.do-最新:fb1c1e85c841": "ChatGPT额度合并网页端和手机端是分开的吗🤔",
   "linux.do-最新:fb9593863353": "谷歌员工回应白嫖Gemini Ultra事件",
+  "linux.do-最新:fd55264c2b27": "Mistral的反代消耗的是“Included API usage”了，即使创建的是Vibe API，也无法使用“Included Vibe usage”额度，后者只能在Vibe CLI/Desktop中使用",
   "linux.do-最新:fd6fe1364333": "各位佬友们，有无量大，性价比高的ds的token plan平台推荐？",
   "linux.do-最新:fdaefe98e8d7": "谷歌邮箱收到12个月免费学生计划，要不要点。",
   "linux.do-最新:feea6761b2ba": "codex没使用额度消失？",
@@ -4999,6 +5020,7 @@
   "小众软件论坛:50a494642c9c": "Epic 免费游戏 2026-9-4",
   "小众软件论坛:52704c1cbe41": "【开发者自荐】AudioScript声稿：免费离线实时双语字幕软件",
   "小众软件论坛:538050a1c066": "【开源自荐】交有数：小工厂订单、分批送货和对账工具（Windows 预览版）",
+  "小众软件论坛:5992133f074a": "限免｜Idyoma：和外国人互相教母语、练口语，终身会员免费领",
   "小众软件论坛:59bee5e4dc9b": "【美股小盘监控】免费 beta：SEC 稀释文件、流通股本、停牌和新闻",
   "小众软件论坛:5a4fd7f72e6b": "【在线工具】CalcDelta：带公式说明与演算示例的免费计算器合集",
   "小众软件论坛:5a73ad46778b": "Cachety：在浏览器里给证件加水印，文件全程不上传（免费 · 开源）",

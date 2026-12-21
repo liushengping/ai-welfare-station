@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "终身会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Idyoma"
+   },
+   "d": "12-21 22:43",
+   "link": "https://meta.appinn.net/t/topic/99496",
+   "t": "2026-12-21 14:53:53",
+   "title": "限免｜Idyoma：和外国人互相教母语、练口语，终身会员免费领"
+  },
+  {
+   "ai": {
     "amount": "12个月免费",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3391250",
    "t": "2026-12-19 10:49:23",
    "title": "发现Grok Bot 通过邀请链接有14天免费试用"
-  },
-  {
-   "ai": {
-    "amount": "限时免费",
-    "deadline": "2026-12-29 22:59",
-    "start": null,
-    "urgent": true,
-    "value": 95,
-    "vendor": "Fab"
-   },
-   "d": "12-19 18:24",
-   "link": "https://meta.appinn.net/t/topic/99251",
-   "t": "2026-12-19 10:34:23",
-   "title": "Fab 限时免费（截至北京时间 12 月 29 日晚上 10 点 59 分）"
   }
  ]
 }
