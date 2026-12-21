@@ -53,6 +53,34 @@
  "feed": [
   {
    "ai": {
+    "amount": "Codex额度畅用体验卡",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "未提及"
+   },
+   "d": "12-21 14:42",
+   "link": "https://linux.do/t/topic/3400306",
+   "t": "2026-12-21 06:50:34",
+   "title": "Codex额度畅用体验卡是怎么做到0消耗的"
+  },
+  {
+   "ai": {
+    "amount": "14天免费",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "grok bot"
+   },
+   "d": "12-21 14:44",
+   "link": "https://linux.do/t/topic/3400317",
+   "t": "2026-12-21 06:50:34",
+   "title": "grok bot免费14天兑换不了是为啥"
+  },
+  {
+   "ai": {
     "amount": "$5",
     "deadline": null,
     "start": null,
@@ -862,34 +890,6 @@
    "link": "https://linux.do/t/topic/3389266",
    "t": "2026-12-19 04:19:29",
    "title": "【自研 iOS 骑行 App 福利】骑万里上线「实拍图定制 3D 爱车精模」，送 500 次 0 元兑换码（原价 ¥28，直领）"
-  },
-  {
-   "ai": {
-    "amount": "1亿token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "deepseek"
-   },
-   "d": "12-19 12:15",
-   "link": "https://linux.do/t/topic/3389317",
-   "t": "2026-12-19 04:19:29",
-   "title": "超算互联网deepseek 1毛得1亿token"
-  },
-  {
-   "ai": {
-    "amount": "Business免费体验",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "OpenAI"
-   },
-   "d": "12-19 12:02",
-   "link": "https://linux.do/t/topic/3389248",
-   "t": "2026-12-19 04:04:30",
-   "title": "gpt plus到期不准备续，这个送的business免费体验能开吗？"
   }
  ],
  "links": {
@@ -1695,6 +1695,9 @@
   "https://linux.do/t/topic/3400189": "1",
   "https://linux.do/t/topic/3400203": "1",
   "https://linux.do/t/topic/3400220": "1",
+  "https://linux.do/t/topic/3400306": "1",
+  "https://linux.do/t/topic/3400309": "1",
+  "https://linux.do/t/topic/3400317": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3845,6 +3848,7 @@
   "linux.do-最新:04c14b7c0f60": "GPT 要重置了，额度还没跑完的赶紧跑吧。",
   "linux.do-最新:053a936a7046": "求助，我自己搞了一个公益站的gpt free的池子",
   "linux.do-最新:05434f3e889c": "【开源】额度老不够，写了个插件让聪明模型当大脑，便宜模型去干执行",
+  "linux.do-最新:0566f07c9935": "O\\合并额度后还有没有增加额度的可能？",
   "linux.do-最新:05beacdb152d": "chatgpt免费试用一个月plus，付款失败",
   "linux.do-最新:05f7af77799e": "超算互联网deepseek 1毛得1亿token",
   "linux.do-最新:06a79437d88c": "GPT额度重置了（有个重置卡也要到期了）",
@@ -4127,6 +4131,7 @@
   "linux.do-最新:b80a31c4381b": "Pixel开的Pro会员 没有额度的限制？？",
   "linux.do-最新:b899bfdeef9f": "Claude 额度又暗砍了么",
   "linux.do-最新:b8b285355a19": "免费Token，无上限",
+  "linux.do-最新:b8f2fa3a7773": "grok bot免费14天兑换不了是为啥",
   "linux.do-最新:b8fd7340533e": "有木有白嫖小浣熊ds1214的佬友呀 降智严重呀",
   "linux.do-最新:b917f3507974": "muse疑似全面推送语音通话",
   "linux.do-最新:b918c3a902e5": "额度好迷啊codex",
@@ -4513,6 +4518,7 @@
   "linux.do-福利羊毛板块:bf3ad9ac348b": "Google给Scientist送了6个月Antigravity Ultra",
   "linux.do-福利羊毛板块:c182b5ad40f7": "新号福利奶茶",
   "linux.do-福利羊毛板块:c19dad5b59bd": "深夜福利2000刀key，可以用模型gpt",
+  "linux.do-福利羊毛板块:c29d7402a356": "Codex额度畅用体验卡是怎么做到0消耗的",
   "linux.do-福利羊毛板块:c3168f49c88f": "免费 API：Inferway 每天送 200 万 token",
   "linux.do-福利羊毛板块:c42de39ed72c": "【福利】动态流量用不完，给大家免费送点",
   "linux.do-福利羊毛板块:c4ede714bd0a": "美团小羊毛，等级不同领取的福利不同",
