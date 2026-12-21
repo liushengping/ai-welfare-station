@@ -287,10 +287,40 @@
    "id": "linux.do-福利羊毛板块:b853562a330f",
    "link": "https://linux.do/t/topic/3403542",
    "title": "炸崩了 GPT开源项目免费送6个月200刀Pro，真申请下来了"
+  },
+  {
+   "_age": 0.00761677792824074,
+   "ai": {
+    "amount": "免费游戏",
+    "deadline": "2026-12-23 00:00",
+    "start": null,
+    "urgent": null,
+    "value": null,
+    "vendor": "Epic"
+   },
+   "date": "Mon, 21 Dec 2026 16:38:32 +0000",
+   "date_str": "12-22 00:38",
+   "id": "小众软件论坛:8d108b68d8ac",
+   "link": "https://meta.appinn.net/t/topic/99504",
+   "title": "Epic 免费游戏 截止 2026-12-23 00:00"
   }
  ],
  "digest_date": "2026-12-21",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费游戏",
+    "deadline": "2026-12-23 00:00",
+    "start": null,
+    "urgent": null,
+    "value": null,
+    "vendor": "Epic"
+   },
+   "d": "12-22 00:38",
+   "link": "https://meta.appinn.net/t/topic/99504",
+   "t": "2026-12-21 16:51:04",
+   "title": "Epic 免费游戏 截止 2026-12-23 00:00"
+  },
   {
    "ai": {
     "amount": "200刀Pro 6个月",
@@ -1116,20 +1146,6 @@
    "link": "https://linux.do/t/topic/3391755",
    "t": "2026-12-19 12:31:48",
    "title": "【富可敌国】【LLMlux】12/19｜Gemini Helium、GPT-5.2 Codex 等上新，留 ID 送 3 元"
-  },
-  {
-   "ai": {
-    "amount": "Pro会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Pixel"
-   },
-   "d": "12-19 19:30",
-   "link": "https://linux.do/t/topic/3391499",
-   "t": "2026-12-19 11:32:38",
-   "title": "Pixel开的Pro会员 没有额度的限制？？"
   }
  ],
  "links": {
@@ -1985,6 +2001,7 @@
   "https://linux.do/t/topic/3403542": "1",
   "https://linux.do/t/topic/3403609": "1",
   "https://linux.do/t/topic/3403701": "1",
+  "https://linux.do/t/topic/3403854": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2229,6 +2246,7 @@
   "https://meta.appinn.net/t/topic/99463": "1",
   "https://meta.appinn.net/t/topic/99479": "1",
   "https://meta.appinn.net/t/topic/99496": "1",
+  "https://meta.appinn.net/t/topic/99504": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/business/customer-stories/qodo": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
@@ -4592,6 +4610,7 @@
   "linux.do-最新:f9256c1621dc": "之前咕咕嘎嘎土区20x的号陨落了，同一个号开正价，flow额度还会恢复吗",
   "linux.do-最新:f93193fc47a9": "WorkBuddy 美团优惠券是不是额度变低了",
   "linux.do-最新:fa66bb758712": "提问，银行、支付宝、信用卡等出的免息活动真香么？",
+  "linux.do-最新:fafde372b160": "gpt team的额度翻倍了吗？感觉很耐用",
   "linux.do-最新:fb1c1e85c841": "ChatGPT额度合并网页端和手机端是分开的吗🤔",
   "linux.do-最新:fb9593863353": "谷歌员工回应白嫖Gemini Ultra事件",
   "linux.do-最新:fd55264c2b27": "Mistral的反代消耗的是“Included API usage”了，即使创建的是Vibe API，也无法使用“Included Vibe usage”额度，后者只能在Vibe CLI/Desktop中使用",
@@ -5084,6 +5103,7 @@
   "小众软件论坛:8b2597644aec": "〖开发者自荐〗PicViewer：做游戏美术用的免费看图、参考板和截图贴图工具",
   "小众软件论坛:8bbafa1ebbe9": "微软为 Mac 推出 Process Explorer：比活动监视器更强大的进程管理工具",
   "小众软件论坛:8c30e88f5703": "烧窑前必备：免费在线陶艺计算工具 Ceramics Practice Alliance",
+  "小众软件论坛:8d108b68d8ac": "Epic 免费游戏 截止 2026-12-23 00:00",
   "小众软件论坛:8dbe31d2c295": "Epic 免费游戏 2026-11-13",
   "小众软件论坛:8f510a9e50e0": "腾讯专家招募：认证送100-300元-提现秒到账",
   "小众软件论坛:8f5e9c6da8b9": "轻档PDF：免费的在线 PDF 工具，支持页面替换、合并和中文 OCR",
