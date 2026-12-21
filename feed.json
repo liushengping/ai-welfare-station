@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "Holiday Sticker",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 1,
+    "vendor": "Claude"
+   },
+   "d": "12-22 07:16",
+   "link": "https://linux.do/t/topic/3404335",
+   "t": "2026-12-21 23:18:02",
+   "title": "隐藏福利？Claude 送 Holiday Sticker (只要订阅用户都有，包括试用）"
+  },
+  {
+   "ai": {
     "amount": "pro重置卡",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3393659",
    "t": "2026-12-20 02:05:30",
    "title": "Mixroute 薅羊毛：gpt-6-sol，$5 额度，普通邮箱即可注册"
-  },
-  {
-   "ai": {
-    "amount": "免费Token/额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "DeepSeek"
-   },
-   "d": "12-20 04:14",
-   "link": "https://linux.do/t/topic/3393302",
-   "t": "2026-12-19 20:50:18",
-   "title": "夜，越熬越晚，TOKEN是毒啊"
   }
  ]
 }

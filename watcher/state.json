@@ -351,10 +351,40 @@
    "id": "linux.do-最新:3a36d4e4fb70",
    "link": "https://linux.do/t/topic/3404294",
    "title": "claude 5.6上新送的pro重置卡 现在升级到max 还可以用不？"
+  },
+  {
+   "_age": 0.0005936150810185185,
+   "ai": {
+    "amount": "Holiday Sticker",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 1,
+    "vendor": "Claude"
+   },
+   "date": "Mon, 21 Dec 2026 23:16:44 +0000",
+   "date_str": "12-22 07:16",
+   "id": "linux.do-福利羊毛板块:b292a63802b9",
+   "link": "https://linux.do/t/topic/3404335",
+   "title": "隐藏福利？Claude 送 Holiday Sticker (只要订阅用户都有，包括试用）"
   }
  ],
  "digest_date": "2026-12-21",
  "feed": [
+  {
+   "ai": {
+    "amount": "Holiday Sticker",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 1,
+    "vendor": "Claude"
+   },
+   "d": "12-22 07:16",
+   "link": "https://linux.do/t/topic/3404335",
+   "t": "2026-12-21 23:18:02",
+   "title": "隐藏福利？Claude 送 Holiday Sticker (只要订阅用户都有，包括试用）"
+  },
   {
    "ai": {
     "amount": "pro重置卡",
@@ -1180,20 +1210,6 @@
    "link": "https://linux.do/t/topic/3393659",
    "t": "2026-12-20 02:05:30",
    "title": "Mixroute 薅羊毛：gpt-6-sol，$5 额度，普通邮箱即可注册"
-  },
-  {
-   "ai": {
-    "amount": "免费Token/额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "DeepSeek"
-   },
-   "d": "12-20 04:14",
-   "link": "https://linux.do/t/topic/3393302",
-   "t": "2026-12-19 20:50:18",
-   "title": "夜，越熬越晚，TOKEN是毒啊"
   }
  ],
  "links": {
@@ -2061,6 +2077,7 @@
   "https://linux.do/t/topic/3404282": "1",
   "https://linux.do/t/topic/3404283": "1",
   "https://linux.do/t/topic/3404294": "1",
+  "https://linux.do/t/topic/3404335": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4940,6 +4957,7 @@
   "linux.do-福利羊毛板块:aef92c8a3ec5": "七牛 云Conatus每天1亿token可以使用deepseek以及glm模型",
   "linux.do-福利羊毛板块:af854df84f52": "【RelayFor】6Luna不限量，不降汁免费压测",
   "linux.do-福利羊毛板块:b02bf935dcd2": "【RelayFor】我免费辣",
+  "linux.do-福利羊毛板块:b292a63802b9": "隐藏福利？Claude 送 Holiday Sticker (只要订阅用户都有，包括试用）",
   "linux.do-福利羊毛板块:b459c3ea1b0a": "chatgpt安装插件获得credit",
   "linux.do-福利羊毛板块:b5de7ffca769": "14号Free生图GPT （剩余1.5w+额度）",
   "linux.do-福利羊毛板块:b663eeaf7867": "中国移动羊毛",
