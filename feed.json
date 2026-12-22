@@ -2,6 +2,48 @@
  "items": [
   {
    "ai": {
+    "amount": "4核8G",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "InstaBox"
+   },
+   "d": "12-22 15:52",
+   "link": "https://linux.do/t/topic/3407592",
+   "t": "2026-12-22 07:53:47",
+   "title": "🔥白嫖 InstaBox 免费云电脑，4核8G不绑卡，亲测能用"
+  },
+  {
+   "ai": {
+    "amount": "额度翻倍",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "Claude"
+   },
+   "d": "12-22 15:38",
+   "link": "https://www.ithome.com/1/045/706.htm",
+   "t": "2026-12-22 07:53:47",
+   "title": "Claude 假期限时活动：额度翻倍、老用户重置卡 +1"
+  },
+  {
+   "ai": {
+    "amount": "30 刀试用套餐",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 70,
+    "vendor": "GLM、Kimi、DS、Claude"
+   },
+   "d": "12-22 15:41",
+   "link": "https://linux.do/t/topic/3407516",
+   "t": "2026-12-22 07:53:47",
+   "title": "【富可敌国】再抽 100 台服务器！回帖送 30 刀试用套餐，上回漏选「抽奖」，差点被老板一键蒸馏｜GLM、Kimi、DS、Claude 上新，DS 低至 0.35 倍率，长上下文不加价！"
+  },
+  {
+   "ai": {
     "amount": "三方额度",
     "deadline": "2027-01-01",
     "start": null,
@@ -797,48 +839,6 @@
    "link": "https://linux.do/t/topic/3398161",
    "t": "2026-12-21 03:40:02",
    "title": "12.21周一福利GPT生图2.6-2W张"
-  },
-  {
-   "ai": {
-    "amount": "体验卡",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "支付宝ai福利社"
-   },
-   "d": "12-21 08:42",
-   "link": "https://linux.do/t/topic/3398001",
-   "t": "2026-12-21 03:40:02",
-   "title": "支付宝ai福利社可以领体验卡"
-  },
-  {
-   "ai": {
-    "amount": "未说明",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Google"
-   },
-   "d": "12-21 00:59",
-   "link": "https://linux.do/t/topic/3397379",
-   "t": "2026-12-20 17:13:54",
-   "title": "反重力调用Gemini额度"
-  },
-  {
-   "ai": {
-    "amount": "3.5元",
-    "deadline": null,
-    "start": "2026-12-20 00:00",
-    "urgent": false,
-    "value": 80,
-    "vendor": "OpenLux"
-   },
-   "d": "12-21 00:38",
-   "link": "https://linux.do/t/topic/3397317",
-   "t": "2026-12-20 16:45:06",
-   "title": "【富可敌国】【OpenLux】12/20｜Gemini Helium、jev-1.16.0 等上新，留 ID 送 3.5 元"
   }
  ]
 }

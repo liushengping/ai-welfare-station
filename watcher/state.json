@@ -143,10 +143,68 @@
    "id": "linux.do-福利羊毛板块:5edd580bd8b5",
    "link": "https://linux.do/t/topic/3406795",
    "title": "【富可敌国】SoleAPI｜Claude 5.6 系列上线：Opus 5.6 / Sonnet 5.6 | 新人注册送 $5，回帖加群再送 $5"
+  },
+  {
+   "_age": 6.15851851851852e-05,
+   "ai": {
+    "amount": "4核8G",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "InstaBox"
+   },
+   "date": "Tue, 22 Dec 2026 07:52:31 +0000",
+   "date_str": "12-22 15:52",
+   "id": "linux.do-最新:4be077c4a179",
+   "link": "https://linux.do/t/topic/3407592",
+   "title": "🔥白嫖 InstaBox 免费云电脑，4核8G不绑卡，亲测能用"
   }
  ],
  "digest_date": "2026-12-22",
  "feed": [
+  {
+   "ai": {
+    "amount": "4核8G",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "InstaBox"
+   },
+   "d": "12-22 15:52",
+   "link": "https://linux.do/t/topic/3407592",
+   "t": "2026-12-22 07:53:47",
+   "title": "🔥白嫖 InstaBox 免费云电脑，4核8G不绑卡，亲测能用"
+  },
+  {
+   "ai": {
+    "amount": "额度翻倍",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "Claude"
+   },
+   "d": "12-22 15:38",
+   "link": "https://www.ithome.com/1/045/706.htm",
+   "t": "2026-12-22 07:53:47",
+   "title": "Claude 假期限时活动：额度翻倍、老用户重置卡 +1"
+  },
+  {
+   "ai": {
+    "amount": "30 刀试用套餐",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 70,
+    "vendor": "GLM、Kimi、DS、Claude"
+   },
+   "d": "12-22 15:41",
+   "link": "https://linux.do/t/topic/3407516",
+   "t": "2026-12-22 07:53:47",
+   "title": "【富可敌国】再抽 100 台服务器！回帖送 30 刀试用套餐，上回漏选「抽奖」，差点被老板一键蒸馏｜GLM、Kimi、DS、Claude 上新，DS 低至 0.35 倍率，长上下文不加价！"
+  },
   {
    "ai": {
     "amount": "三方额度",
@@ -944,48 +1002,6 @@
    "link": "https://linux.do/t/topic/3398161",
    "t": "2026-12-21 03:40:02",
    "title": "12.21周一福利GPT生图2.6-2W张"
-  },
-  {
-   "ai": {
-    "amount": "体验卡",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "支付宝ai福利社"
-   },
-   "d": "12-21 08:42",
-   "link": "https://linux.do/t/topic/3398001",
-   "t": "2026-12-21 03:40:02",
-   "title": "支付宝ai福利社可以领体验卡"
-  },
-  {
-   "ai": {
-    "amount": "未说明",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Google"
-   },
-   "d": "12-21 00:59",
-   "link": "https://linux.do/t/topic/3397379",
-   "t": "2026-12-20 17:13:54",
-   "title": "反重力调用Gemini额度"
-  },
-  {
-   "ai": {
-    "amount": "3.5元",
-    "deadline": null,
-    "start": "2026-12-20 00:00",
-    "urgent": false,
-    "value": 80,
-    "vendor": "OpenLux"
-   },
-   "d": "12-21 00:38",
-   "link": "https://linux.do/t/topic/3397317",
-   "t": "2026-12-20 16:45:06",
-   "title": "【富可敌国】【OpenLux】12/20｜Gemini Helium、jev-1.16.0 等上新，留 ID 送 3.5 元"
   }
  ],
  "links": {
@@ -1894,6 +1910,12 @@
   "https://linux.do/t/topic/3407396": "1",
   "https://linux.do/t/topic/3407419": "1",
   "https://linux.do/t/topic/3407453": "1",
+  "https://linux.do/t/topic/3407500": "1",
+  "https://linux.do/t/topic/3407516": "1",
+  "https://linux.do/t/topic/3407535": "1",
+  "https://linux.do/t/topic/3407559": "1",
+  "https://linux.do/t/topic/3407569": "1",
+  "https://linux.do/t/topic/3407592": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3088,6 +3110,7 @@
   "https://www.ithome.com/1/045/550.htm": "1",
   "https://www.ithome.com/1/045/557.htm": "1",
   "https://www.ithome.com/1/045/650.htm": "1",
+  "https://www.ithome.com/1/045/706.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3460,6 +3483,7 @@
   "IT之家:5eda91d18977": "微软推送 Win11 26H1 九月可选更新：任务栏可四边贴靠 / 开始菜单支持“小”尺寸",
   "IT之家:5f037c6c4505": "数据中心反对声浪席卷欧洲各地，抗议活动接连不断",
   "IT之家:5f0bc07d1f9e": "Epic 游戏商城 2026 圣诞 15 连送第一弹：《碧海黑帆》豪华版免费领",
+  "IT之家:5f632e7e9eca": "Claude 假期限时活动：额度翻倍、老用户重置卡 +1",
   "IT之家:5fdb1516ad77": "街电推出 55W 挂包充电宝：2C 设计、10000mAh 电芯，273 元赠“一年共享移动电源免费使用权益”",
   "IT之家:6026ef9b1af5": "微软推送更新修复 Excel 2016 复制 / 粘贴功能失效问题",
   "IT之家:606f3bad322e": "IT早报 1020：苹果官宣 10 月 29 日举行特别活动；特斯拉官方声明“没有速成车”；小米行政豪华旗舰 SU9 LUX 商标首曝；豆包辟谣国内超一半算力在造爽剧...",
@@ -4205,6 +4229,7 @@
   "linux.do-最新:457dee01ff73": "现在Gemini 还有什么优惠或者羊毛渠道吗",
   "linux.do-最新:46272944968a": "现在dot还是无限额度吗？子代理扣的不会是账号codex额度吧？",
   "linux.do-最新:47ad43dd0a69": "Ollama cloud老套餐额度估计",
+  "linux.do-最新:47b532a98306": "怪不得KIMI昨晚重置额度了，今天加了月限额",
   "linux.do-最新:47ea80c387fa": "建议所有自费 Token 上班的 AI 严格遵守",
   "linux.do-最新:4863c14b4e9d": "现在还有team免费5席位么",
   "linux.do-最新:494ca2abc374": "我注册了muse，谁给我送10亿token",
@@ -4214,6 +4239,7 @@
   "linux.do-最新:4b9065913ef2": "如何利用多余的token让好兄弟爱上你",
   "linux.do-最新:4badeeea9b1a": "codex额度合并之后对话框变了",
   "linux.do-最新:4bdb54d25e62": "为什么 Meta IP 被送中，Muse 照常能使用？",
+  "linux.do-最新:4be077c4a179": "🔥白嫖 InstaBox 免费云电脑，4核8G不绑卡，亲测能用",
   "linux.do-最新:4d5a4d6eeecf": "【水】mistral刚才开了2席位的team，50刀，里面vibe额度是600刀，api额度60刀，应该是两人共有这么多，我的评价是不如两个pro 额度一样 还更便宜，只许30刀",
   "linux.do-最新:4d95215aa581": "Gemini team标准版额度刷新到底是像个人订阅那样使用后开始倒计时七天还是用完冷却七天",
   "linux.do-最新:4e2f2325bc23": "羊毛咕咕嘎嘎战报小结",
@@ -4336,6 +4362,7 @@
   "linux.do-最新:951dc6945abf": "免费帮佬们消耗GPT额度",
   "linux.do-最新:952f8b1ee9d2": "Codex 一天25亿Token ，感谢重置",
   "linux.do-最新:95e52e14f363": "开源推广发帖模板-Codex Usage：纯本地、单文件的 Codex Token 用量与 API 等价成本分析仪表盘（支持 Win / Mac / Linux）",
+  "linux.do-最新:961c3951cdbe": "请教各位佬，订阅周额度剩一点点都怎么处理的？",
   "linux.do-最新:971d9cab0ccb": "credit登录提示服务器错误，为哈啊",
   "linux.do-最新:978e6fd802fc": "急，很急，免费 GPT Pro 就差一步",
   "linux.do-最新:98e1b602261d": "Claude 合作超半年送两次fable重置",
@@ -4373,6 +4400,7 @@
   "linux.do-最新:a8647559e1e2": "收到了oai的调查问卷，狠狠批判额度合并",
   "linux.do-最新:a8e5a9ea8ba4": "TEAM Premium 到底有多少额度？",
   "linux.do-最新:aa204b3ec19f": "给claude送钱，和玩游戏喜欢开挂，是不是一个心理？",
+  "linux.do-最新:aa40684a0e87": "Orca的token问题",
   "linux.do-最新:abb6c8547104": "分享一个自建网关！可以给你的小伙伴们分发你的订阅用不完的额度！",
   "linux.do-最新:abff696d1e16": "免费域名搞定，还是MUSE靠谱啊 ，我正式宣布破了甲的MUSE无敌！！！",
   "linux.do-最新:ac9d8645b8c7": "新免费api logo征集",
@@ -4482,6 +4510,7 @@
   "linux.do-最新:d525040f874d": "话说有佬知道谷歌黑五当天的活动是啥么",
   "linux.do-最新:d5996e5726e7": "Anthropic赠送Claude小螃蟹贴纸",
   "linux.do-最新:d5ad0f64ae22": "token用不完了，有没有推荐的项目",
+  "linux.do-最新:d5e3b11f8acb": "codex 额度这么少？",
   "linux.do-最新:d6e399d2c29e": "我发现workbuddy也送了个云主机",
   "linux.do-最新:d86daeb03539": "巧了.刚蹬完俩号.谷歌突然把所有额度全重置了",
   "linux.do-最新:d9d29f67265e": "【开源推广】Ramo（千枝）v0.16：纯 Rust 免费开源 Xmind 替代品，实测打开 .xmind 快 8 倍（0.31s vs 2.56s）",
@@ -4662,6 +4691,7 @@
   "linux.do-福利羊毛板块:42b8d3f7a6c9": "不限额度deepseek v4.1 flash，已叠加破甲提示词，速蹬！",
   "linux.do-福利羊毛板块:4375320ab99f": "【自研 iOS 骑行 App 福利】骑万里上线「实拍图定制 3D 爱车精模」，送 500 次 0 元兑换码（原价 ¥28，直领）",
   "linux.do-福利羊毛板块:440f1f0e2dab": "【富可敌国】【LLMlux】11/29｜Gemini 4 Neon、Gemini 3.8 Flash等上新，留 ID 送 3 元",
+  "linux.do-福利羊毛板块:4440a04cd269": "【富可敌国】再抽 100 台服务器！回帖送 30 刀试用套餐，上回漏选「抽奖」，差点被老板一键蒸馏｜GLM、Kimi、DS、Claude 上新，DS 低至 0.35 倍率，长上下文不加价！",
   "linux.do-福利羊毛板块:462c12af6edc": "免费发放100000张！苏州NFC交通卡可领5折叠加券",
   "linux.do-福利羊毛板块:471ca3630fbd": "亚美尼亚 税号 非居民 可邮件 免费申请",
   "linux.do-福利羊毛板块:47c2aa54c8a8": "豆包教师免费套餐可薅",
