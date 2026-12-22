@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "ChatGPT Business兑换",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "HubSpot"
+   },
+   "d": "12-22 09:16",
+   "link": "https://linux.do/t/topic/3404650",
+   "t": "2026-12-22 01:28:17",
+   "title": "12team暂时拉闸，hubspot新公告：部分通过“AI 增长套餐”促销活动注册的客户尚未收到 ChatGPT Business 的兑换邮件"
+  },
+  {
+   "ai": {
+    "amount": "小礼品",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 30,
+    "vendor": "A\\"
+   },
+   "d": "12-22 09:25",
+   "link": "https://linux.do/t/topic/3404708",
+   "t": "2026-12-22 01:28:17",
+   "title": "A\\ 送的小礼品可以领嘛？今天一大早起来看到 A\\有一个 letter，尿吓出来两滴"
+  },
+  {
+   "ai": {
     "amount": "贴纸+2倍用量重置",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3395065",
    "t": "2026-12-20 08:10:19",
    "title": "周日福利-gpt-image生图站发几个注册码"
-  },
-  {
-   "ai": {
-    "amount": "100 LDC",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "Google Gemini"
-   },
-   "d": "12-20 15:27",
-   "link": "https://linux.do/t/topic/3394945",
-   "t": "2026-12-20 07:41:06",
-   "title": "Gemini team standard额度问题【解决方案奖励100LDC】"
-  },
-  {
-   "ai": {
-    "amount": "Agent SaaS 模版",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "cloudflare"
-   },
-   "d": "12-20 14:26",
-   "link": "https://linux.do/t/topic/3394670",
-   "t": "2026-12-20 06:41:56",
-   "title": "【展示】cloudflare-saas-stack 这个免费Agent SaaS 模版怎样用 - 我制作一个应用看看"
   }
  ]
 }
