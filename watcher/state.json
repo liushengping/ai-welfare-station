@@ -287,10 +287,70 @@
    "id": "linux.do-最新:e439e9257ed5",
    "link": "https://linux.do/t/topic/3410345",
    "title": "Google Gemini 客户端的额度是真多"
+  },
+  {
+   "_age": 0.0016097666203703702,
+   "ai": {
+    "amount": "1年GPT Team",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Hubspot"
+   },
+   "date": "Tue, 22 Dec 2026 16:17:49 +0000",
+   "date_str": "12-23 00:17",
+   "id": "linux.do-最新:2fa0d13677e0",
+   "link": "https://linux.do/t/topic/3410768",
+   "title": "Hubspot主动退款，相当于白嫖一年GPT team"
+  },
+  {
+   "_age": 0.005822730127314815,
+   "ai": {
+    "amount": "Gemini Team",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Google"
+   },
+   "date": "Tue, 22 Dec 2026 16:11:45 +0000",
+   "date_str": "12-23 00:11",
+   "id": "linux.do-最新:67a989146152",
+   "link": "https://linux.do/t/topic/3410743",
+   "title": "薅gemini team羊毛的佬，有收到google payments邮件吗？【需要采取行动：请登录您的账号并采取行动】"
   }
  ],
  "digest_date": "2026-12-22",
  "feed": [
+  {
+   "ai": {
+    "amount": "1年GPT Team",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Hubspot"
+   },
+   "d": "12-23 00:17",
+   "link": "https://linux.do/t/topic/3410768",
+   "t": "2026-12-22 16:20:48",
+   "title": "Hubspot主动退款，相当于白嫖一年GPT team"
+  },
+  {
+   "ai": {
+    "amount": "Gemini Team",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Google"
+   },
+   "d": "12-23 00:11",
+   "link": "https://linux.do/t/topic/3410743",
+   "t": "2026-12-22 16:20:48",
+   "title": "薅gemini team羊毛的佬，有收到google payments邮件吗？【需要采取行动：请登录您的账号并采取行动】"
+  },
   {
    "ai": {
     "amount": "额度很多",
@@ -1102,34 +1162,6 @@
    "link": "https://linux.do/t/topic/3401006",
    "t": "2026-12-21 08:18:47",
    "title": "免费用 Opus5.5（大概）"
-  },
-  {
-   "ai": {
-    "amount": "云端 Remote Agents",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "Google Antigravity"
-   },
-   "d": "12-21 16:12",
-   "link": "https://linux.do/t/topic/3401068",
-   "t": "2026-12-21 08:18:47",
-   "title": "Google Antigravity 免费版也开放云端 Remote Agents 了，合上电脑也能挂着跑"
-  },
-  {
-   "ai": {
-    "amount": "token 优惠",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "学生"
-   },
-   "d": "12-21 16:11",
-   "link": "https://linux.do/t/topic/3401058",
-   "t": "2026-12-21 08:18:47",
-   "title": "年底前检查一下学生的 token 优惠有没有领"
   }
  ],
  "links": {
@@ -2082,6 +2114,8 @@
   "https://linux.do/t/topic/3410345": "1",
   "https://linux.do/t/topic/3410510": "1",
   "https://linux.do/t/topic/3410692": "1",
+  "https://linux.do/t/topic/3410743": "1",
+  "https://linux.do/t/topic/3410768": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4371,6 +4405,7 @@
   "linux.do-最新:2e7bad26f6c1": "体感 google 绝对降额度了",
   "linux.do-最新:2eac5d08dff6": "白嫖的azure这个每日花费正常吗",
   "linux.do-最新:2f3f914f0a3d": "刚刚注册了一个免费域名..",
+  "linux.do-最新:2fa0d13677e0": "Hubspot主动退款，相当于白嫖一年GPT team",
   "linux.do-最新:300663581b0f": "gemini 圣诞节会有活动吗",
   "linux.do-最新:30730922bfbd": "CHATGPT Work 和 Codex 额度还有没合并的嘛？",
   "linux.do-最新:30ceb5d694bb": "限时的小鸡都可以干嘛？",
@@ -4468,6 +4503,7 @@
   "linux.do-最新:64d14d9ff8a1": "Gemini 圣诞还会有优惠活动吗?",
   "linux.do-最新:65356cf4fd50": "最近用gpt做了个微信小程序，额度完全不够用啊！",
   "linux.do-最新:66bee824cc15": "阿斯加特内存能个人送保吗",
+  "linux.do-最新:67a989146152": "薅gemini team羊毛的佬，有收到google payments邮件吗？【需要采取行动：请登录您的账号并采取行动】",
   "linux.do-最新:67ed15b20cff": "马斯克获股份禁售限制豁免，将送持有“特朗普账户”的符合条件儿童每人一股 SpaceX 股票",
   "linux.do-最新:68ba146ed415": "gpt pro100x送的100刀要不要领？会不会封号",
   "linux.do-最新:68e87d936629": "【纯水 娱乐】tibo合并额度的真相找到了！",

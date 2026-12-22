@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "1年GPT Team",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Hubspot"
+   },
+   "d": "12-23 00:17",
+   "link": "https://linux.do/t/topic/3410768",
+   "t": "2026-12-22 16:20:48",
+   "title": "Hubspot主动退款，相当于白嫖一年GPT team"
+  },
+  {
+   "ai": {
+    "amount": "Gemini Team",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Google"
+   },
+   "d": "12-23 00:11",
+   "link": "https://linux.do/t/topic/3410743",
+   "t": "2026-12-22 16:20:48",
+   "title": "薅gemini team羊毛的佬，有收到google payments邮件吗？【需要采取行动：请登录您的账号并采取行动】"
+  },
+  {
+   "ai": {
     "amount": "额度很多",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3401006",
    "t": "2026-12-21 08:18:47",
    "title": "免费用 Opus5.5（大概）"
-  },
-  {
-   "ai": {
-    "amount": "云端 Remote Agents",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "Google Antigravity"
-   },
-   "d": "12-21 16:12",
-   "link": "https://linux.do/t/topic/3401068",
-   "t": "2026-12-21 08:18:47",
-   "title": "Google Antigravity 免费版也开放云端 Remote Agents 了，合上电脑也能挂着跑"
-  },
-  {
-   "ai": {
-    "amount": "token 优惠",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "学生"
-   },
-   "d": "12-21 16:11",
-   "link": "https://linux.do/t/topic/3401058",
-   "t": "2026-12-21 08:18:47",
-   "title": "年底前检查一下学生的 token 优惠有没有领"
   }
  ]
 }
