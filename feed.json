@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "新人$5+回帖$5",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "SoleAPI"
+   },
+   "d": "12-22 14:15",
+   "link": "https://linux.do/t/topic/3406795",
+   "t": "2026-12-22 06:25:29",
+   "title": "【富可敌国】SoleAPI｜Claude 5.6 系列上线：Opus 5.6 / Sonnet 5.6 | 新人注册送 $5，回帖加群再送 $5"
+  },
+  {
+   "ai": {
     "amount": "圣诞福利",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3397204",
    "t": "2026-12-20 16:15:04",
    "title": "无限次数白嫖gpt-image2.6以及低价seedance2.0和高质量minimax-h3"
-  },
-  {
-   "ai": {
-    "amount": "15刀额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 15,
-    "vendor": "ollma"
-   },
-   "d": "12-20 22:33",
-   "link": "https://linux.do/t/topic/3396817",
-   "t": "2026-12-20 14:45:17",
-   "title": "ollma 59刀额度 15刀"
   }
  ]
 }

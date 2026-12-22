@@ -127,10 +127,40 @@
    "id": "linux.do-福利羊毛板块:4dabe92b014a",
    "link": "https://linux.do/t/topic/3406670",
    "title": "Kiro圣诞福利"
+  },
+  {
+   "_age": 0.006056966481481482,
+   "ai": {
+    "amount": "新人$5+回帖$5",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "SoleAPI"
+   },
+   "date": "Tue, 22 Dec 2026 06:15:56 +0000",
+   "date_str": "12-22 14:15",
+   "id": "linux.do-福利羊毛板块:5edd580bd8b5",
+   "link": "https://linux.do/t/topic/3406795",
+   "title": "【富可敌国】SoleAPI｜Claude 5.6 系列上线：Opus 5.6 / Sonnet 5.6 | 新人注册送 $5，回帖加群再送 $5"
   }
  ],
  "digest_date": "2026-12-22",
  "feed": [
+  {
+   "ai": {
+    "amount": "新人$5+回帖$5",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "SoleAPI"
+   },
+   "d": "12-22 14:15",
+   "link": "https://linux.do/t/topic/3406795",
+   "t": "2026-12-22 06:25:29",
+   "title": "【富可敌国】SoleAPI｜Claude 5.6 系列上线：Opus 5.6 / Sonnet 5.6 | 新人注册送 $5，回帖加群再送 $5"
+  },
   {
    "ai": {
     "amount": "圣诞福利",
@@ -956,20 +986,6 @@
    "link": "https://linux.do/t/topic/3397204",
    "t": "2026-12-20 16:15:04",
    "title": "无限次数白嫖gpt-image2.6以及低价seedance2.0和高质量minimax-h3"
-  },
-  {
-   "ai": {
-    "amount": "15刀额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 15,
-    "vendor": "ollma"
-   },
-   "d": "12-20 22:33",
-   "link": "https://linux.do/t/topic/3396817",
-   "t": "2026-12-20 14:45:17",
-   "title": "ollma 59刀额度 15刀"
   }
  ],
  "links": {
@@ -1868,6 +1884,7 @@
   "https://linux.do/t/topic/3406670": "1",
   "https://linux.do/t/topic/3406713": "1",
   "https://linux.do/t/topic/3406716": "1",
+  "https://linux.do/t/topic/3406795": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4666,6 +4683,7 @@
   "linux.do-福利羊毛板块:59af891fe599": "蚂蚁maas注册送积分谁有邀请码给一个",
   "linux.do-福利羊毛板块:5a1bef9c701f": "我的极品muse号的2fa丢了，我决定送给佬友30个muse1B账号😫",
   "linux.do-福利羊毛板块:5e8177874bdd": "京东余额羊毛",
+  "linux.do-福利羊毛板块:5edd580bd8b5": "【富可敌国】SoleAPI｜Claude 5.6 系列上线：Opus 5.6 / Sonnet 5.6 | 新人注册送 $5，回帖加群再送 $5",
   "linux.do-福利羊毛板块:5f6cac5d99ca": "免费一级域名一年",
   "linux.do-福利羊毛板块:622bb00fc654": "【富可敌国】【流光AI】11/13｜Kling V4 Flash、Gemini 4 Carbon 等上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:62589afd374e": "Devin max 轮椅攻略，按顺序来就可以领取到1个月max会员",
