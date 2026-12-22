@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费一个月Plus会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "ChatGPT"
+   },
+   "d": "12-23 00:21",
+   "link": "https://linux.do/t/topic/3410782",
+   "t": "2026-12-22 16:35:16",
+   "title": "救助geeksforgeeks联合chapgpt看90分钟直播领的免费一个月plus付款未或批准"
+  },
+  {
+   "ai": {
     "amount": "1年GPT Team",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3401136",
    "t": "2026-12-21 08:34:32",
    "title": "【开源推广】Ramo（千枝）v0.16：纯 Rust 免费开源 Xmind 替代品，实测打开 .xmind 快 8 倍（0.31s vs 2.56s）"
-  },
-  {
-   "ai": {
-    "amount": "Opus5.5",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Opus"
-   },
-   "d": "12-21 16:06",
-   "link": "https://linux.do/t/topic/3401006",
-   "t": "2026-12-21 08:18:47",
-   "title": "免费用 Opus5.5（大概）"
   }
  ]
 }

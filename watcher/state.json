@@ -319,10 +319,40 @@
    "id": "linux.do-最新:67a989146152",
    "link": "https://linux.do/t/topic/3410743",
    "title": "薅gemini team羊毛的佬，有收到google payments邮件吗？【需要采取行动：请登录您的账号并采取行动】"
+  },
+  {
+   "_age": 0.009602706712962962,
+   "ai": {
+    "amount": "免费一个月Plus会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "ChatGPT"
+   },
+   "date": "Tue, 22 Dec 2026 16:21:02 +0000",
+   "date_str": "12-23 00:21",
+   "id": "linux.do-福利羊毛板块:a1a51fc8d597",
+   "link": "https://linux.do/t/topic/3410782",
+   "title": "救助geeksforgeeks联合chapgpt看90分钟直播领的免费一个月plus付款未或批准"
   }
  ],
  "digest_date": "2026-12-22",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费一个月Plus会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "ChatGPT"
+   },
+   "d": "12-23 00:21",
+   "link": "https://linux.do/t/topic/3410782",
+   "t": "2026-12-22 16:35:16",
+   "title": "救助geeksforgeeks联合chapgpt看90分钟直播领的免费一个月plus付款未或批准"
+  },
   {
    "ai": {
     "amount": "1年GPT Team",
@@ -1148,20 +1178,6 @@
    "link": "https://linux.do/t/topic/3401136",
    "t": "2026-12-21 08:34:32",
    "title": "【开源推广】Ramo（千枝）v0.16：纯 Rust 免费开源 Xmind 替代品，实测打开 .xmind 快 8 倍（0.31s vs 2.56s）"
-  },
-  {
-   "ai": {
-    "amount": "Opus5.5",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Opus"
-   },
-   "d": "12-21 16:06",
-   "link": "https://linux.do/t/topic/3401006",
-   "t": "2026-12-21 08:18:47",
-   "title": "免费用 Opus5.5（大概）"
   }
  ],
  "links": {
@@ -2116,6 +2132,9 @@
   "https://linux.do/t/topic/3410692": "1",
   "https://linux.do/t/topic/3410743": "1",
   "https://linux.do/t/topic/3410768": "1",
+  "https://linux.do/t/topic/3410782": "1",
+  "https://linux.do/t/topic/3410784": "1",
+  "https://linux.do/t/topic/3410799": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4301,6 +4320,7 @@
   "TG-白嫖分享社:f2c19d605adc": "墨理破解软件免费翻墙节点分享社",
   "TG-白嫖分享社:f579f817b3bc": "白嫖小仓库 丨 抽奖福利之家",
   "TG-白嫖分享社:fae69226b53a": "[GIF] 🤖 Filee — 免费开源的全能文件格式转换器",
+  "linux.do-最新:006d6eff33e7": "HubSpot已退款，已订阅gpt 无影响，为错误活动，实则为0刀team",
   "linux.do-最新:00b034809611": "圣诞节Gemini Pro会有活动吗？",
   "linux.do-最新:017134b825cd": "team和plus额度差了三倍嘛？",
   "linux.do-最新:0191b95086c6": "Gemini3.8Flash每周7亿Token，100刀，大善人又回来了！",
@@ -5074,6 +5094,7 @@
   "linux.do-福利羊毛板块:9ecda7f2a25d": "【富可敌国】daNew ai 上线daNew中转，gpt、claude、gemini一应俱全，评论区回复ID，即可送5$，gpt最低0.06",
   "linux.do-福利羊毛板块:9fb014d545b5": "【RelayRouter】claude-opus-5-6 / claude-sonnet-5-6 重磅上新，最高优惠 82%｜留 ID 送最高价值 50 元额度｜Seedance 2.6 同步上线",
   "linux.do-福利羊毛板块:a0336cd28783": "ChatGPT Business 12 months free 用Muse绑bybit秒过",
+  "linux.do-福利羊毛板块:a1a51fc8d597": "救助geeksforgeeks联合chapgpt看90分钟直播领的免费一个月plus付款未或批准",
   "linux.do-福利羊毛板块:a21e0f132441": "（已送出）有个家宽还有10来G流量，来个佬友帮测试下问题",
   "linux.do-福利羊毛板块:a2348d8e075e": "谁闲着呢？快来帮我用用我的TOKEN，就到今天16:30到期，不到一小时到期还有80%没用，快一点用",
   "linux.do-福利羊毛板块:a2bfff8c6f55": "【LV中转】双十一福利接着来：充值 8.8 折，GPT（不降智）0.08，免费额度也能领！",
@@ -5103,6 +5124,7 @@
   "linux.do-福利羊毛板块:b663eeaf7867": "中国移动羊毛",
   "linux.do-福利羊毛板块:b6bcfcc93832": "中国移动羊毛,年度通信人设福利,至少5张流量或者话费卷,什么卷都有,看运气了",
   "linux.do-福利羊毛板块:b6c50f9029fb": "亲测到手：参加一场直播，白嫖 1 个月 ChatGPT Plus（GeeksforGeeks × OpenAI）",
+  "linux.do-福利羊毛板块:b6f944227bc7": "Epic2026 假日特卖连送第七款神秘游戏《抓抓地牢》",
   "linux.do-福利羊毛板块:b7ebe5ef9d90": "【富可敌国】CUN.AI 【限量200份｜首充低至3.55折】实充 $119 拿下 GPT‑6 / Claude Fable 5.1 的 $335 额度！新用户注册就送5.8刀！内附300张兑换码",
   "linux.do-福利羊毛板块:b853562a330f": "炸崩了 GPT开源项目免费送6个月200刀Pro，真申请下来了",
   "linux.do-福利羊毛板块:b86ccfe5dd8d": "cloudflare支持部署更大的 Worker——免费和付费方案均支持高达 64 MiB 的容量。",
