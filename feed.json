@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "圣诞福利",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Kiro"
+   },
+   "d": "12-22 14:00",
+   "link": "https://linux.do/t/topic/3406670",
+   "t": "2026-12-22 06:10:35",
+   "title": "Kiro圣诞福利"
+  },
+  {
+   "ai": {
     "amount": "一年 AI 会员",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3396817",
    "t": "2026-12-20 14:45:17",
    "title": "ollma 59刀额度 15刀"
-  },
-  {
-   "ai": {
-    "amount": "免费重置额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "Grok Bot"
-   },
-   "d": "12-20 22:36",
-   "link": "https://linux.do/t/topic/3396827",
-   "t": "2026-12-20 14:45:17",
-   "title": "Grok Bot 周额度打满了？别升级，免费重置成功"
   }
  ]
 }
