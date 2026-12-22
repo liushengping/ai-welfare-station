@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "三方额度",
+    "deadline": "2027-01-01",
+    "start": null,
+    "urgent": true,
+    "value": 0,
+    "vendor": "cursor"
+   },
+   "d": "12-22 15:18",
+   "link": "https://linux.do/t/topic/3407336",
+   "t": "2026-12-22 07:23:50",
+   "title": "cursor 送三方额度了，1月1日到期，有开grok会员的抓紧蹬opus5.6"
+  },
+  {
+   "ai": {
     "amount": "50元额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3397317",
    "t": "2026-12-20 16:45:06",
    "title": "【富可敌国】【OpenLux】12/20｜Gemini Helium、jev-1.16.0 等上新，留 ID 送 3.5 元"
-  },
-  {
-   "ai": {
-    "amount": "1000免费额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Adaption Labs"
-   },
-   "d": "12-21 00:23",
-   "link": "https://linux.do/t/topic/3397273",
-   "t": "2026-12-20 16:30:05",
-   "title": "发现一个新平台 Adaption Labs，提供 1000 免费额度，可白嫖 DeepSeek 和 Qwen"
   }
  ]
 }

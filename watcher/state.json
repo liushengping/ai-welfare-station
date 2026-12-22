@@ -149,6 +149,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "三方额度",
+    "deadline": "2027-01-01",
+    "start": null,
+    "urgent": true,
+    "value": 0,
+    "vendor": "cursor"
+   },
+   "d": "12-22 15:18",
+   "link": "https://linux.do/t/topic/3407336",
+   "t": "2026-12-22 07:23:50",
+   "title": "cursor 送三方额度了，1月1日到期，有开grok会员的抓紧蹬opus5.6"
+  },
+  {
+   "ai": {
     "amount": "50元额度",
     "deadline": null,
     "start": null,
@@ -972,20 +986,6 @@
    "link": "https://linux.do/t/topic/3397317",
    "t": "2026-12-20 16:45:06",
    "title": "【富可敌国】【OpenLux】12/20｜Gemini Helium、jev-1.16.0 等上新，留 ID 送 3.5 元"
-  },
-  {
-   "ai": {
-    "amount": "1000免费额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Adaption Labs"
-   },
-   "d": "12-21 00:23",
-   "link": "https://linux.do/t/topic/3397273",
-   "t": "2026-12-20 16:30:05",
-   "title": "发现一个新平台 Adaption Labs，提供 1000 免费额度，可白嫖 DeepSeek 和 Qwen"
   }
  ],
  "links": {
@@ -1889,6 +1889,8 @@
   "https://linux.do/t/topic/3407082": "1",
   "https://linux.do/t/topic/3407088": "1",
   "https://linux.do/t/topic/3407160": "1",
+  "https://linux.do/t/topic/3407227": "1",
+  "https://linux.do/t/topic/3407336": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3081,6 +3083,7 @@
   "https://www.ithome.com/1/045/534.htm": "1",
   "https://www.ithome.com/1/045/545.htm": "1",
   "https://www.ithome.com/1/045/550.htm": "1",
+  "https://www.ithome.com/1/045/557.htm": "1",
   "https://www.ithome.com/1/045/650.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
@@ -3810,6 +3813,7 @@
   "IT之家:c31132a67539": "全新领克 20 上市 1 小时大定突破 14663 台，限时专享价 11.88 万元起",
   "IT之家:c3d3e5be4841": "微软为 Surface Laptop Ultra 笔记本推送固件更新，修复意外重启问题",
   "IT之家:c3e851499c51": "尽管部分官员抗议，R 星《GTA 6》迈阿密营销活动持续加码",
+  "IT之家:c46df7d5a25b": "(更新：活动已结束) 苹果 Apple 账户充值立享 10% 额外奖励，最高可充 1000 元",
   "IT之家:c4c07c3bc421": "2026 款零跑 C 系列 OTA 推送：激光雷达车型支持车位到车位辅助驾驶等",
   "IT之家:c4c731340ac2": "《巫师 3：狂猎 — 重制版》游戏今日上线，原版玩家可免费升级",
   "IT之家:c4e84cfff489": "全球首个：联想为部分 Win11 商用电脑预装 OpenAI ChatGPT，企业登录最高可领 100 美元优惠额度",
@@ -4142,6 +4146,7 @@
   "linux.do-最新:2235e7f4c4ff": "我用colab额度生成了更高清的奶蛙艺术",
   "linux.do-最新:22e960bd1462": "【开源推广】我把 Skydive 逆向了并开源了，直接使用 GPT 的订阅额度",
   "linux.do-最新:24145691b6bc": "请求一下各位GEMINI指挥GPT的时候，GEMINI没额度了怎么办？",
+  "linux.do-最新:25e00da15c7b": "cursor 送三方额度了，1月1日到期，有开grok会员的抓紧蹬opus5.6",
   "linux.do-最新:261c429677f7": "有没有感觉gpt合并额度只会更加不耐用了",
   "linux.do-最新:264629616688": "感觉gemini的pro额度比gpt plus要少好多啊",
   "linux.do-最新:270bc5f51f28": "gpt发放100刀的api额度",
@@ -4328,6 +4333,7 @@
   "linux.do-最新:952f8b1ee9d2": "Codex 一天25亿Token ，感谢重置",
   "linux.do-最新:95e52e14f363": "开源推广发帖模板-Codex Usage：纯本地、单文件的 Codex Token 用量与 API 等价成本分析仪表盘（支持 Win / Mac / Linux）",
   "linux.do-最新:971d9cab0ccb": "credit登录提示服务器错误，为哈啊",
+  "linux.do-最新:978e6fd802fc": "急，很急，免费 GPT Pro 就差一步",
   "linux.do-最新:98e1b602261d": "Claude 合作超半年送两次fable重置",
   "linux.do-最新:98ead4f7b4b2": "GPT 免费账号的修图效果也还行",
   "linux.do-最新:9976191d3180": "gemini team额度查询",
