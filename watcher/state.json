@@ -207,10 +207,40 @@
    "id": "linux.do-福利羊毛板块:7120260fb7be",
    "link": "https://linux.do/t/topic/3408534",
    "title": "免费的grok bot"
+  },
+  {
+   "_age": 0.0060064988194444445,
+   "ai": {
+    "amount": "Premium会员一个月",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Grok"
+   },
+   "date": "Tue, 22 Dec 2026 10:27:40 +0000",
+   "date_str": "12-22 18:27",
+   "id": "linux.do-福利羊毛板块:4317875bce7e",
+   "link": "https://linux.do/t/topic/3408781",
+   "title": "免费Grok Premium会员一个月"
   }
  ],
  "digest_date": "2026-12-22",
  "feed": [
+  {
+   "ai": {
+    "amount": "Premium会员一个月",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Grok"
+   },
+   "d": "12-22 18:27",
+   "link": "https://linux.do/t/topic/3408781",
+   "t": "2026-12-22 10:37:21",
+   "title": "免费Grok Premium会员一个月"
+  },
   {
    "ai": {
     "amount": "免费额度",
@@ -1036,20 +1066,6 @@
    "link": "https://linux.do/t/topic/3399897",
    "t": "2026-12-21 05:52:11",
    "title": "【圣诞节活动】ChatGPT Business 买一送一，12月31日截止"
-  },
-  {
-   "ai": {
-    "amount": "20字内",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 1,
-    "vendor": "Token Harbor"
-   },
-   "d": "12-21 13:27",
-   "link": "https://linux.do/t/topic/3399804",
-   "t": "2026-12-21 05:37:07",
-   "title": "Token Harbor试试水"
   }
  ],
  "links": {
@@ -1979,6 +1995,10 @@
   "https://linux.do/t/topic/3408585": "1",
   "https://linux.do/t/topic/3408605": "1",
   "https://linux.do/t/topic/3408625": "1",
+  "https://linux.do/t/topic/3408698": "1",
+  "https://linux.do/t/topic/3408767": "1",
+  "https://linux.do/t/topic/3408781": "1",
+  "https://linux.do/t/topic/3408821": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4566,6 +4586,7 @@
   "linux.do-最新:ce4f87b720e9": "Opus5.6 +Sonnet5.6 上线 A÷送双倍额度+重置【附常用清理提示词】",
   "linux.do-最新:ce5202b6d52b": "做了个免费AI模型雷达：每天自动扫 OpenRouter + OpenCode，哪些免费、哪些刚下架、哪些真的能调",
   "linux.do-最新:cecaa0b9dbbd": "codex有没有什么省额度的妙招？",
+  "linux.do-最新:cf5aa5dc009b": "【开源推广】账号7d额度是多少？号池里谁降智了？额度被用在哪里了？好看又好用的CPA二开： Hachimi Gateway",
   "linux.do-最新:d05456da462b": "聚合查看AI供应商额度,支持 一键导入 magpie/cpa/9router/cc-switch",
   "linux.do-最新:d0bc482797a5": "Jetbrain 取消非商业许可免费AI额度",
   "linux.do-最新:d1204ad1b3ae": "阿里魔搭永久免费8核32G使用的问题",
@@ -4766,6 +4787,7 @@
   "linux.do-福利羊毛板块:42584e566dcf": "送个Gmail EDU教育邮箱短租",
   "linux.do-福利羊毛板块:42aa19a0b27a": "梳理下目前的谷歌羊毛",
   "linux.do-福利羊毛板块:42b8d3f7a6c9": "不限额度deepseek v4.1 flash，已叠加破甲提示词，速蹬！",
+  "linux.do-福利羊毛板块:4317875bce7e": "免费Grok Premium会员一个月",
   "linux.do-福利羊毛板块:4375320ab99f": "【自研 iOS 骑行 App 福利】骑万里上线「实拍图定制 3D 爱车精模」，送 500 次 0 元兑换码（原价 ¥28，直领）",
   "linux.do-福利羊毛板块:440f1f0e2dab": "【富可敌国】【LLMlux】11/29｜Gemini 4 Neon、Gemini 3.8 Flash等上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:4440a04cd269": "【富可敌国】再抽 100 台服务器！回帖送 30 刀试用套餐，上回漏选「抽奖」，差点被老板一键蒸馏｜GLM、Kimi、DS、Claude 上新，DS 低至 0.35 倍率，长上下文不加价！",
@@ -4834,6 +4856,7 @@
   "linux.do-福利羊毛板块:6f622b635276": "【已无】某付费站前两天送的10.88亿dsh，还一个小时过期了",
   "linux.do-福利羊毛板块:70172dfd0ad8": "【富可敌国】回帖送 1,000 万 Token（晒实测图再送 5,000 万）：国产大厂直供 128K+ 实测前缀保留 99.98%，防吞缓存",
   "linux.do-福利羊毛板块:7120260fb7be": "免费的grok bot",
+  "linux.do-福利羊毛板块:71384bfe4eba": "中啦！招行卡年底活动底价抢拍成功~",
   "linux.do-福利羊毛板块:71b8a508f47f": "送两条 ISP，美国的，需要的私聊我就行～",
   "linux.do-福利羊毛板块:71e0a639f712": "支付宝领取邮储信用卡6（3元✖️2）元碰一碰红包",
   "linux.do-福利羊毛板块:73d21fb8d63c": "【已无】送个腾讯视频体验 vip",
@@ -4946,6 +4969,7 @@
   "linux.do-福利羊毛板块:bad7a92192b3": "跟风送几个muse号",
   "linux.do-福利羊毛板块:bdd2aa84a226": "请问现在还有免费薅gemini ultra的方法么",
   "linux.do-福利羊毛板块:be88b4ae56c0": "今天发现之前免费订阅的Google AI Pro 12/18个月都掉了",
+  "linux.do-福利羊毛板块:befe623a087e": "【富可敌国】冬至快乐！PoloAPI 站点介绍｜长期采购 Claude、GPT、Gemini 一手资源，附佬友免费测试额度",
   "linux.do-福利羊毛板块:bf3ad9ac348b": "Google给Scientist送了6个月Antigravity Ultra",
   "linux.do-福利羊毛板块:c182b5ad40f7": "新号福利奶茶",
   "linux.do-福利羊毛板块:c19dad5b59bd": "深夜福利2000刀key，可以用模型gpt",
