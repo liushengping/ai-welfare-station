@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Claude"
+   },
+   "d": "12-22 16:51",
+   "link": "https://linux.do/t/topic/3408061",
+   "t": "2026-12-22 09:07:34",
+   "title": "Claude圣诞福利"
+  },
+  {
+   "ai": {
     "amount": "限时免费使用",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://www.ithome.com/1/044/866.htm",
    "t": "2026-12-21 03:40:02",
    "title": "可用爬虫人直接开打、适配带鱼屏：经典《真人快打》粉丝重制版上线，四平台免费可玩"
-  },
-  {
-   "ai": {
-    "amount": "100G 🍇羊毛",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "linux.do/t/topic/3399204"
-   },
-   "d": "12-21 11:35",
-   "link": "https://linux.do/t/topic/3399204",
-   "t": "2026-12-21 03:40:02",
-   "title": "100G 🍇羊毛"
   }
  ]
 }

@@ -159,10 +159,40 @@
    "id": "linux.do-最新:4be077c4a179",
    "link": "https://linux.do/t/topic/3407592",
    "title": "🔥白嫖 InstaBox 免费云电脑，4核8G不绑卡，亲测能用"
+  },
+  {
+   "_age": 0.010730106909722223,
+   "ai": {
+    "amount": "token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Claude"
+   },
+   "date": "Tue, 22 Dec 2026 08:51:12 +0000",
+   "date_str": "12-22 16:51",
+   "id": "linux.do-最新:5a17ecc3e52a",
+   "link": "https://linux.do/t/topic/3408061",
+   "title": "Claude圣诞福利"
   }
  ],
  "digest_date": "2026-12-22",
  "feed": [
+  {
+   "ai": {
+    "amount": "token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Claude"
+   },
+   "d": "12-22 16:51",
+   "link": "https://linux.do/t/topic/3408061",
+   "t": "2026-12-22 09:07:34",
+   "title": "Claude圣诞福利"
+  },
   {
    "ai": {
     "amount": "限时免费使用",
@@ -988,20 +1018,6 @@
    "link": "https://www.ithome.com/1/044/866.htm",
    "t": "2026-12-21 03:40:02",
    "title": "可用爬虫人直接开打、适配带鱼屏：经典《真人快打》粉丝重制版上线，四平台免费可玩"
-  },
-  {
-   "ai": {
-    "amount": "100G 🍇羊毛",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "linux.do/t/topic/3399204"
-   },
-   "d": "12-21 11:35",
-   "link": "https://linux.do/t/topic/3399204",
-   "t": "2026-12-21 03:40:02",
-   "title": "100G 🍇羊毛"
   }
  ],
  "links": {
@@ -1923,6 +1939,7 @@
   "https://linux.do/t/topic/3407918": "1",
   "https://linux.do/t/topic/3407923": "1",
   "https://linux.do/t/topic/3407925": "1",
+  "https://linux.do/t/topic/3408061": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3118,6 +3135,7 @@
   "https://www.ithome.com/1/045/557.htm": "1",
   "https://www.ithome.com/1/045/650.htm": "1",
   "https://www.ithome.com/1/045/706.htm": "1",
+  "https://www.ithome.com/1/045/782.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3431,6 +3449,7 @@
   "IT之家:4c7e5b759939": "7-Eleven 日本公司送货上门服务遭非法访问，超 16 万条客户信息外泄",
   "IT之家:4c9015be398e": "横跨六省区、全长 2370 公里，“西电东送”大动脉启动送受双端联合调试",
   "IT之家:4c9560302cc9": "2027 款极狐阿尔法 S5 上市：增加激光雷达，限时补贴价 11.58 万元起",
+  "IT之家:4d2bede967e3": "“疆电外送”三条特高压直流通道累计外送电量突破万亿千瓦时",
   "IT之家:4d362a9b242f": "上汽 MG4 增推 530 从容版：限时补贴价 7.88 万元起，纯电续航 530km",
   "IT之家:4d9b3dfd35b4": "微软 Win10 推送 10 月扩展安全更新：修复文件历史记录备份故障",
   "IT之家:4da6fec6b6d0": "OpenAI：12 月起，ChatGPT 将与 Codex 共享额度",
@@ -4268,6 +4287,7 @@
   "linux.do-最新:564a2873c081": "gemini team 羊毛被封号",
   "linux.do-最新:56669d21e421": "猜测一下最近的GPT额度异常问题来源",
   "linux.do-最新:5942e8d8c6ca": "谷歌5x和20x的差距好大啊 5x的额度消耗非常快 20x的用不完",
+  "linux.do-最新:5a17ecc3e52a": "Claude圣诞福利",
   "linux.do-最新:5b0d1317ad58": "Google Team 凭证现在已经返回官方 5 小时额度和周额度",
   "linux.do-最新:5b65ae5e936c": "还有福利站可以去吗",
   "linux.do-最新:5b70166f818b": "券商万一免五开户！【联名】[Sidrune AI中转站]低至0.13/刀，评论留id送额度！新老用户都送！",
