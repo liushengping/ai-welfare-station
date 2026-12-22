@@ -165,6 +165,48 @@
  "feed": [
   {
    "ai": {
+    "amount": "限时免费使用",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 90,
+    "vendor": "openai skydive"
+   },
+   "d": "12-22 16:24",
+   "link": "https://linux.do/t/topic/3407840",
+   "t": "2026-12-22 08:37:37",
+   "title": "openai skydive 限时免费使用"
+  },
+  {
+   "ai": {
+    "amount": "14天免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "grok bot"
+   },
+   "d": "12-22 16:36",
+   "link": "https://linux.do/t/topic/3407925",
+   "t": "2026-12-22 08:37:37",
+   "title": "grok bot 免费试用两周"
+  },
+  {
+   "ai": {
+    "amount": "7天访问权限",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 70,
+    "vendor": "柏林爱乐 Digital Concert Hall"
+   },
+   "d": "12-22 16:35",
+   "link": "https://linux.do/t/topic/3407923",
+   "t": "2026-12-22 08:37:37",
+   "title": "柏林爱乐 2026 圣诞活动：Digital Concert Hall 限时赠送 7 天访问权限，新用户可叠加至 14 天"
+  },
+  {
+   "ai": {
     "amount": "Plus试用",
     "deadline": null,
     "start": null,
@@ -960,48 +1002,6 @@
    "link": "https://linux.do/t/topic/3399204",
    "t": "2026-12-21 03:40:02",
    "title": "100G 🍇羊毛"
-  },
-  {
-   "ai": {
-    "amount": "最高价值人民币 50 元额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "RelayRouter"
-   },
-   "d": "12-21 10:45",
-   "link": "https://linux.do/t/topic/3398807",
-   "t": "2026-12-21 03:40:02",
-   "title": "【RelayRouter】留 ID 送最高价值人民币 50 元额度｜gemini-helium 已上架，最高比官方优惠 85%｜送 CDK 持续补量"
-  },
-  {
-   "ai": {
-    "amount": "免费积分",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "PixAI"
-   },
-   "d": "12-21 10:10",
-   "link": "https://linux.do/t/topic/3398521",
-   "t": "2026-12-21 03:40:02",
-   "title": "PixAI 免费积分 我领取了16万"
-  },
-  {
-   "ai": {
-    "amount": "注册就能用 Gemini Helium Neon Carbon，GPT 绘图和 Luna 免费用，新用户评论再送 ¥3",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "嘀嘀嘀 AI"
-   },
-   "d": "12-21 09:51",
-   "link": "https://linux.do/t/topic/3398365",
-   "t": "2026-12-21 03:40:02",
-   "title": "【富可敌国】嘀嘀嘀 AI 注册就能用 Gemini Helium Neon Carbon，GPT 绘图和 Luna 免费用，新用户评论再送 ¥3"
   }
  ],
  "links": {
@@ -1919,6 +1919,10 @@
   "https://linux.do/t/topic/3407668": "1",
   "https://linux.do/t/topic/3407742": "1",
   "https://linux.do/t/topic/3407786": "1",
+  "https://linux.do/t/topic/3407840": "1",
+  "https://linux.do/t/topic/3407918": "1",
+  "https://linux.do/t/topic/3407923": "1",
+  "https://linux.do/t/topic/3407925": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4348,6 +4352,7 @@
   "linux.do-最新:867c0dd8b3e9": "claude提示OAuth token revoked · Please run /login",
   "linux.do-最新:879f56fc13cb": "现在 哪个渠道能薅到 gemini 羊毛",
   "linux.do-最新:89550c2cdca1": "酒馆真吃token啊，佬有什么好法可以低价搞到一些token吗",
+  "linux.do-最新:89e8175fe24b": "柏林爱乐 2026 圣诞活动：Digital Concert Hall 限时赠送 7 天访问权限，新用户可叠加至 14 天",
   "linux.do-最新:8b995958d407": "Claude Ultra订阅跑Fable一天用完了所有额度",
   "linux.do-最新:8bc5ed9b7893": "Neon额度消耗快的原因找到了",
   "linux.do-最新:8bcce7118143": "阿里云企业邮箱免费版无法购买",
@@ -4516,6 +4521,7 @@
   "linux.do-最新:d5ad0f64ae22": "token用不完了，有没有推荐的项目",
   "linux.do-最新:d5e3b11f8acb": "codex 额度这么少？",
   "linux.do-最新:d6e399d2c29e": "我发现workbuddy也送了个云主机",
+  "linux.do-最新:d701a787dc88": "openai skydive 限时免费使用",
   "linux.do-最新:d86daeb03539": "巧了.刚蹬完俩号.谷歌突然把所有额度全重置了",
   "linux.do-最新:d9d29f67265e": "【开源推广】Ramo（千枝）v0.16：纯 Rust 免费开源 Xmind 替代品，实测打开 .xmind 快 8 倍（0.31s vs 2.56s）",
   "linux.do-最新:da43cd61d09f": "claude 额度是不是大砍了",
@@ -4924,6 +4930,7 @@
   "linux.do-福利羊毛板块:e098ad4a2a7b": "【快跑 AI】 seedance-2.6-按次 上线！！！4.20 元/次 已上架 注册送10$",
   "linux.do-福利羊毛板块:e0de2d5c65f7": "【注册送 1000 万 token】A6API：上万商家比价的 API 市场，留言再送 1000 万",
   "linux.do-福利羊毛板块:e0f67a71e3c7": "黄龙岛旅游送1年阿里办公会员",
+  "linux.do-福利羊毛板块:e125180910da": "grok bot 免费试用两周",
   "linux.do-福利羊毛板块:e15d6ae21726": "EPIC喜+1 | 假日特卖第5款免费领取《守墓人》【仅24小时】【截止至12月22日0点】",
   "linux.do-福利羊毛板块:e179edcfec82": "上头了，不小心花了一百多去抽咸鱼的皮肤装扮，送4份R皮肤",
   "linux.do-福利羊毛板块:e262a543b9bc": "免费 deepseek-v4.1-1017",
@@ -4932,6 +4939,7 @@
   "linux.do-福利羊毛板块:e38d3ffed6c2": "【富可敌国】Sidrune AI中转站｜评论送$3，注册再送$3，盖楼抽$10美元现金或$100余额丨Router升级：全站分组价格不变 & 稳定性再上一层楼（爬楼中未完成）",
   "linux.do-福利羊毛板块:e76869ca0c75": "Workbuddy AI国际版DeepSeek-V4.1-Flash 免费",
   "linux.do-福利羊毛板块:e82cb0bdbaac": "链趣公益站注册送20积分 每天签到10积分 L站登录方式在修复",
+  "linux.do-福利羊毛板块:e9320c492229": "Grok Premium疑似免费？",
   "linux.do-福利羊毛板块:e9602d05ebab": "夜猫子福利 国模 GPT 都有",
   "linux.do-福利羊毛板块:e9863607dd1c": "EPIC今日可免费领取游戏《速速上菜！》【仅24小时】【截止至12月20日0点】",
   "linux.do-福利羊毛板块:ea4440f1150d": "送177个muse 回馈一下各位L站佬的帮助（可以关注一下，随时补）",
