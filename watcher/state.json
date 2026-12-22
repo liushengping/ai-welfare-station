@@ -399,10 +399,54 @@
    "id": "linux.do-最新:d4ac06db4b01",
    "link": "https://linux.do/t/topic/3404461",
    "title": "剩蛋老人送token了/Claude套餐用量翻倍+重置卡"
+  },
+  {
+   "_age": 0.010355623726851853,
+   "ai": {
+    "amount": "节日双倍额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "A"
+   },
+   "date": "Tue, 22 Dec 2026 00:43:33 +0000",
+   "date_str": "12-22 08:43",
+   "id": "linux.do-最新:a83aa92f75cf",
+   "link": "https://linux.do/t/topic/3404482",
+   "title": "A/节日双倍额度 有没有佬友跟催一下tibo"
   }
  ],
  "digest_date": "2026-12-21",
  "feed": [
+  {
+   "ai": {
+    "amount": "羊毛",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 50,
+    "vendor": "移动灵犀"
+   },
+   "d": "12-22 08:50",
+   "link": "https://linux.do/t/topic/3404509",
+   "t": "2026-12-22 00:59:29",
+   "title": "移动灵犀羊毛"
+  },
+  {
+   "ai": {
+    "amount": "节日双倍额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "A"
+   },
+   "d": "12-22 08:43",
+   "link": "https://linux.do/t/topic/3404482",
+   "t": "2026-12-22 00:59:29",
+   "title": "A/节日双倍额度 有没有佬友跟催一下tibo"
+  },
   {
    "ai": {
     "amount": "Token/重置卡/翻倍",
@@ -1214,34 +1258,6 @@
    "link": "https://linux.do/t/topic/3394402",
    "t": "2026-12-20 05:14:12",
    "title": "亲测到手：参加一场直播，白嫖 1 个月 ChatGPT Plus（GeeksforGeeks × OpenAI）"
-  },
-  {
-   "ai": {
-    "amount": "免费鸡场",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "muse"
-   },
-   "d": "12-20 12:26",
-   "link": "https://linux.do/t/topic/3394220",
-   "t": "2026-12-20 04:30:50",
-   "title": "muse真好用，一句话部署自己的免费鸡场"
-  },
-  {
-   "ai": {
-    "amount": "两周会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 40,
-    "vendor": "gorkbot"
-   },
-   "d": "12-20 12:26",
-   "link": "https://linux.do/t/topic/3394222",
-   "t": "2026-12-20 04:30:50",
-   "title": "领取两周gorkbot 会员"
   }
  ],
  "links": {
@@ -2112,6 +2128,9 @@
   "https://linux.do/t/topic/3404335": "1",
   "https://linux.do/t/topic/3404382": "1",
   "https://linux.do/t/topic/3404461": "1",
+  "https://linux.do/t/topic/3404482": "1",
+  "https://linux.do/t/topic/3404497": "1",
+  "https://linux.do/t/topic/3404509": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4560,6 +4579,7 @@
   "linux.do-最新:a797d5bcc69e": "Gemini的额度太少了，实测十一个账号额度如下 :smiling_face_with_tear:",
   "linux.do-最新:a79f0b628654": "【圣诞节活动】ChatGPT Business 买一送一，12月31日截止",
   "linux.do-最新:a7d0e883d270": "UU 远程 Q&A：文件传输等多项功能免费版可用",
+  "linux.do-最新:a83aa92f75cf": "A/节日双倍额度 有没有佬友跟催一下tibo",
   "linux.do-最新:a84d11b88a91": "opencode go 10刀的GLM5.3额度提升到 200刀, 和 glm coding plan lite 哪个更香",
   "linux.do-最新:a8647559e1e2": "收到了oai的调查问卷，狠狠批判额度合并",
   "linux.do-最新:a8e5a9ea8ba4": "TEAM Premium 到底有多少额度？",
@@ -4688,6 +4708,7 @@
   "linux.do-最新:e0124891dc68": "听说Devin里面的Claude额度是除了Claude官方以外最多的？",
   "linux.do-最新:e03bed018e21": "codex 之前送的 62500 Credits 年底好像要过期了",
   "linux.do-最新:e06650586460": "google ai pro 5G额度太少了，还有什么渠道搞多点吗？",
+  "linux.do-最新:e1388ebd6e4c": "A/送双倍+重置卡了",
   "linux.do-最新:e1f97075eeb5": "女友贷款24期送了我最新款iPhone",
   "linux.do-最新:e2984113be93": "买 TCL 电视送爱奇艺“终身会员”结果 12 年失效，客服称电视超出“安全使用期限”",
   "linux.do-最新:e29fdc11a577": "Gemini的额度重置",
@@ -4864,6 +4885,7 @@
   "linux.do-福利羊毛板块:50f247ddd3f4": "【门槛有点高，用处不大】【coursera】免费领 3 个月 Gemini Pro",
   "linux.do-福利羊毛板块:51028da9a5fe": "【双十一抽奖】拿出 600 美刀额度，请 22 位佬友用模型",
   "linux.do-福利羊毛板块:5150b28bcfea": "【富可敌国】VelaMost老板不过了！充50送50 充100送100还可双档位一起领！注册$2，评论ID再送$5，进群再送$2！",
+  "linux.do-福利羊毛板块:524b4e697714": "移动灵犀羊毛",
   "linux.do-福利羊毛板块:5317bb12aa2f": "求助，免费的gemini 5X team羊毛，到底怎么才能不验卡啊？",
   "linux.do-福利羊毛板块:533047283d91": "新人入站一个月 来给前辈们送几个纯公益emby服注册",
   "linux.do-福利羊毛板块:537382862c12": "白嫖咪咕会员1年方法",

@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "羊毛",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 50,
+    "vendor": "移动灵犀"
+   },
+   "d": "12-22 08:50",
+   "link": "https://linux.do/t/topic/3404509",
+   "t": "2026-12-22 00:59:29",
+   "title": "移动灵犀羊毛"
+  },
+  {
+   "ai": {
+    "amount": "节日双倍额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "A"
+   },
+   "d": "12-22 08:43",
+   "link": "https://linux.do/t/topic/3404482",
+   "t": "2026-12-22 00:59:29",
+   "title": "A/节日双倍额度 有没有佬友跟催一下tibo"
+  },
+  {
+   "ai": {
     "amount": "Token/重置卡/翻倍",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3394402",
    "t": "2026-12-20 05:14:12",
    "title": "亲测到手：参加一场直播，白嫖 1 个月 ChatGPT Plus（GeeksforGeeks × OpenAI）"
-  },
-  {
-   "ai": {
-    "amount": "免费鸡场",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "muse"
-   },
-   "d": "12-20 12:26",
-   "link": "https://linux.do/t/topic/3394220",
-   "t": "2026-12-20 04:30:50",
-   "title": "muse真好用，一句话部署自己的免费鸡场"
-  },
-  {
-   "ai": {
-    "amount": "两周会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 40,
-    "vendor": "gorkbot"
-   },
-   "d": "12-20 12:26",
-   "link": "https://linux.do/t/topic/3394222",
-   "t": "2026-12-20 04:30:50",
-   "title": "领取两周gorkbot 会员"
   }
  ]
 }
