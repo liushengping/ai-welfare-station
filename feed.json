@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "10万次/月",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Keenable"
+   },
+   "d": "12-23 01:03",
+   "link": "https://linux.do/t/topic/3410913",
+   "t": "2026-12-22 17:05:51",
+   "title": "分享一个每月 10 万次免费的搜索 API：Keenable，免绑卡，实测能通！"
+  },
+  {
+   "ai": {
     "amount": "免费一个月Plus会员",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3401220",
    "t": "2026-12-21 08:34:32",
    "title": "广电岁末回馈,50G流量免费领取"
-  },
-  {
-   "ai": {
-    "amount": "v0.16",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Ramo"
-   },
-   "d": "12-21 16:18",
-   "link": "https://linux.do/t/topic/3401136",
-   "t": "2026-12-21 08:34:32",
-   "title": "【开源推广】Ramo（千枝）v0.16：纯 Rust 免费开源 Xmind 替代品，实测打开 .xmind 快 8 倍（0.31s vs 2.56s）"
   }
  ]
 }

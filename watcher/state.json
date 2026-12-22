@@ -335,10 +335,40 @@
    "id": "linux.do-福利羊毛板块:a1a51fc8d597",
    "link": "https://linux.do/t/topic/3410782",
    "title": "救助geeksforgeeks联合chapgpt看90分钟直播领的免费一个月plus付款未或批准"
+  },
+  {
+   "_age": 0.00046415333333333335,
+   "ai": {
+    "amount": "10万次/月",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Keenable"
+   },
+   "date": "Tue, 22 Dec 2026 17:03:38 +0000",
+   "date_str": "12-23 01:03",
+   "id": "linux.do-最新:4ee0d1e2eb64",
+   "link": "https://linux.do/t/topic/3410913",
+   "title": "分享一个每月 10 万次免费的搜索 API：Keenable，免绑卡，实测能通！"
   }
  ],
  "digest_date": "2026-12-22",
  "feed": [
+  {
+   "ai": {
+    "amount": "10万次/月",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Keenable"
+   },
+   "d": "12-23 01:03",
+   "link": "https://linux.do/t/topic/3410913",
+   "t": "2026-12-22 17:05:51",
+   "title": "分享一个每月 10 万次免费的搜索 API：Keenable，免绑卡，实测能通！"
+  },
   {
    "ai": {
     "amount": "免费一个月Plus会员",
@@ -1164,20 +1194,6 @@
    "link": "https://linux.do/t/topic/3401220",
    "t": "2026-12-21 08:34:32",
    "title": "广电岁末回馈,50G流量免费领取"
-  },
-  {
-   "ai": {
-    "amount": "v0.16",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Ramo"
-   },
-   "d": "12-21 16:18",
-   "link": "https://linux.do/t/topic/3401136",
-   "t": "2026-12-21 08:34:32",
-   "title": "【开源推广】Ramo（千枝）v0.16：纯 Rust 免费开源 Xmind 替代品，实测打开 .xmind 快 8 倍（0.31s vs 2.56s）"
   }
  ],
  "links": {
@@ -2135,6 +2151,7 @@
   "https://linux.do/t/topic/3410782": "1",
   "https://linux.do/t/topic/3410784": "1",
   "https://linux.do/t/topic/3410799": "1",
+  "https://linux.do/t/topic/3410913": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4487,6 +4504,7 @@
   "linux.do-最新:4e3b11a94b5a": "gpt plus额度问题",
   "linux.do-最新:4e3d9b39411a": "给 Coding Agent 摘掉眼罩：一个 250 token 的 SessionStart Hook，把本机 rg 使用率从 0 拉到 100%",
   "linux.do-最新:4e5075596b9f": "长期使用GPT，培养了及时复盘和测试的习惯，我称之为GPT降智送给我的礼物",
+  "linux.do-最新:4ee0d1e2eb64": "分享一个每月 10 万次免费的搜索 API：Keenable，免绑卡，实测能通！",
   "linux.do-最新:4f116fe96102": "gemini studio 额度问题",
   "linux.do-最新:5039f11afb63": "Gemini日区学生认证 领免费plus之后还能720日元升Pro吗 又要发新模型 忍不住想试试",
   "linux.do-最新:5084e1f6dea5": "grok bot现在变成neon了，年付的ultra好久没用了，现在bot周额度还有1000刀吗",
