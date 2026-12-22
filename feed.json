@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "10000积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "kiro"
+   },
+   "d": "12-22 07:54",
+   "link": "https://linux.do/t/topic/3404382",
+   "t": "2026-12-22 00:00:47",
+   "title": "kiro又送10000积分"
+  },
+  {
+   "ai": {
     "amount": "Holiday Sticker",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3394006",
    "t": "2026-12-20 03:32:50",
    "title": "都没有是吧，那我先来！实测Vercel token pass"
-  },
-  {
-   "ai": {
-    "amount": "$5 额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Mixroute"
-   },
-   "d": "12-20 09:59",
-   "link": "https://linux.do/t/topic/3393659",
-   "t": "2026-12-20 02:05:30",
-   "title": "Mixroute 薅羊毛：gpt-6-sol，$5 额度，普通邮箱即可注册"
   }
  ]
 }

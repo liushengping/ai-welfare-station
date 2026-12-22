@@ -367,10 +367,40 @@
    "id": "linux.do-福利羊毛板块:b292a63802b9",
    "link": "https://linux.do/t/topic/3404335",
    "title": "隐藏福利？Claude 送 Holiday Sticker (只要订阅用户都有，包括试用）"
+  },
+  {
+   "_age": 0.003995998935185185,
+   "ai": {
+    "amount": "10000积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "kiro"
+   },
+   "date": "Mon, 21 Dec 2026 23:54:47 +0000",
+   "date_str": "12-22 07:54",
+   "id": "linux.do-福利羊毛板块:fb153b417291",
+   "link": "https://linux.do/t/topic/3404382",
+   "title": "kiro又送10000积分"
   }
  ],
  "digest_date": "2026-12-21",
  "feed": [
+  {
+   "ai": {
+    "amount": "10000积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "kiro"
+   },
+   "d": "12-22 07:54",
+   "link": "https://linux.do/t/topic/3404382",
+   "t": "2026-12-22 00:00:47",
+   "title": "kiro又送10000积分"
+  },
   {
    "ai": {
     "amount": "Holiday Sticker",
@@ -1196,20 +1226,6 @@
    "link": "https://linux.do/t/topic/3394006",
    "t": "2026-12-20 03:32:50",
    "title": "都没有是吧，那我先来！实测Vercel token pass"
-  },
-  {
-   "ai": {
-    "amount": "$5 额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Mixroute"
-   },
-   "d": "12-20 09:59",
-   "link": "https://linux.do/t/topic/3393659",
-   "t": "2026-12-20 02:05:30",
-   "title": "Mixroute 薅羊毛：gpt-6-sol，$5 额度，普通邮箱即可注册"
   }
  ],
  "links": {
@@ -2078,6 +2094,7 @@
   "https://linux.do/t/topic/3404283": "1",
   "https://linux.do/t/topic/3404294": "1",
   "https://linux.do/t/topic/3404335": "1",
+  "https://linux.do/t/topic/3404382": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5056,6 +5073,7 @@
   "linux.do-福利羊毛板块:f86bfc21d958": "ChatGpt Free账号100个，先到先得",
   "linux.do-福利羊毛板块:fadd1d4a874c": "截至今天21点免费使用MinxMaxH3，最高6秒，可以玩一下",
   "linux.do-福利羊毛板块:fb108f4393b0": "免费福利！每天白嫖 30GB 流量，还能用全球住宅 IP",
+  "linux.do-福利羊毛板块:fb153b417291": "kiro又送10000积分",
   "linux.do-福利羊毛板块:fbf4ff3ec3d8": "无限次数白嫖gpt-image2.6以及低价seedance2.0和高质量minimax-h3",
   "linux.do-福利羊毛板块:fbf667ebe31a": "快跑 AI｜11.11 幸运大转盘抽奖活动 每天豪送 $2,000 美元，连续狂欢 3 天！",
   "linux.do-福利羊毛板块:fc18b6ec7ced": "【NewCodex】充值 1:1｜GPT 0.06 倍率不降智 缓存80+！｜Cursor逆向 0.25倍率支持全模型｜进群送 3 刀 首冲反50%活动持续派送中~｜",
