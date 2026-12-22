@@ -31,10 +31,100 @@
    "id": "linux.do-最新:d3ee1201326e",
    "link": "https://linux.do/t/topic/3404708",
    "title": "A\\ 送的小礼品可以领嘛？今天一大早起来看到 A\\有一个 letter，尿吓出来两滴"
+  },
+  {
+   "_age": 0.006297975,
+   "ai": {
+    "amount": "2倍用量+重置卡+贴纸",
+    "deadline": "2027-01-04 00:00",
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Claude"
+   },
+   "date": "Tue, 22 Dec 2026 01:33:16 +0000",
+   "date_str": "12-22 09:33",
+   "id": "linux.do-福利羊毛板块:ab73f35175f2",
+   "link": "https://linux.do/t/topic/3404775",
+   "title": "Claude年终福利，2倍用量到1月4号+重置卡一张+实体贴纸"
+  },
+  {
+   "_age": 0.0008363353125000001,
+   "ai": {
+    "amount": "5小时+周额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Google"
+   },
+   "date": "Tue, 22 Dec 2026 01:41:08 +0000",
+   "date_str": "12-22 09:41",
+   "id": "linux.do-最新:5b0d1317ad58",
+   "link": "https://linux.do/t/topic/3404832",
+   "title": "Google Team 凭证现在已经返回官方 5 小时额度和周额度"
+  },
+  {
+   "_age": 0.0038211230324074075,
+   "ai": {
+    "amount": "API额度抽奖",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "TPSRouter"
+   },
+   "date": "Tue, 22 Dec 2026 01:36:50 +0000",
+   "date_str": "12-22 09:36",
+   "id": "linux.do-福利羊毛板块:8c5e7cb4d567",
+   "link": "https://linux.do/t/topic/3404799",
+   "title": "【富可敌国】【抽奖中！】【TPSRouter】佬友们太热情了，API 额度再抽一轮！｜6.3 Astra 仅 0.1x｜隔壁还有独立 KVM 抽奖！"
   }
  ],
  "digest_date": "2026-12-22",
  "feed": [
+  {
+   "ai": {
+    "amount": "2倍用量+重置卡+贴纸",
+    "deadline": "2027-01-04 00:00",
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Claude"
+   },
+   "d": "12-22 09:33",
+   "link": "https://linux.do/t/topic/3404775",
+   "t": "2026-12-22 01:43:01",
+   "title": "Claude年终福利，2倍用量到1月4号+重置卡一张+实体贴纸"
+  },
+  {
+   "ai": {
+    "amount": "5小时+周额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Google"
+   },
+   "d": "12-22 09:41",
+   "link": "https://linux.do/t/topic/3404832",
+   "t": "2026-12-22 01:43:01",
+   "title": "Google Team 凭证现在已经返回官方 5 小时额度和周额度"
+  },
+  {
+   "ai": {
+    "amount": "API额度抽奖",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "TPSRouter"
+   },
+   "d": "12-22 09:36",
+   "link": "https://linux.do/t/topic/3404799",
+   "t": "2026-12-22 01:43:01",
+   "title": "【富可敌国】【抽奖中！】【TPSRouter】佬友们太热情了，API 额度再抽一轮！｜6.3 Astra 仅 0.1x｜隔壁还有独立 KVM 抽奖！"
+  },
   {
    "ai": {
     "amount": "ChatGPT Business兑换",
@@ -832,48 +922,6 @@
    "link": "https://linux.do/t/topic/3396462",
    "t": "2026-12-20 13:31:34",
    "title": "支付宝搜AI福利社小程序 里面有一些小羊毛 比如智谱七天体验卡"
-  },
-  {
-   "ai": {
-    "amount": "注册送积分",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "蚂蚁"
-   },
-   "d": "12-20 19:53",
-   "link": "https://linux.do/t/topic/3396001",
-   "t": "2026-12-20 12:03:31",
-   "title": "蚂蚁maas注册送积分谁有邀请码给一个"
-  },
-  {
-   "ai": {
-    "amount": "2000+tokens/s",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 30,
-    "vendor": "未知"
-   },
-   "d": "12-20 17:55",
-   "link": "https://linux.do/t/topic/3395524",
-   "t": "2026-12-20 10:08:29",
-   "title": "我嘞个2000+tokens/s"
-  },
-  {
-   "ai": {
-    "amount": "注册码(几个)",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 60,
-    "vendor": "gpt-image生图站"
-   },
-   "d": "12-20 15:55",
-   "link": "https://linux.do/t/topic/3395065",
-   "t": "2026-12-20 08:10:19",
-   "title": "周日福利-gpt-image生图站发几个注册码"
   }
  ],
  "links": {
@@ -1752,6 +1800,11 @@
   "https://linux.do/t/topic/3404633": "1",
   "https://linux.do/t/topic/3404650": "1",
   "https://linux.do/t/topic/3404708": "1",
+  "https://linux.do/t/topic/3404774": "1",
+  "https://linux.do/t/topic/3404775": "1",
+  "https://linux.do/t/topic/3404799": "1",
+  "https://linux.do/t/topic/3404815": "1",
+  "https://linux.do/t/topic/3404832": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4073,6 +4126,7 @@
   "linux.do-最新:564a2873c081": "gemini team 羊毛被封号",
   "linux.do-最新:56669d21e421": "猜测一下最近的GPT额度异常问题来源",
   "linux.do-最新:5942e8d8c6ca": "谷歌5x和20x的差距好大啊 5x的额度消耗非常快 20x的用不完",
+  "linux.do-最新:5b0d1317ad58": "Google Team 凭证现在已经返回官方 5 小时额度和周额度",
   "linux.do-最新:5b65ae5e936c": "还有福利站可以去吗",
   "linux.do-最新:5b70166f818b": "券商万一免五开户！【联名】[Sidrune AI中转站]低至0.13/刀，评论留id送额度！新老用户都送！",
   "linux.do-最新:5ca97f1c0ffa": "Google Antigravity 免费版也开放云端 Remote Agents 了，合上电脑也能挂着跑",
@@ -4126,6 +4180,7 @@
   "linux.do-最新:759f50946091": "AGY 额度持续下降，怎么回事？",
   "linux.do-最新:76ad903eb061": "6.2 Astra发布了，会重置额度吗",
   "linux.do-最新:7705b34f0800": "Gemini team 5x额度问题",
+  "linux.do-最新:7726409c9621": "gpt的额度苦苦自己掉",
   "linux.do-最新:77e3ae2af0f9": "Claude pro周额度有15~19个5h额度，感觉不太合理",
   "linux.do-最新:78c0a879b340": "codex 旧推理 token 计算重复导致提前压缩",
   "linux.do-最新:796d05c49339": "Chatgpt 免费试用一个月",
@@ -4273,6 +4328,7 @@
   "linux.do-最新:c4b0a9dacf49": "随着三方工具可以使用openai订阅额度，后面替代grokbot的最好方案是？",
   "linux.do-最新:c579a5ace1f5": "Gemini网页版额度怎么这么耐蹬？",
   "linux.do-最新:c58753840c3f": "claude网页端灰度了全新的额度界面",
+  "linux.do-最新:c5d0ca572fff": "Apple美区账号无法登录，手机验证码没入口发送，有什么办法",
   "linux.do-最新:c61a7a5ad8b4": "今天薅的gemini 5x team五席位，才蹬了不到800刀就额度耗尽",
   "linux.do-最新:c63f55db2703": "Mixroute 薅羊毛：gpt-6-sol，$5 额度，普通邮箱即可注册",
   "linux.do-最新:c6564819c1e0": "codex 更新后额度消耗怎么变的越来快了",
@@ -4597,6 +4653,7 @@
   "linux.do-福利羊毛板块:8b369353b39c": "【富可敌国】嘀嘀嘀 AI 免费周卡可再领一次",
   "linux.do-福利羊毛板块:8b64d73674c4": "如果你是很早一批的谷歌学生认证，现在请检查你的邮箱。继续免费一年",
   "linux.do-福利羊毛板块:8c1ed427b3bf": "（十七公益）17号free生图GPT 2w+",
+  "linux.do-福利羊毛板块:8c5e7cb4d567": "【富可敌国】【抽奖中！】【TPSRouter】佬友们太热情了，API 额度再抽一轮！｜6.3 Astra 仅 0.1x｜隔壁还有独立 KVM 抽奖！",
   "linux.do-福利羊毛板块:8db36adb111d": "【富可敌国】中转站VelaMost双十一钜惠！佬友注册即送$2 评论ID再送$5 加群再送$2！充50送50，充100送100！支持对公",
   "linux.do-福利羊毛板块:8fa9f1639b9d": "咨询：轻量邮件客户端，本地按月单文件存储 + AI 搜索/发送",
   "linux.do-福利羊毛板块:90b0ddf568fd": "海南的发票抽奖活动又开始了",
@@ -4632,6 +4689,7 @@
   "linux.do-福利羊毛板块:a9d9406c4301": "【哔哩公益站】快来挖哔哩的矿，100M永久额度",
   "linux.do-福利羊毛板块:aa6b1310a404": "zcode刚刚突然推送周末3亿token，大家收到的可以领一波",
   "linux.do-福利羊毛板块:ab12bd70f01d": "【RelayRouter】留 ID 送最高价值人民币 50 元额度｜GPT-6.3 Astra 比 OpenAI 官方最高优惠 96%、deepseek-v4.1-flash-1214 最高优惠 50%｜送 CDK 持续补量 | 年终狂欢节：国产 AI 模型最高省 25%",
+  "linux.do-福利羊毛板块:ab73f35175f2": "Claude年终福利，2倍用量到1月4号+重置卡一张+实体贴纸",
   "linux.do-福利羊毛板块:aba115bf13e6": "GLM编程计划似乎可以免费调用付费服务了？",
   "linux.do-福利羊毛板块:ac05c4182847": "【富可敌国】【OpenLux】11/22｜Qwen4-Max、Seedance 2.5 Flash等上新，留 ID 送 3.5 元",
   "linux.do-福利羊毛板块:acd282739bf0": "tibo免费送pro了",
