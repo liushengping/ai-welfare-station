@@ -271,10 +271,40 @@
    "id": "linux.do-福利羊毛板块:08c4715a44f1",
    "link": "https://linux.do/t/topic/3409807",
    "title": "grok新人免费一个月活动（存疑）"
+  },
+  {
+   "_age": 0.00386839505787037,
+   "ai": {
+    "amount": "额度很多",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Google"
+   },
+   "date": "Tue, 22 Dec 2026 15:00:35 +0000",
+   "date_str": "12-22 23:00",
+   "id": "linux.do-最新:e439e9257ed5",
+   "link": "https://linux.do/t/topic/3410345",
+   "title": "Google Gemini 客户端的额度是真多"
   }
  ],
  "digest_date": "2026-12-22",
  "feed": [
+  {
+   "ai": {
+    "amount": "额度很多",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Google"
+   },
+   "d": "12-22 23:00",
+   "link": "https://linux.do/t/topic/3410345",
+   "t": "2026-12-22 15:06:46",
+   "title": "Google Gemini 客户端的额度是真多"
+  },
   {
    "ai": {
     "amount": "免费畅享12个月",
@@ -1100,20 +1130,6 @@
    "link": "https://linux.do/t/topic/3401058",
    "t": "2026-12-21 08:18:47",
    "title": "年底前检查一下学生的 token 优惠有没有领"
-  },
-  {
-   "ai": {
-    "amount": "5席位",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "linux.do"
-   },
-   "d": "12-21 16:00",
-   "link": "https://linux.do/t/topic/3400955",
-   "t": "2026-12-21 08:03:03",
-   "title": "现在还有team免费5席位么"
   }
  ],
  "links": {
@@ -2063,6 +2079,7 @@
   "https://linux.do/t/topic/3409807": "1",
   "https://linux.do/t/topic/3410020": "1",
   "https://linux.do/t/topic/3410262": "1",
+  "https://linux.do/t/topic/3410345": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4712,6 +4729,7 @@
   "linux.do-最新:e2c59d662756": "求问：学生认证被杀了后只给 Plus 免费一年，Pro 要 $8.99/月，还有更便宜的路子吗？",
   "linux.do-最新:e307f69f5157": "PLUS 和 TEAM已经推送6.2 都来测测耐用不",
   "linux.do-最新:e32f0574cde2": "【开源推广】通过本地工具薅Web端AI的羊毛，AIHelper新增截图及多标签切换",
+  "linux.do-最新:e439e9257ed5": "Google Gemini 客户端的额度是真多",
   "linux.do-最新:e4db7eb99a46": "我有个 google账号刚刚被送美了，啥情况",
   "linux.do-最新:e53fdbf34a10": "大佬们请问下现在还有哪个地区有新用户免费GPT PLUS",
   "linux.do-最新:e5bc7cebcb18": "Gemini PRO 只用Neon 5H和周额度能跑多少token",
