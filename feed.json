@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "贴纸+2倍用量重置",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Claude"
+   },
+   "d": "12-22 08:57",
+   "link": "https://linux.do/t/topic/3404539",
+   "t": "2026-12-22 01:13:51",
+   "title": "claude送贴纸，和2倍用量重置"
+  },
+  {
+   "ai": {
     "amount": "羊毛",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3394670",
    "t": "2026-12-20 06:41:56",
    "title": "【展示】cloudflare-saas-stack 这个免费Agent SaaS 模版怎样用 - 我制作一个应用看看"
-  },
-  {
-   "ai": {
-    "amount": "1个月 ChatGPT Plus",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 90,
-    "vendor": "OpenAI"
-   },
-   "d": "12-20 13:12",
-   "link": "https://linux.do/t/topic/3394402",
-   "t": "2026-12-20 05:14:12",
-   "title": "亲测到手：参加一场直播，白嫖 1 个月 ChatGPT Plus（GeeksforGeeks × OpenAI）"
   }
  ]
 }
