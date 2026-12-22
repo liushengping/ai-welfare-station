@@ -149,6 +149,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "50元额度",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 50,
+    "vendor": "RelayRouter"
+   },
+   "d": "12-22 14:52",
+   "link": "https://linux.do/t/topic/3407088",
+   "t": "2026-12-22 06:54:45",
+   "title": "【RelayRouter】claude-opus-5-6 / claude-sonnet-5-6 重磅上新，最高优惠 82%｜留 ID 送最高价值 50 元额度｜Seedance 2.6 同步上线"
+  },
+  {
+   "ai": {
     "amount": "新人$5+回帖$5",
     "deadline": null,
     "start": null,
@@ -972,20 +986,6 @@
    "link": "https://linux.do/t/topic/3397273",
    "t": "2026-12-20 16:30:05",
    "title": "发现一个新平台 Adaption Labs，提供 1000 免费额度，可白嫖 DeepSeek 和 Qwen"
-  },
-  {
-   "ai": {
-    "amount": "无限次数,低价,高质量",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "gpt-image2.6,seedance2.0,minimax-h3"
-   },
-   "d": "12-21 00:06",
-   "link": "https://linux.do/t/topic/3397204",
-   "t": "2026-12-20 16:15:04",
-   "title": "无限次数白嫖gpt-image2.6以及低价seedance2.0和高质量minimax-h3"
   }
  ],
  "links": {
@@ -1885,6 +1885,9 @@
   "https://linux.do/t/topic/3406713": "1",
   "https://linux.do/t/topic/3406716": "1",
   "https://linux.do/t/topic/3406795": "1",
+  "https://linux.do/t/topic/3406977": "1",
+  "https://linux.do/t/topic/3407082": "1",
+  "https://linux.do/t/topic/3407088": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4187,6 +4190,7 @@
   "linux.do-最新:442265a1ddc2": "ChatGPT Web Chat 额度居然还没有被合并",
   "linux.do-最新:451dab2e3789": "Claude Opus 5.6 和Sonnet 5.6 现已正式发布（web已正式上线，圣诞节享双倍额度和重置卡）",
   "linux.do-最新:457dee01ff73": "现在Gemini 还有什么优惠或者羊毛渠道吗",
+  "linux.do-最新:46272944968a": "现在dot还是无限额度吗？子代理扣的不会是账号codex额度吧？",
   "linux.do-最新:47ad43dd0a69": "Ollama cloud老套餐额度估计",
   "linux.do-最新:47ea80c387fa": "建议所有自费 Token 上班的 AI 严格遵守",
   "linux.do-最新:4863c14b4e9d": "现在还有team免费5席位么",
@@ -4237,6 +4241,7 @@
   "linux.do-最新:6323b524b5cd": "中国移动办宽带送的路由器可以用吗",
   "linux.do-最新:6386ff65b554": "想问一下codex的gpt6.3使用额度很快， 是什么原因？",
   "linux.do-最新:63b70ba920cf": "得烧多少token 才能开的起迈巴赫",
+  "linux.do-最新:64d14d9ff8a1": "Gemini 圣诞还会有优惠活动吗?",
   "linux.do-最新:65356cf4fd50": "最近用gpt做了个微信小程序，额度完全不够用啊！",
   "linux.do-最新:66bee824cc15": "阿斯加特内存能个人送保吗",
   "linux.do-最新:67ed15b20cff": "马斯克获股份禁售限制豁免，将送持有“特朗普账户”的符合条件儿童每人一股 SpaceX 股票",
@@ -4778,6 +4783,7 @@
   "linux.do-福利羊毛板块:9c5eb3458ca5": "蚂蚁数科 DTMaaS 免费领 AI Credits，主流模型可用，标准 API 调用",
   "linux.do-福利羊毛板块:9e80572e3b86": "书生的是不是白嫖不了了，需要补充手机号才能激活每月 token",
   "linux.do-福利羊毛板块:9ecda7f2a25d": "【富可敌国】daNew ai 上线daNew中转，gpt、claude、gemini一应俱全，评论区回复ID，即可送5$，gpt最低0.06",
+  "linux.do-福利羊毛板块:9fb014d545b5": "【RelayRouter】claude-opus-5-6 / claude-sonnet-5-6 重磅上新，最高优惠 82%｜留 ID 送最高价值 50 元额度｜Seedance 2.6 同步上线",
   "linux.do-福利羊毛板块:a0336cd28783": "ChatGPT Business 12 months free 用Muse绑bybit秒过",
   "linux.do-福利羊毛板块:a21e0f132441": "（已送出）有个家宽还有10来G流量，来个佬友帮测试下问题",
   "linux.do-福利羊毛板块:a2348d8e075e": "谁闲着呢？快来帮我用用我的TOKEN，就到今天16:30到期，不到一小时到期还有80%没用，快一点用",

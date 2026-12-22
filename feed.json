@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "50元额度",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 50,
+    "vendor": "RelayRouter"
+   },
+   "d": "12-22 14:52",
+   "link": "https://linux.do/t/topic/3407088",
+   "t": "2026-12-22 06:54:45",
+   "title": "【RelayRouter】claude-opus-5-6 / claude-sonnet-5-6 重磅上新，最高优惠 82%｜留 ID 送最高价值 50 元额度｜Seedance 2.6 同步上线"
+  },
+  {
+   "ai": {
     "amount": "新人$5+回帖$5",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3397273",
    "t": "2026-12-20 16:30:05",
    "title": "发现一个新平台 Adaption Labs，提供 1000 免费额度，可白嫖 DeepSeek 和 Qwen"
-  },
-  {
-   "ai": {
-    "amount": "无限次数,低价,高质量",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "gpt-image2.6,seedance2.0,minimax-h3"
-   },
-   "d": "12-21 00:06",
-   "link": "https://linux.do/t/topic/3397204",
-   "t": "2026-12-20 16:15:04",
-   "title": "无限次数白嫖gpt-image2.6以及低价seedance2.0和高质量minimax-h3"
   }
  ]
 }
