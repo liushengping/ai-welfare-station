@@ -383,10 +383,40 @@
    "id": "linux.do-福利羊毛板块:fb153b417291",
    "link": "https://linux.do/t/topic/3404382",
    "title": "kiro又送10000积分"
+  },
+  {
+   "_age": 0.005905484861111111,
+   "ai": {
+    "amount": "Token/重置卡/翻倍",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Claude"
+   },
+   "date": "Tue, 22 Dec 2026 00:35:14 +0000",
+   "date_str": "12-22 08:35",
+   "id": "linux.do-最新:d4ac06db4b01",
+   "link": "https://linux.do/t/topic/3404461",
+   "title": "剩蛋老人送token了/Claude套餐用量翻倍+重置卡"
   }
  ],
  "digest_date": "2026-12-21",
  "feed": [
+  {
+   "ai": {
+    "amount": "Token/重置卡/翻倍",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Claude"
+   },
+   "d": "12-22 08:35",
+   "link": "https://linux.do/t/topic/3404461",
+   "t": "2026-12-22 00:44:24",
+   "title": "剩蛋老人送token了/Claude套餐用量翻倍+重置卡"
+  },
   {
    "ai": {
     "amount": "10000积分",
@@ -1212,20 +1242,6 @@
    "link": "https://linux.do/t/topic/3394222",
    "t": "2026-12-20 04:30:50",
    "title": "领取两周gorkbot 会员"
-  },
-  {
-   "ai": {
-    "amount": "token pass",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Vercel"
-   },
-   "d": "12-20 11:31",
-   "link": "https://linux.do/t/topic/3394006",
-   "t": "2026-12-20 03:32:50",
-   "title": "都没有是吧，那我先来！实测Vercel token pass"
   }
  ],
  "links": {
@@ -2095,6 +2111,7 @@
   "https://linux.do/t/topic/3404294": "1",
   "https://linux.do/t/topic/3404335": "1",
   "https://linux.do/t/topic/3404382": "1",
+  "https://linux.do/t/topic/3404461": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4647,6 +4664,7 @@
   "linux.do-最新:d43db1cb9fa6": "Gemini20X额度太多 怎么办？",
   "linux.do-最新:d459a75c65d4": "muse真好用，一句话部署自己的免费鸡场",
   "linux.do-最新:d48d4a1501cc": "Droid额度异常被官方解决了",
+  "linux.do-最新:d4ac06db4b01": "剩蛋老人送token了/Claude套餐用量翻倍+重置卡",
   "linux.do-最新:d525040f874d": "话说有佬知道谷歌黑五当天的活动是啥么",
   "linux.do-最新:d5ad0f64ae22": "token用不完了，有没有推荐的项目",
   "linux.do-最新:d6e399d2c29e": "我发现workbuddy也送了个云主机",

@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "Token/重置卡/翻倍",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Claude"
+   },
+   "d": "12-22 08:35",
+   "link": "https://linux.do/t/topic/3404461",
+   "t": "2026-12-22 00:44:24",
+   "title": "剩蛋老人送token了/Claude套餐用量翻倍+重置卡"
+  },
+  {
+   "ai": {
     "amount": "10000积分",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3394222",
    "t": "2026-12-20 04:30:50",
    "title": "领取两周gorkbot 会员"
-  },
-  {
-   "ai": {
-    "amount": "token pass",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Vercel"
-   },
-   "d": "12-20 11:31",
-   "link": "https://linux.do/t/topic/3394006",
-   "t": "2026-12-20 03:32:50",
-   "title": "都没有是吧，那我先来！实测Vercel token pass"
   }
  ]
 }
