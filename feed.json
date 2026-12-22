@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "月卡",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Echobox"
+   },
+   "d": "12-22 20:48",
+   "link": "https://linux.do/t/topic/3409567",
+   "t": "2026-12-22 13:09:27",
+   "title": "送Echobox月卡，苹果商店兑换"
+  },
+  {
+   "ai": {
+    "amount": "闲时额度",
+    "deadline": "2026-12-22 14:00",
+    "start": "2026-12-22 04:00",
+    "urgent": false,
+    "value": 5,
+    "vendor": "谷歌"
+   },
+   "d": "12-22 19:45",
+   "link": "https://www.ithome.com/1/045/916.htm",
+   "t": "2026-12-22 13:09:27",
+   "title": "谷歌 Gemini 提高闲时可用额度：对应北京时间 4 时至 14 时"
+  },
+  {
+   "ai": {
     "amount": "Premium会员一个月",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3400317",
    "t": "2026-12-21 06:50:34",
    "title": "grok bot免费14天兑换不了是为啥"
-  },
-  {
-   "ai": {
-    "amount": "$5",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "Xoras AI"
-   },
-   "d": "12-21 14:14",
-   "link": "https://linux.do/t/topic/3400091",
-   "t": "2026-12-21 06:21:14",
-   "title": "【富可敌国】Xoras AI聚合站：视频模型统一降价！注册就送＄5额度！Seedance2.5：0.4元/秒！HaapyWan：0.25元/秒！"
-  },
-  {
-   "ai": {
-    "amount": "买一送一",
-    "deadline": "2026-12-31 23:59",
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "ChatGPT"
-   },
-   "d": "12-21 13:43",
-   "link": "https://linux.do/t/topic/3399897",
-   "t": "2026-12-21 05:52:11",
-   "title": "【圣诞节活动】ChatGPT Business 买一送一，12月31日截止"
   }
  ]
 }
