@@ -165,6 +165,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "Plus试用",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "linux.do"
+   },
+   "d": "12-22 16:17",
+   "link": "https://linux.do/t/topic/3407786",
+   "t": "2026-12-22 08:23:15",
+   "title": "有点小激动，白嫖Plus试用竟然付款成功了，哈哈哈！"
+  },
+  {
+   "ai": {
     "amount": "4核8G",
     "deadline": null,
     "start": null,
@@ -988,20 +1002,6 @@
    "link": "https://linux.do/t/topic/3398365",
    "t": "2026-12-21 03:40:02",
    "title": "【富可敌国】嘀嘀嘀 AI 注册就能用 Gemini Helium Neon Carbon，GPT 绘图和 Luna 免费用，新用户评论再送 ¥3"
-  },
-  {
-   "ai": {
-    "amount": "2.6-2W张",
-    "deadline": "2026-12-21 23:59",
-    "start": "2026-12-21 00:00",
-    "urgent": true,
-    "value": 100,
-    "vendor": "GPT生图"
-   },
-   "d": "12-21 09:21",
-   "link": "https://linux.do/t/topic/3398161",
-   "t": "2026-12-21 03:40:02",
-   "title": "12.21周一福利GPT生图2.6-2W张"
   }
  ],
  "links": {
@@ -1916,6 +1916,9 @@
   "https://linux.do/t/topic/3407559": "1",
   "https://linux.do/t/topic/3407569": "1",
   "https://linux.do/t/topic/3407592": "1",
+  "https://linux.do/t/topic/3407668": "1",
+  "https://linux.do/t/topic/3407742": "1",
+  "https://linux.do/t/topic/3407786": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4193,6 +4196,7 @@
   "linux.do-最新:2eac5d08dff6": "白嫖的azure这个每日花费正常吗",
   "linux.do-最新:2f3f914f0a3d": "刚刚注册了一个免费域名..",
   "linux.do-最新:30730922bfbd": "CHATGPT Work 和 Codex 额度还有没合并的嘛？",
+  "linux.do-最新:30ceb5d694bb": "限时的小鸡都可以干嘛？",
   "linux.do-最新:30f9aa3a35d0": "Thinking Machines 开放免费预览 Inkling Interaction",
   "linux.do-最新:316109fa500b": "女朋友还有一周就生日了，我该送什么礼物呢？",
   "linux.do-最新:318810399ccf": "土区plus开了免费的team后回到plus还是原价吗？",
@@ -4528,6 +4532,7 @@
   "linux.do-最新:dec41eab5544": "收到了gpt的免费试用，这个需要外卡吗",
   "linux.do-最新:dedbbda5194b": "Google这个大学生优惠是怎么出来的?我好像不是学生了,但是白嫖了一年Pro",
   "linux.do-最新:deea17cda9ed": "Google AI 学生 12 个月免费试用已生效，请问现在就能取消订阅吗？还是等快到期？",
+  "linux.do-最新:df9e43bf6025": "原来 astra6.3 的视频理解本质还是抽帧，一直以为是直接将视频作变成Token 输入",
   "linux.do-最新:dfa73f79fad8": "大家有遇到过Grok bot到期变FREE后还能继续用的情况吗",
   "linux.do-最新:e0124891dc68": "听说Devin里面的Claude额度是除了Claude官方以外最多的？",
   "linux.do-最新:e03bed018e21": "codex 之前送的 62500 Credits 年底好像要过期了",
@@ -4797,6 +4802,7 @@
   "linux.do-福利羊毛板块:8711be6d3f71": "keyruo公益站 AI API 中转：Linux.do 登录送 100 额度，可用 GPT-6.3 Astra /6.1sol，再抽 20 位送 300 额度",
   "linux.do-福利羊毛板块:88471d57ed72": "numes.ai多个模型限时免费（很慢很慢经常503）",
   "linux.do-福利羊毛板块:888d5ba5916a": "【富可敌国】【OpenLux】11/15｜Gemini 4 Hydrogen 上新，留 ID 送 3.5 元",
+  "linux.do-福利羊毛板块:894be45ef13e": "有点小激动，白嫖Plus试用竟然付款成功了，哈哈哈！",
   "linux.do-福利羊毛板块:897534453bf9": "[富可敌国] fun123.ai：Claude Opus 5.5 最低 1.4 折、Codex 最低 0.7 折，注册送 $1、进群再送 $1、首充满 ¥30 再送 $1",
   "linux.do-福利羊毛板块:89b57dd7fc94": "【LV中转】双十一到了，GPT（不降智）0.08，10 元免费额度继续领！",
   "linux.do-福利羊毛板块:8addbdc3ae51": "【富可敌国】【TeamoRouter】Claude Opus 5.6 & Sonnet 5.6 已上线丨纯血无降智，仅售 2.9 折丨 SLA≥99.8%，可用于生产环境丨评论即送 $1 体验金",
