@@ -351,10 +351,40 @@
    "id": "linux.do-最新:4ee0d1e2eb64",
    "link": "https://linux.do/t/topic/3410913",
    "title": "分享一个每月 10 万次免费的搜索 API：Keenable，免绑卡，实测能通！"
+  },
+  {
+   "_age": 0.0052071916898148145,
+   "ai": {
+    "amount": "每月10万次免费搜索API",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Keenable"
+   },
+   "date": "Tue, 22 Dec 2026 17:40:54 +0000",
+   "date_str": "12-23 01:40",
+   "id": "linux.do-福利羊毛板块:97098a48e111",
+   "link": "https://linux.do/t/topic/3411027",
+   "title": "Keenable 每月 10 万次免费搜索 API，实测接 Muse 能用"
   }
  ],
  "digest_date": "2026-12-22",
  "feed": [
+  {
+   "ai": {
+    "amount": "每月10万次免费搜索API",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Keenable"
+   },
+   "d": "12-23 01:40",
+   "link": "https://linux.do/t/topic/3411027",
+   "t": "2026-12-22 17:48:49",
+   "title": "Keenable 每月 10 万次免费搜索 API，实测接 Muse 能用"
+  },
   {
    "ai": {
     "amount": "10万次/月",
@@ -1180,20 +1210,6 @@
    "link": "https://linux.do/t/topic/3401119",
    "t": "2026-12-21 08:34:32",
    "title": "Muse的竞争对手？免费用 Claude Opus 5.5"
-  },
-  {
-   "ai": {
-    "amount": "50G流量",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "广电"
-   },
-   "d": "12-21 16:27",
-   "link": "https://linux.do/t/topic/3401220",
-   "t": "2026-12-21 08:34:32",
-   "title": "广电岁末回馈,50G流量免费领取"
   }
  ],
  "links": {
@@ -2152,6 +2168,7 @@
   "https://linux.do/t/topic/3410784": "1",
   "https://linux.do/t/topic/3410799": "1",
   "https://linux.do/t/topic/3410913": "1",
+  "https://linux.do/t/topic/3411027": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5099,6 +5116,7 @@
   "linux.do-福利羊毛板块:9339553443b7": "中国移动的话费羊毛",
   "linux.do-福利羊毛板块:94b4c77c452c": "【富可敌国】飓星API 此帖认错+赔偿，遇到问题绝不推诿。5000元差价补偿+500亿0.01倍率gpt补偿。只求诚信经营，长期发展；欢迎所有用户的监督，也欢迎诚信优质的供应商入驻；顶帖送5刀，欢迎大家来体验",
   "linux.do-福利羊毛板块:950d33cd6df6": "单单有edu.xx 的教育邮箱，可以薅什么羊毛？求推荐",
+  "linux.do-福利羊毛板块:97098a48e111": "Keenable 每月 10 万次免费搜索 API，实测接 Muse 能用",
   "linux.do-福利羊毛板块:97ad6a1ca48d": "送一个 IProyal 的 ISP IP，S5 的，21 号过期了",
   "linux.do-福利羊毛板块:993e1cee0bd5": "【富可敌国】嘀嘀嘀 AI 注册就能用 Gemini Helium Neon Carbon，GPT 绘图和 Luna 免费用，新用户评论再送 ¥3",
   "linux.do-福利羊毛板块:995e31e0f4e8": "免费领取bitdefender vpn一个月",
