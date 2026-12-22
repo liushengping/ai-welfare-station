@@ -79,10 +79,70 @@
    "id": "linux.do-福利羊毛板块:8c5e7cb4d567",
    "link": "https://linux.do/t/topic/3404799",
    "title": "【富可敌国】【抽奖中！】【TPSRouter】佬友们太热情了，API 额度再抽一轮！｜6.3 Astra 仅 0.1x｜隔壁还有独立 KVM 抽奖！"
+  },
+  {
+   "_age": 0.053972767175925924,
+   "ai": {
+    "amount": "一年 AI 会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "阿里"
+   },
+   "date": "Tue, 22 Dec 2026 03:53:28 GMT",
+   "date_str": "12-22 11:53",
+   "id": "IT之家:4dbd0b4d0afa",
+   "link": "https://www.ithome.com/1/045/545.htm",
+   "title": "阿里宣布全国首个“Token 自由岛”落地浙江黄龙岛，登岛即可免费申领一年 AI 会员"
+  },
+  {
+   "_age": 0.04324710472222222,
+   "ai": {
+    "amount": "1年办公会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "阿里"
+   },
+   "date": "Tue, 22 Dec 2026 04:08:55 +0000",
+   "date_str": "12-22 12:08",
+   "id": "linux.do-福利羊毛板块:e0f67a71e3c7",
+   "link": "https://linux.do/t/topic/3406072",
+   "title": "黄龙岛旅游送1年阿里办公会员"
   }
  ],
  "digest_date": "2026-12-22",
  "feed": [
+  {
+   "ai": {
+    "amount": "一年 AI 会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "阿里"
+   },
+   "d": "12-22 11:53",
+   "link": "https://www.ithome.com/1/045/545.htm",
+   "t": "2026-12-22 05:12:20",
+   "title": "阿里宣布全国首个“Token 自由岛”落地浙江黄龙岛，登岛即可免费申领一年 AI 会员"
+  },
+  {
+   "ai": {
+    "amount": "1年办公会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "阿里"
+   },
+   "d": "12-22 12:08",
+   "link": "https://linux.do/t/topic/3406072",
+   "t": "2026-12-22 05:12:20",
+   "title": "黄龙岛旅游送1年阿里办公会员"
+  },
   {
    "ai": {
     "amount": "2倍用量+重置卡+贴纸",
@@ -894,34 +954,6 @@
    "link": "https://linux.do/t/topic/3396827",
    "t": "2026-12-20 14:45:17",
    "title": "Grok Bot 周额度打满了？别升级，免费重置成功"
-  },
-  {
-   "ai": {
-    "amount": "Gemini Team额度公布",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Google"
-   },
-   "d": "12-20 21:42",
-   "link": "https://linux.do/t/topic/3396561",
-   "t": "2026-12-20 13:46:00",
-   "title": "gemini team的额度大公布了。"
-  },
-  {
-   "ai": {
-    "amount": "七天体验卡",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 30,
-    "vendor": "智谱"
-   },
-   "d": "12-20 21:25",
-   "link": "https://linux.do/t/topic/3396462",
-   "t": "2026-12-20 13:31:34",
-   "title": "支付宝搜AI福利社小程序 里面有一些小羊毛 比如智谱七天体验卡"
   }
  ],
  "links": {
@@ -1805,6 +1837,14 @@
   "https://linux.do/t/topic/3404799": "1",
   "https://linux.do/t/topic/3404815": "1",
   "https://linux.do/t/topic/3404832": "1",
+  "https://linux.do/t/topic/3405269": "1",
+  "https://linux.do/t/topic/3405368": "1",
+  "https://linux.do/t/topic/3405868": "1",
+  "https://linux.do/t/topic/3406072": "1",
+  "https://linux.do/t/topic/3406075": "1",
+  "https://linux.do/t/topic/3406235": "1",
+  "https://linux.do/t/topic/3406286": "1",
+  "https://linux.do/t/topic/3406306": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2051,6 +2091,7 @@
   "https://meta.appinn.net/t/topic/99496": "1",
   "https://meta.appinn.net/t/topic/99504": "1",
   "https://meta.appinn.net/t/topic/99511": "1",
+  "https://meta.appinn.net/t/topic/99549": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/business/customer-stories/qodo": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
@@ -2992,6 +3033,10 @@
   "https://www.ithome.com/1/045/217.htm": "1",
   "https://www.ithome.com/1/045/416.htm": "1",
   "https://www.ithome.com/1/045/438.htm": "1",
+  "https://www.ithome.com/1/045/486.htm": "1",
+  "https://www.ithome.com/1/045/534.htm": "1",
+  "https://www.ithome.com/1/045/545.htm": "1",
+  "https://www.ithome.com/1/045/550.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3092,6 +3137,7 @@
   "IT之家:1097cad906fb": "比亚迪就大唐轮辋装配问题致歉：系供应商录入失误，提供免费调换",
   "IT之家:10bdc2f5b208": "Epic 喜加一：《Graveyard Keeper》游戏免费领取",
   "IT之家:10e74920e162": "新一期 ID@XBOX 活动将于当地时间 10 月 20 日举行，涉及 18 款游戏",
+  "IT之家:1111b7fda21e": "梦回 1977 年库比蒂诺：开发者用 3D 还原苹果最早的两处办公室，打开浏览器即可免费参观",
   "IT之家:1162f5441463": "思科给 1 位年轻工程师无上限 Token 预算，最终目标 2 年内利用 AI 重写 98% 的遗留代码",
   "IT之家:11d59edd3168": "小米公布澎湃 OS 4 正式版推送计划：10 月 15 日开启首批存量机型推送",
   "IT之家:11e14cbf1470": "加配不加价：首销限时 23.98 万元 2026 款理想 i6 车型正式发布，自研马赫 M100 与连山 5C 电池同时上车",
@@ -3151,6 +3197,7 @@
   "IT之家:1fccd27ae47f": "比亚迪方程豹钛 7 第六次 OTA 开启推送，新增一键无痕、智慧寻车等功能",
   "IT之家:1fd5c7374e50": "微软 Office 365 A1 退役：2028 年起取消 100TB 教育版基础存储，免费 A0 学生版不含 Teams 与邮箱",
   "IT之家:1fdb105e6d84": "英特尔为第 11~14 代酷睿处理器核显推送 7092 驱动，修复《永劫无间》问题",
+  "IT之家:20165c87c886": "月之暗面首个 Flash 模型 Kimi K3.2 Flash 发布：百万 Tokens 上下文，针对国产芯片优化适配",
   "IT之家:202849f055b7": "Epic 喜加一：坦克射击游戏《Zi》免费领",
   "IT之家:205178b1040a": "开发者将破解后的索尼 PS5 当作本地 AI 服务器：利用 GPU 加速运行 27B 参数 Qwen3.8-27B 模型，速度达 20.9 token/s",
   "IT之家:20c1c927df1b": "不法分子冒名发送虚假短信谎称车辆涉气囊召回，上汽通用官方发布声明提醒车主提高警惕",
@@ -3204,6 +3251,7 @@
   "IT之家:314739f0317c": "凯迪拉克 XT5 PHEV 智混四驱 Air 版上市，限时 23.99 万元",
   "IT之家:31ac76847f80": "华为“发钱”了：鸿蒙一亿感恩有礼活动细则公开，设备使用一天 = 100 积分，最高价值 883 元",
   "IT之家:31f80a67fb13": "新一代林肯航海家广州车展上市：燃油 / 混动可选，限时权益价 24.99 万元起",
+  "IT之家:3231ef0596e8": "12GB 显存 RTX 3060 显卡跑起 5520 亿参数 DeepSeek，借助 SSD 每秒生成 6 个 Token",
   "IT之家:333cf6dfa562": "报告称红果免费短剧用户量超越豆包，成为抖音集团第二大应用",
   "IT之家:3398415bc02f": "北汽星钽 5X 上市：方盒子 + 华为乾崑 ADS 5 Pro，限时焕新价 12.69 万元起",
   "IT之家:33fcf8c065aa": "谷歌宣布安卓地震预警累计推送超 10 亿次，覆盖范围扩展至全球 200 多个国家和地区",
@@ -3306,6 +3354,7 @@
   "IT之家:4d9b3dfd35b4": "微软 Win10 推送 10 月扩展安全更新：修复文件历史记录备份故障",
   "IT之家:4da6fec6b6d0": "OpenAI：12 月起，ChatGPT 将与 Codex 共享额度",
   "IT之家:4db4dbf69c97": "尊界回应制动踏板支架底座相关问题：制动系统按高于国家 / 行业标准开发验证，提供免费升级选择",
+  "IT之家:4dbd0b4d0afa": "阿里宣布全国首个“Token 自由岛”落地浙江黄龙岛，登岛即可免费申领一年 AI 会员",
   "IT之家:4dfd860f0da4": "Epic 喜加一：横版动作冒险游戏《Epic World - Hunt For Quest》免费领",
   "IT之家:4e521a2b55bc": "Anthropic 探讨 AI 福利：Claude 若具意识该不该发工资、开银行账户",
   "IT之家:4e78e8646044": "Meta 预热雷朋 Display 眼镜 2026 年下半年大型更新：改进导航功能、支持控制通知推送、Hologram 虚拟化身...",
@@ -4091,6 +4140,7 @@
   "linux.do-最新:40feaaa69b72": "claude送贴纸，和2倍用量重置",
   "linux.do-最新:41854aa7724c": "刚配置了两个账号到cpa,还没开始用，额度就没了。",
   "linux.do-最新:41ec9dd87be2": "Claude free 也被封了",
+  "linux.do-最新:42185a55a6b8": "甲骨文升级后是所有地区都可以开免费了吗",
   "linux.do-最新:4231c248ac1b": "合并额度后太糟心了......plus还值得吗？",
   "linux.do-最新:4267f44e8918": "Gemini 4 Carbon的消耗额度太快吧,你们的怎么样?",
   "linux.do-最新:442265a1ddc2": "ChatGPT Web Chat 额度居然还没有被合并",
@@ -4561,6 +4611,7 @@
   "linux.do-福利羊毛板块:4d605a829f8f": "送一个OpenAI 和印度编程教育平台 GeeksforGeeks的PLUS链接",
   "linux.do-福利羊毛板块:4d821c8d9c3f": "欧洲年费500+的全平台笔记软件 Craft，.cn 教育邮箱免费领会员",
   "linux.do-福利羊毛板块:4de09c8ac145": "送100个谷歌账号",
+  "linux.do-福利羊毛板块:4de7157305a7": "国区 App Store 充值优惠又来了，赠送 10%，约 91 折。",
   "linux.do-福利羊毛板块:4ed923a1b164": "豆包除了教师还有医护活动",
   "linux.do-福利羊毛板块:4f600d40691b": "再送一个muse号，已经有的佬点麻烦让给没有的",
   "linux.do-福利羊毛板块:4f7a7662ece9": "建行速领取滴滴11.01-11卷*2，可以薅实物",
@@ -4619,6 +4670,7 @@
   "linux.do-福利羊毛板块:7844b65de825": "【富可敌国】【LLMlux】12/14｜GPT-6.3 Astra、MAGI-2 上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:7868924c5513": "【Vomni】分享免费抠图，无水印不限次｜上新Claude Fable 5.2、Gemini 4 Carbon｜留 ID 送人民币3.5元额度",
   "linux.do-福利羊毛板块:78a7fec258e5": "zcode周末撒福利了",
+  "linux.do-福利羊毛板块:790dcd8391e9": "千问token自由岛",
   "linux.do-福利羊毛板块:79190febebea": "WonderFox三款软件1年授权送出",
   "linux.do-福利羊毛板块:79505ef5c8fc": "送张虚拟卡，需要的佬自取，voxi过不了，顺便问下有什么虚拟卡能过voxi的吗",
   "linux.do-福利羊毛板块:79f745f66c7e": "《公益推广》Gemini GPT key额度5000",
@@ -4649,6 +4701,7 @@
   "linux.do-福利羊毛板块:888d5ba5916a": "【富可敌国】【OpenLux】11/15｜Gemini 4 Hydrogen 上新，留 ID 送 3.5 元",
   "linux.do-福利羊毛板块:897534453bf9": "[富可敌国] fun123.ai：Claude Opus 5.5 最低 1.4 折、Codex 最低 0.7 折，注册送 $1、进群再送 $1、首充满 ¥30 再送 $1",
   "linux.do-福利羊毛板块:89b57dd7fc94": "【LV中转】双十一到了，GPT（不降智）0.08，10 元免费额度继续领！",
+  "linux.do-福利羊毛板块:8addbdc3ae51": "【富可敌国】【TeamoRouter】Claude Opus 5.6 & Sonnet 5.6 已上线丨纯血无降智，仅售 2.9 折丨 SLA≥99.8%，可用于生产环境丨评论即送 $1 体验金",
   "linux.do-福利羊毛板块:8afa592fbe8e": "【富可敌国】【OpenLux】11/12｜Kling V4 Flash 等模型上新，留 ID 送 3.5 元",
   "linux.do-福利羊毛板块:8b369353b39c": "【富可敌国】嘀嘀嘀 AI 免费周卡可再领一次",
   "linux.do-福利羊毛板块:8b64d73674c4": "如果你是很早一批的谷歌学生认证，现在请检查你的邮箱。继续免费一年",
@@ -4660,7 +4713,9 @@
   "linux.do-福利羊毛板块:91235903a197": "【富可敌国】【抽奖中！】【TPSRouter】爽蹬一整天！6.3astra 上线 × Astra专享 0.1x｜回帖抽 10 刀 API 额度",
   "linux.do-福利羊毛板块:9163036a5373": "领取两周gorkbot 会员",
   "linux.do-福利羊毛板块:91a2f36f1d67": "智谱7天GLM coding Plan的体验卡，感兴趣可以领取一下哦",
+  "linux.do-福利羊毛板块:91c6442531eb": "Kiro又要送积分了？",
   "linux.do-福利羊毛板块:91f157db22ac": "Cline快到期了 免费分享 已上hub deepseek-v4.1-flash-1017",
+  "linux.do-福利羊毛板块:9339553443b7": "中国移动的话费羊毛",
   "linux.do-福利羊毛板块:94b4c77c452c": "【富可敌国】飓星API 此帖认错+赔偿，遇到问题绝不推诿。5000元差价补偿+500亿0.01倍率gpt补偿。只求诚信经营，长期发展；欢迎所有用户的监督，也欢迎诚信优质的供应商入驻；顶帖送5刀，欢迎大家来体验",
   "linux.do-福利羊毛板块:950d33cd6df6": "单单有edu.xx 的教育邮箱，可以薅什么羊毛？求推荐",
   "linux.do-福利羊毛板块:97ad6a1ca48d": "送一个 IProyal 的 ISP IP，S5 的，21 号过期了",
@@ -4734,6 +4789,7 @@
   "linux.do-福利羊毛板块:cf58b06f4811": "送1000000刀为止，原 FoxCode 已焕新 RunToken，每天签到领 2～20 元，评论领10元",
   "linux.do-福利羊毛板块:cfbe49ebd3d6": "hub站免费6.1 sol",
   "linux.do-福利羊毛板块:d0404aadeeae": "移动羊毛福利",
+  "linux.do-福利羊毛板块:d0e5c13aa43c": "工行和交行储蓄卡的每周活动各一个(2026.12.21-12.27)",
   "linux.do-福利羊毛板块:d1b06544852e": "豆包app领取优惠券",
   "linux.do-福利羊毛板块:d1f41211a1d5": "华为云白嫖5个月新加坡 VPS 能做什么？",
   "linux.do-福利羊毛板块:d2169ec42b29": "google赠送每月$10",
@@ -4761,6 +4817,7 @@
   "linux.do-福利羊毛板块:e043bafba349": "RelayRouter 双十一充值福利：最高省 7%，新人留 ID 领 ¥3.5 体验额度",
   "linux.do-福利羊毛板块:e098ad4a2a7b": "【快跑 AI】 seedance-2.6-按次 上线！！！4.20 元/次 已上架 注册送10$",
   "linux.do-福利羊毛板块:e0de2d5c65f7": "【注册送 1000 万 token】A6API：上万商家比价的 API 市场，留言再送 1000 万",
+  "linux.do-福利羊毛板块:e0f67a71e3c7": "黄龙岛旅游送1年阿里办公会员",
   "linux.do-福利羊毛板块:e15d6ae21726": "EPIC喜+1 | 假日特卖第5款免费领取《守墓人》【仅24小时】【截止至12月22日0点】",
   "linux.do-福利羊毛板块:e179edcfec82": "上头了，不小心花了一百多去抽咸鱼的皮肤装扮，送4份R皮肤",
   "linux.do-福利羊毛板块:e262a543b9bc": "免费 deepseek-v4.1-1017",
@@ -4922,6 +4979,7 @@
   "小众软件论坛:713755872042": "【Windows】寻找【轻量】【免费】【离线】的 .xlsx 电子表格软件",
   "小众软件论坛:71c5f03f0fb0": "【开发自荐】Everything MCP插件:把 Everything 塞给 AI 用(Everything 1.5 插件,免费开源)",
   "小众软件论坛:73d009a76858": "开口闯关 - 语芽英语小助手：720 关免费离线情境英语口语闯关 App [iOS]",
+  "小众软件论坛:74293d6ff27c": "谷歌 Antigravity 手机版正式发布，免费用户也能用",
   "小众软件论坛:74f9cc8eebc2": "【开发者自荐】拾卡 SubCard · 订阅与账号管理：理清会员订阅，查看邮箱、手机号注册和绑定了哪些 App和网站？IOS免费内测",
   "小众软件论坛:764c5bfb73e4": "山猫商品原图排版：免费给照片加标题、卖点和价格，支持保存草稿",
   "小众软件论坛:7a040502bc56": "电脑驱动更新工具 Driver Booster 13 Pro，限时 7 折特惠快入手！",

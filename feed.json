@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "一年 AI 会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "阿里"
+   },
+   "d": "12-22 11:53",
+   "link": "https://www.ithome.com/1/045/545.htm",
+   "t": "2026-12-22 05:12:20",
+   "title": "阿里宣布全国首个“Token 自由岛”落地浙江黄龙岛，登岛即可免费申领一年 AI 会员"
+  },
+  {
+   "ai": {
+    "amount": "1年办公会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "阿里"
+   },
+   "d": "12-22 12:08",
+   "link": "https://linux.do/t/topic/3406072",
+   "t": "2026-12-22 05:12:20",
+   "title": "黄龙岛旅游送1年阿里办公会员"
+  },
+  {
+   "ai": {
     "amount": "2倍用量+重置卡+贴纸",
     "deadline": "2027-01-04 00:00",
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3396827",
    "t": "2026-12-20 14:45:17",
    "title": "Grok Bot 周额度打满了？别升级，免费重置成功"
-  },
-  {
-   "ai": {
-    "amount": "Gemini Team额度公布",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Google"
-   },
-   "d": "12-20 21:42",
-   "link": "https://linux.do/t/topic/3396561",
-   "t": "2026-12-20 13:46:00",
-   "title": "gemini team的额度大公布了。"
-  },
-  {
-   "ai": {
-    "amount": "七天体验卡",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 30,
-    "vendor": "智谱"
-   },
-   "d": "12-20 21:25",
-   "link": "https://linux.do/t/topic/3396462",
-   "t": "2026-12-20 13:31:34",
-   "title": "支付宝搜AI福利社小程序 里面有一些小羊毛 比如智谱七天体验卡"
   }
  ]
 }
