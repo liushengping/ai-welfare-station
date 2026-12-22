@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费畅享12个月",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "Google"
+   },
+   "d": "12-22 22:44",
+   "link": "https://linux.do/t/topic/3410262",
+   "t": "2026-12-22 14:52:06",
+   "title": "有谁收到 Gemini免费畅享12个月 邮件么？"
+  },
+  {
+   "ai": {
     "amount": "免费一个月",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3400955",
    "t": "2026-12-21 08:03:03",
    "title": "现在还有team免费5席位么"
-  },
-  {
-   "ai": {
-    "amount": "Codex额度畅用体验卡",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "未提及"
-   },
-   "d": "12-21 14:42",
-   "link": "https://linux.do/t/topic/3400306",
-   "t": "2026-12-21 06:50:34",
-   "title": "Codex额度畅用体验卡是怎么做到0消耗的"
   }
  ]
 }
