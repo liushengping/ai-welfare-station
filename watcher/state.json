@@ -255,10 +255,40 @@
    "id": "IT之家:9f819d75c44d",
    "link": "https://www.ithome.com/1/045/916.htm",
    "title": "谷歌 Gemini 提高闲时可用额度：对应北京时间 4 时至 14 时"
+  },
+  {
+   "_age": 0.008255926180555555,
+   "ai": {
+    "amount": "免费一个月",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Grok"
+   },
+   "date": "Tue, 22 Dec 2026 13:26:41 +0000",
+   "date_str": "12-22 21:26",
+   "id": "linux.do-福利羊毛板块:08c4715a44f1",
+   "link": "https://linux.do/t/topic/3409807",
+   "title": "grok新人免费一个月活动（存疑）"
   }
  ],
  "digest_date": "2026-12-22",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费一个月",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Grok"
+   },
+   "d": "12-22 21:26",
+   "link": "https://linux.do/t/topic/3409807",
+   "t": "2026-12-22 13:39:16",
+   "title": "grok新人免费一个月活动（存疑）"
+  },
   {
    "ai": {
     "amount": "月卡",
@@ -1084,20 +1114,6 @@
    "link": "https://linux.do/t/topic/3400306",
    "t": "2026-12-21 06:50:34",
    "title": "Codex额度畅用体验卡是怎么做到0消耗的"
-  },
-  {
-   "ai": {
-    "amount": "14天免费",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "grok bot"
-   },
-   "d": "12-21 14:44",
-   "link": "https://linux.do/t/topic/3400317",
-   "t": "2026-12-21 06:50:34",
-   "title": "grok bot免费14天兑换不了是为啥"
   }
  ],
  "links": {
@@ -2044,6 +2060,7 @@
   "https://linux.do/t/topic/3409709": "1",
   "https://linux.do/t/topic/3409714": "1",
   "https://linux.do/t/topic/3409759": "1",
+  "https://linux.do/t/topic/3409807": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4756,6 +4773,7 @@
   "linux.do-福利羊毛板块:07459ce1b11f": "广电免费领12个月50G流量",
   "linux.do-福利羊毛板块:078d7ed8cd46": "【Crab AI 福利第6弹】再送 10,000+ 刀 OpenAI 官渠- standard渠道额度｜🥚鸡蛋不烧心｜回帖留 UID 领 5 刀，新用户入群至高 10 刀｜Plus 代充低至 115 元/月｜全渠道稳定运营",
   "linux.do-福利羊毛板块:07d64c5bde57": "telnyx注册送25刀 白嫖美国手机号接码 还有K3 GLM5.3",
+  "linux.do-福利羊毛板块:08c4715a44f1": "grok新人免费一个月活动（存疑）",
   "linux.do-福利羊毛板块:09754691fc8c": "commandcode go不用了免费分享了要的自取",
   "linux.do-福利羊毛板块:09cb5f50a806": "说几个关于开通gemini 5x/20x ultra大家可能忽略的福利",
   "linux.do-福利羊毛板块:0a41761bc04d": "#【富可敌国 | orcai中转站】 重磅回归｜CCKiro & GPT 全线 0.5 倍率｜进群即送 $7",
