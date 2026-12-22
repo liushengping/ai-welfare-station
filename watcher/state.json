@@ -175,10 +175,70 @@
    "id": "linux.do-最新:5a17ecc3e52a",
    "link": "https://linux.do/t/topic/3408061",
    "title": "Claude圣诞福利"
+  },
+  {
+   "_age": 0.0017980611226851852,
+   "ai": {
+    "amount": "免费额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "linux.do"
+   },
+   "date": "Tue, 22 Dec 2026 10:03:31 +0000",
+   "date_str": "12-22 18:03",
+   "id": "linux.do-最新:c191ce735380",
+   "link": "https://linux.do/t/topic/3408625",
+   "title": "有需要数据API调用的佬吗，可以给免费额度"
+  },
+  {
+   "_age": 0.00996860675925926,
+   "ai": {
+    "amount": "grok bot",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "linux.do"
+   },
+   "date": "Tue, 22 Dec 2026 09:51:45 +0000",
+   "date_str": "12-22 17:51",
+   "id": "linux.do-福利羊毛板块:7120260fb7be",
+   "link": "https://linux.do/t/topic/3408534",
+   "title": "免费的grok bot"
   }
  ],
  "digest_date": "2026-12-22",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "linux.do"
+   },
+   "d": "12-22 18:03",
+   "link": "https://linux.do/t/topic/3408625",
+   "t": "2026-12-22 10:07:44",
+   "title": "有需要数据API调用的佬吗，可以给免费额度"
+  },
+  {
+   "ai": {
+    "amount": "grok bot",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "linux.do"
+   },
+   "d": "12-22 17:51",
+   "link": "https://linux.do/t/topic/3408534",
+   "t": "2026-12-22 10:07:44",
+   "title": "免费的grok bot"
+  },
   {
    "ai": {
     "amount": "token",
@@ -990,34 +1050,6 @@
    "link": "https://linux.do/t/topic/3399804",
    "t": "2026-12-21 05:37:07",
    "title": "Token Harbor试试水"
-  },
-  {
-   "ai": {
-    "amount": "永久特别会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "GoodBot"
-   },
-   "d": "12-21 12:18",
-   "link": "https://linux.do/t/topic/3399445",
-   "t": "2026-12-21 04:23:56",
-   "title": "免费领Goodbotes极速版永久特别会员"
-  },
-  {
-   "ai": {
-    "amount": "免费可玩",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "经典《真人快打》粉丝重制版上线"
-   },
-   "d": "12-21 08:28",
-   "link": "https://www.ithome.com/1/044/866.htm",
-   "t": "2026-12-21 03:40:02",
-   "title": "可用爬虫人直接开打、适配带鱼屏：经典《真人快打》粉丝重制版上线，四平台免费可玩"
   }
  ],
  "links": {
@@ -1943,6 +1975,10 @@
   "https://linux.do/t/topic/3408330": "1",
   "https://linux.do/t/topic/3408392": "1",
   "https://linux.do/t/topic/3408404": "1",
+  "https://linux.do/t/topic/3408534": "1",
+  "https://linux.do/t/topic/3408585": "1",
+  "https://linux.do/t/topic/3408605": "1",
+  "https://linux.do/t/topic/3408625": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4136,6 +4172,7 @@
   "linux.do-最新:04c14b7c0f60": "GPT 要重置了，额度还没跑完的赶紧跑吧。",
   "linux.do-最新:053a936a7046": "求助，我自己搞了一个公益站的gpt free的池子",
   "linux.do-最新:05434f3e889c": "【开源】额度老不够，写了个插件让聪明模型当大脑，便宜模型去干执行",
+  "linux.do-最新:054dd64b0494": "明天就是自己在L站的第一个生日了，送点东西吧",
   "linux.do-最新:0566f07c9935": "O\\合并额度后还有没有增加额度的可能？",
   "linux.do-最新:05beacdb152d": "chatgpt免费试用一个月plus，付款失败",
   "linux.do-最新:05f7af77799e": "超算互联网deepseek 1毛得1亿token",
@@ -4233,6 +4270,7 @@
   "linux.do-最新:34cffa805b36": "Gemini 20x 前三个月100刀的活动还在嘛？？？",
   "linux.do-最新:35181fb97c99": "最新美股可投资额度 20261217",
   "linux.do-最新:35632d3ba71e": "etherfi圣诞活动开始，记录一次注册流程",
+  "linux.do-最新:357e9af637a8": "佬哥们你们国内安卓机在Google play上下载的APP信息推送实时精准吗？",
   "linux.do-最新:359f3616b6f6": "这个额度感觉我这24X才刚好够用",
   "linux.do-最新:36a401da96cf": "aistudio 可以免费使用 Gemini 4 Hydrogen 了",
   "linux.do-最新:36b6959c60f7": "甲骨文的新加坡免费主机有移动用户在用吗？",
@@ -4491,6 +4529,7 @@
   "linux.do-最新:c0362e0bfb38": "whatsapp 登录无法发送短信求解",
   "linux.do-最新:c0a62d3d29f5": "关于免费pro hydrogen 额度消耗",
   "linux.do-最新:c1249259bdd7": "谷歌承认因为需求过大，在黑五之前结束了黑五活动",
+  "linux.do-最新:c191ce735380": "有需要数据API调用的佬吗，可以给免费额度",
   "linux.do-最新:c28c756d64d3": "Antigravity 重置了Gemini的额度",
   "linux.do-最新:c28feda8a433": "[Mistarl实测] mistrarl pro额度、速率、首字各方面实测",
   "linux.do-最新:c32c15631515": "Dario 大善人了？Fable重置 居然也会重置周额度 出 bug 了！",
@@ -4794,6 +4833,7 @@
   "linux.do-福利羊毛板块:6d9194fa10f1": "【快跑AI】 Qwen Audio 系列多款音频模型 72 折 已上线 注册送10$",
   "linux.do-福利羊毛板块:6f622b635276": "【已无】某付费站前两天送的10.88亿dsh，还一个小时过期了",
   "linux.do-福利羊毛板块:70172dfd0ad8": "【富可敌国】回帖送 1,000 万 Token（晒实测图再送 5,000 万）：国产大厂直供 128K+ 实测前缀保留 99.98%，防吞缓存",
+  "linux.do-福利羊毛板块:7120260fb7be": "免费的grok bot",
   "linux.do-福利羊毛板块:71b8a508f47f": "送两条 ISP，美国的，需要的私聊我就行～",
   "linux.do-福利羊毛板块:71e0a639f712": "支付宝领取邮储信用卡6（3元✖️2）元碰一碰红包",
   "linux.do-福利羊毛板块:73d21fb8d63c": "【已无】送个腾讯视频体验 vip",

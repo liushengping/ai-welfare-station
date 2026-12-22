@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "免费额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "linux.do"
+   },
+   "d": "12-22 18:03",
+   "link": "https://linux.do/t/topic/3408625",
+   "t": "2026-12-22 10:07:44",
+   "title": "有需要数据API调用的佬吗，可以给免费额度"
+  },
+  {
+   "ai": {
+    "amount": "grok bot",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "linux.do"
+   },
+   "d": "12-22 17:51",
+   "link": "https://linux.do/t/topic/3408534",
+   "t": "2026-12-22 10:07:44",
+   "title": "免费的grok bot"
+  },
+  {
+   "ai": {
     "amount": "token",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3399804",
    "t": "2026-12-21 05:37:07",
    "title": "Token Harbor试试水"
-  },
-  {
-   "ai": {
-    "amount": "永久特别会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "GoodBot"
-   },
-   "d": "12-21 12:18",
-   "link": "https://linux.do/t/topic/3399445",
-   "t": "2026-12-21 04:23:56",
-   "title": "免费领Goodbotes极速版永久特别会员"
-  },
-  {
-   "ai": {
-    "amount": "免费可玩",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "经典《真人快打》粉丝重制版上线"
-   },
-   "d": "12-21 08:28",
-   "link": "https://www.ithome.com/1/044/866.htm",
-   "t": "2026-12-21 03:40:02",
-   "title": "可用爬虫人直接开打、适配带鱼屏：经典《真人快打》粉丝重制版上线，四平台免费可玩"
   }
  ]
 }
