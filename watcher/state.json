@@ -143,10 +143,100 @@
    "id": "linux.do-福利羊毛板块:1867e3846307",
    "link": "https://linux.do/t/topic/3415210",
    "title": "送几个muse账号（好像要过人脸了）"
+  },
+  {
+   "_age": 0.0020470886805555553,
+   "ai": {
+    "amount": "10刀",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "entrim"
+   },
+   "date": "Wed, 23 Dec 2026 09:53:36 +0000",
+   "date_str": "12-23 17:53",
+   "id": "linux.do-福利羊毛板块:4660312e2e7d",
+   "link": "https://linux.do/t/topic/3416193",
+   "title": "entrim 绑卡送10刀"
+  },
+  {
+   "_age": 0.001446643888888889,
+   "ai": {
+    "amount": "双倍额度+免费重置",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Anthropic"
+   },
+   "date": "Wed, 23 Dec 2026 09:54:28 +0000",
+   "date_str": "12-23 17:54",
+   "id": "linux.do-最新:2a4521a258bc",
+   "link": "https://linux.do/t/topic/3416200",
+   "title": "Claude发双倍额度+免费重置卡了"
+  },
+  {
+   "_age": 0.006410514988425926,
+   "ai": {
+    "amount": "2周",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "xAI"
+   },
+   "date": "Wed, 23 Dec 2026 09:47:19 +0000",
+   "date_str": "12-23 17:47",
+   "id": "linux.do-福利羊毛板块:1382a39f8b14",
+   "link": "https://linux.do/t/topic/3416147",
+   "title": "赠送2周 Grok bot"
   }
  ],
  "digest_date": "2026-12-23",
  "feed": [
+  {
+   "ai": {
+    "amount": "10刀",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "entrim"
+   },
+   "d": "12-23 17:53",
+   "link": "https://linux.do/t/topic/3416193",
+   "t": "2026-12-23 09:57:09",
+   "title": "entrim 绑卡送10刀"
+  },
+  {
+   "ai": {
+    "amount": "双倍额度+免费重置",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Anthropic"
+   },
+   "d": "12-23 17:54",
+   "link": "https://linux.do/t/topic/3416200",
+   "t": "2026-12-23 09:57:09",
+   "title": "Claude发双倍额度+免费重置卡了"
+  },
+  {
+   "ai": {
+    "amount": "2周",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "xAI"
+   },
+   "d": "12-23 17:47",
+   "link": "https://linux.do/t/topic/3416147",
+   "t": "2026-12-23 09:57:09",
+   "title": "赠送2周 Grok bot"
+  },
   {
    "ai": {
     "amount": "40%额度",
@@ -944,48 +1034,6 @@
    "link": "https://linux.do/t/topic/3404222",
    "t": "2026-12-21 20:24:21",
    "title": "Claude送贴纸了，但是只有美国"
-  },
-  {
-   "ai": {
-    "amount": "免费游戏",
-    "deadline": "2026-12-23 00:00",
-    "start": null,
-    "urgent": null,
-    "value": null,
-    "vendor": "Epic"
-   },
-   "d": "12-22 00:38",
-   "link": "https://meta.appinn.net/t/topic/99504",
-   "t": "2026-12-21 16:51:04",
-   "title": "Epic 免费游戏 截止 2026-12-23 00:00"
-  },
-  {
-   "ai": {
-    "amount": "200刀Pro 6个月",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 85,
-    "vendor": "GPT开源项目"
-   },
-   "d": "12-21 23:34",
-   "link": "https://linux.do/t/topic/3403542",
-   "t": "2026-12-21 15:37:38",
-   "title": "炸崩了 GPT开源项目免费送6个月200刀Pro，真申请下来了"
-  },
-  {
-   "ai": {
-    "amount": "终身会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Idyoma"
-   },
-   "d": "12-21 22:43",
-   "link": "https://meta.appinn.net/t/topic/99496",
-   "t": "2026-12-21 14:53:53",
-   "title": "限免｜Idyoma：和外国人互相教母语、练口语，终身会员免费领"
   }
  ],
  "links": {
@@ -1999,6 +2047,9 @@
   "https://linux.do/t/topic/3415850": "1",
   "https://linux.do/t/topic/3415909": "1",
   "https://linux.do/t/topic/3415919": "1",
+  "https://linux.do/t/topic/3416147": "1",
+  "https://linux.do/t/topic/3416193": "1",
+  "https://linux.do/t/topic/3416200": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4310,6 +4361,7 @@
   "linux.do-最新:2736d711a871": "【开源推广】讨论一下，把手里的 Muse过剩的额度变成「AI 燃料」",
   "linux.do-最新:2836b765c799": "当大家在讨论 AI 是否会使人放弃思考时，有着无限额度的 XQC：",
   "linux.do-最新:29bb7f45d4e4": "无限 token 用 orca 是什么感受？1天30e token 够不够？",
+  "linux.do-最新:2a4521a258bc": "Claude发双倍额度+免费重置卡了",
   "linux.do-最新:2a9b57ee5968": "现在还有什么白嫖token的渠道呢",
   "linux.do-最新:2b3ff216a974": "stepfun接入deepseek，可用deepseek额度是每月额度的10%",
   "linux.do-最新:2b55d17c789f": "收到谷歌赠送一年Gemini Pro的邮件",
@@ -4803,6 +4855,7 @@
   "linux.do-福利羊毛板块:11b0f27026b6": "首字全绿 不要命了啊？注册送2 评论id送5 进群再送2！",
   "linux.do-福利羊毛板块:12d5a945089d": "EPIC假日特卖第4款免费领取《千年抵抗》【仅24小时】【截止至12月21日0点】",
   "linux.do-福利羊毛板块:134cafb0776d": "【结束等下次】刚才没加公益推广，重新发布一下，公益免费爽蹬GPT",
+  "linux.do-福利羊毛板块:1382a39f8b14": "赠送2周 Grok bot",
   "linux.do-福利羊毛板块:14b716f4d9db": "免费麦当劳琵琶腿",
   "linux.do-福利羊毛板块:14d7a1dbef44": "周日福利-gpt-image生图站发几个注册码",
   "linux.do-福利羊毛板块:14e292b3577d": "【FastAI】AI中转老品牌，B端企业客户长期信赖，合同开票清单支持，C端后台自助开票 | 做全网最稳Claude ccmax | L站注册自动送3$，评论再送3$ |国模Deepsekk/GLM/Kimi/Doubao/Qwen/Hy包满血低价 | 视频生图圈模型（第一主贴）",
@@ -4882,6 +4935,7 @@
   "linux.do-福利羊毛板块:440f1f0e2dab": "【富可敌国】【LLMlux】11/29｜Gemini 4 Neon、Gemini 3.8 Flash等上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:4440a04cd269": "【富可敌国】再抽 100 台服务器！回帖送 30 刀试用套餐，上回漏选「抽奖」，差点被老板一键蒸馏｜GLM、Kimi、DS、Claude 上新，DS 低至 0.35 倍率，长上下文不加价！",
   "linux.do-福利羊毛板块:462c12af6edc": "免费发放100000张！苏州NFC交通卡可领5折叠加券",
+  "linux.do-福利羊毛板块:4660312e2e7d": "entrim 绑卡送10刀",
   "linux.do-福利羊毛板块:471ca3630fbd": "亚美尼亚 税号 非居民 可邮件 免费申请",
   "linux.do-福利羊毛板块:47c2aa54c8a8": "豆包教师免费套餐可薅",
   "linux.do-福利羊毛板块:47ddbcae4354": "【14:00 抢】送 gpt-astra 额度",

@@ -2,6 +2,48 @@
  "items": [
   {
    "ai": {
+    "amount": "10刀",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "entrim"
+   },
+   "d": "12-23 17:53",
+   "link": "https://linux.do/t/topic/3416193",
+   "t": "2026-12-23 09:57:09",
+   "title": "entrim 绑卡送10刀"
+  },
+  {
+   "ai": {
+    "amount": "双倍额度+免费重置",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Anthropic"
+   },
+   "d": "12-23 17:54",
+   "link": "https://linux.do/t/topic/3416200",
+   "t": "2026-12-23 09:57:09",
+   "title": "Claude发双倍额度+免费重置卡了"
+  },
+  {
+   "ai": {
+    "amount": "2周",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "xAI"
+   },
+   "d": "12-23 17:47",
+   "link": "https://linux.do/t/topic/3416147",
+   "t": "2026-12-23 09:57:09",
+   "title": "赠送2周 Grok bot"
+  },
+  {
+   "ai": {
     "amount": "40%额度",
     "deadline": "2026-12-23 23:59:59",
     "start": null,
@@ -797,48 +839,6 @@
    "link": "https://linux.do/t/topic/3404222",
    "t": "2026-12-21 20:24:21",
    "title": "Claude送贴纸了，但是只有美国"
-  },
-  {
-   "ai": {
-    "amount": "免费游戏",
-    "deadline": "2026-12-23 00:00",
-    "start": null,
-    "urgent": null,
-    "value": null,
-    "vendor": "Epic"
-   },
-   "d": "12-22 00:38",
-   "link": "https://meta.appinn.net/t/topic/99504",
-   "t": "2026-12-21 16:51:04",
-   "title": "Epic 免费游戏 截止 2026-12-23 00:00"
-  },
-  {
-   "ai": {
-    "amount": "200刀Pro 6个月",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 85,
-    "vendor": "GPT开源项目"
-   },
-   "d": "12-21 23:34",
-   "link": "https://linux.do/t/topic/3403542",
-   "t": "2026-12-21 15:37:38",
-   "title": "炸崩了 GPT开源项目免费送6个月200刀Pro，真申请下来了"
-  },
-  {
-   "ai": {
-    "amount": "终身会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Idyoma"
-   },
-   "d": "12-21 22:43",
-   "link": "https://meta.appinn.net/t/topic/99496",
-   "t": "2026-12-21 14:53:53",
-   "title": "限免｜Idyoma：和外国人互相教母语、练口语，终身会员免费领"
   }
  ]
 }
