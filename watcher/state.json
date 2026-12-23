@@ -1,7 +1,68 @@
 {
- "digest": [],
+ "digest": [
+  {
+   "_age": 0.009700330196759258,
+   "ai": {
+    "amount": "2000万 token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "富可敌国"
+   },
+   "date": "Wed, 23 Dec 2026 04:14:17 +0000",
+   "date_str": "12-23 12:14",
+   "id": "linux.do-福利羊毛板块:fb9658879c32",
+   "link": "https://linux.do/t/topic/3413577",
+   "title": "【富可敌国】中转站比价网上线，上万家比价，全网最低价直接拿｜注册+留言送 2000 万 token"
+  },
+  {
+   "_age": 0.12989709087962964,
+   "ai": {
+    "amount": "两个月 pro",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Replit"
+   },
+   "date": "Wed, 23 Dec 2026 01:21:12 +0000",
+   "date_str": "12-23 09:21",
+   "id": "linux.do-福利羊毛板块:b7e168f9dae3",
+   "link": "https://linux.do/t/topic/3412037",
+   "title": "Replit领取两个月pro"
+  }
+ ],
  "digest_date": "2026-12-23",
  "feed": [
+  {
+   "ai": {
+    "amount": "2000万 token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "富可敌国"
+   },
+   "d": "12-23 12:14",
+   "link": "https://linux.do/t/topic/3413577",
+   "t": "2026-12-23 04:29:29",
+   "title": "【富可敌国】中转站比价网上线，上万家比价，全网最低价直接拿｜注册+留言送 2000 万 token"
+  },
+  {
+   "ai": {
+    "amount": "两个月 pro",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Replit"
+   },
+   "d": "12-23 09:21",
+   "link": "https://linux.do/t/topic/3412037",
+   "t": "2026-12-23 04:29:29",
+   "title": "Replit领取两个月pro"
+  },
   {
    "ai": {
     "amount": "每月10万次免费搜索API",
@@ -813,34 +874,6 @@
    "link": "https://linux.do/t/topic/3401471",
    "t": "2026-12-21 09:03:52",
    "title": "[求助] 现在 GPT Plus 0元试用怎么开通领取"
-  },
-  {
-   "ai": {
-    "amount": "评论/注册送$3，抽奖送$10-$100",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 95,
-    "vendor": "Sidrune AI"
-   },
-   "d": "12-21 16:41",
-   "link": "https://linux.do/t/topic/3401327",
-   "t": "2026-12-21 08:49:03",
-   "title": "【富可敌国】Sidrune AI中转站｜评论送$3，注册再送$3，盖楼抽$10美元现金或$100余额丨Router升级：全站分组价格不变 & 稳定性再上一层楼（爬楼中未完成）"
-  },
-  {
-   "ai": {
-    "amount": "Opus 5.5",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "Claude"
-   },
-   "d": "12-21 16:17",
-   "link": "https://linux.do/t/topic/3401119",
-   "t": "2026-12-21 08:34:32",
-   "title": "Muse的竞争对手？免费用 Claude Opus 5.5"
   }
  ],
  "links": {
@@ -884,6 +917,7 @@
   "https://dashi.aliyun.com/?ambRef=shouYeDaoHang2&amp;pageCode=yunparterIndex": "1",
   "https://developer.amd.com.cn/radeon/tokenfactory": "1",
   "https://domain.miit.gov.cn/域名注册服务机构/互联网域名/阿里云计算有限公司 ": "1",
+  "https://free.upscaler.video": "1",
   "https://free.upscaler.video/zh": "1",
   "https://freephonenum.com": "1",
   "https://freetier.wasmer.app": "1",
@@ -1810,6 +1844,14 @@
   "https://linux.do/t/topic/3411752": "1",
   "https://linux.do/t/topic/3411777": "1",
   "https://linux.do/t/topic/3411801": "1",
+  "https://linux.do/t/topic/3412037": "1",
+  "https://linux.do/t/topic/3412716": "1",
+  "https://linux.do/t/topic/3412963": "1",
+  "https://linux.do/t/topic/3413503": "1",
+  "https://linux.do/t/topic/3413509": "1",
+  "https://linux.do/t/topic/3413540": "1",
+  "https://linux.do/t/topic/3413577": "1",
+  "https://linux.do/t/topic/3413642": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2060,6 +2102,7 @@
   "https://meta.appinn.net/t/topic/99615": "1",
   "https://meta.appinn.net/t/topic/99641": "1",
   "https://meta.appinn.net/t/topic/99654": "1",
+  "https://meta.appinn.net/t/topic/99669": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/business/customer-stories/qodo": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
@@ -3015,6 +3058,8 @@
   "https://www.ithome.com/1/045/998.htm": "1",
   "https://www.ithome.com/1/046/020.htm": "1",
   "https://www.ithome.com/1/046/022.htm": "1",
+  "https://www.ithome.com/1/046/070.htm": "1",
+  "https://www.ithome.com/1/046/078.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3257,6 +3302,7 @@
   "IT之家:383062cbb55f": "游戏《巴士模拟器 27》上新免费 DLC，内含比亚迪 K9UD、K11U 两款电动车型",
   "IT之家:388928569014": "Epic 喜加一：《斗阵骑士 Knightica》游戏免费领取",
   "IT之家:3915470bebab": "字节火山引擎发布 Seedance 影视合作计划：提供 Token 补贴，单项目激励最高达百万",
+  "IT之家:39d665a92811": "1499 元，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”预售",
   "IT之家:3a2a089f9e00": "华为 FreeClip 系列耳夹耳机 24 年开售至今发货量突破 1000 万台",
   "IT之家:3a5a1815bb7e": "自动“喜加一”：开发者推出 Free Game Claimer 浏览器扩展，可自动领取各大平台限免游戏",
   "IT之家:3a5d3839f2aa": "Steam 喜加一：卡牌 Roguelike 游戏《Hex Reverse》限时免费领",
@@ -3659,6 +3705,7 @@
   "IT之家:a8090fea05cc": "IT早报 1002：5999 元起华为 Mate 90 系列旗舰手机发布；2026 年 9 月车企销量交付汇总；华为与赛力斯达成新五年合作；曝苹果 HomeHub 宣传物料已送往苹果门店...",
   "IT之家:a8098a81fa84": "联力宣布限量活动：Edge V2 电源用户可免费领取短款主板、12V-2×6 供电线",
   "IT之家:a824c8c34048": "国区 Apple 智能随 iOS / iPadOS 27.3 推送上线，OPPO 刘作虎发文欢迎苹果智能落地",
+  "IT之家:a839b2d70652": "华为 FreeBuds Pro 5 羊年典藏版耳机预售，1199 元",
   "IT之家:a85098e8daab": "英伟达为 G-Sync Pulsar 显示器推送 1.1.10 固件，240Hz 下 MPRT 响应速度可降至 0.97ms",
   "IT之家:a8911c301e63": "全新奔驰纯电 GLC SUV 上市：限时 25.49~36.22 万元，标配 800V 架构与 Momenta 智驾",
   "IT之家:a8e64036077f": "Meta 为 Quest 系列头显推送 Horizon OS 2.10 公测版：全新虚拟影院环境、小改系统启动器布局...",
@@ -4002,6 +4049,7 @@
   "TG-白嫖分享社:f2c19d605adc": "墨理破解软件免费翻墙节点分享社",
   "TG-白嫖分享社:f579f817b3bc": "白嫖小仓库 丨 抽奖福利之家",
   "TG-白嫖分享社:fae69226b53a": "[GIF] 🤖 Filee — 免费开源的全能文件格式转换器",
+  "TG-白嫖分享社:fd6abcf94705": "https://free.upscaler.video",
   "linux.do-最新:006d6eff33e7": "HubSpot已退款，已订阅gpt 无影响，为错误活动，实则为0刀team",
   "linux.do-最新:00b034809611": "圣诞节Gemini Pro会有活动吗？",
   "linux.do-最新:017134b825cd": "team和plus额度差了三倍嘛？",
@@ -4249,6 +4297,7 @@
   "linux.do-最新:7cec49307c06": "gemini额度实在用不完,真心话大冒险",
   "linux.do-最新:7d0befdbc896": "【自荐】开发了几个月的输入法：有拼音/双拼、86版五笔、拼音五笔可以同时输入的（免费，将程序给你们使用反馈问题，将问题修复后再整理开源）",
   "linux.do-最新:7d915a797985": "ds1214的token效率怎么样",
+  "linux.do-最新:7ddcfcdb2e96": "福利羊毛区的帖子到底应该是什么内容",
   "linux.do-最新:7df848e9cd63": "google免费学生pro现在能用高级模型了吗",
   "linux.do-最新:7e0126820162": "Grok Bot 周额度打满了？别升级，免费重置成功",
   "linux.do-最新:7e12e2f29a61": "grok bot线下活动是真活动还是一种“猎奇”的盛会？",
@@ -4260,6 +4309,7 @@
   "linux.do-最新:8021554742d2": "大佬们 那个 ai 模型能做视频啊 我找好多免费都不行啊",
   "linux.do-最新:807a197a2f54": "越来越多的苏格兰年轻人申领残疾福利金",
   "linux.do-最新:81551543b5fe": "gemini pro（包括jio）的Neon每周有10-20亿token（实测估算）",
+  "linux.do-最新:815c463b81e4": "GPT免费试用一个月应该怎么领取",
   "linux.do-最新:81aa4eb663ed": "ai额度用完了",
   "linux.do-最新:8220048d3798": "token，token，token，蹬完了",
   "linux.do-最新:8340a4c5905c": "dot额度光速归零",
@@ -4307,6 +4357,7 @@
   "linux.do-最新:9fe5067b9995": "收到邮件 Google AI Pro再免费一年",
   "linux.do-最新:a0a6151b1e7a": "服务器快到期了，哪有可以薅的羊毛吗",
   "linux.do-最新:a19f987910a1": "【Openrouter】用token回顾你的一年",
+  "linux.do-最新:a2203860c7d7": "ChatGPT额度大缩水?! 发送Hello消耗了30%？",
   "linux.do-最新:a2e28080223c": "感觉今天gpt额度暗削了？",
   "linux.do-最新:a3379b613134": "Modal 绑不了卡，顺便求推荐支持 SSH / CLI 的 24G 免费算力",
   "linux.do-最新:a3425558a51e": "如果大家有无限token(astra)会拿来做什么 想象力不足了。。",
@@ -4472,6 +4523,7 @@
   "linux.do-最新:e06650586460": "google ai pro 5G额度太少了，还有什么渠道搞多点吗？",
   "linux.do-最新:e1388ebd6e4c": "A/送双倍+重置卡了",
   "linux.do-最新:e1f97075eeb5": "女友贷款24期送了我最新款iPhone",
+  "linux.do-最新:e21730461f12": "成功退了Google AI Studio预付款，但被降级为免费层了",
   "linux.do-最新:e2984113be93": "买 TCL 电视送爱奇艺“终身会员”结果 12 年失效，客服称电视超出“安全使用期限”",
   "linux.do-最新:e29fdc11a577": "Gemini的额度重置",
   "linux.do-最新:e2c59d662756": "求问：学生认证被杀了后只给 Plus 免费一年，Pro 要 $8.99/月，还有更便宜的路子吗？",
@@ -4538,6 +4590,7 @@
   "linux.do-福利羊毛板块:01308f520012": "9个Muse 10亿号送给大家了",
   "linux.do-福利羊毛板块:028b4c9fcb89": "【富可敌国】【流光AI】11/17｜混元 Hy4 Flash 上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:03341bf11f0b": "免费用 Opus5.5（大概）",
+  "linux.do-福利羊毛板块:049d92d19037": "武汉茶颜悦色买一送一",
   "linux.do-福利羊毛板块:050872e74c76": "免费使用gemini 4 Hydrogen ，适合文本对话与分析",
   "linux.do-福利羊毛板块:052b9d065396": "古茗x千问办公电脑版 抽咖啡送会员",
   "linux.do-福利羊毛板块:06107aaef424": "（已拉闸）对于Devin羊毛没有mac设备，iPhone注册无法接码的解决方案",
@@ -4684,6 +4737,7 @@
   "linux.do-福利羊毛板块:5a1bef9c701f": "我的极品muse号的2fa丢了，我决定送给佬友30个muse1B账号😫",
   "linux.do-福利羊毛板块:5e8177874bdd": "京东余额羊毛",
   "linux.do-福利羊毛板块:5edd580bd8b5": "【富可敌国】SoleAPI｜Claude 5.6 系列上线：Opus 5.6 / Sonnet 5.6 | 新人注册送 $5，回帖加群再送 $5",
+  "linux.do-福利羊毛板块:5f11cb344596": "龟壳撬开了，完全不清楚免费额度到底是多少",
   "linux.do-福利羊毛板块:5f6cac5d99ca": "免费一级域名一年",
   "linux.do-福利羊毛板块:622bb00fc654": "【富可敌国】【流光AI】11/13｜Kling V4 Flash、Gemini 4 Carbon 等上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:62589afd374e": "Devin max 轮椅攻略，按顺序来就可以领取到1个月max会员",
@@ -4819,6 +4873,7 @@
   "linux.do-福利羊毛板块:b6bcfcc93832": "中国移动羊毛,年度通信人设福利,至少5张流量或者话费卷,什么卷都有,看运气了",
   "linux.do-福利羊毛板块:b6c50f9029fb": "亲测到手：参加一场直播，白嫖 1 个月 ChatGPT Plus（GeeksforGeeks × OpenAI）",
   "linux.do-福利羊毛板块:b6f944227bc7": "Epic2026 假日特卖连送第七款神秘游戏《抓抓地牢》",
+  "linux.do-福利羊毛板块:b7e168f9dae3": "Replit领取两个月pro",
   "linux.do-福利羊毛板块:b7ebe5ef9d90": "【富可敌国】CUN.AI 【限量200份｜首充低至3.55折】实充 $119 拿下 GPT‑6 / Claude Fable 5.1 的 $335 额度！新用户注册就送5.8刀！内附300张兑换码",
   "linux.do-福利羊毛板块:b853562a330f": "炸崩了 GPT开源项目免费送6个月200刀Pro，真申请下来了",
   "linux.do-福利羊毛板块:b86ccfe5dd8d": "cloudflare支持部署更大的 Worker——免费和付费方案均支持高达 64 MiB 的容量。",
@@ -4923,6 +4978,7 @@
   "linux.do-福利羊毛板块:fadd1d4a874c": "截至今天21点免费使用MinxMaxH3，最高6秒，可以玩一下",
   "linux.do-福利羊毛板块:fb108f4393b0": "免费福利！每天白嫖 30GB 流量，还能用全球住宅 IP",
   "linux.do-福利羊毛板块:fb153b417291": "kiro又送10000积分",
+  "linux.do-福利羊毛板块:fb9658879c32": "【富可敌国】中转站比价网上线，上万家比价，全网最低价直接拿｜注册+留言送 2000 万 token",
   "linux.do-福利羊毛板块:fbf4ff3ec3d8": "无限次数白嫖gpt-image2.6以及低价seedance2.0和高质量minimax-h3",
   "linux.do-福利羊毛板块:fbf667ebe31a": "快跑 AI｜11.11 幸运大转盘抽奖活动 每天豪送 $2,000 美元，连续狂欢 3 天！",
   "linux.do-福利羊毛板块:fc18b6ec7ced": "【NewCodex】充值 1:1｜GPT 0.06 倍率不降智 缓存80+！｜Cursor逆向 0.25倍率支持全模型｜进群送 3 刀 首冲反50%活动持续派送中~｜",
@@ -5002,6 +5058,7 @@
   "小众软件论坛:3b9f616683d9": "【开发者自荐】图个明白，我做了个能当白板用的免费脑图软件（Windows）",
   "小众软件论坛:3bfe6f244c2e": "【开发者自荐】TextTools.pro - 浏览器本地运行的免费在线字数统计、JSON 格式化与文本工具箱",
   "小众软件论坛:3cb1e32cd1ba": "用户分享：PatchX Freenote Agent，把已同步记录接入 AI",
+  "小众软件论坛:3d7a1709a39b": "【开发者自荐】NovaLabel ：开源免费的 Windows 不干胶标签贴纸设计打印工具",
   "小众软件论坛:3ea4eb6c307f": "宝塔那个免费防火墙我真的建议你们删了吧，作者就没打算让你安全",
   "小众软件论坛:3f754c8b0505": "DeepSeek为上午的宕机，补偿了7天的token",
   "小众软件论坛:3f9ac1480f84": "【开发者自荐】FloatNote+：悬浮在任意窗口上方的 Windows 便签，完全免费",

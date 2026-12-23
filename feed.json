@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "2000万 token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "富可敌国"
+   },
+   "d": "12-23 12:14",
+   "link": "https://linux.do/t/topic/3413577",
+   "t": "2026-12-23 04:29:29",
+   "title": "【富可敌国】中转站比价网上线，上万家比价，全网最低价直接拿｜注册+留言送 2000 万 token"
+  },
+  {
+   "ai": {
+    "amount": "两个月 pro",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Replit"
+   },
+   "d": "12-23 09:21",
+   "link": "https://linux.do/t/topic/3412037",
+   "t": "2026-12-23 04:29:29",
+   "title": "Replit领取两个月pro"
+  },
+  {
+   "ai": {
     "amount": "每月10万次免费搜索API",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3401471",
    "t": "2026-12-21 09:03:52",
    "title": "[求助] 现在 GPT Plus 0元试用怎么开通领取"
-  },
-  {
-   "ai": {
-    "amount": "评论/注册送$3，抽奖送$10-$100",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 95,
-    "vendor": "Sidrune AI"
-   },
-   "d": "12-21 16:41",
-   "link": "https://linux.do/t/topic/3401327",
-   "t": "2026-12-21 08:49:03",
-   "title": "【富可敌国】Sidrune AI中转站｜评论送$3，注册再送$3，盖楼抽$10美元现金或$100余额丨Router升级：全站分组价格不变 & 稳定性再上一层楼（爬楼中未完成）"
-  },
-  {
-   "ai": {
-    "amount": "Opus 5.5",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "Claude"
-   },
-   "d": "12-21 16:17",
-   "link": "https://linux.do/t/topic/3401119",
-   "t": "2026-12-21 08:34:32",
-   "title": "Muse的竞争对手？免费用 Claude Opus 5.5"
   }
  ]
 }
