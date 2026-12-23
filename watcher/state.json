@@ -191,10 +191,70 @@
    "id": "linux.do-福利羊毛板块:1382a39f8b14",
    "link": "https://linux.do/t/topic/3416147",
    "title": "赠送2周 Grok bot"
+  },
+  {
+   "_age": 0.004179210138888889,
+   "ai": {
+    "amount": "Pro 1周免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "antinuous"
+   },
+   "date": "Wed, 23 Dec 2026 11:54:00 +0000",
+   "date_str": "12-23 19:54",
+   "id": "linux.do-最新:7c47c6488f5d",
+   "link": "https://linux.do/t/topic/3416754",
+   "title": "antinuous 注册送一周免费Pro"
+  },
+  {
+   "_age": 0.005068937581018519,
+   "ai": {
+    "amount": "null",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "fireworks"
+   },
+   "date": "Wed, 23 Dec 2026 11:52:43 +0000",
+   "date_str": "12-23 19:52",
+   "id": "linux.do-福利羊毛板块:4a83b92f49e9",
+   "link": "https://linux.do/t/topic/3416747",
+   "title": "fireworks拉新活动"
   }
  ],
  "digest_date": "2026-12-23",
  "feed": [
+  {
+   "ai": {
+    "amount": "Pro 1周免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "antinuous"
+   },
+   "d": "12-23 19:54",
+   "link": "https://linux.do/t/topic/3416754",
+   "t": "2026-12-23 12:00:55",
+   "title": "antinuous 注册送一周免费Pro"
+  },
+  {
+   "ai": {
+    "amount": "null",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "fireworks"
+   },
+   "d": "12-23 19:52",
+   "link": "https://linux.do/t/topic/3416747",
+   "t": "2026-12-23 12:00:55",
+   "title": "fireworks拉新活动"
+  },
   {
    "ai": {
     "amount": "10刀",
@@ -1006,34 +1066,6 @@
    "link": "https://linux.do/t/topic/3404078",
    "t": "2026-12-21 20:24:21",
    "title": "Kiro 12月31日前订阅赠送10000积分"
-  },
-  {
-   "ai": {
-    "amount": "《我在地府打麻将》",
-    "deadline": "2026-12-23 23:59",
-    "start": "2026-12-22 00:00",
-    "urgent": true,
-    "value": 70,
-    "vendor": "EPIC"
-   },
-   "d": "12-22 01:22",
-   "link": "https://linux.do/t/topic/3404009",
-   "t": "2026-12-21 20:24:21",
-   "title": "EPIC喜+1 | 假日特卖第6款免费领取《我在地府打麻将》【仅24小时】【截止至12月23日0点】"
-  },
-  {
-   "ai": {
-    "amount": "贴纸",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "Claude"
-   },
-   "d": "12-22 03:52",
-   "link": "https://linux.do/t/topic/3404222",
-   "t": "2026-12-21 20:24:21",
-   "title": "Claude送贴纸了，但是只有美国"
   }
  ],
  "links": {
@@ -2053,6 +2085,8 @@
   "https://linux.do/t/topic/3416570": "1",
   "https://linux.do/t/topic/3416599": "1",
   "https://linux.do/t/topic/3416665": "1",
+  "https://linux.do/t/topic/3416747": "1",
+  "https://linux.do/t/topic/3416754": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4530,6 +4564,7 @@
   "linux.do-最新:78c0a879b340": "codex 旧推理 token 计算重复导致提前压缩",
   "linux.do-最新:796d05c49339": "Chatgpt 免费试用一个月",
   "linux.do-最新:7a637fd1457c": "dot额度都用光了",
+  "linux.do-最新:7c47c6488f5d": "antinuous 注册送一周免费Pro",
   "linux.do-最新:7cb20255e138": "避雷快跑AI（kuai pao AI）：低价引流严重降智、耗完额度零产出，反馈问题还纵容群员辱骂踢人",
   "linux.do-最新:7cec49307c06": "gemini额度实在用不完,真心话大冒险",
   "linux.do-最新:7d0befdbc896": "【自荐】开发了几个月的输入法：有拼音/双拼、86版五笔、拼音五笔可以同时输入的（免费，将程序给你们使用反馈问题，将问题修复后再整理开源）",
@@ -4954,6 +4989,7 @@
   "linux.do-福利羊毛板块:48ad8b6af9d1": "11月12日免费薅羊毛合集",
   "linux.do-福利羊毛板块:49f6e6511d35": "Kiro 12月31日前订阅赠送10000积分",
   "linux.do-福利羊毛板块:4a25de969ea1": "年底前检查一下学生的 token 优惠有没有领",
+  "linux.do-福利羊毛板块:4a83b92f49e9": "fireworks拉新活动",
   "linux.do-福利羊毛板块:4b175ebd575e": "北京中国移动有月流量达标活动",
   "linux.do-福利羊毛板块:4c1343d94dd0": "GPT-6.3 Astra 免费申请6个月试试？",
   "linux.do-福利羊毛板块:4c98ac140d1c": "免费48team优惠码 8折优惠码 不限地区",

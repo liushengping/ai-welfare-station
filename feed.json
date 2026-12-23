@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "Pro 1周免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "antinuous"
+   },
+   "d": "12-23 19:54",
+   "link": "https://linux.do/t/topic/3416754",
+   "t": "2026-12-23 12:00:55",
+   "title": "antinuous 注册送一周免费Pro"
+  },
+  {
+   "ai": {
+    "amount": "null",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "fireworks"
+   },
+   "d": "12-23 19:52",
+   "link": "https://linux.do/t/topic/3416747",
+   "t": "2026-12-23 12:00:55",
+   "title": "fireworks拉新活动"
+  },
+  {
+   "ai": {
     "amount": "10刀",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3404078",
    "t": "2026-12-21 20:24:21",
    "title": "Kiro 12月31日前订阅赠送10000积分"
-  },
-  {
-   "ai": {
-    "amount": "《我在地府打麻将》",
-    "deadline": "2026-12-23 23:59",
-    "start": "2026-12-22 00:00",
-    "urgent": true,
-    "value": 70,
-    "vendor": "EPIC"
-   },
-   "d": "12-22 01:22",
-   "link": "https://linux.do/t/topic/3404009",
-   "t": "2026-12-21 20:24:21",
-   "title": "EPIC喜+1 | 假日特卖第6款免费领取《我在地府打麻将》【仅24小时】【截止至12月23日0点】"
-  },
-  {
-   "ai": {
-    "amount": "贴纸",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "Claude"
-   },
-   "d": "12-22 03:52",
-   "link": "https://linux.do/t/topic/3404222",
-   "t": "2026-12-21 20:24:21",
-   "title": "Claude送贴纸了，但是只有美国"
   }
  ]
 }
