@@ -127,10 +127,54 @@
    "id": "linux.do-福利羊毛板块:3c8b5b70bca8",
    "link": "https://linux.do/t/topic/3415040",
    "title": "OpenHands $100 免费额度"
+  },
+  {
+   "_age": 0.019860693564814815,
+   "ai": {
+    "amount": "几个账号",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "muse"
+   },
+   "date": "Wed, 23 Dec 2026 07:58:51 +0000",
+   "date_str": "12-23 15:58",
+   "id": "linux.do-福利羊毛板块:1867e3846307",
+   "link": "https://linux.do/t/topic/3415210",
+   "title": "送几个muse账号（好像要过人脸了）"
   }
  ],
  "digest_date": "2026-12-23",
  "feed": [
+  {
+   "ai": {
+    "amount": "40%额度",
+    "deadline": "2026-12-23 23:59:59",
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "火山"
+   },
+   "d": "12-23 16:20",
+   "link": "https://linux.do/t/topic/3415369",
+   "t": "2026-12-23 08:27:46",
+   "title": "火山今晚到期，还有40%额度"
+  },
+  {
+   "ai": {
+    "amount": "几个账号",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "muse"
+   },
+   "d": "12-23 15:58",
+   "link": "https://linux.do/t/topic/3415210",
+   "t": "2026-12-23 08:27:46",
+   "title": "送几个muse账号（好像要过人脸了）"
+  },
   {
    "ai": {
     "amount": "100",
@@ -942,34 +986,6 @@
    "link": "https://meta.appinn.net/t/topic/99496",
    "t": "2026-12-21 14:53:53",
    "title": "限免｜Idyoma：和外国人互相教母语、练口语，终身会员免费领"
-  },
-  {
-   "ai": {
-    "amount": "12个月免费",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 90,
-    "vendor": "ChatGPT Business"
-   },
-   "d": "12-21 22:13",
-   "link": "https://linux.do/t/topic/3403066",
-   "t": "2026-12-21 14:24:04",
-   "title": "ChatGPT Business 12 months free 用Muse绑bybit秒过"
-  },
-  {
-   "ai": {
-    "amount": "1亿token",
-    "deadline": null,
-    "start": "2026-12-21 00:00",
-    "urgent": false,
-    "value": 80,
-    "vendor": "七牛"
-   },
-   "d": "12-21 22:20",
-   "link": "https://linux.do/t/topic/3403105",
-   "t": "2026-12-21 14:24:04",
-   "title": "七牛 云Conatus每天1亿token可以使用deepseek以及glm模型"
   }
  ],
  "links": {
@@ -1971,6 +1987,10 @@
   "https://linux.do/t/topic/3415040": "1",
   "https://linux.do/t/topic/3415052": "1",
   "https://linux.do/t/topic/3415058": "1",
+  "https://linux.do/t/topic/3415210": "1",
+  "https://linux.do/t/topic/3415369": "1",
+  "https://linux.do/t/topic/3415372": "1",
+  "https://linux.do/t/topic/3415401": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3182,6 +3202,7 @@
   "https://www.ithome.com/1/046/197.htm": "1",
   "https://www.ithome.com/1/046/203.htm": "1",
   "https://www.ithome.com/1/046/204.htm": "1",
+  "https://www.ithome.com/1/046/272.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3987,6 +4008,7 @@
   "IT之家:d9668eeb1d38": "零跑 C 系 24 款及部分 26 款车型 OTA 开始陆续推送，新增城市领航辅助等",
   "IT之家:d9873bfcedcb": "小米雷军到海尔总部参观，送董事长周云杰车模",
   "IT之家:d9a6bdc52c2b": "10:00~10:15 速抢限时不限量红包：京东红包今日全员加码",
+  "IT之家:d9aa42bf93f5": "小鹏 XOS 6.4.0 图灵芯片车型开启推送，行业首发 VLA 自适应减速等功能",
   "IT之家:d9b2adabc120": "因审核工作积压，Valve 叫停 Steam 平台第三方游戏试玩活动申请",
   "IT之家:da061704b461": "红旗天工 07 车型上市：CLTC 纯电续航最高 730km，限时权益价 16.79 万元起",
   "IT之家:da19f9bc64ba": "微信出手，打击部分直播间虚构商品热销、限时抢购等违规行为",
@@ -4263,6 +4285,7 @@
   "linux.do-最新:205f69f60dca": "有没有大佬可以割爱一下？我想买个拉满额度的 muse 账号",
   "linux.do-最新:2172edf764c4": "最近token有点剩余了，有什么值得做的吗？",
   "linux.do-最新:2235e7f4c4ff": "我用colab额度生成了更高清的奶蛙艺术",
+  "linux.do-最新:2297fe875517": "反重力额度问题，感觉最近变少了，正常20x周额度是多少刀啊",
   "linux.do-最新:22e960bd1462": "【开源推广】我把 Skydive 逆向了并开源了，直接使用 GPT 的订阅额度",
   "linux.do-最新:238a7c8e360a": "不怕聪明人绞尽脑汁，就怕蠢人灵机一动，Cursor 500次用户福利没了",
   "linux.do-最新:24145691b6bc": "请求一下各位GEMINI指挥GPT的时候，GEMINI没额度了怎么办？",
@@ -4646,6 +4669,7 @@
   "linux.do-最新:da43cd61d09f": "claude 额度是不是大砍了",
   "linux.do-最新:dae9dfb26174": "谷歌反重力jio额度",
   "linux.do-最新:db005d80c06b": "受够给Agent当搬运工了，2000亿token开源Cyberslots，多agent同台竞技 & claude规划codex执行antigravity审核！躺着就把工作做完了！",
+  "linux.do-最新:db9d3229f574": "可以看一下你们的 Codex Plus 额度吗，正价和土区的，我的太低了",
   "linux.do-最新:dbee0fffd9b9": "Gemini Team 标准版额度",
   "linux.do-最新:dc0305225c77": "ChatGPT这合并额度是给自己往死搞废的节奏啊",
   "linux.do-最新:dc2bbfb2492f": "天杀的claude，连free号都不放过，ip纯净，时区都正常",
@@ -4769,6 +4793,7 @@
   "linux.do-福利羊毛板块:169c9d298d11": "【富可敌国】【崇澈ChongChe Api 】｜100+ 模型 · 倍率 0.1x起 L站佬们最高获$10额度 【可对公，可开票】",
   "linux.do-福利羊毛板块:16f641eca4ad": "OpenCode又能免费玩长猫2.5了!",
   "linux.do-福利羊毛板块:1720a57d1629": "【PM公益站】抽10个10＄额度兑换码",
+  "linux.do-福利羊毛板块:1867e3846307": "送几个muse账号（好像要过人脸了）",
   "linux.do-福利羊毛板块:188ca2ce929f": "【富可敌国】白嫖 $1.5 先测！spiderai Claude 全部分组 24h 可用率 100%，首字 1.5 秒起｜Gemini新货 已上架",
   "linux.do-福利羊毛板块:18ea7ab6e34c": "GPT又有新羊毛？研究人员计划有免费使用权限",
   "linux.do-福利羊毛板块:1bc62b96147c": "[Adal AI] Adal AI Agent 试运营，自研 AI Agent，注册就送 2$",
@@ -4872,6 +4897,7 @@
   "linux.do-福利羊毛板块:555ab84d5732": "腾子的另一个版本workbuddy，模型全部免费还有k3",
   "linux.do-福利羊毛板块:55cd2b2ed1c7": "支付宝搜AI福利社小程序 里面有一些小羊毛 比如智谱七天体验卡",
   "linux.do-福利羊毛板块:5665e7508449": "【富可敌国】淘淘AI - 破甲模型 deepseek-v4.1-flash-1214-cyber，回主帖送5元",
+  "linux.do-福利羊毛板块:5709cdbade75": "火山今晚到期，还有40%额度",
   "linux.do-福利羊毛板块:570a4bc20263": "enzonic官方的VPN免费节点，每个月50个g。",
   "linux.do-福利羊毛板块:570b55784818": "Google AI Pro 又有免费领取渠道了",
   "linux.do-福利羊毛板块:584a6a8dcc17": "白嫖cursor搞定！上图！用的被佬友唾弃的edu",
