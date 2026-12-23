@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "Go套餐额度 ds用量统计",
+    "deadline": "2026-12-23 23:59",
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "Command Code"
+   },
+   "d": "12-23 14:24",
+   "link": "https://linux.do/t/topic/3414422",
+   "t": "2026-12-23 06:28:29",
+   "title": "Command Code，Go套餐额度 ds用量统计（今天到期）"
+  },
+  {
+   "ai": {
+    "amount": "15个",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 10,
+    "vendor": "Muse"
+   },
+   "d": "12-23 14:15",
+   "link": "https://linux.do/t/topic/3414352",
+   "t": "2026-12-23 06:28:29",
+   "title": "Muse 15个需要过人机验证的，送15个"
+  },
+  {
+   "ai": {
     "amount": "GPT Plus会员",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3402325",
    "t": "2026-12-21 11:43:37",
    "title": "晚间福利 0.01倍率的6.2 sol 6.1 sol 还有astra，速蹬"
-  },
-  {
-   "ai": {
-    "amount": "10$",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 30,
-    "vendor": "快跑 AI"
-   },
-   "d": "12-21 17:21",
-   "link": "https://linux.do/t/topic/3401619",
-   "t": "2026-12-21 11:27:59",
-   "title": "【快跑 AI】 seedance-2.6-按次 上线！！！4.20 元/次 已上架 注册送10$"
-  },
-  {
-   "ai": {
-    "amount": "1000 万 token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 20,
-    "vendor": "A6API"
-   },
-   "d": "12-21 17:57",
-   "link": "https://linux.do/t/topic/3401844",
-   "t": "2026-12-21 11:27:59",
-   "title": "【注册送 1000 万 token】A6API：上万商家比价的 API 市场，留言再送 1000 万"
   }
  ]
 }

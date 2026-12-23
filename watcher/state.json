@@ -79,10 +79,54 @@
    "id": "linux.do-最新:18f0282cd6c8",
    "link": "https://linux.do/t/topic/3414002",
    "title": "下了张u卡，顺手拿了免费的gpt plus"
+  },
+  {
+   "_age": 0.0020802208449074073,
+   "ai": {
+    "amount": "Go套餐额度 ds用量统计",
+    "deadline": "2026-12-23 23:59",
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "Command Code"
+   },
+   "date": "Wed, 23 Dec 2026 06:24:32 +0000",
+   "date_str": "12-23 14:24",
+   "id": "linux.do-最新:9711924e6c0f",
+   "link": "https://linux.do/t/topic/3414422",
+   "title": "Command Code，Go套餐额度 ds用量统计（今天到期）"
   }
  ],
  "digest_date": "2026-12-23",
  "feed": [
+  {
+   "ai": {
+    "amount": "Go套餐额度 ds用量统计",
+    "deadline": "2026-12-23 23:59",
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "Command Code"
+   },
+   "d": "12-23 14:24",
+   "link": "https://linux.do/t/topic/3414422",
+   "t": "2026-12-23 06:28:29",
+   "title": "Command Code，Go套餐额度 ds用量统计（今天到期）"
+  },
+  {
+   "ai": {
+    "amount": "15个",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 10,
+    "vendor": "Muse"
+   },
+   "d": "12-23 14:15",
+   "link": "https://linux.do/t/topic/3414352",
+   "t": "2026-12-23 06:28:29",
+   "title": "Muse 15个需要过人机验证的，送15个"
+  },
   {
    "ai": {
     "amount": "GPT Plus会员",
@@ -894,34 +938,6 @@
    "link": "https://linux.do/t/topic/3402325",
    "t": "2026-12-21 11:43:37",
    "title": "晚间福利 0.01倍率的6.2 sol 6.1 sol 还有astra，速蹬"
-  },
-  {
-   "ai": {
-    "amount": "10$",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 30,
-    "vendor": "快跑 AI"
-   },
-   "d": "12-21 17:21",
-   "link": "https://linux.do/t/topic/3401619",
-   "t": "2026-12-21 11:27:59",
-   "title": "【快跑 AI】 seedance-2.6-按次 上线！！！4.20 元/次 已上架 注册送10$"
-  },
-  {
-   "ai": {
-    "amount": "1000 万 token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 20,
-    "vendor": "A6API"
-   },
-   "d": "12-21 17:57",
-   "link": "https://linux.do/t/topic/3401844",
-   "t": "2026-12-21 11:27:59",
-   "title": "【注册送 1000 万 token】A6API：上万商家比价的 API 市场，留言再送 1000 万"
   }
  ],
  "links": {
@@ -1908,6 +1924,10 @@
   "https://linux.do/t/topic/3414212": "1",
   "https://linux.do/t/topic/3414263": "1",
   "https://linux.do/t/topic/3414311": "1",
+  "https://linux.do/t/topic/3414345": "1",
+  "https://linux.do/t/topic/3414352": "1",
+  "https://linux.do/t/topic/3414361": "1",
+  "https://linux.do/t/topic/3414422": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4159,6 +4179,7 @@
   "linux.do-最新:1445222cb62c": "临睡觉看到佬们发 token，一下子熬到现在，洗澡睡觉",
   "linux.do-最新:14689c1f7b84": "关于gemini ultra家庭组，这个额度是谁抢到的多就用的多吗？",
   "linux.do-最新:148b44cd1a83": "ollma 59刀额度 15刀",
+  "linux.do-最新:14f043e4c737": "我部署了magpie 有哪些稳定薅羊毛的渠道吗",
   "linux.do-最新:155870625fcc": "佬 ，白嫖 Google Ultra 1个月 需要用什么卡呢？",
   "linux.do-最新:15bafa9132bc": "创新的软件许可：禁止Claude使用免费获取代码",
   "linux.do-最新:15dcf96b8f42": "周末实测 Gemini：一天把 Windows 本地 AI 会议翻译工具移植到了安卓端（免费开源）",
@@ -4254,6 +4275,7 @@
   "linux.do-最新:42185a55a6b8": "甲骨文升级后是所有地区都可以开免费了吗",
   "linux.do-最新:4231c248ac1b": "合并额度后太糟心了......plus还值得吗？",
   "linux.do-最新:4267f44e8918": "Gemini 4 Carbon的消耗额度太快吧,你们的怎么样?",
+  "linux.do-最新:4283fd33ab64": "薅Hubsopt羊毛,差点反被薅。",
   "linux.do-最新:442265a1ddc2": "ChatGPT Web Chat 额度居然还没有被合并",
   "linux.do-最新:451dab2e3789": "Claude Opus 5.6 和Sonnet 5.6 现已正式发布（web已正式上线，圣诞节享双倍额度和重置卡）",
   "linux.do-最新:457dee01ff73": "现在Gemini 还有什么优惠或者羊毛渠道吗",
@@ -4403,6 +4425,7 @@
   "linux.do-最新:952f8b1ee9d2": "Codex 一天25亿Token ，感谢重置",
   "linux.do-最新:95e52e14f363": "开源推广发帖模板-Codex Usage：纯本地、单文件的 Codex Token 用量与 API 等价成本分析仪表盘（支持 Win / Mac / Linux）",
   "linux.do-最新:961c3951cdbe": "请教各位佬，订阅周额度剩一点点都怎么处理的？",
+  "linux.do-最新:9711924e6c0f": "Command Code，Go套餐额度 ds用量统计（今天到期）",
   "linux.do-最新:971d9cab0ccb": "credit登录提示服务器错误，为哈啊",
   "linux.do-最新:978e6fd802fc": "急，很急，免费 GPT Pro 就差一步",
   "linux.do-最新:98e1b602261d": "Claude 合作超半年送两次fable重置",
@@ -5006,6 +5029,7 @@
   "linux.do-福利羊毛板块:e270681f1d1e": "qoder国际版SOTA积分领取",
   "linux.do-福利羊毛板块:e27d9a1066e1": "深夜福利，发100个额度盲盒",
   "linux.do-福利羊毛板块:e38d3ffed6c2": "【富可敌国】Sidrune AI中转站｜评论送$3，注册再送$3，盖楼抽$10美元现金或$100余额丨Router升级：全站分组价格不变 & 稳定性再上一层楼（爬楼中未完成）",
+  "linux.do-福利羊毛板块:e69f975135b7": "Muse 15个需要过人机验证的，送15个",
   "linux.do-福利羊毛板块:e76869ca0c75": "Workbuddy AI国际版DeepSeek-V4.1-Flash 免费",
   "linux.do-福利羊毛板块:e7b6dfa4abbb": "X免费一个月的vps--散了散了，不如撬🐢壳",
   "linux.do-福利羊毛板块:e82cb0bdbaac": "链趣公益站注册送20积分 每天签到10积分 L站登录方式在修复",
