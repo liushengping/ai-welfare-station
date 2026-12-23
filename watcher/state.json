@@ -389,6 +389,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "每天一亿Token",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "MegaSeek"
+   },
+   "d": "12-24 03:00",
+   "link": "https://linux.do/t/topic/3418242",
+   "t": "2026-12-23 19:03:56",
+   "title": "MegaSeek实测，每天一亿Token免费，但它说自己是Claude,测完发现有点猫腻……"
+  },
+  {
+   "ai": {
     "amount": "Kimi-K3.2-Flash三天免费",
     "deadline": "2026-12-27 23:59",
     "start": "2026-12-24 00:00",
@@ -1212,20 +1226,6 @@
    "link": "https://linux.do/t/topic/3404775",
    "t": "2026-12-22 01:43:01",
    "title": "Claude年终福利，2倍用量到1月4号+重置卡一张+实体贴纸"
-  },
-  {
-   "ai": {
-    "amount": "5小时+周额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "Google"
-   },
-   "d": "12-22 09:41",
-   "link": "https://linux.do/t/topic/3404832",
-   "t": "2026-12-22 01:43:01",
-   "title": "Google Team 凭证现在已经返回官方 5 小时额度和周额度"
   }
  ],
  "links": {
@@ -2276,6 +2276,7 @@
   "https://linux.do/t/topic/3418148": "1",
   "https://linux.do/t/topic/3418150": "1",
   "https://linux.do/t/topic/3418230": "1",
+  "https://linux.do/t/topic/3418242": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4691,6 +4692,7 @@
   "linux.do-最新:5039f11afb63": "Gemini日区学生认证 领免费plus之后还能720日元升Pro吗 又要发新模型 忍不住想试试",
   "linux.do-最新:5084e1f6dea5": "grok bot现在变成neon了，年付的ultra好久没用了，现在bot周额度还有1000刀吗",
   "linux.do-最新:50942a1f6834": "chatgpt的免费plus什么卡可以过",
+  "linux.do-最新:509649369925": "MegaSeek实测，每天一亿Token免费，但它说自己是Claude,测完发现有点猫腻……",
   "linux.do-最新:50b05b194a1a": "那个hubspot薅羊毛成功的佬能发下你的hubspot账户与账单页面吗,我怀疑我买的版本已经把gpt bussiness那个去掉了",
   "linux.do-最新:50fbd9a820b8": "gemini team高级版陨落 享年10亿token",
   "linux.do-最新:512b504c5a45": "哈基米5x，使用carbon的token用量是多少",
