@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "30天免费使用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "ChatGPT/Devin"
+   },
+   "d": "12-24 07:37",
+   "link": "https://linux.do/t/topic/3418375",
+   "t": "2026-12-23 23:39:55",
+   "title": "ChatGPT 订阅用户均可免费使用 Devin 30 天。"
+  },
+  {
+   "ai": {
     "amount": "$500",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3407088",
    "t": "2026-12-22 06:54:45",
    "title": "【RelayRouter】claude-opus-5-6 / claude-sonnet-5-6 重磅上新，最高优惠 82%｜留 ID 送最高价值 50 元额度｜Seedance 2.6 同步上线"
-  },
-  {
-   "ai": {
-    "amount": "新人$5+回帖$5",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "SoleAPI"
-   },
-   "d": "12-22 14:15",
-   "link": "https://linux.do/t/topic/3406795",
-   "t": "2026-12-22 06:25:29",
-   "title": "【富可敌国】SoleAPI｜Claude 5.6 系列上线：Opus 5.6 / Sonnet 5.6 | 新人注册送 $5，回帖加群再送 $5"
   }
  ]
 }
