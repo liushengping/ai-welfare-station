@@ -111,10 +111,54 @@
    "id": "IT之家:cac6b8a2f259",
    "link": "https://www.ithome.com/1/046/204.htm",
    "title": "Kimi 将为所有会员重置周额度，助大家畅蹬 Kimi K3.2 Flash"
+  },
+  {
+   "_age": 0.0021722596412037036,
+   "ai": {
+    "amount": "100",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "OpenHands"
+   },
+   "date": "Wed, 23 Dec 2026 07:38:56 +0000",
+   "date_str": "12-23 15:38",
+   "id": "linux.do-福利羊毛板块:3c8b5b70bca8",
+   "link": "https://linux.do/t/topic/3415040",
+   "title": "OpenHands $100 免费额度"
   }
  ],
  "digest_date": "2026-12-23",
  "feed": [
+  {
+   "ai": {
+    "amount": "100",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "OpenHands"
+   },
+   "d": "12-23 15:38",
+   "link": "https://linux.do/t/topic/3415040",
+   "t": "2026-12-23 07:43:04",
+   "title": "OpenHands $100 免费额度"
+  },
+  {
+   "ai": {
+    "amount": "周限",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "Kimi"
+   },
+   "d": "12-23 15:29",
+   "link": "https://linux.do/t/topic/3414960",
+   "t": "2026-12-23 07:43:04",
+   "title": "Kimi 即将取消老用户周限并重置一周额度"
+  },
   {
    "ai": {
     "amount": "周额度",
@@ -926,34 +970,6 @@
    "link": "https://linux.do/t/topic/3403105",
    "t": "2026-12-21 14:24:04",
    "title": "七牛 云Conatus每天1亿token可以使用deepseek以及glm模型"
-  },
-  {
-   "ai": {
-    "amount": "免费账号+Helium",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "谷歌"
-   },
-   "d": "12-21 21:23",
-   "link": "https://linux.do/t/topic/3402812",
-   "t": "2026-12-21 13:26:14",
-   "title": "谷歌Antigravity免费号突然变香：默认给 Helium，新开放了手机遥控和 /swarm 多智能体模式（附防扣费指南）"
-  },
-  {
-   "ai": {
-    "amount": "token pass",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 20,
-    "vendor": "Vercel"
-   },
-   "d": "12-21 19:39",
-   "link": "https://linux.do/t/topic/3402323",
-   "t": "2026-12-21 11:43:37",
-   "title": "Vercel token pass 偶现漏思考链，输出循环"
   }
  ],
  "links": {
@@ -1949,6 +1965,12 @@
   "https://linux.do/t/topic/3414725": "1",
   "https://linux.do/t/topic/3414805": "1",
   "https://linux.do/t/topic/3414807": "1",
+  "https://linux.do/t/topic/3414958": "1",
+  "https://linux.do/t/topic/3414960": "1",
+  "https://linux.do/t/topic/3415015": "1",
+  "https://linux.do/t/topic/3415040": "1",
+  "https://linux.do/t/topic/3415052": "1",
+  "https://linux.do/t/topic/3415058": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4173,6 +4195,7 @@
   "linux.do-最新:0566f07c9935": "O\\合并额度后还有没有增加额度的可能？",
   "linux.do-最新:05beacdb152d": "chatgpt免费试用一个月plus，付款失败",
   "linux.do-最新:05f7af77799e": "超算互联网deepseek 1毛得1亿token",
+  "linux.do-最新:06305785300a": "退订pro后付的首月免费plus 为啥没有deep research",
   "linux.do-最新:06a79437d88c": "GPT额度重置了（有个重置卡也要到期了）",
   "linux.do-最新:074a574a9dad": "Tibo送pro",
   "linux.do-最新:074cfbb93db2": "antigravity三周的额度花了2000RMB",
@@ -4252,6 +4275,7 @@
   "linux.do-最新:2836b765c799": "当大家在讨论 AI 是否会使人放弃思考时，有着无限额度的 XQC：",
   "linux.do-最新:29bb7f45d4e4": "无限 token 用 orca 是什么感受？1天30e token 够不够？",
   "linux.do-最新:2a9b57ee5968": "现在还有什么白嫖token的渠道呢",
+  "linux.do-最新:2b3ff216a974": "stepfun接入deepseek，可用deepseek额度是每月额度的10%",
   "linux.do-最新:2b55d17c789f": "收到谷歌赠送一年Gemini Pro的邮件",
   "linux.do-最新:2bd21a58d836": "小红书 300块 包3000万token",
   "linux.do-最新:2c5fd93fbdb6": "Claude applepay 成功续费 额度没变",
@@ -4279,6 +4303,7 @@
   "linux.do-最新:357e9af637a8": "佬哥们你们国内安卓机在Google play上下载的APP信息推送实时精准吗？",
   "linux.do-最新:359f3616b6f6": "这个额度感觉我这24X才刚好够用",
   "linux.do-最新:35c5b7c4b925": "【开源】用 Orca / T3 Code 实测节省 token 50% 以上：开源切窗接力小工具 context-baton",
+  "linux.do-最新:367455d7f44c": "求助！甲骨文升级额度",
   "linux.do-最新:36a401da96cf": "aistudio 可以免费使用 Gemini 4 Hydrogen 了",
   "linux.do-最新:36b6959c60f7": "甲骨文的新加坡免费主机有移动用户在用吗？",
   "linux.do-最新:376f7f907549": "关于workbuddy推送信息给WX的问题",
@@ -4542,6 +4567,7 @@
   "linux.do-最新:bb734aaece1e": "感谢微软送来的macmini！",
   "linux.do-最新:bb8716808314": "有佬薅kiro羊毛的时候遇到被要求扣费的情况吗",
   "linux.do-最新:bc62f6aac702": "codex有bug？上午没耗一点额度？",
+  "linux.do-最新:bc8db1de1210": "Kimi 即将取消老用户周限并重置一周额度",
   "linux.do-最新:bcf9b74e52c6": "gpt plus到期不准备续，这个送的business免费体验能开吗？",
   "linux.do-最新:bd2f0b4640b0": "想用免费的Colab试一下sdxl和anima这些二次元生图模型",
   "linux.do-最新:bdd863c20408": "我这是走狗屎运了吗？又能白嫖Gemini Pro一年？",
@@ -4563,6 +4589,7 @@
   "linux.do-最新:c422ade9a572": "刷到有人gpt免费plus能套google play？",
   "linux.do-最新:c4945c1b40f5": "gpt pro 送100刀？",
   "linux.do-最新:c4b0a9dacf49": "随着三方工具可以使用openai订阅额度，后面替代grokbot的最好方案是？",
+  "linux.do-最新:c510c46e93aa": "新开了一个 Claude Max，已经没有 2x 额度",
   "linux.do-最新:c579a5ace1f5": "Gemini网页版额度怎么这么耐蹬？",
   "linux.do-最新:c58753840c3f": "claude网页端灰度了全新的额度界面",
   "linux.do-最新:c5d0ca572fff": "Apple美区账号无法登录，手机验证码没入口发送，有什么办法",
@@ -4797,6 +4824,7 @@
   "linux.do-福利羊毛板块:3b5da8232f76": "PixAI 免费积分 我领取了16万",
   "linux.do-福利羊毛板块:3bca693949db": "HubSpot 官宣活动过期，不补码，统一退款",
   "linux.do-福利羊毛板块:3c624cfbde46": "neoheberg v6免费鸡",
+  "linux.do-福利羊毛板块:3c8b5b70bca8": "OpenHands $100 免费额度",
   "linux.do-福利羊毛板块:400b42377705": "发现一个新平台 Adaption Labs，提供 1000 免费额度，可白嫖 DeepSeek 和 Qwen",
   "linux.do-福利羊毛板块:4025f0a8fd32": "zcode周末福利来了",
   "linux.do-福利羊毛板块:4039932c3eab": "kiro圣诞特惠，送1w积分",
