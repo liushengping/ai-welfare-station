@@ -303,10 +303,40 @@
    "id": "linux.do-福利羊毛板块:606c35b33439",
    "link": "https://linux.do/t/topic/3417578",
    "title": "晚睡福利 0.01倍率 deepseek 1214 和 opus-4-5"
+  },
+  {
+   "_age": 0.007414634328703704,
+   "ai": {
+    "amount": "一周额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 95,
+    "vendor": "Kimi"
+   },
+   "date": "Wed, 23 Dec 2026 15:15:34 GMT",
+   "date_str": "12-23 23:15",
+   "id": "IT之家:5d9bbf44dad6",
+   "link": "https://www.ithome.com/1/046/596.htm",
+   "title": "Kimi 取消老套餐周额度限制，同步为全体订阅用户重置一周额度"
   }
  ],
  "digest_date": "2026-12-23",
  "feed": [
+  {
+   "ai": {
+    "amount": "一周额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 95,
+    "vendor": "Kimi"
+   },
+   "d": "12-23 23:15",
+   "link": "https://www.ithome.com/1/046/596.htm",
+   "t": "2026-12-23 15:26:40",
+   "title": "Kimi 取消老套餐周额度限制，同步为全体订阅用户重置一周额度"
+  },
   {
    "ai": {
     "amount": "0.01倍率",
@@ -1132,20 +1162,6 @@
    "link": "https://linux.do/t/topic/3404461",
    "t": "2026-12-22 00:44:24",
    "title": "剩蛋老人送token了/Claude套餐用量翻倍+重置卡"
-  },
-  {
-   "ai": {
-    "amount": "10000积分",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "kiro"
-   },
-   "d": "12-22 07:54",
-   "link": "https://linux.do/t/topic/3404382",
-   "t": "2026-12-22 00:00:47",
-   "title": "kiro又送10000积分"
   }
  ],
  "links": {
@@ -3401,6 +3417,7 @@
   "https://www.ithome.com/1/046/524.htm": "1",
   "https://www.ithome.com/1/046/572.htm": "1",
   "https://www.ithome.com/1/046/589.htm": "1",
+  "https://www.ithome.com/1/046/596.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3771,6 +3788,7 @@
   "IT之家:5b8ae1ad679e": "Take-Two 两大招牌：《NBA 2K27》官宣联动《GTA 6》，新增罪恶都市球场及主题活动",
   "IT之家:5cd19374c577": "理想汽车法务部：不法分子假借“理想汽车”名义发送诈骗短信，所称“召回事项”纯属虚构",
   "IT之家:5d74f43ee8a7": "2027 款领克 08 EM-P 上市：标配 192 线激光雷达、至高千里浩瀚 H7，限时 15.98 万元起",
+  "IT之家:5d9bbf44dad6": "Kimi 取消老套餐周额度限制，同步为全体订阅用户重置一周额度",
   "IT之家:5e11d575c488": "支付宝服务升级：失效银行卡可一键换绑或解绑，内测亲情卡额度提现功能",
   "IT之家:5e190e4c9ad1": "广汽埃安 Ray 7 车型上市：华为 192 线激光雷达、搭文远知行 L4 级 Robotaxi 同源大模型，限时价 11.47 万元起",
   "IT之家:5e366cf669f5": "苹果推送 watchOS 27.2 第二个候选版更新，正式版预估下周到来",

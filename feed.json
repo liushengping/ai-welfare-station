@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "一周额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 95,
+    "vendor": "Kimi"
+   },
+   "d": "12-23 23:15",
+   "link": "https://www.ithome.com/1/046/596.htm",
+   "t": "2026-12-23 15:26:40",
+   "title": "Kimi 取消老套餐周额度限制，同步为全体订阅用户重置一周额度"
+  },
+  {
+   "ai": {
     "amount": "0.01倍率",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3404461",
    "t": "2026-12-22 00:44:24",
    "title": "剩蛋老人送token了/Claude套餐用量翻倍+重置卡"
-  },
-  {
-   "ai": {
-    "amount": "10000积分",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "kiro"
-   },
-   "d": "12-22 07:54",
-   "link": "https://linux.do/t/topic/3404382",
-   "t": "2026-12-22 00:00:47",
-   "title": "kiro又送10000积分"
   }
  ]
 }
