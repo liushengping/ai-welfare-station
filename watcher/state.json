@@ -31,10 +31,70 @@
    "id": "linux.do-福利羊毛板块:b7e168f9dae3",
    "link": "https://linux.do/t/topic/3412037",
    "title": "Replit领取两个月pro"
+  },
+  {
+   "_age": 0.008420257731481482,
+   "ai": {
+    "amount": "Premium免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Grok"
+   },
+   "date": "Wed, 23 Dec 2026 04:46:20 +0000",
+   "date_str": "12-23 12:46",
+   "id": "linux.do-最新:d32c74653cba",
+   "link": "https://linux.do/t/topic/3413797",
+   "title": "领到 Grok Premium 免费试用的群友注意，退订好像会立即失去权益"
+  },
+  {
+   "_age": 0.008811951979166666,
+   "ai": {
+    "amount": "$400搜索额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Keenable"
+   },
+   "date": "Wed, 23 Dec 2026 04:45:46 +0000",
+   "date_str": "12-23 12:45",
+   "id": "linux.do-福利羊毛板块:dc0f7b5535b6",
+   "link": "https://linux.do/t/topic/3413790",
+   "title": "Keenable 直接送 $400 搜索额度，免绑卡，刚用 Muse 实测全通"
   }
  ],
  "digest_date": "2026-12-23",
  "feed": [
+  {
+   "ai": {
+    "amount": "Premium免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Grok"
+   },
+   "d": "12-23 12:46",
+   "link": "https://linux.do/t/topic/3413797",
+   "t": "2026-12-23 04:58:58",
+   "title": "领到 Grok Premium 免费试用的群友注意，退订好像会立即失去权益"
+  },
+  {
+   "ai": {
+    "amount": "$400搜索额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Keenable"
+   },
+   "d": "12-23 12:45",
+   "link": "https://linux.do/t/topic/3413790",
+   "t": "2026-12-23 04:58:58",
+   "title": "Keenable 直接送 $400 搜索额度，免绑卡，刚用 Muse 实测全通"
+  },
   {
    "ai": {
     "amount": "2000万 token",
@@ -846,34 +906,6 @@
    "link": "https://www.ithome.com/1/045/197.htm",
    "t": "2026-12-21 11:27:59",
    "title": "OPPO A7 Ultra 手机将支持免费个性化镌刻，12 月 24 日发布"
-  },
-  {
-   "ai": {
-    "amount": "Gemini免费使用一年",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "Google"
-   },
-   "d": "12-21 16:53",
-   "link": "https://linux.do/t/topic/3401404",
-   "t": "2026-12-21 09:03:52",
-   "title": "Gemini给我发消息了：您的学生优惠：可再免费使用 Gemini 一年。"
-  },
-  {
-   "ai": {
-    "amount": "GPT Plus免费试用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "OpenAI"
-   },
-   "d": "12-21 17:01",
-   "link": "https://linux.do/t/topic/3401471",
-   "t": "2026-12-21 09:03:52",
-   "title": "[求助] 现在 GPT Plus 0元试用怎么开通领取"
   }
  ],
  "links": {
@@ -1852,6 +1884,9 @@
   "https://linux.do/t/topic/3413540": "1",
   "https://linux.do/t/topic/3413577": "1",
   "https://linux.do/t/topic/3413642": "1",
+  "https://linux.do/t/topic/3413704": "1",
+  "https://linux.do/t/topic/3413790": "1",
+  "https://linux.do/t/topic/3413797": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4094,6 +4129,7 @@
   "linux.do-最新:1209dfabcb7e": "Vercel token pass 偶现漏思考链，输出循环",
   "linux.do-最新:12498021c08d": "codex额度为什么消耗这么快？看看你的缓存命中吧。",
   "linux.do-最新:126df8e9f8d6": "谷歌Antigravity免费号突然变香：默认给 Helium，新开放了手机遥控和 /swarm 多智能体模式（附防扣费指南）",
+  "linux.do-最新:127107623a33": "经济继续下滑，薅羊毛将越来越难",
   "linux.do-最新:12bf9d277f52": "震惊瘫坐!6.3astra居然能直接通过多轮Epic司凤级人机验证领取免费游戏!!!",
   "linux.do-最新:12f4e3578a29": "Gemini 的额度怎么样可以反代出来啊，agy 不够的时候可以用用",
   "linux.do-最新:12f66bd5fdc5": "有好感的女生过生日送什么礼物合适？",
@@ -4484,6 +4520,7 @@
   "linux.do-最新:d132d5810e7b": "【RelayFor】为纪元公益站的佬提供了注册资格，并开放限时解密2rd",
   "linux.do-最新:d1637376ec3c": "悲 疑似agy ip被送中了",
   "linux.do-最新:d27388c96c8a": "Gemini Ultra 的第三方额度是不是刷新了？",
+  "linux.do-最新:d32c74653cba": "领到 Grok Premium 免费试用的群友注意，退订好像会立即失去权益",
   "linux.do-最新:d3a2eba7d8fe": "大家好，圣诞节送女朋友的礼物选好了吗",
   "linux.do-最新:d3a5f8459e85": "muse free现在的模型基本都是muse-wonder",
   "linux.do-最新:d3c4e67c648b": "跨年想买个吹风机送老婆，有没有一千元左右闭眼入的宝藏推荐",
@@ -4923,6 +4960,7 @@
   "linux.do-福利羊毛板块:da81ef73387b": "「佬友们检查收件箱」大模型竞技场Arena API平台上线，赠送 50 刀，可用Fable 5.2/Gemini 4 Carbon/6.1 Sol!",
   "linux.do-福利羊毛板块:dac3d61fd682": "阿里云ECS免费试用个人300元可用3个月",
   "linux.do-福利羊毛板块:db5262fad598": "薅羊毛，十天WPS大会员 (看到大佬发，我也发一个)",
+  "linux.do-福利羊毛板块:dc0f7b5535b6": "Keenable 直接送 $400 搜索额度，免绑卡，刚用 Muse 实测全通",
   "linux.do-福利羊毛板块:dd313ee2f675": "Muse的竞争对手？免费用 Claude Opus 5.5",
   "linux.do-福利羊毛板块:ddf14b766786": "第一次发福利羊毛，周六啦给佬友们准备了点token",
   "linux.do-福利羊毛板块:dea2fe1b042f": "【Moonup 双11】今日充值最高加赠 18.2%｜GPT 0.06 倍率｜抽 11 位各送 $50",

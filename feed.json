@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "Premium免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Grok"
+   },
+   "d": "12-23 12:46",
+   "link": "https://linux.do/t/topic/3413797",
+   "t": "2026-12-23 04:58:58",
+   "title": "领到 Grok Premium 免费试用的群友注意，退订好像会立即失去权益"
+  },
+  {
+   "ai": {
+    "amount": "$400搜索额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Keenable"
+   },
+   "d": "12-23 12:45",
+   "link": "https://linux.do/t/topic/3413790",
+   "t": "2026-12-23 04:58:58",
+   "title": "Keenable 直接送 $400 搜索额度，免绑卡，刚用 Muse 实测全通"
+  },
+  {
+   "ai": {
     "amount": "2000万 token",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://www.ithome.com/1/045/197.htm",
    "t": "2026-12-21 11:27:59",
    "title": "OPPO A7 Ultra 手机将支持免费个性化镌刻，12 月 24 日发布"
-  },
-  {
-   "ai": {
-    "amount": "Gemini免费使用一年",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "Google"
-   },
-   "d": "12-21 16:53",
-   "link": "https://linux.do/t/topic/3401404",
-   "t": "2026-12-21 09:03:52",
-   "title": "Gemini给我发消息了：您的学生优惠：可再免费使用 Gemini 一年。"
-  },
-  {
-   "ai": {
-    "amount": "GPT Plus免费试用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "OpenAI"
-   },
-   "d": "12-21 17:01",
-   "link": "https://linux.do/t/topic/3401471",
-   "t": "2026-12-21 09:03:52",
-   "title": "[求助] 现在 GPT Plus 0元试用怎么开通领取"
   }
  ]
 }
