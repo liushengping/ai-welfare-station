@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "200 GPT 额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 25,
+    "vendor": "Devin"
+   },
+   "d": "12-24 05:03",
+   "link": "https://linux.do/t/topic/3418312",
+   "t": "2026-12-23 21:13:47",
+   "title": "Devin 送羊毛了 200🔪gpt 额度，只需要订阅 chatgpt 的账号即可"
+  },
+  {
+   "ai": {
     "amount": "额度200",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3406670",
    "t": "2026-12-22 06:10:35",
    "title": "Kiro圣诞福利"
-  },
-  {
-   "ai": {
-    "amount": "一年 AI 会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "阿里"
-   },
-   "d": "12-22 11:53",
-   "link": "https://www.ithome.com/1/045/545.htm",
-   "t": "2026-12-22 05:12:20",
-   "title": "阿里宣布全国首个“Token 自由岛”落地浙江黄龙岛，登岛即可免费申领一年 AI 会员"
   }
  ]
 }
