@@ -95,10 +95,40 @@
    "id": "linux.do-最新:9711924e6c0f",
    "link": "https://linux.do/t/topic/3414422",
    "title": "Command Code，Go套餐额度 ds用量统计（今天到期）"
+  },
+  {
+   "_age": 0.012841694409722222,
+   "ai": {
+    "amount": "周额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Kimi"
+   },
+   "date": "Wed, 23 Dec 2026 06:39:37 GMT",
+   "date_str": "12-23 14:39",
+   "id": "IT之家:cac6b8a2f259",
+   "link": "https://www.ithome.com/1/046/204.htm",
+   "title": "Kimi 将为所有会员重置周额度，助大家畅蹬 Kimi K3.2 Flash"
   }
  ],
  "digest_date": "2026-12-23",
  "feed": [
+  {
+   "ai": {
+    "amount": "周额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Kimi"
+   },
+   "d": "12-23 14:39",
+   "link": "https://www.ithome.com/1/046/204.htm",
+   "t": "2026-12-23 06:58:46",
+   "title": "Kimi 将为所有会员重置周额度，助大家畅蹬 Kimi K3.2 Flash"
+  },
   {
    "ai": {
     "amount": "Go套餐额度 ds用量统计",
@@ -924,20 +954,6 @@
    "link": "https://linux.do/t/topic/3402323",
    "t": "2026-12-21 11:43:37",
    "title": "Vercel token pass 偶现漏思考链，输出循环"
-  },
-  {
-   "ai": {
-    "amount": "0.01倍率6.2 sol 6.1 sol astra",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 10,
-    "vendor": "Linux.do"
-   },
-   "d": "12-21 19:39",
-   "link": "https://linux.do/t/topic/3402325",
-   "t": "2026-12-21 11:43:37",
-   "title": "晚间福利 0.01倍率的6.2 sol 6.1 sol 还有astra，速蹬"
   }
  ],
  "links": {
@@ -1928,6 +1944,8 @@
   "https://linux.do/t/topic/3414352": "1",
   "https://linux.do/t/topic/3414361": "1",
   "https://linux.do/t/topic/3414422": "1",
+  "https://linux.do/t/topic/3414465": "1",
+  "https://linux.do/t/topic/3414633": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3136,6 +3154,9 @@
   "https://www.ithome.com/1/046/022.htm": "1",
   "https://www.ithome.com/1/046/070.htm": "1",
   "https://www.ithome.com/1/046/078.htm": "1",
+  "https://www.ithome.com/1/046/197.htm": "1",
+  "https://www.ithome.com/1/046/203.htm": "1",
+  "https://www.ithome.com/1/046/204.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3757,6 +3778,7 @@
   "IT之家:a31b66aa400a": "小米用户专属：Goodnotes 宣布可在小米平板限时领永久会员",
   "IT之家:a34497e4f9e6": "OpenCode 宣布为 DeepSeek V4.1 Flash 永久提供 60 美元额度",
   "IT之家:a3c2ed23b09f": "黄仁勋卸任英伟达 CEO 后 X 账号企业徽章等被移除，马斯克回应免费恢复蓝标",
+  "IT之家:a3cf98bd99fe": "41 年微软元老应用告别纯免费：Win11 版记事本和画图竖起登录 / 付费高墙",
   "IT之家:a3d6a8f8c3d1": "蜂巢能源严正声明：不法分子冒名发布虚假信息、涉嫌从事非法集资活动，将追究其全部法律责任",
   "IT之家:a3ddec8c8ea2": "B站宣布免费送所有人大会员，英雄联盟 S16 全球总决赛中国战队 BLG 夺冠",
   "IT之家:a40c0d414adc": "iPhone 17 Pro Max 2TB 美版 9339 元京东再降价，支持免费改双卡",
@@ -3891,6 +3913,7 @@
   "IT之家:c96d0810e223": "MiniMax 入驻天猫开设其首家官方旗舰店，开卖 Token 套餐",
   "IT之家:c99ef9955ee4": "iCAR V25 增程方盒子 SUV 上市，限时超级红包价 11.98 万元起",
   "IT之家:c9b8583e2f03": "英伟达在韩举办 AI Day 活动，韩国政府、三星、LG 电子、现代汽车集团等排队合作",
+  "IT之家:cac6b8a2f259": "Kimi 将为所有会员重置周额度，助大家畅蹬 Kimi K3.2 Flash",
   "IT之家:caeb62898b2b": "芝奇保修政策获用户称赞：内存价值暴涨 8 倍仍免费换新",
   "IT之家:cb37443b8868": "被 AI 假学生薅了 2 亿美元贷款羊毛，美国司法部紧急调查",
   "IT之家:cbb0182a63c0": "时隔近 6 年，魅族新机魅蓝 30 再次不附送充电器",
@@ -4021,6 +4044,7 @@
   "IT之家:eef1fee93962": "华为鸿蒙 HarmonyOS 7.0.0.111SP12 Patch22 补丁包推送，部分机型可尝试与 Apple Watch 配对",
   "IT之家:ef38e76f98b5": "面壁智能发布新一代端侧多模态大模型 MiniCPM-V 4.7，仅 3GB 内存可实现 13+ token/s 解码速度",
   "IT之家:ef64ef1b0779": "曼联联名微软 Surface Laptop 亮相：搭载高通骁龙 X2 Elite，仅限抽签赠送",
+  "IT之家:ef8aa7f2cb80": "国家发改委就《关于明确“虚拟货币‘挖矿’活动”释义的通知》公开征求意见",
   "IT之家:ef96d9d05161": "广汽埃安 Ray7 702 后驱 EMB 宁德版上市：华为智擎全栈技术赋能，限时价 13.47 万元",
   "IT之家:efd55c8067db": "小鹏汽车第二代 VLA 全新版本 XOS 6.3.0 开启推送，号称从 3D 空间识别跃迁至 4D 时空理解",
   "IT之家:f0282966a10b": "雷神科技升级售后服务体系：笔记本、显示器、迷你主机全型号免费上门取送机，全流程可视化",
@@ -4236,6 +4260,7 @@
   "linux.do-最新:2e4fc200bc4f": "论ai送福利还得是gpt",
   "linux.do-最新:2e7bad26f6c1": "体感 google 绝对降额度了",
   "linux.do-最新:2eac5d08dff6": "白嫖的azure这个每日花费正常吗",
+  "linux.do-最新:2ecc50cad3da": "佬们你们最近哈吉米的额度消耗是不是感觉明显增加了",
   "linux.do-最新:2f3f914f0a3d": "刚刚注册了一个免费域名..",
   "linux.do-最新:2fa0d13677e0": "Hubspot主动退款，相当于白嫖一年GPT team",
   "linux.do-最新:300663581b0f": "gemini 圣诞节会有活动吗",
@@ -4883,6 +4908,7 @@
   "linux.do-福利羊毛板块:82cf160c7843": "联通云 免费云桌面4C8G（1个月）、ECS 2C4G 50G 3M ¥11.11 6个月",
   "linux.do-福利羊毛板块:839c91f98b48": "【公益API】MengMa AI：注册送 100 余额，每天随机加赠保底 30",
   "linux.do-福利羊毛板块:83e8c71ebbe0": "【两元羊毛】支付宝点击就送",
+  "linux.do-福利羊毛板块:8566911b7d5d": "【公益推广】免费！免费！还是XX的免费！",
   "linux.do-福利羊毛板块:859131f4a9c4": "众安银行lv2拼团， anonaddy.com 域名群组认证免费领实体卡",
   "linux.do-福利羊毛板块:85f4a3696a5c": "抽【Premier League Live英超官方线下观赛活动】 12月21日（周日）阿森纳 vs 曼联 观赛入场资格！",
   "linux.do-福利羊毛板块:86a4039773ef": "numes.ai多个模型限时免费（超级慢，分享给有能者用）",
