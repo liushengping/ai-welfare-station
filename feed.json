@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "GPT Plus会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 30,
+    "vendor": "OpenAI"
+   },
+   "d": "12-23 13:24",
+   "link": "https://linux.do/t/topic/3414002",
+   "t": "2026-12-23 05:29:37",
+   "title": "下了张u卡，顺手拿了免费的gpt plus"
+  },
+  {
+   "ai": {
     "amount": "Premium免费试用",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3401844",
    "t": "2026-12-21 11:27:59",
    "title": "【注册送 1000 万 token】A6API：上万商家比价的 API 市场，留言再送 1000 万"
-  },
-  {
-   "ai": {
-    "amount": "免费个性化镌刻",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "OPPO"
-   },
-   "d": "12-21 17:23",
-   "link": "https://www.ithome.com/1/045/197.htm",
-   "t": "2026-12-21 11:27:59",
-   "title": "OPPO A7 Ultra 手机将支持免费个性化镌刻，12 月 24 日发布"
   }
  ]
 }

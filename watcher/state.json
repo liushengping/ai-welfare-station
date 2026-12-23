@@ -63,10 +63,40 @@
    "id": "linux.do-福利羊毛板块:dc0f7b5535b6",
    "link": "https://linux.do/t/topic/3413790",
    "title": "Keenable 直接送 $400 搜索额度，免绑卡，刚用 Muse 实测全通"
+  },
+  {
+   "_age": 0.002541227210648148,
+   "ai": {
+    "amount": "GPT Plus会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 30,
+    "vendor": "OpenAI"
+   },
+   "date": "Wed, 23 Dec 2026 05:24:30 +0000",
+   "date_str": "12-23 13:24",
+   "id": "linux.do-最新:18f0282cd6c8",
+   "link": "https://linux.do/t/topic/3414002",
+   "title": "下了张u卡，顺手拿了免费的gpt plus"
   }
  ],
  "digest_date": "2026-12-23",
  "feed": [
+  {
+   "ai": {
+    "amount": "GPT Plus会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 30,
+    "vendor": "OpenAI"
+   },
+   "d": "12-23 13:24",
+   "link": "https://linux.do/t/topic/3414002",
+   "t": "2026-12-23 05:29:37",
+   "title": "下了张u卡，顺手拿了免费的gpt plus"
+  },
   {
    "ai": {
     "amount": "Premium免费试用",
@@ -892,20 +922,6 @@
    "link": "https://linux.do/t/topic/3401844",
    "t": "2026-12-21 11:27:59",
    "title": "【注册送 1000 万 token】A6API：上万商家比价的 API 市场，留言再送 1000 万"
-  },
-  {
-   "ai": {
-    "amount": "免费个性化镌刻",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "OPPO"
-   },
-   "d": "12-21 17:23",
-   "link": "https://www.ithome.com/1/045/197.htm",
-   "t": "2026-12-21 11:27:59",
-   "title": "OPPO A7 Ultra 手机将支持免费个性化镌刻，12 月 24 日发布"
   }
  ],
  "links": {
@@ -1888,6 +1904,7 @@
   "https://linux.do/t/topic/3413790": "1",
   "https://linux.do/t/topic/3413797": "1",
   "https://linux.do/t/topic/3413879": "1",
+  "https://linux.do/t/topic/3414002": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4147,6 +4164,7 @@
   "linux.do-最新:1885d918fc23": "gpt额度购买",
   "linux.do-最新:18caa01d8308": "chat额度不够用的看过来",
   "linux.do-最新:18e6e62da64d": "现在GPTPlus额度怎么用这么快",
+  "linux.do-最新:18f0282cd6c8": "下了张u卡，顺手拿了免费的gpt plus",
   "linux.do-最新:18f39f54d7af": "Gemini 额度实测 2300-2400 刀/周",
   "linux.do-最新:19689eca846f": "Gemini给我发消息了：您的学生优惠：可再免费使用 Gemini 一年。",
   "linux.do-最新:19aad5cd2b3c": "我已暂时实现Token自由——用不完的Gemini",
