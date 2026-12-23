@@ -415,10 +415,40 @@
    "id": "linux.do-福利羊毛板块:a7c2e3199125",
    "link": "https://linux.do/t/topic/3418312",
    "title": "Devin 送羊毛了 200🔪gpt 额度，只需要订阅 chatgpt 的账号即可"
+  },
+  {
+   "_age": 0.009647926828703704,
+   "ai": {
+    "amount": "$500",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "ChatGPT"
+   },
+   "date": "Wed, 23 Dec 2026 22:26:30 +0000",
+   "date_str": "12-24 06:26",
+   "id": "linux.do-福利羊毛板块:ff4295f52b22",
+   "link": "https://linux.do/t/topic/3418335",
+   "title": "ChatGPT Pro 用户别忘了领 API 额度，每月最高 $500，无需绑卡！！！"
   }
  ],
  "digest_date": "2026-12-23",
  "feed": [
+  {
+   "ai": {
+    "amount": "$500",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "ChatGPT"
+   },
+   "d": "12-24 06:26",
+   "link": "https://linux.do/t/topic/3418335",
+   "t": "2026-12-23 22:41:16",
+   "title": "ChatGPT Pro 用户别忘了领 API 额度，每月最高 $500，无需绑卡！！！"
+  },
   {
    "ai": {
     "amount": "200 GPT 额度",
@@ -1244,20 +1274,6 @@
    "link": "https://linux.do/t/topic/3406795",
    "t": "2026-12-22 06:25:29",
    "title": "【富可敌国】SoleAPI｜Claude 5.6 系列上线：Opus 5.6 / Sonnet 5.6 | 新人注册送 $5，回帖加群再送 $5"
-  },
-  {
-   "ai": {
-    "amount": "圣诞福利",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "Kiro"
-   },
-   "d": "12-22 14:00",
-   "link": "https://linux.do/t/topic/3406670",
-   "t": "2026-12-22 06:10:35",
-   "title": "Kiro圣诞福利"
   }
  ],
  "links": {
@@ -2313,6 +2329,7 @@
   "https://linux.do/t/topic/3418291": "1",
   "https://linux.do/t/topic/3418312": "1",
   "https://linux.do/t/topic/3418332": "1",
+  "https://linux.do/t/topic/3418335": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5553,6 +5570,7 @@
   "linux.do-福利羊毛板块:fd6964aef1bc": "超算MaaS特惠专场新用户¥0.1得1亿DSV4-1214 (旧活动 但是有新模型)",
   "linux.do-福利羊毛板块:fe31c0bef072": "6Luna免费Key",
   "linux.do-福利羊毛板块:fef2d210f591": "100G 🍇羊毛",
+  "linux.do-福利羊毛板块:ff4295f52b22": "ChatGPT Pro 用户别忘了领 API 额度，每月最高 $500，无需绑卡！！！",
   "小众软件论坛:00228931c529": "因为陈述了123取消免费用户下载权限这件事，我们的B站视频被 123 投诉删掉了。",
   "小众软件论坛:0080ca9844b6": "赛博领鸡蛋：智谱 ZCode 1024 程序员节免费送 5 亿 Tokens｜现在领，周末用。",
   "小众软件论坛:0098bf0b84d6": "小绿豆 • Little Mungbean • 一个免费、开源、简单、轻量的 AI 网关管理器",

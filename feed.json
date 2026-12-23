@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "$500",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "ChatGPT"
+   },
+   "d": "12-24 06:26",
+   "link": "https://linux.do/t/topic/3418335",
+   "t": "2026-12-23 22:41:16",
+   "title": "ChatGPT Pro 用户别忘了领 API 额度，每月最高 $500，无需绑卡！！！"
+  },
+  {
+   "ai": {
     "amount": "200 GPT 额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3406795",
    "t": "2026-12-22 06:25:29",
    "title": "【富可敌国】SoleAPI｜Claude 5.6 系列上线：Opus 5.6 / Sonnet 5.6 | 新人注册送 $5，回帖加群再送 $5"
-  },
-  {
-   "ai": {
-    "amount": "圣诞福利",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "Kiro"
-   },
-   "d": "12-22 14:00",
-   "link": "https://linux.do/t/topic/3406670",
-   "t": "2026-12-22 06:10:35",
-   "title": "Kiro圣诞福利"
   }
  ]
 }
