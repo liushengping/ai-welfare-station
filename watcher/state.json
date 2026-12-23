@@ -255,10 +255,70 @@
    "id": "linux.do-福利羊毛板块:5c790d644b17",
    "link": "https://linux.do/t/topic/3417174",
    "title": "【富可敌国】淘淘AI-已有佬友上架 gpt-6.3-astra 专属特价004倍率，欢迎佬友注册，回复主帖送5元测试额度！"
+  },
+  {
+   "_age": 0.006212033449074074,
+   "ai": {
+    "amount": "14天",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "X"
+   },
+   "date": "Wed, 23 Dec 2026 13:49:30 +0000",
+   "date_str": "12-23 21:49",
+   "id": "linux.do-福利羊毛板块:2bffd068c657",
+   "link": "https://linux.do/t/topic/3417297",
+   "title": "X permium 14天 for free，好像需要外卡？"
+  },
+  {
+   "_age": 0.0076587927893518514,
+   "ai": {
+    "amount": "14天",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "𝕏"
+   },
+   "date": "Wed, 23 Dec 2026 13:47:25 +0000",
+   "date_str": "12-23 21:47",
+   "id": "linux.do-福利羊毛板块:6be6cf714339",
+   "link": "https://linux.do/t/topic/3417283",
+   "title": "𝕏 Premium 蓝V会员免费领14天！"
   }
  ],
  "digest_date": "2026-12-23",
  "feed": [
+  {
+   "ai": {
+    "amount": "14天",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "X"
+   },
+   "d": "12-23 21:49",
+   "link": "https://linux.do/t/topic/3417297",
+   "t": "2026-12-23 14:00:05",
+   "title": "X permium 14天 for free，好像需要外卡？"
+  },
+  {
+   "ai": {
+    "amount": "14天",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "𝕏"
+   },
+   "d": "12-23 21:47",
+   "link": "https://linux.do/t/topic/3417283",
+   "t": "2026-12-23 14:00:05",
+   "title": "𝕏 Premium 蓝V会员免费领14天！"
+  },
   {
    "ai": {
     "amount": "5元测试额度",
@@ -1070,34 +1130,6 @@
    "link": "https://linux.do/t/topic/3404335",
    "t": "2026-12-21 23:18:02",
    "title": "隐藏福利？Claude 送 Holiday Sticker (只要订阅用户都有，包括试用）"
-  },
-  {
-   "ai": {
-    "amount": "pro重置卡",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Claude"
-   },
-   "d": "12-22 06:04",
-   "link": "https://linux.do/t/topic/3404294",
-   "t": "2026-12-21 22:06:39",
-   "title": "claude 5.6上新送的pro重置卡 现在升级到max 还可以用不？"
-  },
-  {
-   "ai": {
-    "amount": "送86手机/积分",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 90,
-    "vendor": "Mistral AI"
-   },
-   "d": "12-22 05:45",
-   "link": "https://linux.do/t/topic/3404283",
-   "t": "2026-12-21 21:51:25",
-   "title": "兄弟们Modal的羊毛86手机薅不到吗？"
   }
  ],
  "links": {
@@ -2127,6 +2159,11 @@
   "https://linux.do/t/topic/3417112": "1",
   "https://linux.do/t/topic/3417169": "1",
   "https://linux.do/t/topic/3417174": "1",
+  "https://linux.do/t/topic/3417283": "1",
+  "https://linux.do/t/topic/3417292": "1",
+  "https://linux.do/t/topic/3417297": "1",
+  "https://linux.do/t/topic/3417309": "1",
+  "https://linux.do/t/topic/3417343": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3344,6 +3381,7 @@
   "https://www.ithome.com/1/046/457.htm": "1",
   "https://www.ithome.com/1/046/460.htm": "1",
   "https://www.ithome.com/1/046/524.htm": "1",
+  "https://www.ithome.com/1/046/572.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3706,6 +3744,7 @@
   "IT之家:59b9e67a5129": "微软 Win10/Win11 新版 Outlook 本月将上线自动拼写检查，发送前自动校对",
   "IT之家:59d92257327d": "长安启源 Q06 车型上市：首搭天枢领航高阶智能驾驶辅助，限时权益价 13.59 万元起",
   "IT之家:5a07de8859eb": "双十一活动助力：网联平台 10 月 20 日单日处理支付交易 46.4 亿笔，创历史新高",
+  "IT之家:5a0a22ed1014": "又一国产手机厂商推出输入法应用：荣耀灰度推送 YOYO 输入法，支持智感握姿功能",
   "IT之家:5a3deb8a8ff0": "AI 循环融资疑虑升温，台积电拟根据各公司信用额度供应产能",
   "IT之家:5a739b237163": "Steam 喜加一：原价 29 元太空即时战略游戏《Space Menace》免费领",
   "IT之家:5abdf14ddc17": "让戴安娜穿上杯面：游戏《识质存在》上线日清合味道联动免费服装 DLC",
@@ -4397,6 +4436,7 @@
   "linux.do-最新:13d6b20d3e5b": "年底了用同城急送注意，王自如在深圳用顺丰同城被偷了",
   "linux.do-最新:1445222cb62c": "临睡觉看到佬们发 token，一下子熬到现在，洗澡睡觉",
   "linux.do-最新:14689c1f7b84": "关于gemini ultra家庭组，这个额度是谁抢到的多就用的多吗？",
+  "linux.do-最新:146c9da0b1bc": "Gemini Pro反重力的额度一周大约为120刀，但消耗飞快，检出20号开始有长上下文频繁掉缓存的问题，有佬友遇见过类似情况吗？",
   "linux.do-最新:148b44cd1a83": "ollma 59刀额度 15刀",
   "linux.do-最新:14f043e4c737": "我部署了magpie 有哪些稳定薅羊毛的渠道吗",
   "linux.do-最新:155870625fcc": "佬 ，白嫖 Google Ultra 1个月 需要用什么卡呢？",
@@ -4743,6 +4783,7 @@
   "linux.do-最新:b917f3507974": "muse疑似全面推送语音通话",
   "linux.do-最新:b918c3a902e5": "额度好迷啊codex",
   "linux.do-最新:b99262de2d6e": "免费的Gemini学生PRO成本最低升级成能用agy neon的途径是什么呢",
+  "linux.do-最新:ba382cdeee57": "NBAPI公益站 调查调查 各位佬们 每天签到的额度够用吗？",
   "linux.do-最新:ba5907b8dc28": "gemini pro 有多少刀额度",
   "linux.do-最新:baa097064283": "Gemini Team怎么白嫖高级版",
   "linux.do-最新:bb3c653a20df": "史上最幽默的重置，提前45分钟刷新额度的反重力",
@@ -4885,6 +4926,7 @@
   "linux.do-最新:f0990e959445": "【顶级阳谋】谷歌Ultra免费试用之后留下了什么？",
   "linux.do-最新:f1788d1ec90a": "这几天谷歌羊毛一个没上车成功",
   "linux.do-最新:f17a1c3f1194": "gemini的ultra和Pro,除了额度区别之外,模型的能力和智力也有区别?",
+  "linux.do-最新:f22b64a65835": "gemini team标准版是不是也没了，现在有额度却提示到达限制",
   "linux.do-最新:f3f7661d85c5": "Gemini 20x活动结束了？下个月拼车时候可以涨价吗？哈哈哈",
   "linux.do-最新:f4f9a749b59d": "11.13 Codex又送重置了?",
   "linux.do-最新:f597c9073afb": "gemini砍额度",
@@ -4987,6 +5029,7 @@
   "linux.do-福利羊毛板块:28c606a13dcc": "Envato 官方限免活动，免费账号也可以参加，活动期间开放 MiniMax H3 视频生成，不需要购买 Envato 订阅。",
   "linux.do-福利羊毛板块:2b34f4af2f9f": "中国银行 2233 卡活动",
   "linux.do-福利羊毛板块:2be28da1ad96": "送Echobox月卡，苹果商店兑换",
+  "linux.do-福利羊毛板块:2bffd068c657": "X permium 14天 for free，好像需要外卡？",
   "linux.do-福利羊毛板块:2d270147f397": "再送两个Muse 10亿token号",
   "linux.do-福利羊毛板块:2d7d97f8532c": "Gigsky × Visa 免费领取esim流量卡 中国可用",
   "linux.do-福利羊毛板块:2dd2044d4757": "天翼那个免费的云电脑有佬用过吗，好用吗",
@@ -5091,6 +5134,7 @@
   "linux.do-福利羊毛板块:69be62d85d9e": "b站免费大会员限时领取",
   "linux.do-福利羊毛板块:6af76bf96c8d": "领今日最大份羊毛-虾蹬联合国全球至尊版 1000份",
   "linux.do-福利羊毛板块:6b0155a97d49": "Solare 免费领服务器",
+  "linux.do-福利羊毛板块:6be6cf714339": "𝕏 Premium 蓝V会员免费领14天！",
   "linux.do-福利羊毛板块:6c4cdad60dad": "Firefox火狐浏览器内置免费VPN更新支持无限流量",
   "linux.do-福利羊毛板块:6caf84d8bb8d": "免费DeepSeek-V4.1-Flash-1214、GLM-5.4",
   "linux.do-福利羊毛板块:6d4d4addfef0": "免费deepseek 邮箱随便注册每天1亿额度",
