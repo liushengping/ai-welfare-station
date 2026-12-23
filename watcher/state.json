@@ -405,6 +405,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "额度200",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 60,
+    "vendor": "智谱AI"
+   },
+   "d": "12-24 04:29",
+   "link": "https://linux.do/t/topic/3418291",
+   "t": "2026-12-23 20:45:04",
+   "title": "【赶快来蹬】大肥鱼1214和glm5.3/超高速200t/s 额度200我起床后会关闭。"
+  },
+  {
+   "ai": {
     "amount": "每月10万次免费AI搜索",
     "deadline": null,
     "start": null,
@@ -1228,20 +1242,6 @@
    "link": "https://www.ithome.com/1/045/545.htm",
    "t": "2026-12-22 05:12:20",
    "title": "阿里宣布全国首个“Token 自由岛”落地浙江黄龙岛，登岛即可免费申领一年 AI 会员"
-  },
-  {
-   "ai": {
-    "amount": "1年办公会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "阿里"
-   },
-   "d": "12-22 12:08",
-   "link": "https://linux.do/t/topic/3406072",
-   "t": "2026-12-22 05:12:20",
-   "title": "黄龙岛旅游送1年阿里办公会员"
   }
  ],
  "links": {
@@ -2294,6 +2294,7 @@
   "https://linux.do/t/topic/3418230": "1",
   "https://linux.do/t/topic/3418242": "1",
   "https://linux.do/t/topic/3418257": "1",
+  "https://linux.do/t/topic/3418291": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5340,6 +5341,7 @@
   "linux.do-福利羊毛板块:897534453bf9": "[富可敌国] fun123.ai：Claude Opus 5.5 最低 1.4 折、Codex 最低 0.7 折，注册送 $1、进群再送 $1、首充满 ¥30 再送 $1",
   "linux.do-福利羊毛板块:89b57dd7fc94": "【LV中转】双十一到了，GPT（不降智）0.08，10 元免费额度继续领！",
   "linux.do-福利羊毛板块:8addbdc3ae51": "【富可敌国】【TeamoRouter】Claude Opus 5.6 & Sonnet 5.6 已上线丨纯血无降智，仅售 2.9 折丨 SLA≥99.8%，可用于生产环境丨评论即送 $1 体验金",
+  "linux.do-福利羊毛板块:8aec55a50b2b": "【赶快来蹬】大肥鱼1214和glm5.3/超高速200t/s 额度200我起床后会关闭。",
   "linux.do-福利羊毛板块:8afa592fbe8e": "【富可敌国】【OpenLux】11/12｜Kling V4 Flash 等模型上新，留 ID 送 3.5 元",
   "linux.do-福利羊毛板块:8b369353b39c": "【富可敌国】嘀嘀嘀 AI 免费周卡可再领一次",
   "linux.do-福利羊毛板块:8b64d73674c4": "如果你是很早一批的谷歌学生认证，现在请检查你的邮箱。继续免费一年",
