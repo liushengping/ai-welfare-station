@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "1亿额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "deepseek"
+   },
+   "d": "12-23 20:07",
+   "link": "https://linux.do/t/topic/3416803",
+   "t": "2026-12-23 12:31:18",
+   "title": "免费deepseek 邮箱随便注册每天1亿额度"
+  },
+  {
+   "ai": {
     "amount": "Pro 1周免费",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3404215",
    "t": "2026-12-21 20:24:21",
    "title": "Opus5.6 +Sonnet5.6 上线 A÷送双倍额度+重置【附常用清理提示词】"
-  },
-  {
-   "ai": {
-    "amount": "10000积分",
-    "deadline": "2026-12-31 23:59",
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Kiro"
-   },
-   "d": "12-22 01:49",
-   "link": "https://linux.do/t/topic/3404078",
-   "t": "2026-12-21 20:24:21",
-   "title": "Kiro 12月31日前订阅赠送10000积分"
   }
  ]
 }

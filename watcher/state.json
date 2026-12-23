@@ -223,10 +223,40 @@
    "id": "linux.do-福利羊毛板块:4a83b92f49e9",
    "link": "https://linux.do/t/topic/3416747",
    "title": "fireworks拉新活动"
+  },
+  {
+   "_age": 0.015518079143518519,
+   "ai": {
+    "amount": "1亿额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "deepseek"
+   },
+   "date": "Wed, 23 Dec 2026 12:07:21 +0000",
+   "date_str": "12-23 20:07",
+   "id": "linux.do-福利羊毛板块:6d4d4addfef0",
+   "link": "https://linux.do/t/topic/3416803",
+   "title": "免费deepseek 邮箱随便注册每天1亿额度"
   }
  ],
  "digest_date": "2026-12-23",
  "feed": [
+  {
+   "ai": {
+    "amount": "1亿额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "deepseek"
+   },
+   "d": "12-23 20:07",
+   "link": "https://linux.do/t/topic/3416803",
+   "t": "2026-12-23 12:31:18",
+   "title": "免费deepseek 邮箱随便注册每天1亿额度"
+  },
   {
    "ai": {
     "amount": "Pro 1周免费",
@@ -1052,20 +1082,6 @@
    "link": "https://linux.do/t/topic/3404215",
    "t": "2026-12-21 20:24:21",
    "title": "Opus5.6 +Sonnet5.6 上线 A÷送双倍额度+重置【附常用清理提示词】"
-  },
-  {
-   "ai": {
-    "amount": "10000积分",
-    "deadline": "2026-12-31 23:59",
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Kiro"
-   },
-   "d": "12-22 01:49",
-   "link": "https://linux.do/t/topic/3404078",
-   "t": "2026-12-21 20:24:21",
-   "title": "Kiro 12月31日前订阅赠送10000积分"
   }
  ],
  "links": {
@@ -2087,6 +2103,9 @@
   "https://linux.do/t/topic/3416665": "1",
   "https://linux.do/t/topic/3416747": "1",
   "https://linux.do/t/topic/3416754": "1",
+  "https://linux.do/t/topic/3416803": "1",
+  "https://linux.do/t/topic/3416819": "1",
+  "https://linux.do/t/topic/3416884": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4353,6 +4372,7 @@
   "linux.do-最新:12f4e3578a29": "Gemini 的额度怎么样可以反代出来啊，agy 不够的时候可以用用",
   "linux.do-最新:12f66bd5fdc5": "有好感的女生过生日送什么礼物合适？",
   "linux.do-最新:133a50a9c50d": "记录VPS未被送中但谷歌账号地区被修改为中国问题排查",
+  "linux.do-最新:135687c75226": "Step Plan 也已经支持调用deepseek-v4.1-flash 使用额度为月额度的10%",
   "linux.do-最新:13d6b20d3e5b": "年底了用同城急送注意，王自如在深圳用顺丰同城被偷了",
   "linux.do-最新:1445222cb62c": "临睡觉看到佬们发 token，一下子熬到现在，洗澡睡觉",
   "linux.do-最新:14689c1f7b84": "关于gemini ultra家庭组，这个额度是谁抢到的多就用的多吗？",
@@ -5047,6 +5067,7 @@
   "linux.do-福利羊毛板块:6b0155a97d49": "Solare 免费领服务器",
   "linux.do-福利羊毛板块:6c4cdad60dad": "Firefox火狐浏览器内置免费VPN更新支持无限流量",
   "linux.do-福利羊毛板块:6caf84d8bb8d": "免费DeepSeek-V4.1-Flash-1214、GLM-5.4",
+  "linux.do-福利羊毛板块:6d4d4addfef0": "免费deepseek 邮箱随便注册每天1亿额度",
   "linux.do-福利羊毛板块:6d9194fa10f1": "【快跑AI】 Qwen Audio 系列多款音频模型 72 折 已上线 注册送10$",
   "linux.do-福利羊毛板块:6f622b635276": "【已无】某付费站前两天送的10.88亿dsh，还一个小时过期了",
   "linux.do-福利羊毛板块:70172dfd0ad8": "【富可敌国】回帖送 1,000 万 Token（晒实测图再送 5,000 万）：国产大厂直供 128K+ 实测前缀保留 99.98%，防吞缓存",
@@ -5129,6 +5150,7 @@
   "linux.do-福利羊毛板块:9b4a622ff708": "【已失效】50x ai 注册有 100 美金的羊毛",
   "linux.do-福利羊毛板块:9c5ab48b3b4e": "杀疯了！满血GPT低至0.06倍率，缓存90%+，ClaudeCode / Codex稳定通道，新人送6刀额度！",
   "linux.do-福利羊毛板块:9c5eb3458ca5": "蚂蚁数科 DTMaaS 免费领 AI Credits，主流模型可用，标准 API 调用",
+  "linux.do-福利羊毛板块:9e548abea3f4": "（已结束）蚂蚁数科邀人可以得额度",
   "linux.do-福利羊毛板块:9e80572e3b86": "书生的是不是白嫖不了了，需要补充手机号才能激活每月 token",
   "linux.do-福利羊毛板块:9ecda7f2a25d": "【富可敌国】daNew ai 上线daNew中转，gpt、claude、gemini一应俱全，评论区回复ID，即可送5$，gpt最低0.06",
   "linux.do-福利羊毛板块:9fb014d545b5": "【RelayRouter】claude-opus-5-6 / claude-sonnet-5-6 重磅上新，最高优惠 82%｜留 ID 送最高价值 50 元额度｜Seedance 2.6 同步上线",
