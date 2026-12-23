@@ -239,10 +239,40 @@
    "id": "linux.do-福利羊毛板块:6d4d4addfef0",
    "link": "https://linux.do/t/topic/3416803",
    "title": "免费deepseek 邮箱随便注册每天1亿额度"
+  },
+  {
+   "_age": 0.014688366030092591,
+   "ai": {
+    "amount": "5元测试额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "淘淘AI"
+   },
+   "date": "Wed, 23 Dec 2026 13:22:17 +0000",
+   "date_str": "12-23 21:22",
+   "id": "linux.do-福利羊毛板块:5c790d644b17",
+   "link": "https://linux.do/t/topic/3417174",
+   "title": "【富可敌国】淘淘AI-已有佬友上架 gpt-6.3-astra 专属特价004倍率，欢迎佬友注册，回复主帖送5元测试额度！"
   }
  ],
  "digest_date": "2026-12-23",
  "feed": [
+  {
+   "ai": {
+    "amount": "5元测试额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "淘淘AI"
+   },
+   "d": "12-23 21:22",
+   "link": "https://linux.do/t/topic/3417174",
+   "t": "2026-12-23 13:44:22",
+   "title": "【富可敌国】淘淘AI-已有佬友上架 gpt-6.3-astra 专属特价004倍率，欢迎佬友注册，回复主帖送5元测试额度！"
+  },
   {
    "ai": {
     "amount": "3日kimi3.2flash",
@@ -1068,20 +1098,6 @@
    "link": "https://linux.do/t/topic/3404283",
    "t": "2026-12-21 21:51:25",
    "title": "兄弟们Modal的羊毛86手机薅不到吗？"
-  },
-  {
-   "ai": {
-    "amount": "双倍积分/重置",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "Moonshot AI"
-   },
-   "d": "12-22 05:44",
-   "link": "https://linux.do/t/topic/3404282",
-   "t": "2026-12-21 21:51:25",
-   "title": "艾玛，A÷这回真大方，上新+送双倍+送重置"
   }
  ],
  "links": {
@@ -2109,6 +2125,8 @@
   "https://linux.do/t/topic/3417013": "1",
   "https://linux.do/t/topic/3417014": "1",
   "https://linux.do/t/topic/3417112": "1",
+  "https://linux.do/t/topic/3417169": "1",
+  "https://linux.do/t/topic/3417174": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4615,6 +4633,7 @@
   "linux.do-最新:84c73773f092": "今天6.3的额度是不是大削了？",
   "linux.do-最新:84c92f92508a": "GPT team5X premium的额度翻倍了么",
   "linux.do-最新:84e90bbb3abe": "建议之后发福利的佬友们提防一下机器人",
+  "linux.do-最新:8569f3a08bde": "实测Claude Code接第三方模型多费40%-100%额度还菜",
   "linux.do-最新:8610695f578c": "cursor 30美金的套餐 一个月大概有多少token",
   "linux.do-最新:867c0dd8b3e9": "claude提示OAuth token revoked · Please run /login",
   "linux.do-最新:87490ab4a9dc": "后知后觉，原来chatgpt 48 team可以取消一个席位免费的啊？",
@@ -5052,6 +5071,7 @@
   "linux.do-福利羊毛板块:5965f226247d": "【小程序已无，某团有套餐】霸王茶姬新品买一送一",
   "linux.do-福利羊毛板块:59af891fe599": "蚂蚁maas注册送积分谁有邀请码给一个",
   "linux.do-福利羊毛板块:5a1bef9c701f": "我的极品muse号的2fa丢了，我决定送给佬友30个muse1B账号😫",
+  "linux.do-福利羊毛板块:5c790d644b17": "【富可敌国】淘淘AI-已有佬友上架 gpt-6.3-astra 专属特价004倍率，欢迎佬友注册，回复主帖送5元测试额度！",
   "linux.do-福利羊毛板块:5e8177874bdd": "京东余额羊毛",
   "linux.do-福利羊毛板块:5edd580bd8b5": "【富可敌国】SoleAPI｜Claude 5.6 系列上线：Opus 5.6 / Sonnet 5.6 | 新人注册送 $5，回帖加群再送 $5",
   "linux.do-福利羊毛板块:5f11cb344596": "龟壳撬开了，完全不清楚免费额度到底是多少",

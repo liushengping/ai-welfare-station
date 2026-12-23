@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "5元测试额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "淘淘AI"
+   },
+   "d": "12-23 21:22",
+   "link": "https://linux.do/t/topic/3417174",
+   "t": "2026-12-23 13:44:22",
+   "title": "【富可敌国】淘淘AI-已有佬友上架 gpt-6.3-astra 专属特价004倍率，欢迎佬友注册，回复主帖送5元测试额度！"
+  },
+  {
+   "ai": {
     "amount": "3日kimi3.2flash",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3404283",
    "t": "2026-12-21 21:51:25",
    "title": "兄弟们Modal的羊毛86手机薅不到吗？"
-  },
-  {
-   "ai": {
-    "amount": "双倍积分/重置",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "Moonshot AI"
-   },
-   "d": "12-22 05:44",
-   "link": "https://linux.do/t/topic/3404282",
-   "t": "2026-12-21 21:51:25",
-   "title": "艾玛，A÷这回真大方，上新+送双倍+送重置"
   }
  ]
 }
