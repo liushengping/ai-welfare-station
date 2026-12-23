@@ -319,10 +319,40 @@
    "id": "IT之家:5d9bbf44dad6",
    "link": "https://www.ithome.com/1/046/596.htm",
    "title": "Kimi 取消老套餐周额度限制，同步为全体订阅用户重置一周额度"
+  },
+  {
+   "_age": 0.011803679710648149,
+   "ai": {
+    "amount": "gog激活码",
+    "deadline": "2026-12-23 23:59",
+    "start": "2026-12-23 00:00",
+    "urgent": false,
+    "value": 10,
+    "vendor": "Linux.do"
+   },
+   "date": "Wed, 23 Dec 2026 15:38:18 +0000",
+   "date_str": "12-23 23:38",
+   "id": "linux.do-福利羊毛板块:6c8f7b674e00",
+   "link": "https://linux.do/t/topic/3417809",
+   "title": "送点gog激活码，2026-12-23"
   }
  ],
  "digest_date": "2026-12-23",
  "feed": [
+  {
+   "ai": {
+    "amount": "gog激活码",
+    "deadline": "2026-12-23 23:59",
+    "start": "2026-12-23 00:00",
+    "urgent": false,
+    "value": 10,
+    "vendor": "Linux.do"
+   },
+   "d": "12-23 23:38",
+   "link": "https://linux.do/t/topic/3417809",
+   "t": "2026-12-23 15:55:33",
+   "title": "送点gog激活码，2026-12-23"
+  },
   {
    "ai": {
     "amount": "一周额度",
@@ -1148,20 +1178,6 @@
    "link": "https://linux.do/t/topic/3404482",
    "t": "2026-12-22 00:59:29",
    "title": "A/节日双倍额度 有没有佬友跟催一下tibo"
-  },
-  {
-   "ai": {
-    "amount": "Token/重置卡/翻倍",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Claude"
-   },
-   "d": "12-22 08:35",
-   "link": "https://linux.do/t/topic/3404461",
-   "t": "2026-12-22 00:44:24",
-   "title": "剩蛋老人送token了/Claude套餐用量翻倍+重置卡"
   }
  ],
  "links": {
@@ -2198,6 +2214,7 @@
   "https://linux.do/t/topic/3417343": "1",
   "https://linux.do/t/topic/3417578": "1",
   "https://linux.do/t/topic/3417588": "1",
+  "https://linux.do/t/topic/3417809": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5176,6 +5193,7 @@
   "linux.do-福利羊毛板块:6b0155a97d49": "Solare 免费领服务器",
   "linux.do-福利羊毛板块:6be6cf714339": "𝕏 Premium 蓝V会员免费领14天！",
   "linux.do-福利羊毛板块:6c4cdad60dad": "Firefox火狐浏览器内置免费VPN更新支持无限流量",
+  "linux.do-福利羊毛板块:6c8f7b674e00": "送点gog激活码，2026-12-23",
   "linux.do-福利羊毛板块:6caf84d8bb8d": "免费DeepSeek-V4.1-Flash-1214、GLM-5.4",
   "linux.do-福利羊毛板块:6d4d4addfef0": "免费deepseek 邮箱随便注册每天1亿额度",
   "linux.do-福利羊毛板块:6d9194fa10f1": "【快跑AI】 Qwen Audio 系列多款音频模型 72 折 已上线 注册送10$",

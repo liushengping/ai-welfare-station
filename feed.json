@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "gog激活码",
+    "deadline": "2026-12-23 23:59",
+    "start": "2026-12-23 00:00",
+    "urgent": false,
+    "value": 10,
+    "vendor": "Linux.do"
+   },
+   "d": "12-23 23:38",
+   "link": "https://linux.do/t/topic/3417809",
+   "t": "2026-12-23 15:55:33",
+   "title": "送点gog激活码，2026-12-23"
+  },
+  {
+   "ai": {
     "amount": "一周额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3404482",
    "t": "2026-12-22 00:59:29",
    "title": "A/节日双倍额度 有没有佬友跟催一下tibo"
-  },
-  {
-   "ai": {
-    "amount": "Token/重置卡/翻倍",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Claude"
-   },
-   "d": "12-22 08:35",
-   "link": "https://linux.do/t/topic/3404461",
-   "t": "2026-12-22 00:44:24",
-   "title": "剩蛋老人送token了/Claude套餐用量翻倍+重置卡"
   }
  ]
 }
