@@ -341,6 +341,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "1个月GPT Plus",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "GeeksforGeeks/OpenAI"
+   },
+   "d": "12-24 00:05",
+   "link": "https://linux.do/t/topic/3417907",
+   "t": "2026-12-23 16:10:22",
+   "title": "GeeksforGeeks 印度活动一个月gpt plus，有能力的佬来领吧！"
+  },
+  {
+   "ai": {
     "amount": "gog激活码",
     "deadline": "2026-12-23 23:59",
     "start": "2026-12-23 00:00",
@@ -1164,20 +1178,6 @@
    "link": "https://linux.do/t/topic/3404509",
    "t": "2026-12-22 00:59:29",
    "title": "移动灵犀羊毛"
-  },
-  {
-   "ai": {
-    "amount": "节日双倍额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 40,
-    "vendor": "A"
-   },
-   "d": "12-22 08:43",
-   "link": "https://linux.do/t/topic/3404482",
-   "t": "2026-12-22 00:59:29",
-   "title": "A/节日双倍额度 有没有佬友跟催一下tibo"
   }
  ],
  "links": {
@@ -2215,6 +2215,9 @@
   "https://linux.do/t/topic/3417578": "1",
   "https://linux.do/t/topic/3417588": "1",
   "https://linux.do/t/topic/3417809": "1",
+  "https://linux.do/t/topic/3417879": "1",
+  "https://linux.do/t/topic/3417886": "1",
+  "https://linux.do/t/topic/3417907": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5111,6 +5114,7 @@
   "linux.do-福利羊毛板块:3ad399be00e8": "送些claude账号",
   "linux.do-福利羊毛板块:3b5da8232f76": "PixAI 免费积分 我领取了16万",
   "linux.do-福利羊毛板块:3bca693949db": "HubSpot 官宣活动过期，不补码，统一退款",
+  "linux.do-福利羊毛板块:3c0d6b0f2888": "Epic2026 假日特卖连送第八款神秘游戏《Fortune Seller》",
   "linux.do-福利羊毛板块:3c624cfbde46": "neoheberg v6免费鸡",
   "linux.do-福利羊毛板块:3c8b5b70bca8": "OpenHands $100 免费额度",
   "linux.do-福利羊毛板块:400b42377705": "发现一个新平台 Adaption Labs，提供 1000 免费额度，可白嫖 DeepSeek 和 Qwen",
@@ -5309,6 +5313,7 @@
   "linux.do-福利羊毛板块:aef92c8a3ec5": "七牛 云Conatus每天1亿token可以使用deepseek以及glm模型",
   "linux.do-福利羊毛板块:af854df84f52": "【RelayFor】6Luna不限量，不降汁免费压测",
   "linux.do-福利羊毛板块:b02bf935dcd2": "【RelayFor】我免费辣",
+  "linux.do-福利羊毛板块:b0a488b4030f": "GeeksforGeeks 印度活动一个月gpt plus，有能力的佬来领吧！",
   "linux.do-福利羊毛板块:b292a63802b9": "隐藏福利？Claude 送 Holiday Sticker (只要订阅用户都有，包括试用）",
   "linux.do-福利羊毛板块:b459c3ea1b0a": "chatgpt安装插件获得credit",
   "linux.do-福利羊毛板块:b5de7ffca769": "14号Free生图GPT （剩余1.5w+额度）",
@@ -5366,6 +5371,7 @@
   "linux.do-福利羊毛板块:d9cb33430fab": "麦当劳免费薯条，满15随单",
   "linux.do-福利羊毛板块:da81ef73387b": "「佬友们检查收件箱」大模型竞技场Arena API平台上线，赠送 50 刀，可用Fable 5.2/Gemini 4 Carbon/6.1 Sol!",
   "linux.do-福利羊毛板块:dac3d61fd682": "阿里云ECS免费试用个人300元可用3个月",
+  "linux.do-福利羊毛板块:db472408bc68": "法国VPS无限流量订阅送给有缘人",
   "linux.do-福利羊毛板块:db5262fad598": "薅羊毛，十天WPS大会员 (看到大佬发，我也发一个)",
   "linux.do-福利羊毛板块:dc0f7b5535b6": "Keenable 直接送 $400 搜索额度，免绑卡，刚用 Muse 实测全通",
   "linux.do-福利羊毛板块:dd313ee2f675": "Muse的竞争对手？免费用 Claude Opus 5.5",

@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "1个月GPT Plus",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "GeeksforGeeks/OpenAI"
+   },
+   "d": "12-24 00:05",
+   "link": "https://linux.do/t/topic/3417907",
+   "t": "2026-12-23 16:10:22",
+   "title": "GeeksforGeeks 印度活动一个月gpt plus，有能力的佬来领吧！"
+  },
+  {
+   "ai": {
     "amount": "gog激活码",
     "deadline": "2026-12-23 23:59",
     "start": "2026-12-23 00:00",
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3404509",
    "t": "2026-12-22 00:59:29",
    "title": "移动灵犀羊毛"
-  },
-  {
-   "ai": {
-    "amount": "节日双倍额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 40,
-    "vendor": "A"
-   },
-   "d": "12-22 08:43",
-   "link": "https://linux.do/t/topic/3404482",
-   "t": "2026-12-22 00:59:29",
-   "title": "A/节日双倍额度 有没有佬友跟催一下tibo"
   }
  ]
 }
