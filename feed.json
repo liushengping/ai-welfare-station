@@ -2,6 +2,62 @@
  "items": [
   {
    "ai": {
+    "amount": "免费开玩",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "GPT-6.3 Astra"
+   },
+   "d": "12-24 00:21",
+   "link": "https://linux.do/t/topic/3417970",
+   "t": "2026-12-23 16:25:25",
+   "title": "【key ruo公益站开闸】不画饼，不谈情怀，GPT-6.3 Astra 免费开玩！"
+  },
+  {
+   "ai": {
+    "amount": "免费使用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 15,
+    "vendor": "gorkbot"
+   },
+   "d": "12-24 00:11",
+   "link": "https://linux.do/t/topic/3417932",
+   "t": "2026-12-23 16:25:25",
+   "title": "gorkbot可以免费使用了？？"
+  },
+  {
+   "ai": {
+    "amount": "《Fortune Seller》游戏",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Epic"
+   },
+   "d": "12-24 00:05",
+   "link": "https://www.ithome.com/1/046/605.htm",
+   "t": "2026-12-23 16:25:25",
+   "title": "Epic 喜加一：《Fortune Seller》游戏免费领取"
+  },
+  {
+   "ai": {
+    "amount": "重置一周额度",
+    "deadline": "2026-12-30 23:59",
+    "start": "2026-12-24 00:00",
+    "urgent": true,
+    "value": 5,
+    "vendor": "Kimi"
+   },
+   "d": "12-24 00:09",
+   "link": "https://linux.do/t/topic/3417929",
+   "t": "2026-12-23 16:25:25",
+   "title": "Kimi 取消老套餐周额度限制，同步为全体订阅用户重置一周额度"
+  },
+  {
+   "ai": {
     "amount": "1个月GPT Plus",
     "deadline": null,
     "start": null,
@@ -783,62 +839,6 @@
    "link": "https://linux.do/t/topic/3404799",
    "t": "2026-12-22 01:43:01",
    "title": "【富可敌国】【抽奖中！】【TPSRouter】佬友们太热情了，API 额度再抽一轮！｜6.3 Astra 仅 0.1x｜隔壁还有独立 KVM 抽奖！"
-  },
-  {
-   "ai": {
-    "amount": "ChatGPT Business兑换",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "HubSpot"
-   },
-   "d": "12-22 09:16",
-   "link": "https://linux.do/t/topic/3404650",
-   "t": "2026-12-22 01:28:17",
-   "title": "12team暂时拉闸，hubspot新公告：部分通过“AI 增长套餐”促销活动注册的客户尚未收到 ChatGPT Business 的兑换邮件"
-  },
-  {
-   "ai": {
-    "amount": "小礼品",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 30,
-    "vendor": "A\\"
-   },
-   "d": "12-22 09:25",
-   "link": "https://linux.do/t/topic/3404708",
-   "t": "2026-12-22 01:28:17",
-   "title": "A\\ 送的小礼品可以领嘛？今天一大早起来看到 A\\有一个 letter，尿吓出来两滴"
-  },
-  {
-   "ai": {
-    "amount": "贴纸+2倍用量重置",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Claude"
-   },
-   "d": "12-22 08:57",
-   "link": "https://linux.do/t/topic/3404539",
-   "t": "2026-12-22 01:13:51",
-   "title": "claude送贴纸，和2倍用量重置"
-  },
-  {
-   "ai": {
-    "amount": "羊毛",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 50,
-    "vendor": "移动灵犀"
-   },
-   "d": "12-22 08:50",
-   "link": "https://linux.do/t/topic/3404509",
-   "t": "2026-12-22 00:59:29",
-   "title": "移动灵犀羊毛"
   }
  ]
 }

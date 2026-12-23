@@ -335,10 +335,114 @@
    "id": "linux.do-福利羊毛板块:6c8f7b674e00",
    "link": "https://linux.do/t/topic/3417809",
    "title": "送点gog激活码，2026-12-23"
+  },
+  {
+   "_age": 0.0017591819560185185,
+   "ai": {
+    "amount": "免费开玩",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "GPT-6.3 Astra"
+   },
+   "date": "Wed, 23 Dec 2026 16:21:54 +0000",
+   "date_str": "12-24 00:21",
+   "id": "linux.do-福利羊毛板块:da07e6f5ebe4",
+   "link": "https://linux.do/t/topic/3417970",
+   "title": "【key ruo公益站开闸】不画饼，不谈情怀，GPT-6.3 Astra 免费开玩！"
+  },
+  {
+   "_age": 0.00927075675925926,
+   "ai": {
+    "amount": "免费使用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 15,
+    "vendor": "gorkbot"
+   },
+   "date": "Wed, 23 Dec 2026 16:11:05 +0000",
+   "date_str": "12-24 00:11",
+   "id": "linux.do-福利羊毛板块:43de3435b62b",
+   "link": "https://linux.do/t/topic/3417932",
+   "title": "gorkbot可以免费使用了？？"
+  },
+  {
+   "_age": 0.013237522187500001,
+   "ai": {
+    "amount": "《Fortune Seller》游戏",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Epic"
+   },
+   "date": "Wed, 23 Dec 2026 16:05:22 GMT",
+   "date_str": "12-24 00:05",
+   "id": "IT之家:449ab701a079",
+   "link": "https://www.ithome.com/1/046/605.htm",
+   "title": "Epic 喜加一：《Fortune Seller》游戏免费领取"
   }
  ],
  "digest_date": "2026-12-23",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费开玩",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "GPT-6.3 Astra"
+   },
+   "d": "12-24 00:21",
+   "link": "https://linux.do/t/topic/3417970",
+   "t": "2026-12-23 16:25:25",
+   "title": "【key ruo公益站开闸】不画饼，不谈情怀，GPT-6.3 Astra 免费开玩！"
+  },
+  {
+   "ai": {
+    "amount": "免费使用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 15,
+    "vendor": "gorkbot"
+   },
+   "d": "12-24 00:11",
+   "link": "https://linux.do/t/topic/3417932",
+   "t": "2026-12-23 16:25:25",
+   "title": "gorkbot可以免费使用了？？"
+  },
+  {
+   "ai": {
+    "amount": "《Fortune Seller》游戏",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Epic"
+   },
+   "d": "12-24 00:05",
+   "link": "https://www.ithome.com/1/046/605.htm",
+   "t": "2026-12-23 16:25:25",
+   "title": "Epic 喜加一：《Fortune Seller》游戏免费领取"
+  },
+  {
+   "ai": {
+    "amount": "重置一周额度",
+    "deadline": "2026-12-30 23:59",
+    "start": "2026-12-24 00:00",
+    "urgent": true,
+    "value": 5,
+    "vendor": "Kimi"
+   },
+   "d": "12-24 00:09",
+   "link": "https://linux.do/t/topic/3417929",
+   "t": "2026-12-23 16:25:25",
+   "title": "Kimi 取消老套餐周额度限制，同步为全体订阅用户重置一周额度"
+  },
   {
    "ai": {
     "amount": "1个月GPT Plus",
@@ -1122,62 +1226,6 @@
    "link": "https://linux.do/t/topic/3404799",
    "t": "2026-12-22 01:43:01",
    "title": "【富可敌国】【抽奖中！】【TPSRouter】佬友们太热情了，API 额度再抽一轮！｜6.3 Astra 仅 0.1x｜隔壁还有独立 KVM 抽奖！"
-  },
-  {
-   "ai": {
-    "amount": "ChatGPT Business兑换",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "HubSpot"
-   },
-   "d": "12-22 09:16",
-   "link": "https://linux.do/t/topic/3404650",
-   "t": "2026-12-22 01:28:17",
-   "title": "12team暂时拉闸，hubspot新公告：部分通过“AI 增长套餐”促销活动注册的客户尚未收到 ChatGPT Business 的兑换邮件"
-  },
-  {
-   "ai": {
-    "amount": "小礼品",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 30,
-    "vendor": "A\\"
-   },
-   "d": "12-22 09:25",
-   "link": "https://linux.do/t/topic/3404708",
-   "t": "2026-12-22 01:28:17",
-   "title": "A\\ 送的小礼品可以领嘛？今天一大早起来看到 A\\有一个 letter，尿吓出来两滴"
-  },
-  {
-   "ai": {
-    "amount": "贴纸+2倍用量重置",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Claude"
-   },
-   "d": "12-22 08:57",
-   "link": "https://linux.do/t/topic/3404539",
-   "t": "2026-12-22 01:13:51",
-   "title": "claude送贴纸，和2倍用量重置"
-  },
-  {
-   "ai": {
-    "amount": "羊毛",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 50,
-    "vendor": "移动灵犀"
-   },
-   "d": "12-22 08:50",
-   "link": "https://linux.do/t/topic/3404509",
-   "t": "2026-12-22 00:59:29",
-   "title": "移动灵犀羊毛"
   }
  ],
  "links": {
@@ -2218,6 +2266,9 @@
   "https://linux.do/t/topic/3417879": "1",
   "https://linux.do/t/topic/3417886": "1",
   "https://linux.do/t/topic/3417907": "1",
+  "https://linux.do/t/topic/3417929": "1",
+  "https://linux.do/t/topic/3417932": "1",
+  "https://linux.do/t/topic/3417970": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3438,6 +3489,7 @@
   "https://www.ithome.com/1/046/572.htm": "1",
   "https://www.ithome.com/1/046/589.htm": "1",
   "https://www.ithome.com/1/046/596.htm": "1",
+  "https://www.ithome.com/1/046/605.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3731,6 +3783,7 @@
   "IT之家:4407bde7898b": "中国嫦娥六号月背月壤样品赠送联合国，将在维也纳永久展出",
   "IT之家:440bb32d46af": "创历史同期新高！今年 1 至 11 月全国铁路发送旅客 45 亿人次，同比增长 5.1%",
   "IT之家:4485532d84ea": "苹果首度为 Mac 引入灵动岛：支持显示音乐播放、实时活动等，Siri AI 多了个入口",
+  "IT之家:449ab701a079": "Epic 喜加一：《Fortune Seller》游戏免费领取",
   "IT之家:453c93b930bd": "上海警方：两人使用“外挂”软件代拍演出活动门票非法牟利，被依法刑拘",
   "IT之家:46d13b089afd": "央视披露非正规火车票抢票工具四大套路：“极速加速”不提速、“余票监控”不靠谱、“免费候补”收费卖",
   "IT之家:46ddd7734a04": "一汽丰田 RAV4 荣放探野版上市，限时权益价 14.40 万元",
@@ -4754,6 +4807,7 @@
   "linux.do-最新:92735762d3a7": "腾讯服务器拼团，我已开团拼团成功送3个月时长",
   "linux.do-最新:92f718846a26": "羊毛没了吗～我的羊毛token啊～ 啊啊啊 求",
   "linux.do-最新:9340e89cfb3e": "1000亿TokenUsage即将达成,就在今晚",
+  "linux.do-最新:940ca70faef3": "Kimi 取消老套餐周额度限制，同步为全体订阅用户重置一周额度",
   "linux.do-最新:94d651b074a9": "freeteam跑6.3astra persistent这么快正常吗？",
   "linux.do-最新:950836688c30": "gpt明天重置了，怎么一晚上花完pro20x 88%周额度",
   "linux.do-最新:951dc6945abf": "免费帮佬们消耗GPT额度",
@@ -5127,6 +5181,7 @@
   "linux.do-福利羊毛板块:42b8d3f7a6c9": "不限额度deepseek v4.1 flash，已叠加破甲提示词，速蹬！",
   "linux.do-福利羊毛板块:4317875bce7e": "免费Grok Premium会员一个月",
   "linux.do-福利羊毛板块:4375320ab99f": "【自研 iOS 骑行 App 福利】骑万里上线「实拍图定制 3D 爱车精模」，送 500 次 0 元兑换码（原价 ¥28，直领）",
+  "linux.do-福利羊毛板块:43de3435b62b": "gorkbot可以免费使用了？？",
   "linux.do-福利羊毛板块:440f1f0e2dab": "【富可敌国】【LLMlux】11/29｜Gemini 4 Neon、Gemini 3.8 Flash等上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:4440a04cd269": "【富可敌国】再抽 100 台服务器！回帖送 30 刀试用套餐，上回漏选「抽奖」，差点被老板一键蒸馏｜GLM、Kimi、DS、Claude 上新，DS 低至 0.35 倍率，长上下文不加价！",
   "linux.do-福利羊毛板块:462c12af6edc": "免费发放100000张！苏州NFC交通卡可领5折叠加券",
@@ -5369,6 +5424,7 @@
   "linux.do-福利羊毛板块:d8aad624dfa1": "腾讯突然上线智囊团，认证就送100块！",
   "linux.do-福利羊毛板块:d915a73b3f4b": "【10:30 抢】继续送 gpt-astra",
   "linux.do-福利羊毛板块:d9cb33430fab": "麦当劳免费薯条，满15随单",
+  "linux.do-福利羊毛板块:da07e6f5ebe4": "【key ruo公益站开闸】不画饼，不谈情怀，GPT-6.3 Astra 免费开玩！",
   "linux.do-福利羊毛板块:da81ef73387b": "「佬友们检查收件箱」大模型竞技场Arena API平台上线，赠送 50 刀，可用Fable 5.2/Gemini 4 Carbon/6.1 Sol!",
   "linux.do-福利羊毛板块:dac3d61fd682": "阿里云ECS免费试用个人300元可用3个月",
   "linux.do-福利羊毛板块:db472408bc68": "法国VPS无限流量订阅送给有缘人",
