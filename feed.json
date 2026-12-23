@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "Kimi-K3.2-Flash三天免费",
+    "deadline": "2026-12-27 23:59",
+    "start": "2026-12-24 00:00",
+    "urgent": true,
+    "value": 10,
+    "vendor": "WorkBuddy"
+   },
+   "d": "12-24 00:38",
+   "link": "https://linux.do/t/topic/3418029",
+   "t": "2026-12-23 16:40:24",
+   "title": "WorkBuddy国际版Kimi-K3.2-Flash三天免费"
+  },
+  {
+   "ai": {
     "amount": "免费开玩",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3404832",
    "t": "2026-12-22 01:43:01",
    "title": "Google Team 凭证现在已经返回官方 5 小时额度和周额度"
-  },
-  {
-   "ai": {
-    "amount": "API额度抽奖",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "TPSRouter"
-   },
-   "d": "12-22 09:36",
-   "link": "https://linux.do/t/topic/3404799",
-   "t": "2026-12-22 01:43:01",
-   "title": "【富可敌国】【抽奖中！】【TPSRouter】佬友们太热情了，API 额度再抽一轮！｜6.3 Astra 仅 0.1x｜隔壁还有独立 KVM 抽奖！"
   }
  ]
 }

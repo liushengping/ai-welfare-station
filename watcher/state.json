@@ -389,6 +389,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "Kimi-K3.2-Flash三天免费",
+    "deadline": "2026-12-27 23:59",
+    "start": "2026-12-24 00:00",
+    "urgent": true,
+    "value": 10,
+    "vendor": "WorkBuddy"
+   },
+   "d": "12-24 00:38",
+   "link": "https://linux.do/t/topic/3418029",
+   "t": "2026-12-23 16:40:24",
+   "title": "WorkBuddy国际版Kimi-K3.2-Flash三天免费"
+  },
+  {
+   "ai": {
     "amount": "免费开玩",
     "deadline": null,
     "start": null,
@@ -1212,20 +1226,6 @@
    "link": "https://linux.do/t/topic/3404832",
    "t": "2026-12-22 01:43:01",
    "title": "Google Team 凭证现在已经返回官方 5 小时额度和周额度"
-  },
-  {
-   "ai": {
-    "amount": "API额度抽奖",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "TPSRouter"
-   },
-   "d": "12-22 09:36",
-   "link": "https://linux.do/t/topic/3404799",
-   "t": "2026-12-22 01:43:01",
-   "title": "【富可敌国】【抽奖中！】【TPSRouter】佬友们太热情了，API 额度再抽一轮！｜6.3 Astra 仅 0.1x｜隔壁还有独立 KVM 抽奖！"
   }
  ],
  "links": {
@@ -2269,6 +2269,8 @@
   "https://linux.do/t/topic/3417929": "1",
   "https://linux.do/t/topic/3417932": "1",
   "https://linux.do/t/topic/3417970": "1",
+  "https://linux.do/t/topic/3418023": "1",
+  "https://linux.do/t/topic/3418029": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5109,6 +5111,7 @@
   "linux.do-福利羊毛板块:1502b244e97d": "基元律动的羊毛到了",
   "linux.do-福利羊毛板块:162c55dfc5ae": "12.21周一福利GPT生图2.6-2W张",
   "linux.do-福利羊毛板块:16419c5e38be": "免费 2GB 全球 eSIM，邮箱就能领！ KnowRoaming 活动 https://www.knowroaming.com/zh/traveloffer",
+  "linux.do-福利羊毛板块:167c125af200": "WorkBuddy国际版Kimi-K3.2-Flash三天免费",
   "linux.do-福利羊毛板块:169c9d298d11": "【富可敌国】【崇澈ChongChe Api 】｜100+ 模型 · 倍率 0.1x起 L站佬们最高获$10额度 【可对公，可开票】",
   "linux.do-福利羊毛板块:16f641eca4ad": "OpenCode又能免费玩长猫2.5了!",
   "linux.do-福利羊毛板块:1720a57d1629": "【PM公益站】抽10个10＄额度兑换码",
@@ -5388,6 +5391,7 @@
   "linux.do-福利羊毛板块:bf3ad9ac348b": "Google给Scientist送了6个月Antigravity Ultra",
   "linux.do-福利羊毛板块:c182b5ad40f7": "新号福利奶茶",
   "linux.do-福利羊毛板块:c19dad5b59bd": "深夜福利2000刀key，可以用模型gpt",
+  "linux.do-福利羊毛板块:c20e745edcb3": "抖音商城免费喝奶茶",
   "linux.do-福利羊毛板块:c29d7402a356": "Codex额度畅用体验卡是怎么做到0消耗的",
   "linux.do-福利羊毛板块:c3168f49c88f": "免费 API：Inferway 每天送 200 万 token",
   "linux.do-福利羊毛板块:c42de39ed72c": "【福利】动态流量用不完，给大家免费送点",
