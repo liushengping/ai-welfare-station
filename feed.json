@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "每月10万次免费AI搜索",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Keenable"
+   },
+   "d": "12-24 03:17",
+   "link": "https://linux.do/t/topic/3418257",
+   "t": "2026-12-23 19:18:29",
+   "title": "Keenable每月10万次免费AI搜索额度，免绑卡实测可用"
+  },
+  {
+   "ai": {
     "amount": "每天一亿Token",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3406072",
    "t": "2026-12-22 05:12:20",
    "title": "黄龙岛旅游送1年阿里办公会员"
-  },
-  {
-   "ai": {
-    "amount": "2倍用量+重置卡+贴纸",
-    "deadline": "2027-01-04 00:00",
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Claude"
-   },
-   "d": "12-22 09:33",
-   "link": "https://linux.do/t/topic/3404775",
-   "t": "2026-12-22 01:43:01",
-   "title": "Claude年终福利，2倍用量到1月4号+重置卡一张+实体贴纸"
   }
  ]
 }

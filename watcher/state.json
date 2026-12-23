@@ -383,10 +383,40 @@
    "id": "IT之家:449ab701a079",
    "link": "https://www.ithome.com/1/046/605.htm",
    "title": "Epic 喜加一：《Fortune Seller》游戏免费领取"
+  },
+  {
+   "_age": 0.00043441501157407406,
+   "ai": {
+    "amount": "每月10万次免费AI搜索",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Keenable"
+   },
+   "date": "Wed, 23 Dec 2026 19:17:22 +0000",
+   "date_str": "12-24 03:17",
+   "id": "linux.do-福利羊毛板块:95e5201b735f",
+   "link": "https://linux.do/t/topic/3418257",
+   "title": "Keenable每月10万次免费AI搜索额度，免绑卡实测可用"
   }
  ],
  "digest_date": "2026-12-23",
  "feed": [
+  {
+   "ai": {
+    "amount": "每月10万次免费AI搜索",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Keenable"
+   },
+   "d": "12-24 03:17",
+   "link": "https://linux.do/t/topic/3418257",
+   "t": "2026-12-23 19:18:29",
+   "title": "Keenable每月10万次免费AI搜索额度，免绑卡实测可用"
+  },
   {
    "ai": {
     "amount": "每天一亿Token",
@@ -1212,20 +1242,6 @@
    "link": "https://linux.do/t/topic/3406072",
    "t": "2026-12-22 05:12:20",
    "title": "黄龙岛旅游送1年阿里办公会员"
-  },
-  {
-   "ai": {
-    "amount": "2倍用量+重置卡+贴纸",
-    "deadline": "2027-01-04 00:00",
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Claude"
-   },
-   "d": "12-22 09:33",
-   "link": "https://linux.do/t/topic/3404775",
-   "t": "2026-12-22 01:43:01",
-   "title": "Claude年终福利，2倍用量到1月4号+重置卡一张+实体贴纸"
   }
  ],
  "links": {
@@ -2277,6 +2293,7 @@
   "https://linux.do/t/topic/3418150": "1",
   "https://linux.do/t/topic/3418230": "1",
   "https://linux.do/t/topic/3418242": "1",
+  "https://linux.do/t/topic/3418257": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5340,6 +5357,7 @@
   "linux.do-福利羊毛板块:9339553443b7": "中国移动的话费羊毛",
   "linux.do-福利羊毛板块:94b4c77c452c": "【富可敌国】飓星API 此帖认错+赔偿，遇到问题绝不推诿。5000元差价补偿+500亿0.01倍率gpt补偿。只求诚信经营，长期发展；欢迎所有用户的监督，也欢迎诚信优质的供应商入驻；顶帖送5刀，欢迎大家来体验",
   "linux.do-福利羊毛板块:950d33cd6df6": "单单有edu.xx 的教育邮箱，可以薅什么羊毛？求推荐",
+  "linux.do-福利羊毛板块:95e5201b735f": "Keenable每月10万次免费AI搜索额度，免绑卡实测可用",
   "linux.do-福利羊毛板块:97098a48e111": "Keenable 每月 10 万次免费搜索 API，实测接 Muse 能用",
   "linux.do-福利羊毛板块:97336ab74e1e": "EPIC喜+1 | 假日特卖第7款免费领取《抓抓地牢》【仅24小时】【截止至12月24日0点】",
   "linux.do-福利羊毛板块:97ad6a1ca48d": "送一个 IProyal 的 ISP IP，S5 的，21 号过期了",
