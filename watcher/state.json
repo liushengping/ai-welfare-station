@@ -287,10 +287,40 @@
    "id": "linux.do-福利羊毛板块:6be6cf714339",
    "link": "https://linux.do/t/topic/3417283",
    "title": "𝕏 Premium 蓝V会员免费领14天！"
+  },
+  {
+   "_age": 0.006600812187499999,
+   "ai": {
+    "amount": "0.01倍率",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "deepseek"
+   },
+   "date": "Wed, 23 Dec 2026 14:47:28 +0000",
+   "date_str": "12-23 22:47",
+   "id": "linux.do-福利羊毛板块:606c35b33439",
+   "link": "https://linux.do/t/topic/3417578",
+   "title": "晚睡福利 0.01倍率 deepseek 1214 和 opus-4-5"
   }
  ],
  "digest_date": "2026-12-23",
  "feed": [
+  {
+   "ai": {
+    "amount": "0.01倍率",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "deepseek"
+   },
+   "d": "12-23 22:47",
+   "link": "https://linux.do/t/topic/3417578",
+   "t": "2026-12-23 14:57:56",
+   "title": "晚睡福利 0.01倍率 deepseek 1214 和 opus-4-5"
+  },
   {
    "ai": {
     "amount": "14天",
@@ -1116,20 +1146,6 @@
    "link": "https://linux.do/t/topic/3404382",
    "t": "2026-12-22 00:00:47",
    "title": "kiro又送10000积分"
-  },
-  {
-   "ai": {
-    "amount": "Holiday Sticker",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 1,
-    "vendor": "Claude"
-   },
-   "d": "12-22 07:16",
-   "link": "https://linux.do/t/topic/3404335",
-   "t": "2026-12-21 23:18:02",
-   "title": "隐藏福利？Claude 送 Holiday Sticker (只要订阅用户都有，包括试用）"
   }
  ],
  "links": {
@@ -2164,6 +2180,8 @@
   "https://linux.do/t/topic/3417297": "1",
   "https://linux.do/t/topic/3417309": "1",
   "https://linux.do/t/topic/3417343": "1",
+  "https://linux.do/t/topic/3417578": "1",
+  "https://linux.do/t/topic/3417588": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3382,6 +3400,7 @@
   "https://www.ithome.com/1/046/460.htm": "1",
   "https://www.ithome.com/1/046/524.htm": "1",
   "https://www.ithome.com/1/046/572.htm": "1",
+  "https://www.ithome.com/1/046/589.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3826,6 +3845,7 @@
   "IT之家:70f6dd849e44": "MINI COOPER 开场白限定配色上市，限时礼遇价 20.98 万元起",
   "IT之家:712d7f9f3261": "特斯拉推送 2026.26.200.11 软件更新：为更多车型上线豆包大模型语音助手",
   "IT之家:7174da0299db": "2027 款广汽埃安 i60 上市首月订单突破 20181 台，限时焕新价 10.68 万元起",
+  "IT之家:71ca49728d0d": "达美乐再次拿索尼开涮：今年圣诞节，或许可以给 PlayStation 送一份数字版披萨",
   "IT之家:71da6101fef6": "Epic 喜加一：中世纪冷兵器格斗游戏《Gladiator：Blades of Fury》免费领",
   "IT之家:720b43caa99b": "《无人深空》登陆苹果 iOS 平台售 19.99 美元，游戏全平台同步推送“遗落”万圣节更新",
   "IT之家:720b4fc2e644": "师姐联动贝姐：《剑星》与《猎天使魔女》游戏免费联动更新预告，11 月 5 日推出",
@@ -4599,6 +4619,7 @@
   "linux.do-最新:60de5b35ff5c": "悲，workbuddy的hy3&4结束免费了",
   "linux.do-最新:60ec44fbc57d": "求助，机场节点好多都被谷歌送中了，机场可以自定义配置socket5,怎么办",
   "linux.do-最新:6225231ab139": "免费试用一年的Google 学生 Pro 稳吗？",
+  "linux.do-最新:62b5b682d354": "谷歌免费学生pro与付费pro的额度差距有多大？",
   "linux.do-最新:62d8bb95074d": "做了个生图生视频的产品，刚上线就被羊毛党一顿薅",
   "linux.do-最新:6323b524b5cd": "中国移动办宽带送的路由器可以用吗",
   "linux.do-最新:6386ff65b554": "想问一下codex的gpt6.3使用额度很快， 是什么原因？",
@@ -5119,6 +5140,7 @@
   "linux.do-福利羊毛板块:5edd580bd8b5": "【富可敌国】SoleAPI｜Claude 5.6 系列上线：Opus 5.6 / Sonnet 5.6 | 新人注册送 $5，回帖加群再送 $5",
   "linux.do-福利羊毛板块:5f11cb344596": "龟壳撬开了，完全不清楚免费额度到底是多少",
   "linux.do-福利羊毛板块:5f6cac5d99ca": "免费一级域名一年",
+  "linux.do-福利羊毛板块:606c35b33439": "晚睡福利 0.01倍率 deepseek 1214 和 opus-4-5",
   "linux.do-福利羊毛板块:622bb00fc654": "【富可敌国】【流光AI】11/13｜Kling V4 Flash、Gemini 4 Carbon 等上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:62589afd374e": "Devin max 轮椅攻略，按顺序来就可以领取到1个月max会员",
   "linux.do-福利羊毛板块:63ab5f6dc34d": "deekseepv4fas 等模型免费蹬",
