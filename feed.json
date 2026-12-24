@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "双倍额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Opus"
+   },
+   "d": "12-24 21:35",
+   "link": "https://linux.do/t/topic/3424081",
+   "t": "2026-12-24 13:47:21",
+   "title": "双倍额度的opus5.6真是蹬爽了、、"
+  },
+  {
+   "ai": {
     "amount": "用多少返多少",
     "deadline": "2026-12-24 02:00",
     "start": "2026-12-24 00:00",
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3414002",
    "t": "2026-12-23 05:29:37",
    "title": "下了张u卡，顺手拿了免费的gpt plus"
-  },
-  {
-   "ai": {
-    "amount": "Premium免费试用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "Grok"
-   },
-   "d": "12-23 12:46",
-   "link": "https://linux.do/t/topic/3413797",
-   "t": "2026-12-23 04:58:58",
-   "title": "领到 Grok Premium 免费试用的群友注意，退订好像会立即失去权益"
   }
  ]
 }

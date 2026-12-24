@@ -175,10 +175,40 @@
    "id": "IT之家:6601ff1b7554",
    "link": "https://www.ithome.com/1/047/038.htm",
    "title": "韩国首尔将发放“AI 成长券”：2027 年 1 月 4 日起所有居住青年均可申请，免费使用高性能模型"
+  },
+  {
+   "_age": 0.007893112199074074,
+   "ai": {
+    "amount": "双倍额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Opus"
+   },
+   "date": "Thu, 24 Dec 2026 13:35:20 +0000",
+   "date_str": "12-24 21:35",
+   "id": "linux.do-最新:d24fdb4b0c7e",
+   "link": "https://linux.do/t/topic/3424081",
+   "title": "双倍额度的opus5.6真是蹬爽了、、"
   }
  ],
  "digest_date": "2026-12-24",
  "feed": [
+  {
+   "ai": {
+    "amount": "双倍额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Opus"
+   },
+   "d": "12-24 21:35",
+   "link": "https://linux.do/t/topic/3424081",
+   "t": "2026-12-24 13:47:21",
+   "title": "双倍额度的opus5.6真是蹬爽了、、"
+  },
   {
    "ai": {
     "amount": "用多少返多少",
@@ -1004,20 +1034,6 @@
    "link": "https://linux.do/t/topic/3414002",
    "t": "2026-12-23 05:29:37",
    "title": "下了张u卡，顺手拿了免费的gpt plus"
-  },
-  {
-   "ai": {
-    "amount": "Premium免费试用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "Grok"
-   },
-   "d": "12-23 12:46",
-   "link": "https://linux.do/t/topic/3413797",
-   "t": "2026-12-23 04:58:58",
-   "title": "领到 Grok Premium 免费试用的群友注意，退订好像会立即失去权益"
   }
  ],
  "links": {
@@ -2147,6 +2163,7 @@
   "https://linux.do/t/topic/3423804": "1",
   "https://linux.do/t/topic/3423979": "1",
   "https://linux.do/t/topic/3424041": "1",
+  "https://linux.do/t/topic/3424081": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4896,6 +4913,7 @@
   "linux.do-最新:d1204ad1b3ae": "阿里魔搭永久免费8核32G使用的问题",
   "linux.do-最新:d132d5810e7b": "【RelayFor】为纪元公益站的佬提供了注册资格，并开放限时解密2rd",
   "linux.do-最新:d1637376ec3c": "悲 疑似agy ip被送中了",
+  "linux.do-最新:d24fdb4b0c7e": "双倍额度的opus5.6真是蹬爽了、、",
   "linux.do-最新:d27388c96c8a": "Gemini Ultra 的第三方额度是不是刷新了？",
   "linux.do-最新:d32c74653cba": "领到 Grok Premium 免费试用的群友注意，退订好像会立即失去权益",
   "linux.do-最新:d3a2eba7d8fe": "大家好，圣诞节送女朋友的礼物选好了吗",
