@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "$500 Duet credit",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Claude"
+   },
+   "d": "12-25 00:53",
+   "link": "https://linux.do/t/topic/3424983",
+   "t": "2026-12-24 17:00:04",
+   "title": "Claude 给$500 额度的 Duet credit"
+  },
+  {
+   "ai": {
     "amount": "grok bot",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3416147",
    "t": "2026-12-23 09:57:09",
    "title": "赠送2周 Grok bot"
-  },
-  {
-   "ai": {
-    "amount": "40%额度",
-    "deadline": "2026-12-23 23:59:59",
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "火山"
-   },
-   "d": "12-23 16:20",
-   "link": "https://linux.do/t/topic/3415369",
-   "t": "2026-12-23 08:27:46",
-   "title": "火山今晚到期，还有40%额度"
   }
  ]
 }

@@ -287,10 +287,40 @@
    "id": "linux.do-最新:05ffae34038e",
    "link": "https://linux.do/t/topic/3424736",
    "title": "muse周额度"
+  },
+  {
+   "_age": 0.004033517384259259,
+   "ai": {
+    "amount": "$500 Duet credit",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Claude"
+   },
+   "date": "Thu, 24 Dec 2026 16:53:35 +0000",
+   "date_str": "12-25 00:53",
+   "id": "linux.do-最新:f138af8967e3",
+   "link": "https://linux.do/t/topic/3424983",
+   "title": "Claude 给$500 额度的 Duet credit"
   }
  ],
  "digest_date": "2026-12-24",
  "feed": [
+  {
+   "ai": {
+    "amount": "$500 Duet credit",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Claude"
+   },
+   "d": "12-25 00:53",
+   "link": "https://linux.do/t/topic/3424983",
+   "t": "2026-12-24 17:00:04",
+   "title": "Claude 给$500 额度的 Duet credit"
+  },
   {
    "ai": {
     "amount": "grok bot",
@@ -1116,20 +1146,6 @@
    "link": "https://linux.do/t/topic/3416147",
    "t": "2026-12-23 09:57:09",
    "title": "赠送2周 Grok bot"
-  },
-  {
-   "ai": {
-    "amount": "40%额度",
-    "deadline": "2026-12-23 23:59:59",
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "火山"
-   },
-   "d": "12-23 16:20",
-   "link": "https://linux.do/t/topic/3415369",
-   "t": "2026-12-23 08:27:46",
-   "title": "火山今晚到期，还有40%额度"
   }
  ],
  "links": {
@@ -2275,6 +2291,8 @@
   "https://linux.do/t/topic/3424761": "1",
   "https://linux.do/t/topic/3424797": "1",
   "https://linux.do/t/topic/3424854": "1",
+  "https://linux.do/t/topic/3424960": "1",
+  "https://linux.do/t/topic/3424983": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5119,8 +5137,10 @@
   "linux.do-最新:ef828cd95c1e": "Tibo 额度又要重置了：周末通宵肝代码，还是直接摆烂？",
   "linux.do-最新:ef8f17e15415": "GPT免费版真是不经用，突然给了一个月免费PLUS",
   "linux.do-最新:f027f204d3e5": "原来我一个月也用百亿token!",
+  "linux.do-最新:f044a85dee82": "google是不是大赦天下了，额度重置了",
   "linux.do-最新:f080fdbcc7b7": "o/真的/完了，这就是pro200的6.3三倍额度吗",
   "linux.do-最新:f0990e959445": "【顶级阳谋】谷歌Ultra免费试用之后留下了什么？",
+  "linux.do-最新:f138af8967e3": "Claude 给$500 额度的 Duet credit",
   "linux.do-最新:f1788d1ec90a": "这几天谷歌羊毛一个没上车成功",
   "linux.do-最新:f17a1c3f1194": "gemini的ultra和Pro,除了额度区别之外,模型的能力和智力也有区别?",
   "linux.do-最新:f22b64a65835": "gemini team标准版是不是也没了，现在有额度却提示到达限制",
