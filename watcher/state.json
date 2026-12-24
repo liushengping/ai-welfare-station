@@ -335,10 +335,40 @@
    "id": "linux.do-福利羊毛板块:9053cf8779a0",
    "link": "https://linux.do/t/topic/3425226",
    "title": "OpenHands免费Teams"
+  },
+  {
+   "_age": 0.007448357858796297,
+   "ai": {
+    "amount": "Business标准席位首月免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "OpenAI"
+   },
+   "date": "Thu, 24 Dec 2026 22:28:46 +0000",
+   "date_str": "12-25 06:28",
+   "id": "linux.do-福利羊毛板块:dc6209ed1756",
+   "link": "https://linux.do/t/topic/3425407",
+   "title": "GPT活动免费领Team：Business标准席位首月$0"
   }
  ],
  "digest_date": "2026-12-24",
  "feed": [
+  {
+   "ai": {
+    "amount": "Business标准席位首月免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "OpenAI"
+   },
+   "d": "12-25 06:28",
+   "link": "https://linux.do/t/topic/3425407",
+   "t": "2026-12-24 22:39:56",
+   "title": "GPT活动免费领Team：Business标准席位首月$0"
+  },
   {
    "ai": {
     "amount": "免费Teams",
@@ -1164,20 +1194,6 @@
    "link": "https://linux.do/t/topic/3417112",
    "t": "2026-12-23 13:14:33",
    "title": "workbuddy又免费3日kimi3.2flash"
-  },
-  {
-   "ai": {
-    "amount": "1亿额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "deepseek"
-   },
-   "d": "12-23 20:07",
-   "link": "https://linux.do/t/topic/3416803",
-   "t": "2026-12-23 12:31:18",
-   "title": "免费deepseek 邮箱随便注册每天1亿额度"
   }
  ],
  "links": {
@@ -2337,6 +2353,7 @@
   "https://linux.do/t/topic/3425226": "1",
   "https://linux.do/t/topic/3425250": "1",
   "https://linux.do/t/topic/3425289": "1",
+  "https://linux.do/t/topic/3425407": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5631,6 +5648,7 @@
   "linux.do-福利羊毛板块:db5262fad598": "薅羊毛，十天WPS大会员 (看到大佬发，我也发一个)",
   "linux.do-福利羊毛板块:dc0f7b5535b6": "Keenable 直接送 $400 搜索额度，免绑卡，刚用 Muse 实测全通",
   "linux.do-福利羊毛板块:dc181800891d": "EPIC喜+1 | 假日特卖第8款免费领取《算命商》【仅24小时】【截止至12月25日0点】",
+  "linux.do-福利羊毛板块:dc6209ed1756": "GPT活动免费领Team：Business标准席位首月$0",
   "linux.do-福利羊毛板块:dd313ee2f675": "Muse的竞争对手？免费用 Claude Opus 5.5",
   "linux.do-福利羊毛板块:ddf14b766786": "第一次发福利羊毛，周六啦给佬友们准备了点token",
   "linux.do-福利羊毛板块:dea2fe1b042f": "【Moonup 双11】今日充值最高加赠 18.2%｜GPT 0.06 倍率｜抽 11 位各送 $50",

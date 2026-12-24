@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "Business标准席位首月免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "OpenAI"
+   },
+   "d": "12-25 06:28",
+   "link": "https://linux.do/t/topic/3425407",
+   "t": "2026-12-24 22:39:56",
+   "title": "GPT活动免费领Team：Business标准席位首月$0"
+  },
+  {
+   "ai": {
     "amount": "免费Teams",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3417112",
    "t": "2026-12-23 13:14:33",
    "title": "workbuddy又免费3日kimi3.2flash"
-  },
-  {
-   "ai": {
-    "amount": "1亿额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "deepseek"
-   },
-   "d": "12-23 20:07",
-   "link": "https://linux.do/t/topic/3416803",
-   "t": "2026-12-23 12:31:18",
-   "title": "免费deepseek 邮箱随便注册每天1亿额度"
   }
  ]
 }
