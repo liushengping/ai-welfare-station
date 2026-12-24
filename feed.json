@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "grok bot",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "马斯克"
+   },
+   "d": "12-25 00:14",
+   "link": "https://linux.do/t/topic/3424854",
+   "t": "2026-12-24 16:16:35",
+   "title": "马斯克发邮箱送两周grok bot"
+  },
+  {
+   "ai": {
     "amount": "千问办公会员",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3415369",
    "t": "2026-12-23 08:27:46",
    "title": "火山今晚到期，还有40%额度"
-  },
-  {
-   "ai": {
-    "amount": "几个账号",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "muse"
-   },
-   "d": "12-23 15:58",
-   "link": "https://linux.do/t/topic/3415210",
-   "t": "2026-12-23 08:27:46",
-   "title": "送几个muse账号（好像要过人脸了）"
   }
  ]
 }

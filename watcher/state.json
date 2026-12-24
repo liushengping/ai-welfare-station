@@ -293,6 +293,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "grok bot",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "马斯克"
+   },
+   "d": "12-25 00:14",
+   "link": "https://linux.do/t/topic/3424854",
+   "t": "2026-12-24 16:16:35",
+   "title": "马斯克发邮箱送两周grok bot"
+  },
+  {
+   "ai": {
     "amount": "千问办公会员",
     "deadline": null,
     "start": null,
@@ -1116,20 +1130,6 @@
    "link": "https://linux.do/t/topic/3415369",
    "t": "2026-12-23 08:27:46",
    "title": "火山今晚到期，还有40%额度"
-  },
-  {
-   "ai": {
-    "amount": "几个账号",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "muse"
-   },
-   "d": "12-23 15:58",
-   "link": "https://linux.do/t/topic/3415210",
-   "t": "2026-12-23 08:27:46",
-   "title": "送几个muse账号（好像要过人脸了）"
   }
  ],
  "links": {
@@ -2274,6 +2274,7 @@
   "https://linux.do/t/topic/3424745": "1",
   "https://linux.do/t/topic/3424761": "1",
   "https://linux.do/t/topic/3424797": "1",
+  "https://linux.do/t/topic/3424854": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5534,6 +5535,7 @@
   "linux.do-福利羊毛板块:d22472ab13c2": "localhost.cc 加入PSL的免费二级域名",
   "linux.do-福利羊毛板块:d2acd1be33b5": "支付宝国模token 1000Credit 额度",
   "linux.do-福利羊毛板块:d2e03db668fb": "OpenHands 申请领 $100 额度，实测能用 6.3a、opus5.6",
+  "linux.do-福利羊毛板块:d33f08bd5aa4": "马斯克发邮箱送两周grok bot",
   "linux.do-福利羊毛板块:d38fe2399213": "免费ds10.17（11.15 16：）网站半宕机",
   "linux.do-福利羊毛板块:d3daadc826db": "【富可敌国】【LLMlux】12/19｜Gemini Helium、GPT-5.2 Codex 等上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:d567ce0d16e3": "腾讯羊毛，1小时左右100元，18号结束",
