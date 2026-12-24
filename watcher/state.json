@@ -47,10 +47,40 @@
    "id": "小众软件论坛:18a3c255e821",
    "link": "https://meta.appinn.net/t/topic/99815",
    "title": "[开发者自荐] 噗叽搭子 v1.2.0 - 可以跨屏去同事屏幕举牌带话的像素办公桌宠（Win / Mac，免费）"
+  },
+  {
+   "_age": 0.0055346366898148145,
+   "ai": {
+    "amount": "30000积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Seedance"
+   },
+   "date": "Thu, 24 Dec 2026 05:26:57 +0000",
+   "date_str": "12-24 13:26",
+   "id": "linux.do-福利羊毛板块:5e4003eff1e5",
+   "link": "https://linux.do/t/topic/3421015",
+   "title": "白嫖seedance 30000 积分（价值官方价1000元），直接复制丢给muse"
   }
  ],
  "digest_date": "2026-12-24",
  "feed": [
+  {
+   "ai": {
+    "amount": "30000积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Seedance"
+   },
+   "d": "12-24 13:26",
+   "link": "https://linux.do/t/topic/3421015",
+   "t": "2026-12-24 05:35:35",
+   "title": "白嫖seedance 30000 积分（价值官方价1000元），直接复制丢给muse"
+  },
   {
    "ai": {
     "amount": "13B token",
@@ -876,20 +906,6 @@
    "link": "https://linux.do/t/topic/3407840",
    "t": "2026-12-22 08:37:37",
    "title": "openai skydive 限时免费使用"
-  },
-  {
-   "ai": {
-    "amount": "14天免费试用",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "grok bot"
-   },
-   "d": "12-22 16:36",
-   "link": "https://linux.do/t/topic/3407925",
-   "t": "2026-12-22 08:37:37",
-   "title": "grok bot 免费试用两周"
   }
  ],
  "links": {
@@ -1969,6 +1985,9 @@
   "https://linux.do/t/topic/3420925": "1",
   "https://linux.do/t/topic/3420934": "1",
   "https://linux.do/t/topic/3420973": "1",
+  "https://linux.do/t/topic/3421015": "1",
+  "https://linux.do/t/topic/3421019": "1",
+  "https://linux.do/t/topic/3421053": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4277,6 +4296,7 @@
   "linux.do-最新:1a10a534e574": "额度消耗疑问",
   "linux.do-最新:1a2316545001": "O÷晚上的tokens速度真是逆天啊",
   "linux.do-最新:1a6f2f9bde64": "问下各位佬gpt订阅到期了里面的credit还能用高级模型吗？",
+  "linux.do-最新:1b47a91651c4": "关于gpt额度相关的问题",
   "linux.do-最新:1b97263995f9": "【开源】不买 VPS，0 元榨干 Cloudflare 9 大免费功能：用 143KB Zig WASM 跑个人 Agent（Erebus + zpi 0.6.0）",
   "linux.do-最新:1ba6d47a1daa": "gpt plus、claude pro、gemimi pro 谁的额度最多",
   "linux.do-最新:1bc62b96147c": "[Adal AI] Adal AI Agent 试运营，自研 AI Agent，注册就送 2$",
@@ -4421,6 +4441,7 @@
   "linux.do-最新:5f90a3e97b40": "为什么我的Codex有2000多美刀的额度？",
   "linux.do-最新:60448349b843": "od完反重力team额度后",
   "linux.do-最新:60de5b35ff5c": "悲，workbuddy的hy3&4结束免费了",
+  "linux.do-最新:60e78c4f9758": "圣诞小网页活动游戏初版可以联机了，还在加内容，各位来玩",
   "linux.do-最新:60ec44fbc57d": "求助，机场节点好多都被谷歌送中了，机场可以自定义配置socket5,怎么办",
   "linux.do-最新:6225231ab139": "免费试用一年的Google 学生 Pro 稳吗？",
   "linux.do-最新:62b5b682d354": "谷歌免费学生pro与付费pro的额度差距有多大？",
@@ -4955,6 +4976,7 @@
   "linux.do-福利羊毛板块:59af891fe599": "蚂蚁maas注册送积分谁有邀请码给一个",
   "linux.do-福利羊毛板块:5a1bef9c701f": "我的极品muse号的2fa丢了，我决定送给佬友30个muse1B账号😫",
   "linux.do-福利羊毛板块:5c790d644b17": "【富可敌国】淘淘AI-已有佬友上架 gpt-6.3-astra 专属特价004倍率，欢迎佬友注册，回复主帖送5元测试额度！",
+  "linux.do-福利羊毛板块:5e4003eff1e5": "白嫖seedance 30000 积分（价值官方价1000元），直接复制丢给muse",
   "linux.do-福利羊毛板块:5e8177874bdd": "京东余额羊毛",
   "linux.do-福利羊毛板块:5edd580bd8b5": "【富可敌国】SoleAPI｜Claude 5.6 系列上线：Opus 5.6 / Sonnet 5.6 | 新人注册送 $5，回帖加群再送 $5",
   "linux.do-福利羊毛板块:5f11cb344596": "龟壳撬开了，完全不清楚免费额度到底是多少",
