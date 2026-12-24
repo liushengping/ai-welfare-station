@@ -95,10 +95,54 @@
    "id": "linux.do-最新:35409329d7e5",
    "link": "https://linux.do/t/topic/3421504",
    "title": "devin只要有gpt会员就可以领200美金的额度"
+  },
+  {
+   "_age": 0.003900560474537037,
+   "ai": {
+    "amount": "DeepSeek token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "dl.new"
+   },
+   "date": "Thu, 24 Dec 2026 07:00:23 +0000",
+   "date_str": "12-24 15:00",
+   "id": "linux.do-福利羊毛板块:2d6c2551d460",
+   "link": "https://linux.do/t/topic/3421598",
+   "title": "dl.new 送羊毛了 每周1000万 DeepSeek token，免绑卡 GitHub 登录即可"
   }
  ],
  "digest_date": "2026-12-24",
  "feed": [
+  {
+   "ai": {
+    "amount": "DeepSeek token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "dl.new"
+   },
+   "d": "12-24 15:00",
+   "link": "https://linux.do/t/topic/3421598",
+   "t": "2026-12-24 07:07:45",
+   "title": "dl.new 送羊毛了 每周1000万 DeepSeek token，免绑卡 GitHub 登录即可"
+  },
+  {
+   "ai": {
+    "amount": "混元 Hy4.1 flash 模型",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "腾讯 WorkBuddy"
+   },
+   "d": "12-24 14:44",
+   "link": "https://www.ithome.com/1/046/823.htm",
+   "t": "2026-12-24 07:07:45",
+   "title": "腾讯 WorkBuddy 接入混元 Hy4.1 flash 模型，限时免费"
+  },
   {
    "ai": {
     "amount": "200美金额度",
@@ -910,34 +954,6 @@
    "link": "https://linux.do/t/topic/3409567",
    "t": "2026-12-22 13:09:27",
    "title": "送Echobox月卡，苹果商店兑换"
-  },
-  {
-   "ai": {
-    "amount": "闲时额度",
-    "deadline": "2026-12-22 14:00",
-    "start": "2026-12-22 04:00",
-    "urgent": false,
-    "value": 5,
-    "vendor": "谷歌"
-   },
-   "d": "12-22 19:45",
-   "link": "https://www.ithome.com/1/045/916.htm",
-   "t": "2026-12-22 13:09:27",
-   "title": "谷歌 Gemini 提高闲时可用额度：对应北京时间 4 时至 14 时"
-  },
-  {
-   "ai": {
-    "amount": "Premium会员一个月",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Grok"
-   },
-   "d": "12-22 18:27",
-   "link": "https://linux.do/t/topic/3408781",
-   "t": "2026-12-22 10:37:21",
-   "title": "免费Grok Premium会员一个月"
   }
  ],
  "links": {
@@ -2035,6 +2051,11 @@
   "https://linux.do/t/topic/3421455": "1",
   "https://linux.do/t/topic/3421484": "1",
   "https://linux.do/t/topic/3421504": "1",
+  "https://linux.do/t/topic/3421543": "1",
+  "https://linux.do/t/topic/3421580": "1",
+  "https://linux.do/t/topic/3421595": "1",
+  "https://linux.do/t/topic/3421598": "1",
+  "https://linux.do/t/topic/3421616": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3262,6 +3283,7 @@
   "https://www.ithome.com/1/046/605.htm": "1",
   "https://www.ithome.com/1/046/615.htm": "1",
   "https://www.ithome.com/1/046/641.htm": "1",
+  "https://www.ithome.com/1/046/823.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3524,6 +3546,7 @@
   "IT之家:3cdd2865d10f": "IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元...",
   "IT之家:3cea4cd138d3": "Steam 喜加一：第一人称生存恐怖射击游戏《Radiant Exodus》免费领",
   "IT之家:3d24f30b4728": "NASA 旅行者 1 号恢复向地球发送工程数据，已持续运行 49 年",
+  "IT之家:3db2990fd101": "腾讯 WorkBuddy 接入混元 Hy4.1 flash 模型，限时免费",
   "IT之家:3e080ac26a50": "美团“红灯停表”近期将在杭州落地，骑手配送计时可跟着红灯暂停",
   "IT之家:3e79e22353bd": "苹果 Apple TV 为美国用户免费直播 2026 F1 巴林大奖赛：无需订阅即可观看，维斯塔潘、汉密尔顿排位前二",
   "IT之家:3eaad9fd3135": "全长 277.6 公里：我国输送距离最长二氧化碳长输管道投运，年输送规模 330 万吨",
@@ -4580,6 +4603,7 @@
   "linux.do-最新:870d82e4788c": "平安夜（的前一夜）到了（，佬们觉得圣诞都有什么例行活动呢？",
   "linux.do-最新:87490ab4a9dc": "后知后觉，原来chatgpt 48 team可以取消一个席位免费的啊？",
   "linux.do-最新:879f56fc13cb": "现在 哪个渠道能薅到 gemini 羊毛",
+  "linux.do-最新:8885d70ec456": "HubSpot官方还挺好的，没有被羊毛反薅，主动给你退款了",
   "linux.do-最新:89550c2cdca1": "酒馆真吃token啊，佬有什么好法可以低价搞到一些token吗",
   "linux.do-最新:89e8175fe24b": "柏林爱乐 2026 圣诞活动：Digital Concert Hall 限时赠送 7 天访问权限，新用户可叠加至 14 天",
   "linux.do-最新:8b32c14b09fd": "大家申请gemini ultra gemini api额度的时候，账户要预付费还是后付费，需要存多钱",
@@ -4685,6 +4709,7 @@
   "linux.do-最新:b74adbe7668d": "Taotoken coding plan的这个DS 4.1是真的慢啊",
   "linux.do-最新:b774fac0496a": "刚刚玩的萌新问问一些薅羊毛渠道",
   "linux.do-最新:b786039ceea8": "GPT web和codex合并后 拼车怎么划分额度呢？",
+  "linux.do-最新:b7a30c4acb61": "平安夜和圣诞节没有什么羊毛吗",
   "linux.do-最新:b80a31c4381b": "Pixel开的Pro会员 没有额度的限制？？",
   "linux.do-最新:b899bfdeef9f": "Claude 额度又暗砍了么",
   "linux.do-最新:b8b285355a19": "免费Token，无上限",
@@ -4830,7 +4855,9 @@
   "linux.do-最新:eb914c2a87ef": "好了，这个星期的额度用完了，可以开开心心休息了。祝大家周末愉快！！！！！！",
   "linux.do-最新:ec3174e0f287": "奇怪，为什么ds1214这次提升这么大，发布好几个小时了，还没有看到各大自媒体的测评推送",
   "linux.do-最新:eca62b9e9ee9": "Claude发免费贴纸包了",
+  "linux.do-最新:ecf52addfe22": "谷歌圣诞or元旦会有半价活动吗",
   "linux.do-最新:ed5b89759440": "workbuddy又免费3日kimi3.2flash",
+  "linux.do-最新:ed5f8212a62b": "大家GPT送的额度用得怎么样了",
   "linux.do-最新:eec4010228e8": "注册了个muse 请问现在还能白嫖token吗",
   "linux.do-最新:ef828cd95c1e": "Tibo 额度又要重置了：周末通宵肝代码，还是直接摆烂？",
   "linux.do-最新:ef8f17e15415": "GPT免费版真是不经用，突然给了一个月免费PLUS",
@@ -4945,6 +4972,7 @@
   "linux.do-福利羊毛板块:2be28da1ad96": "送Echobox月卡，苹果商店兑换",
   "linux.do-福利羊毛板块:2bffd068c657": "X permium 14天 for free，好像需要外卡？",
   "linux.do-福利羊毛板块:2d270147f397": "再送两个Muse 10亿token号",
+  "linux.do-福利羊毛板块:2d6c2551d460": "dl.new 送羊毛了 每周1000万 DeepSeek token，免绑卡 GitHub 登录即可",
   "linux.do-福利羊毛板块:2d7d97f8532c": "Gigsky × Visa 免费领取esim流量卡 中国可用",
   "linux.do-福利羊毛板块:2dd2044d4757": "天翼那个免费的云电脑有佬用过吗，好用吗",
   "linux.do-福利羊毛板块:2f66010774c9": "请问哪里有免费的千问大模型的 API 或者公益站呢？",

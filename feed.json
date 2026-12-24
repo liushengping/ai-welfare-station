@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "DeepSeek token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "dl.new"
+   },
+   "d": "12-24 15:00",
+   "link": "https://linux.do/t/topic/3421598",
+   "t": "2026-12-24 07:07:45",
+   "title": "dl.new 送羊毛了 每周1000万 DeepSeek token，免绑卡 GitHub 登录即可"
+  },
+  {
+   "ai": {
+    "amount": "混元 Hy4.1 flash 模型",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "腾讯 WorkBuddy"
+   },
+   "d": "12-24 14:44",
+   "link": "https://www.ithome.com/1/046/823.htm",
+   "t": "2026-12-24 07:07:45",
+   "title": "腾讯 WorkBuddy 接入混元 Hy4.1 flash 模型，限时免费"
+  },
+  {
+   "ai": {
     "amount": "200美金额度",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3409567",
    "t": "2026-12-22 13:09:27",
    "title": "送Echobox月卡，苹果商店兑换"
-  },
-  {
-   "ai": {
-    "amount": "闲时额度",
-    "deadline": "2026-12-22 14:00",
-    "start": "2026-12-22 04:00",
-    "urgent": false,
-    "value": 5,
-    "vendor": "谷歌"
-   },
-   "d": "12-22 19:45",
-   "link": "https://www.ithome.com/1/045/916.htm",
-   "t": "2026-12-22 13:09:27",
-   "title": "谷歌 Gemini 提高闲时可用额度：对应北京时间 4 时至 14 时"
-  },
-  {
-   "ai": {
-    "amount": "Premium会员一个月",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Grok"
-   },
-   "d": "12-22 18:27",
-   "link": "https://linux.do/t/topic/3408781",
-   "t": "2026-12-22 10:37:21",
-   "title": "免费Grok Premium会员一个月"
   }
  ]
 }
