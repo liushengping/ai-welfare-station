@@ -383,10 +383,40 @@
    "id": "linux.do-最新:707c5d97dc64",
    "link": "https://linux.do/t/topic/3425434",
    "title": "gemini 重置了 ，重置了额度，没有重置下次自然重置的时间"
+  },
+  {
+   "_age": 0.007536237800925926,
+   "ai": {
+    "amount": "额度重置",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Google"
+   },
+   "date": "Thu, 24 Dec 2026 23:27:00 +0000",
+   "date_str": "12-25 07:27",
+   "id": "linux.do-最新:f5411e8edec9",
+   "link": "https://linux.do/t/topic/3425446",
+   "title": "gemini额度重置了，但没有重置时间"
   }
  ],
  "digest_date": "2026-12-24",
  "feed": [
+  {
+   "ai": {
+    "amount": "额度重置",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Google"
+   },
+   "d": "12-25 07:27",
+   "link": "https://linux.do/t/topic/3425446",
+   "t": "2026-12-24 23:38:56",
+   "title": "gemini额度重置了，但没有重置时间"
+  },
   {
    "ai": {
     "amount": "额度重置",
@@ -1212,20 +1242,6 @@
    "link": "https://linux.do/t/topic/3417297",
    "t": "2026-12-23 14:00:05",
    "title": "X permium 14天 for free，好像需要外卡？"
-  },
-  {
-   "ai": {
-    "amount": "14天",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "𝕏"
-   },
-   "d": "12-23 21:47",
-   "link": "https://linux.do/t/topic/3417283",
-   "t": "2026-12-23 14:00:05",
-   "title": "𝕏 Premium 蓝V会员免费领14天！"
   }
  ],
  "links": {
@@ -2388,6 +2404,7 @@
   "https://linux.do/t/topic/3425407": "1",
   "https://linux.do/t/topic/3425427": "1",
   "https://linux.do/t/topic/3425434": "1",
+  "https://linux.do/t/topic/3425446": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5252,6 +5269,7 @@
   "linux.do-最新:f22b64a65835": "gemini team标准版是不是也没了，现在有额度却提示到达限制",
   "linux.do-最新:f3f7661d85c5": "Gemini 20x活动结束了？下个月拼车时候可以涨价吗？哈哈哈",
   "linux.do-最新:f4f9a749b59d": "11.13 Codex又送重置了?",
+  "linux.do-最新:f5411e8edec9": "gemini额度重置了，但没有重置时间",
   "linux.do-最新:f597c9073afb": "gemini砍额度",
   "linux.do-最新:f5dd01121863": "求 mac 软件免费下载网站，求 proxyman",
   "linux.do-最新:f5e9eb8f6a7a": "1024的活动OrcaTerm免费Pro会员到账了",

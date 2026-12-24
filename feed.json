@@ -6,6 +6,20 @@
     "deadline": null,
     "start": null,
     "urgent": false,
+    "value": 50,
+    "vendor": "Google"
+   },
+   "d": "12-25 07:27",
+   "link": "https://linux.do/t/topic/3425446",
+   "t": "2026-12-24 23:38:56",
+   "title": "gemini额度重置了，但没有重置时间"
+  },
+  {
+   "ai": {
+    "amount": "额度重置",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
     "value": 30,
     "vendor": "Google"
    },
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3417297",
    "t": "2026-12-23 14:00:05",
    "title": "X permium 14天 for free，好像需要外卡？"
-  },
-  {
-   "ai": {
-    "amount": "14天",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "𝕏"
-   },
-   "d": "12-23 21:47",
-   "link": "https://linux.do/t/topic/3417283",
-   "t": "2026-12-23 14:00:05",
-   "title": "𝕏 Premium 蓝V会员免费领14天！"
   }
  ]
 }
