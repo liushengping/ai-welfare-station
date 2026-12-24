@@ -309,6 +309,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "《星之海：日落版》",
+    "deadline": "2026-12-26 00:00",
+    "start": "2026-12-25 00:00",
+    "urgent": true,
+    "value": 10,
+    "vendor": "EPIC"
+   },
+   "d": "12-25 01:04",
+   "link": "https://linux.do/t/topic/3425009",
+   "t": "2026-12-24 17:15:10",
+   "title": "EPIC喜+1 | 假日特卖第9款免费领取《星之海：日落版》【仅24小时】【截止至12月26日0点】"
+  },
+  {
+   "ai": {
     "amount": "$500 Duet credit",
     "deadline": null,
     "start": null,
@@ -1132,20 +1146,6 @@
    "link": "https://linux.do/t/topic/3416200",
    "t": "2026-12-23 09:57:09",
    "title": "Claude发双倍额度+免费重置卡了"
-  },
-  {
-   "ai": {
-    "amount": "2周",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "xAI"
-   },
-   "d": "12-23 17:47",
-   "link": "https://linux.do/t/topic/3416147",
-   "t": "2026-12-23 09:57:09",
-   "title": "赠送2周 Grok bot"
   }
  ],
  "links": {
@@ -2293,6 +2293,8 @@
   "https://linux.do/t/topic/3424854": "1",
   "https://linux.do/t/topic/3424960": "1",
   "https://linux.do/t/topic/3424983": "1",
+  "https://linux.do/t/topic/3425009": "1",
+  "https://linux.do/t/topic/3425030": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4865,6 +4867,7 @@
   "linux.do-最新:87490ab4a9dc": "后知后觉，原来chatgpt 48 team可以取消一个席位免费的啊？",
   "linux.do-最新:879f56fc13cb": "现在 哪个渠道能薅到 gemini 羊毛",
   "linux.do-最新:8885d70ec456": "HubSpot官方还挺好的，没有被羊毛反薅，主动给你退款了",
+  "linux.do-最新:89111f03bbb5": "freegpt账号在chatgpt2api 生图 有办法搞定rt吗？",
   "linux.do-最新:89550c2cdca1": "酒馆真吃token啊，佬有什么好法可以低价搞到一些token吗",
   "linux.do-最新:89e8175fe24b": "柏林爱乐 2026 圣诞活动：Digital Concert Hall 限时赠送 7 天访问权限，新用户可叠加至 14 天",
   "linux.do-最新:8aa01cdd379a": "2G 网络关停影响老车，蔚来宣布免费 OTA 恢复救援呼叫完整功能",
@@ -5340,6 +5343,7 @@
   "linux.do-福利羊毛板块:570a4bc20263": "enzonic官方的VPN免费节点，每个月50个g。",
   "linux.do-福利羊毛板块:570b55784818": "Google AI Pro 又有免费领取渠道了",
   "linux.do-福利羊毛板块:584a6a8dcc17": "白嫖cursor搞定！上图！用的被佬友唾弃的edu",
+  "linux.do-福利羊毛板块:587664c5dbe1": "EPIC喜+1 | 假日特卖第9款免费领取《星之海：日落版》【仅24小时】【截止至12月26日0点】",
   "linux.do-福利羊毛板块:58f742344be6": "mlh联合Grok Premium 免费一个月",
   "linux.do-福利羊毛板块:5965f226247d": "【小程序已无，某团有套餐】霸王茶姬新品买一送一",
   "linux.do-福利羊毛板块:59af891fe599": "蚂蚁maas注册送积分谁有邀请码给一个",
