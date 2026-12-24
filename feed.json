@@ -2,6 +2,62 @@
  "items": [
   {
    "ai": {
+    "amount": "openrouter模型",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "netlify"
+   },
+   "d": "12-24 12:20",
+   "link": "https://linux.do/t/topic/3420743",
+   "t": "2026-12-24 04:36:34",
+   "title": "[小渠道][netlify]白嫖几乎所有openrouter模型 6.3astra opus5.6 4neon ds1214"
+  },
+  {
+   "ai": {
+    "amount": "Claude、GPT、Gemini额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Alpha Code"
+   },
+   "d": "12-24 12:15",
+   "link": "https://linux.do/t/topic/3420715",
+   "t": "2026-12-24 04:36:34",
+   "title": "【高级推广】Alpha Code｜Claude、GPT、Gemini三家额度通用，注册留言送5额度，有效反馈送10-20额度，深度体验送50额度"
+  },
+  {
+   "ai": {
+    "amount": "4.34元额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Vomni"
+   },
+   "d": "12-24 11:39",
+   "link": "https://linux.do/t/topic/3419772",
+   "t": "2026-12-24 04:36:34",
+   "title": "【Vomni】Opus 5.6 / Seedance 2.6 已上线 | 支持开发票、调用清单、对公合作，回帖领最高价值 4.34 元额度 | 送CDK体验新模型"
+  },
+  {
+   "ai": {
+    "amount": "kimi-3.2-flash调用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "workbuddyai"
+   },
+   "d": "12-24 10:26",
+   "link": "https://linux.do/t/topic/3419208",
+   "t": "2026-12-24 04:36:34",
+   "title": "workbuddyai免费调用kimi-3.2-flash"
+  },
+  {
+   "ai": {
     "amount": "30天免费使用",
     "deadline": null,
     "start": null,
@@ -783,62 +839,6 @@
    "link": "https://linux.do/t/topic/3407592",
    "t": "2026-12-22 07:53:47",
    "title": "🔥白嫖 InstaBox 免费云电脑，4核8G不绑卡，亲测能用"
-  },
-  {
-   "ai": {
-    "amount": "额度翻倍",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "Claude"
-   },
-   "d": "12-22 15:38",
-   "link": "https://www.ithome.com/1/045/706.htm",
-   "t": "2026-12-22 07:53:47",
-   "title": "Claude 假期限时活动：额度翻倍、老用户重置卡 +1"
-  },
-  {
-   "ai": {
-    "amount": "30 刀试用套餐",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 70,
-    "vendor": "GLM、Kimi、DS、Claude"
-   },
-   "d": "12-22 15:41",
-   "link": "https://linux.do/t/topic/3407516",
-   "t": "2026-12-22 07:53:47",
-   "title": "【富可敌国】再抽 100 台服务器！回帖送 30 刀试用套餐，上回漏选「抽奖」，差点被老板一键蒸馏｜GLM、Kimi、DS、Claude 上新，DS 低至 0.35 倍率，长上下文不加价！"
-  },
-  {
-   "ai": {
-    "amount": "三方额度",
-    "deadline": "2027-01-01",
-    "start": null,
-    "urgent": true,
-    "value": 0,
-    "vendor": "cursor"
-   },
-   "d": "12-22 15:18",
-   "link": "https://linux.do/t/topic/3407336",
-   "t": "2026-12-22 07:23:50",
-   "title": "cursor 送三方额度了，1月1日到期，有开grok会员的抓紧蹬opus5.6"
-  },
-  {
-   "ai": {
-    "amount": "50元额度",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 50,
-    "vendor": "RelayRouter"
-   },
-   "d": "12-22 14:52",
-   "link": "https://linux.do/t/topic/3407088",
-   "t": "2026-12-22 06:54:45",
-   "title": "【RelayRouter】claude-opus-5-6 / claude-sonnet-5-6 重磅上新，最高优惠 82%｜留 ID 送最高价值 50 元额度｜Seedance 2.6 同步上线"
   }
  ]
 }
