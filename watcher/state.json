@@ -1,7 +1,98 @@
 {
- "digest": [],
+ "digest": [
+  {
+   "_age": 0.0018702374421296296,
+   "ai": {
+    "amount": "13B token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "NBAPI"
+   },
+   "date": "Thu, 24 Dec 2026 05:17:12 +0000",
+   "date_str": "12-24 13:17",
+   "id": "linux.do-最新:957016f35122",
+   "link": "https://linux.do/t/topic/3420973",
+   "title": "NBAPI公益站：这就是佬们的实力 今天目前蹬了13B(130亿)token"
+  },
+  {
+   "_age": 0.009914220069444445,
+   "ai": {
+    "amount": "网页版额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Gemini"
+   },
+   "date": "Thu, 24 Dec 2026 05:05:37 +0000",
+   "date_str": "12-24 13:05",
+   "id": "linux.do-最新:c93d87b0fcb8",
+   "link": "https://linux.do/t/topic/3420925",
+   "title": "【开源推广】 榨干网页版 Gemini 额度！一器两用！把网页端变成原生本地 MCP + 多 Agent 蜂群工作台（支持 Git Worktree 隔离改码、终端 PTY、防 429 自动接续、Win 单文件 EXE）"
+  },
+  {
+   "_age": 0.0014802550694444443,
+   "ai": {
+    "amount": "免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "噗叽搭子"
+   },
+   "date": "Thu, 24 Dec 2026 05:17:47 +0000",
+   "date_str": "12-24 13:17",
+   "id": "小众软件论坛:18a3c255e821",
+   "link": "https://meta.appinn.net/t/topic/99815",
+   "title": "[开发者自荐] 噗叽搭子 v1.2.0 - 可以跨屏去同事屏幕举牌带话的像素办公桌宠（Win / Mac，免费）"
+  }
+ ],
  "digest_date": "2026-12-24",
  "feed": [
+  {
+   "ai": {
+    "amount": "13B token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "NBAPI"
+   },
+   "d": "12-24 13:17",
+   "link": "https://linux.do/t/topic/3420973",
+   "t": "2026-12-24 05:20:52",
+   "title": "NBAPI公益站：这就是佬们的实力 今天目前蹬了13B(130亿)token"
+  },
+  {
+   "ai": {
+    "amount": "网页版额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Gemini"
+   },
+   "d": "12-24 13:05",
+   "link": "https://linux.do/t/topic/3420925",
+   "t": "2026-12-24 05:20:52",
+   "title": "【开源推广】 榨干网页版 Gemini 额度！一器两用！把网页端变成原生本地 MCP + 多 Agent 蜂群工作台（支持 Git Worktree 隔离改码、终端 PTY、防 429 自动接续、Win 单文件 EXE）"
+  },
+  {
+   "ai": {
+    "amount": "免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "噗叽搭子"
+   },
+   "d": "12-24 13:17",
+   "link": "https://meta.appinn.net/t/topic/99815",
+   "t": "2026-12-24 05:20:52",
+   "title": "[开发者自荐] 噗叽搭子 v1.2.0 - 可以跨屏去同事屏幕举牌带话的像素办公桌宠（Win / Mac，免费）"
+  },
   {
    "ai": {
     "amount": "openrouter模型",
@@ -799,48 +890,6 @@
    "link": "https://linux.do/t/topic/3407925",
    "t": "2026-12-22 08:37:37",
    "title": "grok bot 免费试用两周"
-  },
-  {
-   "ai": {
-    "amount": "7天访问权限",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 70,
-    "vendor": "柏林爱乐 Digital Concert Hall"
-   },
-   "d": "12-22 16:35",
-   "link": "https://linux.do/t/topic/3407923",
-   "t": "2026-12-22 08:37:37",
-   "title": "柏林爱乐 2026 圣诞活动：Digital Concert Hall 限时赠送 7 天访问权限，新用户可叠加至 14 天"
-  },
-  {
-   "ai": {
-    "amount": "Plus试用",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "linux.do"
-   },
-   "d": "12-22 16:17",
-   "link": "https://linux.do/t/topic/3407786",
-   "t": "2026-12-22 08:23:15",
-   "title": "有点小激动，白嫖Plus试用竟然付款成功了，哈哈哈！"
-  },
-  {
-   "ai": {
-    "amount": "4核8G",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "InstaBox"
-   },
-   "d": "12-22 15:52",
-   "link": "https://linux.do/t/topic/3407592",
-   "t": "2026-12-22 07:53:47",
-   "title": "🔥白嫖 InstaBox 免费云电脑，4核8G不绑卡，亲测能用"
   }
  ],
  "links": {
@@ -1901,6 +1950,7 @@
   "https://linux.do/t/topic/3418335": "1",
   "https://linux.do/t/topic/3418349": "1",
   "https://linux.do/t/topic/3418375": "1",
+  "https://linux.do/t/topic/3418898": "1",
   "https://linux.do/t/topic/3419014": "1",
   "https://linux.do/t/topic/3419139": "1",
   "https://linux.do/t/topic/3419208": "1",
@@ -1916,6 +1966,9 @@
   "https://linux.do/t/topic/3420820": "1",
   "https://linux.do/t/topic/3420858": "1",
   "https://linux.do/t/topic/3420924": "1",
+  "https://linux.do/t/topic/3420925": "1",
+  "https://linux.do/t/topic/3420934": "1",
+  "https://linux.do/t/topic/3420973": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2170,6 +2223,7 @@
   "https://meta.appinn.net/t/topic/99770": "1",
   "https://meta.appinn.net/t/topic/99790": "1",
   "https://meta.appinn.net/t/topic/99812": "1",
+  "https://meta.appinn.net/t/topic/99815": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/business/customer-stories/qodo": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
@@ -4346,6 +4400,7 @@
   "linux.do-最新:51ac00d76340": "Gemini agent 推送情况",
   "linux.do-最新:5305cfbf88ae": "Gemini的额度是不是暗削了，以前hydrogen的额度都用不完，现在用hy模型周上限给我花完了",
   "linux.do-最新:53390ba1c97e": "反重力的额度太奇怪了，周限从1%弹回30%",
+  "linux.do-最新:554cebb270c3": "实测反重力砍额度",
   "linux.do-最新:563869e96121": "佬们觉得GPT6.2Sol/Astra哪个推理等级用起来最舒服？额度消耗快吗？",
   "linux.do-最新:564a2873c081": "gemini team 羊毛被封号",
   "linux.do-最新:56669d21e421": "猜测一下最近的GPT额度异常问题来源",
@@ -4474,6 +4529,7 @@
   "linux.do-最新:950836688c30": "gpt明天重置了，怎么一晚上花完pro20x 88%周额度",
   "linux.do-最新:951dc6945abf": "免费帮佬们消耗GPT额度",
   "linux.do-最新:952f8b1ee9d2": "Codex 一天25亿Token ，感谢重置",
+  "linux.do-最新:957016f35122": "NBAPI公益站：这就是佬们的实力 今天目前蹬了13B(130亿)token",
   "linux.do-最新:95e52e14f363": "开源推广发帖模板-Codex Usage：纯本地、单文件的 Codex Token 用量与 API 等价成本分析仪表盘（支持 Win / Mac / Linux）",
   "linux.do-最新:961c3951cdbe": "请教各位佬，订阅周额度剩一点点都怎么处理的？",
   "linux.do-最新:9671d92499aa": "grokbot免费试用14天如何支付呀?",
@@ -4602,6 +4658,7 @@
   "linux.do-最新:c796dbaf615d": "找到了个不知道什么原理的GPT无限额度bug",
   "linux.do-最新:c7ff2e3d95c9": "今年下半年的羊毛有点多啊",
   "linux.do-最新:c888109d5863": "请问gpt是不是今天额度又大削了？",
+  "linux.do-最新:c93d87b0fcb8": "【开源推广】 榨干网页版 Gemini 额度！一器两用！把网页端变成原生本地 MCP + 多 Agent 蜂群工作台（支持 Git Worktree 隔离改码、终端 PTY、防 429 自动接续、Win 单文件 EXE）",
   "linux.do-最新:c9e3d129e1ca": "域名邮箱批量注册GPT Free账号会有什么风险",
   "linux.do-最新:c9fdec0c0ae6": "讲讲0 成本开通 Infini 虚拟卡，丝滑拿下 ChatGPT Team 首月免费",
   "linux.do-最新:ca2c4e9533f7": "历尽打磨！免费开源的Nota可以自信的说，我们基本达到Typora手感的水平了！同步测试！",
@@ -4982,6 +5039,7 @@
   "linux.do-福利羊毛板块:8afa592fbe8e": "【富可敌国】【OpenLux】11/12｜Kling V4 Flash 等模型上新，留 ID 送 3.5 元",
   "linux.do-福利羊毛板块:8b369353b39c": "【富可敌国】嘀嘀嘀 AI 免费周卡可再领一次",
   "linux.do-福利羊毛板块:8b64d73674c4": "如果你是很早一批的谷歌学生认证，现在请检查你的邮箱。继续免费一年",
+  "linux.do-福利羊毛板块:8b947dd28ee2": "移动周四送话费啦！人均0.5-9元！",
   "linux.do-福利羊毛板块:8c1c962a7593": "我也分享几个免费订阅链接",
   "linux.do-福利羊毛板块:8c1ed427b3bf": "（十七公益）17号free生图GPT 2w+",
   "linux.do-福利羊毛板块:8c5e7cb4d567": "【富可敌国】【抽奖中！】【TPSRouter】佬友们太热情了，API 额度再抽一轮！｜6.3 Astra 仅 0.1x｜隔壁还有独立 KVM 抽奖！",
@@ -5203,6 +5261,7 @@
   "小众软件论坛:15f1e526eee0": "【效率工具】Kurenai：带粘贴队列的 Mac 剪贴板工具，免费开源",
   "小众软件论坛:176f1f0eef88": "【开发者自荐】PurrSeasons 猫见四季：桌面有四季，湖边有只猫，Windows 四季动态壁纸，免费。",
   "小众软件论坛:18847ed226f1": "【效率工具】FreeKitHub：浏览器本地图片压到目标 KB、PDF 合并，文件不上传",
+  "小众软件论坛:18a3c255e821": "[开发者自荐] 噗叽搭子 v1.2.0 - 可以跨屏去同事屏幕举牌带话的像素办公桌宠（Win / Mac，免费）",
   "小众软件论坛:192d895f69dd": "Little Mungbean 一个免费、开源、简单、轻量的 AI 网关管理器",
   "小众软件论坛:1b0bca860871": "【开发者自荐】Codex Reset Watch：Codex 额度重置的北京时间倒计时和网页提醒",
   "小众软件论坛:1b0f8ecdeae7": "【开发者自荐】致富模拟器：免费的A股K线训练工具，支持离线回放与模拟交易",

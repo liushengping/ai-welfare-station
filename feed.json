@@ -2,6 +2,48 @@
  "items": [
   {
    "ai": {
+    "amount": "13B token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "NBAPI"
+   },
+   "d": "12-24 13:17",
+   "link": "https://linux.do/t/topic/3420973",
+   "t": "2026-12-24 05:20:52",
+   "title": "NBAPI公益站：这就是佬们的实力 今天目前蹬了13B(130亿)token"
+  },
+  {
+   "ai": {
+    "amount": "网页版额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Gemini"
+   },
+   "d": "12-24 13:05",
+   "link": "https://linux.do/t/topic/3420925",
+   "t": "2026-12-24 05:20:52",
+   "title": "【开源推广】 榨干网页版 Gemini 额度！一器两用！把网页端变成原生本地 MCP + 多 Agent 蜂群工作台（支持 Git Worktree 隔离改码、终端 PTY、防 429 自动接续、Win 单文件 EXE）"
+  },
+  {
+   "ai": {
+    "amount": "免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "噗叽搭子"
+   },
+   "d": "12-24 13:17",
+   "link": "https://meta.appinn.net/t/topic/99815",
+   "t": "2026-12-24 05:20:52",
+   "title": "[开发者自荐] 噗叽搭子 v1.2.0 - 可以跨屏去同事屏幕举牌带话的像素办公桌宠（Win / Mac，免费）"
+  },
+  {
+   "ai": {
     "amount": "openrouter模型",
     "deadline": null,
     "start": null,
@@ -797,48 +839,6 @@
    "link": "https://linux.do/t/topic/3407925",
    "t": "2026-12-22 08:37:37",
    "title": "grok bot 免费试用两周"
-  },
-  {
-   "ai": {
-    "amount": "7天访问权限",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 70,
-    "vendor": "柏林爱乐 Digital Concert Hall"
-   },
-   "d": "12-22 16:35",
-   "link": "https://linux.do/t/topic/3407923",
-   "t": "2026-12-22 08:37:37",
-   "title": "柏林爱乐 2026 圣诞活动：Digital Concert Hall 限时赠送 7 天访问权限，新用户可叠加至 14 天"
-  },
-  {
-   "ai": {
-    "amount": "Plus试用",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "linux.do"
-   },
-   "d": "12-22 16:17",
-   "link": "https://linux.do/t/topic/3407786",
-   "t": "2026-12-22 08:23:15",
-   "title": "有点小激动，白嫖Plus试用竟然付款成功了，哈哈哈！"
-  },
-  {
-   "ai": {
-    "amount": "4核8G",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "InstaBox"
-   },
-   "d": "12-22 15:52",
-   "link": "https://linux.do/t/topic/3407592",
-   "t": "2026-12-22 07:53:47",
-   "title": "🔥白嫖 InstaBox 免费云电脑，4核8G不绑卡，亲测能用"
   }
  ]
 }
