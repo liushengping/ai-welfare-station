@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费使用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Workbuddy"
+   },
+   "d": "12-24 14:33",
+   "link": "https://linux.do/t/topic/3421438",
+   "t": "2026-12-24 06:36:55",
+   "title": "Workbuddy 国内/海外 版本都已上线 Hy4.1 Flash （免费使用）"
+  },
+  {
+   "ai": {
     "amount": "$100",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3408534",
    "t": "2026-12-22 10:07:44",
    "title": "免费的grok bot"
-  },
-  {
-   "ai": {
-    "amount": "token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Claude"
-   },
-   "d": "12-22 16:51",
-   "link": "https://linux.do/t/topic/3408061",
-   "t": "2026-12-22 09:07:34",
-   "title": "Claude圣诞福利"
   }
  ]
 }

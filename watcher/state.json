@@ -63,10 +63,40 @@
    "id": "linux.do-福利羊毛板块:5e4003eff1e5",
    "link": "https://linux.do/t/topic/3421015",
    "title": "白嫖seedance 30000 积分（价值官方价1000元），直接复制丢给muse"
+  },
+  {
+   "_age": 0.0016082127430555556,
+   "ai": {
+    "amount": "免费使用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Workbuddy"
+   },
+   "date": "Thu, 24 Dec 2026 06:33:54 +0000",
+   "date_str": "12-24 14:33",
+   "id": "linux.do-最新:7f981d76af1a",
+   "link": "https://linux.do/t/topic/3421438",
+   "title": "Workbuddy 国内/海外 版本都已上线 Hy4.1 Flash （免费使用）"
   }
  ],
  "digest_date": "2026-12-24",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费使用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Workbuddy"
+   },
+   "d": "12-24 14:33",
+   "link": "https://linux.do/t/topic/3421438",
+   "t": "2026-12-24 06:36:55",
+   "title": "Workbuddy 国内/海外 版本都已上线 Hy4.1 Flash （免费使用）"
+  },
   {
    "ai": {
     "amount": "$100",
@@ -892,20 +922,6 @@
    "link": "https://linux.do/t/topic/3408534",
    "t": "2026-12-22 10:07:44",
    "title": "免费的grok bot"
-  },
-  {
-   "ai": {
-    "amount": "token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Claude"
-   },
-   "d": "12-22 16:51",
-   "link": "https://linux.do/t/topic/3408061",
-   "t": "2026-12-22 09:07:34",
-   "title": "Claude圣诞福利"
   }
  ],
  "links": {
@@ -1999,6 +2015,7 @@
   "https://linux.do/t/topic/3421274": "1",
   "https://linux.do/t/topic/3421335": "1",
   "https://linux.do/t/topic/3421341": "1",
+  "https://linux.do/t/topic/3421438": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4522,6 +4539,7 @@
   "linux.do-最新:7ee4a75a06c3": "tibo 发文了，明天重置 Codex 额度（北京时间周日早上 8 点前）",
   "linux.do-最新:7ef9c5b313de": "gpt6.3a纯代码写一张动图就花费了我11.5M token,太离谱了，这正常吗？",
   "linux.do-最新:7f136f959d7b": "Gemini Team额度哪里是x5了? 加4人在试用期也不会共享额度",
+  "linux.do-最新:7f981d76af1a": "Workbuddy 国内/海外 版本都已上线 Hy4.1 Flash （免费使用）",
   "linux.do-最新:8006804ac630": "现在一个普通GPTteam的五小时额度有120M？",
   "linux.do-最新:8021554742d2": "大佬们 那个 ai 模型能做视频啊 我找好多免费都不行啊",
   "linux.do-最新:806cc0d004fb": "Antigravity验证使用安卓手机不用发送短信/扫描人脸的方法",
