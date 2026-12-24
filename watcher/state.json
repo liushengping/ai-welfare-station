@@ -367,10 +367,40 @@
    "id": "linux.do-最新:5336bed13eb7",
    "link": "https://linux.do/t/topic/3425427",
    "title": "Gemini 额度重置了"
+  },
+  {
+   "_age": 0.009550306701388888,
+   "ai": {
+    "amount": "额度重置",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 30,
+    "vendor": "Google"
+   },
+   "date": "Thu, 24 Dec 2026 23:08:59 +0000",
+   "date_str": "12-25 07:08",
+   "id": "linux.do-最新:707c5d97dc64",
+   "link": "https://linux.do/t/topic/3425434",
+   "title": "gemini 重置了 ，重置了额度，没有重置下次自然重置的时间"
   }
  ],
  "digest_date": "2026-12-24",
  "feed": [
+  {
+   "ai": {
+    "amount": "额度重置",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 30,
+    "vendor": "Google"
+   },
+   "d": "12-25 07:08",
+   "link": "https://linux.do/t/topic/3425434",
+   "t": "2026-12-24 23:23:47",
+   "title": "gemini 重置了 ，重置了额度，没有重置下次自然重置的时间"
+  },
   {
    "ai": {
     "amount": "额度重置",
@@ -1196,20 +1226,6 @@
    "link": "https://linux.do/t/topic/3417283",
    "t": "2026-12-23 14:00:05",
    "title": "𝕏 Premium 蓝V会员免费领14天！"
-  },
-  {
-   "ai": {
-    "amount": "5元测试额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "淘淘AI"
-   },
-   "d": "12-23 21:22",
-   "link": "https://linux.do/t/topic/3417174",
-   "t": "2026-12-23 13:44:22",
-   "title": "【富可敌国】淘淘AI-已有佬友上架 gpt-6.3-astra 专属特价004倍率，欢迎佬友注册，回复主帖送5元测试额度！"
   }
  ],
  "links": {
@@ -2371,6 +2387,7 @@
   "https://linux.do/t/topic/3425289": "1",
   "https://linux.do/t/topic/3425407": "1",
   "https://linux.do/t/topic/3425427": "1",
+  "https://linux.do/t/topic/3425434": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4886,6 +4903,7 @@
   "linux.do-最新:6ee59502bd7e": "请教一下，自己购买的 API 免费分享给佬友算违规推广吗？",
   "linux.do-最新:6f25b11d6891": "请教下大家 Gemini ultra 的 colab 额度可以怎么出呢？",
   "linux.do-最新:6fa713a48954": "token用不完又马上要到期你们会怎么办",
+  "linux.do-最新:707c5d97dc64": "gemini 重置了 ，重置了额度，没有重置下次自然重置的时间",
   "linux.do-最新:70b6930b0bc6": "Token Harbor试试水",
   "linux.do-最新:71094289a7ea": "多余的GPT额度蹬不完定价多少ldc合适",
   "linux.do-最新:718de967b3c4": "Tibo所谓的额度重置可能只是重置额度的百分比，而不是重置额度的上限",

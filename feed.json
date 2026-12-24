@@ -6,6 +6,20 @@
     "deadline": null,
     "start": null,
     "urgent": false,
+    "value": 30,
+    "vendor": "Google"
+   },
+   "d": "12-25 07:08",
+   "link": "https://linux.do/t/topic/3425434",
+   "t": "2026-12-24 23:23:47",
+   "title": "gemini 重置了 ，重置了额度，没有重置下次自然重置的时间"
+  },
+  {
+   "ai": {
+    "amount": "额度重置",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
     "value": 100,
     "vendor": "Google"
    },
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3417283",
    "t": "2026-12-23 14:00:05",
    "title": "𝕏 Premium 蓝V会员免费领14天！"
-  },
-  {
-   "ai": {
-    "amount": "5元测试额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "淘淘AI"
-   },
-   "d": "12-23 21:22",
-   "link": "https://linux.do/t/topic/3417174",
-   "t": "2026-12-23 13:44:22",
-   "title": "【富可敌国】淘淘AI-已有佬友上架 gpt-6.3-astra 专属特价004倍率，欢迎佬友注册，回复主帖送5元测试额度！"
   }
  ]
 }
