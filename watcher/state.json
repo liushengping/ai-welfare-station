@@ -159,10 +159,68 @@
    "id": "linux.do-福利羊毛板块:92ba1086b1fc",
    "link": "https://linux.do/t/topic/3422024",
    "title": "【富可敌国】Xoras AI活动持续中丨注册就送＄5！丨GPT6.3：0.16x丨Seedance2.6系列现已上线：0.3元/秒丨HappyWan：0.2元/秒"
+  },
+  {
+   "_age": 0.10366362317129629,
+   "ai": {
+    "amount": "免费使用高性能模型",
+    "deadline": null,
+    "start": "2027-01-04 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "韩国首尔政府"
+   },
+   "date": "Thu, 24 Dec 2026 09:34:03 GMT",
+   "date_str": "12-24 17:34",
+   "id": "IT之家:6601ff1b7554",
+   "link": "https://www.ithome.com/1/047/038.htm",
+   "title": "韩国首尔将发放“AI 成长券”：2027 年 1 月 4 日起所有居住青年均可申请，免费使用高性能模型"
   }
  ],
  "digest_date": "2026-12-24",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费使用高性能模型",
+    "deadline": null,
+    "start": "2027-01-04 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "韩国首尔政府"
+   },
+   "d": "12-24 17:34",
+   "link": "https://www.ithome.com/1/047/038.htm",
+   "t": "2026-12-24 12:04:25",
+   "title": "韩国首尔将发放“AI 成长券”：2027 年 1 月 4 日起所有居住青年均可申请，免费使用高性能模型"
+  },
+  {
+   "ai": {
+    "amount": "1,200 Credits",
+    "deadline": "2027-01-03 23:59",
+    "start": "2026-12-24 00:00",
+    "urgent": true,
+    "value": 100,
+    "vendor": "SoleAPI"
+   },
+   "d": "12-24 19:51",
+   "link": "https://linux.do/t/topic/3423524",
+   "t": "2026-12-24 12:04:25",
+   "title": "【富可敌国】SoleAPI｜元旦充值加赠 12.24–1.3：累计最高加赠 1,200 Credits，充 ¥500 到账 ¥565 | 新人注册送 $5，回帖加群再送 $5"
+  },
+  {
+   "ai": {
+    "amount": "10刀额度",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 50,
+    "vendor": "全站"
+   },
+   "d": "12-24 16:49",
+   "link": "https://linux.do/t/topic/3422315",
+   "t": "2026-12-24 12:04:25",
+   "title": "【鸟站】月末了，一堆羊毛没干干净，全站加10刀额度，新开100名额。速登啊😭"
+  },
   {
    "ai": {
     "amount": "＄5 GPT6.3：0.16x Seedance2.6系列：0.3元/秒 HappyWan：0.2元/秒",
@@ -960,48 +1018,6 @@
    "link": "https://linux.do/t/topic/3413790",
    "t": "2026-12-23 04:58:58",
    "title": "Keenable 直接送 $400 搜索额度，免绑卡，刚用 Muse 实测全通"
-  },
-  {
-   "ai": {
-    "amount": "2000万 token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "富可敌国"
-   },
-   "d": "12-23 12:14",
-   "link": "https://linux.do/t/topic/3413577",
-   "t": "2026-12-23 04:29:29",
-   "title": "【富可敌国】中转站比价网上线，上万家比价，全网最低价直接拿｜注册+留言送 2000 万 token"
-  },
-  {
-   "ai": {
-    "amount": "两个月 pro",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Replit"
-   },
-   "d": "12-23 09:21",
-   "link": "https://linux.do/t/topic/3412037",
-   "t": "2026-12-23 04:29:29",
-   "title": "Replit领取两个月pro"
-  },
-  {
-   "ai": {
-    "amount": "每月10万次免费搜索API",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Keenable"
-   },
-   "d": "12-23 01:40",
-   "link": "https://linux.do/t/topic/3411027",
-   "t": "2026-12-22 17:48:49",
-   "title": "Keenable 每月 10 万次免费搜索 API，实测接 Muse 能用"
   }
  ],
  "links": {
@@ -2118,6 +2134,10 @@
   "https://linux.do/t/topic/3421901": "1",
   "https://linux.do/t/topic/3422024": "1",
   "https://linux.do/t/topic/3422077": "1",
+  "https://linux.do/t/topic/3422251": "1",
+  "https://linux.do/t/topic/3422315": "1",
+  "https://linux.do/t/topic/3423491": "1",
+  "https://linux.do/t/topic/3423524": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2374,6 +2394,8 @@
   "https://meta.appinn.net/t/topic/99812": "1",
   "https://meta.appinn.net/t/topic/99815": "1",
   "https://meta.appinn.net/t/topic/99859": "1",
+  "https://meta.appinn.net/t/topic/99873": "1",
+  "https://meta.appinn.net/t/topic/99875": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/business/customer-stories/qodo": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
@@ -3347,6 +3369,8 @@
   "https://www.ithome.com/1/046/615.htm": "1",
   "https://www.ithome.com/1/046/641.htm": "1",
   "https://www.ithome.com/1/046/823.htm": "1",
+  "https://www.ithome.com/1/047/038.htm": "1",
+  "https://www.ithome.com/1/047/067.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3752,6 +3776,7 @@
   "IT之家:653f34fd4074": "买一得二：京东 PLUS + 芒果 TV 联合会员年卡 108 元限时发车",
   "IT之家:65e45fdb22f2": "“问界大饭店”回归，推出免费错峰洗车 / 加玻璃水、餐饮等服务",
   "IT之家:65ed32643688": "华为钱包畅行无忧卡乘车信用额度由 20 元升至 50 元，通用全国 330+ 城市",
+  "IT之家:6601ff1b7554": "韩国首尔将发放“AI 成长券”：2027 年 1 月 4 日起所有居住青年均可申请，免费使用高性能模型",
   "IT之家:661be4e9f809": "马斯克和 SpaceX 开始向 920 万名美国儿童赠送股票，总价值约 28 亿美元",
   "IT之家:662cdf38c933": "可免费生成粤语歌，香港自研 AI 助手“港话通”推出 AI 音乐功能",
   "IT之家:66b234f6d60e": "Rivian 为 R2 车型推送 10 月车机系统更新：新增 Pet Cam 宠物摄像头、电动尾门开启高度调节功能",
@@ -4052,6 +4077,7 @@
   "IT之家:b5001f92f040": "开发者为 Windows Phone 带来“快速分享”功能，支持向 PC、安卓设备发送文件",
   "IT之家:b51dccbbded7": "时创意送样 QLC UFS 2.2 嵌入式闪存，容量覆盖 128GB / 256GB / 512GB",
   "IT之家:b56971d57eec": "小米 REDMI K100 手机首销：骁龙 8 至尊版、10000mAh 电池，限时特惠价 2999 元起",
+  "IT之家:b56a8f1562df": "2G 网络关停影响老车，蔚来宣布免费 OTA 恢复救援呼叫完整功能",
   "IT之家:b62f8b6e7998": "OpenCode 宣布 DeepSeek V4.1 Flash 免费提供，但仅支持 200K 上下文",
   "IT之家:b65ce3abe370": "10:00~10:15 速抢限时不限量红包：京东红包今日全员再加码",
   "IT之家:b824fc814ea7": "小米澎湃 OS 4 第二批正式版开启推送，覆盖小米 17 Max、17T 系列等机型",
@@ -4588,6 +4614,7 @@
   "linux.do-最新:6323b524b5cd": "中国移动办宽带送的路由器可以用吗",
   "linux.do-最新:6386ff65b554": "想问一下codex的gpt6.3使用额度很快， 是什么原因？",
   "linux.do-最新:63b70ba920cf": "得烧多少token 才能开的起迈巴赫",
+  "linux.do-最新:649abb17276d": "A/也偷砍额度了么",
   "linux.do-最新:64d14d9ff8a1": "Gemini 圣诞还会有优惠活动吗?",
   "linux.do-最新:65356cf4fd50": "最近用gpt做了个微信小程序，额度完全不够用啊！",
   "linux.do-最新:66bee824cc15": "阿斯加特内存能个人送保吗",
@@ -4974,6 +5001,7 @@
   "linux.do-福利羊毛板块:050872e74c76": "免费使用gemini 4 Hydrogen ，适合文本对话与分析",
   "linux.do-福利羊毛板块:052b9d065396": "古茗x千问办公电脑版 抽咖啡送会员",
   "linux.do-福利羊毛板块:06107aaef424": "（已拉闸）对于Devin羊毛没有mac设备，iPhone注册无法接码的解决方案",
+  "linux.do-福利羊毛板块:065758f943cd": "【鸟站】月末了，一堆羊毛没干干净，全站加10刀额度，新开100名额。速登啊😭",
   "linux.do-福利羊毛板块:0696ed3eb72a": "发现一个可以领6个月的免费vpn",
   "linux.do-福利羊毛板块:07459ce1b11f": "广电免费领12个月50G流量",
   "linux.do-福利羊毛板块:078d7ed8cd46": "【Crab AI 福利第6弹】再送 10,000+ 刀 OpenAI 官渠- standard渠道额度｜🥚鸡蛋不烧心｜回帖留 UID 领 5 刀，新用户入群至高 10 刀｜Plus 代充低至 115 元/月｜全渠道稳定运营",
@@ -5185,6 +5213,7 @@
   "linux.do-福利羊毛板块:79190febebea": "WonderFox三款软件1年授权送出",
   "linux.do-福利羊毛板块:79505ef5c8fc": "送张虚拟卡，需要的佬自取，voxi过不了，顺便问下有什么虚拟卡能过voxi的吗",
   "linux.do-福利羊毛板块:79f745f66c7e": "《公益推广》Gemini GPT key额度5000",
+  "linux.do-福利羊毛板块:7a5043a5fdad": "EPIC圣诞活动喜加一《Warframe》限时免费领！",
   "linux.do-福利羊毛板块:7a9ec4754859": "有老muse 账号的兄弟有福了，3 块钱多，30 次邀请，300 亿额度",
   "linux.do-福利羊毛板块:7ba509712085": "【富可敌国】VelaMost双十一活动层层加码！佬友专属评论ID送$5，注册自动到账$2，加qq群再送$2！充100送100！快来薅羊毛！",
   "linux.do-福利羊毛板块:7bd07492a5a8": "浙江中行手机银行小羊毛",
@@ -5244,6 +5273,7 @@
   "linux.do-福利羊毛板块:97098a48e111": "Keenable 每月 10 万次免费搜索 API，实测接 Muse 能用",
   "linux.do-福利羊毛板块:97336ab74e1e": "EPIC喜+1 | 假日特卖第7款免费领取《抓抓地牢》【仅24小时】【截止至12月24日0点】",
   "linux.do-福利羊毛板块:97ad6a1ca48d": "送一个 IProyal 的 ISP IP，S5 的，21 号过期了",
+  "linux.do-福利羊毛板块:97ea830fc628": "【富可敌国】SoleAPI｜元旦充值加赠 12.24–1.3：累计最高加赠 1,200 Credits，充 ¥500 到账 ¥565 | 新人注册送 $5，回帖加群再送 $5",
   "linux.do-福利羊毛板块:98e201c63b8f": "免费板烧鸡腿堡，麦当劳随单满20送",
   "linux.do-福利羊毛板块:993e1cee0bd5": "【富可敌国】嘀嘀嘀 AI 注册就能用 Gemini Helium Neon Carbon，GPT 绘图和 Luna 免费用，新用户评论再送 ¥3",
   "linux.do-福利羊毛板块:995e31e0f4e8": "免费领取bitdefender vpn一个月",
@@ -5565,6 +5595,7 @@
   "小众软件论坛:8c30e88f5703": "烧窑前必备：免费在线陶艺计算工具 Ceramics Practice Alliance",
   "小众软件论坛:8d108b68d8ac": "Epic 免费游戏 截止 2026-12-23 00:00",
   "小众软件论坛:8dbe31d2c295": "Epic 免费游戏 2026-11-13",
+  "小众软件论坛:8edac67a9908": "【开发者自荐】《云端信箱》用排除法送信的解谜游戏，想找安卓玩家试试前五关",
   "小众软件论坛:8f510a9e50e0": "腾讯专家招募：认证送100-300元-提现秒到账",
   "小众软件论坛:8f5e9c6da8b9": "轻档PDF：免费的在线 PDF 工具，支持页面替换、合并和中文 OCR",
   "小众软件论坛:8fd7be1e0279": "【收集】你电脑里有没有一件\"每个月都要手动重复做一遍\"的操作？我挑几个场景写成免费小工具",
@@ -5674,6 +5705,7 @@
   "小众软件论坛:ef185c68b100": "IResume-一款美观免费的简历制作工具",
   "小众软件论坛:ef437480ef5c": "Epic 免费游戏 2026-12-4",
   "小众软件论坛:ef6b8af6a464": "【开发者自荐】ImageTools - 浏览器本地运行的免费在线图片压缩、格式转换与 AI 抠图工具",
+  "小众软件论坛:ef9268de825d": "【开发者自荐】DataWidget：日常流量、旅行 eSIM 和免费小组件",
   "小众软件论坛:f277846009df": "ClickAgain（免费 / MIT 开源 / macOS）：再次点击 Dock 图标最小化/隐藏当前应用",
   "小众软件论坛:f495b569882e": "26款软件免费拿！VideoProc 圣诞狂欢，还有 AI 视频图像增强终身版",
   "小众软件论坛:f51addfbadb1": "【截图录屏】Shotnix：开源免费的 Mac 截图录屏工具，停止录制时视频已经剪好",
