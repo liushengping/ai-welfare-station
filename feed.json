@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "用多少返多少",
+    "deadline": "2026-12-24 02:00",
+    "start": "2026-12-24 00:00",
+    "urgent": true,
+    "value": 80,
+    "vendor": "飓星API"
+   },
+   "d": "12-24 20:37",
+   "link": "https://linux.do/t/topic/3423768",
+   "t": "2026-12-24 12:49:16",
+   "title": "🎄【双旦福利】飓星API 圣诞限时 2 小时用多少返多少 + 每充 50 拆礼盒 + 元旦砸金蛋｜顶帖送3刀，进群领5刀！"
+  },
+  {
+   "ai": {
     "amount": "免费使用高性能模型",
     "deadline": null,
     "start": "2027-01-04 00:00",
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3413797",
    "t": "2026-12-23 04:58:58",
    "title": "领到 Grok Premium 免费试用的群友注意，退订好像会立即失去权益"
-  },
-  {
-   "ai": {
-    "amount": "$400搜索额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Keenable"
-   },
-   "d": "12-23 12:45",
-   "link": "https://linux.do/t/topic/3413790",
-   "t": "2026-12-23 04:58:58",
-   "title": "Keenable 直接送 $400 搜索额度，免绑卡，刚用 Muse 实测全通"
   }
  ]
 }

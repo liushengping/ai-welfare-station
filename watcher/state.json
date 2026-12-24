@@ -181,6 +181,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "用多少返多少",
+    "deadline": "2026-12-24 02:00",
+    "start": "2026-12-24 00:00",
+    "urgent": true,
+    "value": 80,
+    "vendor": "飓星API"
+   },
+   "d": "12-24 20:37",
+   "link": "https://linux.do/t/topic/3423768",
+   "t": "2026-12-24 12:49:16",
+   "title": "🎄【双旦福利】飓星API 圣诞限时 2 小时用多少返多少 + 每充 50 拆礼盒 + 元旦砸金蛋｜顶帖送3刀，进群领5刀！"
+  },
+  {
+   "ai": {
     "amount": "免费使用高性能模型",
     "deadline": null,
     "start": "2027-01-04 00:00",
@@ -1004,20 +1018,6 @@
    "link": "https://linux.do/t/topic/3413797",
    "t": "2026-12-23 04:58:58",
    "title": "领到 Grok Premium 免费试用的群友注意，退订好像会立即失去权益"
-  },
-  {
-   "ai": {
-    "amount": "$400搜索额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Keenable"
-   },
-   "d": "12-23 12:45",
-   "link": "https://linux.do/t/topic/3413790",
-   "t": "2026-12-23 04:58:58",
-   "title": "Keenable 直接送 $400 搜索额度，免绑卡，刚用 Muse 实测全通"
   }
  ],
  "links": {
@@ -2141,6 +2141,10 @@
   "https://linux.do/t/topic/3423582": "1",
   "https://linux.do/t/topic/3423701": "1",
   "https://linux.do/t/topic/3423702": "1",
+  "https://linux.do/t/topic/3423761": "1",
+  "https://linux.do/t/topic/3423765": "1",
+  "https://linux.do/t/topic/3423768": "1",
+  "https://linux.do/t/topic/3423804": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4443,6 +4447,7 @@
   "linux.do-最新:148b44cd1a83": "ollma 59刀额度 15刀",
   "linux.do-最新:14f043e4c737": "我部署了magpie 有哪些稳定薅羊毛的渠道吗",
   "linux.do-最新:155870625fcc": "佬 ，白嫖 Google Ultra 1个月 需要用什么卡呢？",
+  "linux.do-最新:159e287ae640": "佬们有没有感觉gemini反重力额度变多了",
   "linux.do-最新:15bafa9132bc": "创新的软件许可：禁止Claude使用免费获取代码",
   "linux.do-最新:15dcf96b8f42": "周末实测 Gemini：一天把 Windows 本地 AI 会议翻译工具移植到了安卓端（免费开源）",
   "linux.do-最新:161bb9025016": "向日葵当前免费通道繁忙",
@@ -4663,6 +4668,7 @@
   "linux.do-最新:7705b34f0800": "Gemini team 5x额度问题",
   "linux.do-最新:7726409c9621": "gpt的额度苦苦自己掉",
   "linux.do-最新:77e3ae2af0f9": "Claude pro周额度有15~19个5h额度，感觉不太合理",
+  "linux.do-最新:784564112b52": "【开源自荐】我的ai额度娘，监督你的ai使用节奏！",
   "linux.do-最新:78c0a879b340": "codex 旧推理 token 计算重复导致提前压缩",
   "linux.do-最新:796d05c49339": "Chatgpt 免费试用一个月",
   "linux.do-最新:7a637fd1457c": "dot额度都用光了",
@@ -4791,6 +4797,7 @@
   "linux.do-最新:b09f677c0c86": "kimicode免费账号无法执行base命令",
   "linux.do-最新:b0f699a26708": "plus 5 小时额度砍成啥样了，3 倍取消了吗",
   "linux.do-最新:b1969e21e0a0": "gpt team周额度最新测试是100刀左右一周，纯用6.3astra",
+  "linux.do-最新:b1a2989275d5": "哈基米今年圣诞没活动了吗？",
   "linux.do-最新:b1d87ddbb728": "日区学生pro推送agent了",
   "linux.do-最新:b211130c098c": "Helium在十项全能限时测试差点斩杀Neon？",
   "linux.do-最新:b21a6926371e": "Gemini team standard额度问题【解决方案奖励100LDC】",
@@ -5073,6 +5080,7 @@
   "linux.do-福利羊毛板块:289d1b05610d": "免费领取一年咪咕音乐天籁体验会员",
   "linux.do-福利羊毛板块:28a429325deb": "晚间福利 0.01倍率的6.2 sol 6.1 sol 还有astra，速蹬",
   "linux.do-福利羊毛板块:28c606a13dcc": "Envato 官方限免活动，免费账号也可以参加，活动期间开放 MiniMax H3 视频生成，不需要购买 Envato 订阅。",
+  "linux.do-福利羊毛板块:2a96eeadb010": "🎄【双旦福利】飓星API 圣诞限时 2 小时用多少返多少 + 每充 50 拆礼盒 + 元旦砸金蛋｜顶帖送3刀，进群领5刀！",
   "linux.do-福利羊毛板块:2b34f4af2f9f": "中国银行 2233 卡活动",
   "linux.do-福利羊毛板块:2be28da1ad96": "送Echobox月卡，苹果商店兑换",
   "linux.do-福利羊毛板块:2bffd068c657": "X permium 14天 for free，好像需要外卡？",
