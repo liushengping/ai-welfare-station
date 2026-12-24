@@ -351,10 +351,40 @@
    "id": "linux.do-福利羊毛板块:dc6209ed1756",
    "link": "https://linux.do/t/topic/3425407",
    "title": "GPT活动免费领Team：Business标准席位首月$0"
+  },
+  {
+   "_age": 0.009489513402777778,
+   "ai": {
+    "amount": "额度重置",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Google"
+   },
+   "date": "Thu, 24 Dec 2026 22:54:33 +0000",
+   "date_str": "12-25 06:54",
+   "id": "linux.do-最新:5336bed13eb7",
+   "link": "https://linux.do/t/topic/3425427",
+   "title": "Gemini 额度重置了"
   }
  ],
  "digest_date": "2026-12-24",
  "feed": [
+  {
+   "ai": {
+    "amount": "额度重置",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Google"
+   },
+   "d": "12-25 06:54",
+   "link": "https://linux.do/t/topic/3425427",
+   "t": "2026-12-24 23:08:40",
+   "title": "Gemini 额度重置了"
+  },
   {
    "ai": {
     "amount": "Business标准席位首月免费",
@@ -1180,20 +1210,6 @@
    "link": "https://linux.do/t/topic/3417174",
    "t": "2026-12-23 13:44:22",
    "title": "【富可敌国】淘淘AI-已有佬友上架 gpt-6.3-astra 专属特价004倍率，欢迎佬友注册，回复主帖送5元测试额度！"
-  },
-  {
-   "ai": {
-    "amount": "3日kimi3.2flash",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "workbuddy"
-   },
-   "d": "12-23 21:11",
-   "link": "https://linux.do/t/topic/3417112",
-   "t": "2026-12-23 13:14:33",
-   "title": "workbuddy又免费3日kimi3.2flash"
   }
  ],
  "links": {
@@ -2354,6 +2370,7 @@
   "https://linux.do/t/topic/3425250": "1",
   "https://linux.do/t/topic/3425289": "1",
   "https://linux.do/t/topic/3425407": "1",
+  "https://linux.do/t/topic/3425427": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4812,6 +4829,7 @@
   "linux.do-最新:51ac00d76340": "Gemini agent 推送情况",
   "linux.do-最新:5305cfbf88ae": "Gemini的额度是不是暗削了，以前hydrogen的额度都用不完，现在用hy模型周上限给我花完了",
   "linux.do-最新:532651c52c8b": "终于被“灰度”（全量推送）反重力官方中文了",
+  "linux.do-最新:5336bed13eb7": "Gemini 额度重置了",
   "linux.do-最新:53390ba1c97e": "反重力的额度太奇怪了，周限从1%弹回30%",
   "linux.do-最新:53c8dd7f5cbd": "谈笑间被Coursera反薅羊毛了，痛失14刀",
   "linux.do-最新:554cebb270c3": "实测反重力砍额度",

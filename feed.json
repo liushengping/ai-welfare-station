@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "额度重置",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Google"
+   },
+   "d": "12-25 06:54",
+   "link": "https://linux.do/t/topic/3425427",
+   "t": "2026-12-24 23:08:40",
+   "title": "Gemini 额度重置了"
+  },
+  {
+   "ai": {
     "amount": "Business标准席位首月免费",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3417174",
    "t": "2026-12-23 13:44:22",
    "title": "【富可敌国】淘淘AI-已有佬友上架 gpt-6.3-astra 专属特价004倍率，欢迎佬友注册，回复主帖送5元测试额度！"
-  },
-  {
-   "ai": {
-    "amount": "3日kimi3.2flash",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "workbuddy"
-   },
-   "d": "12-23 21:11",
-   "link": "https://linux.do/t/topic/3417112",
-   "t": "2026-12-23 13:14:33",
-   "title": "workbuddy又免费3日kimi3.2flash"
   }
  ]
 }
