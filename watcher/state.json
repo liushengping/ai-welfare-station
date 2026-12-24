@@ -303,10 +303,68 @@
    "id": "linux.do-最新:f138af8967e3",
    "link": "https://linux.do/t/topic/3424983",
    "title": "Claude 给$500 额度的 Duet credit"
+  },
+  {
+   "_age": 0.0163261681712963,
+   "ai": {
+    "amount": "免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Grok Bot"
+   },
+   "date": "Thu, 24 Dec 2026 18:39:33 +0000",
+   "date_str": "12-25 02:39",
+   "id": "linux.do-福利羊毛板块:f7b33b77212c",
+   "link": "https://linux.do/t/topic/3425190",
+   "title": "Grok Bot免费试用"
   }
  ],
  "digest_date": "2026-12-24",
  "feed": [
+  {
+   "ai": {
+    "amount": "限时免费",
+    "deadline": "2026-12-26 00:00",
+    "start": null,
+    "urgent": true,
+    "value": 30,
+    "vendor": "Epic"
+   },
+   "d": "12-25 02:32",
+   "link": "https://meta.appinn.net/t/topic/99907",
+   "t": "2026-12-24 19:04:46",
+   "title": "Epic 限时免费 截止于2026/12/26 00:00"
+  },
+  {
+   "ai": {
+    "amount": "100个注册码",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 20,
+    "vendor": "Magius生图公益站"
+   },
+   "d": "12-25 02:27",
+   "link": "https://linux.do/t/topic/3425176",
+   "t": "2026-12-24 19:04:46",
+   "title": "【圣诞节福利，100个注册码】Magius生图公益站注册码抽奖"
+  },
+  {
+   "ai": {
+    "amount": "免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Grok Bot"
+   },
+   "d": "12-25 02:39",
+   "link": "https://linux.do/t/topic/3425190",
+   "t": "2026-12-24 19:04:46",
+   "title": "Grok Bot免费试用"
+  },
   {
    "ai": {
     "amount": "《星之海：日落版》",
@@ -1104,48 +1162,6 @@
    "link": "https://linux.do/t/topic/3416754",
    "t": "2026-12-23 12:00:55",
    "title": "antinuous 注册送一周免费Pro"
-  },
-  {
-   "ai": {
-    "amount": "null",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "fireworks"
-   },
-   "d": "12-23 19:52",
-   "link": "https://linux.do/t/topic/3416747",
-   "t": "2026-12-23 12:00:55",
-   "title": "fireworks拉新活动"
-  },
-  {
-   "ai": {
-    "amount": "10刀",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "entrim"
-   },
-   "d": "12-23 17:53",
-   "link": "https://linux.do/t/topic/3416193",
-   "t": "2026-12-23 09:57:09",
-   "title": "entrim 绑卡送10刀"
-  },
-  {
-   "ai": {
-    "amount": "双倍额度+免费重置",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Anthropic"
-   },
-   "d": "12-23 17:54",
-   "link": "https://linux.do/t/topic/3416200",
-   "t": "2026-12-23 09:57:09",
-   "title": "Claude发双倍额度+免费重置卡了"
   }
  ],
  "links": {
@@ -2296,6 +2312,12 @@
   "https://linux.do/t/topic/3425009": "1",
   "https://linux.do/t/topic/3425030": "1",
   "https://linux.do/t/topic/3425063": "1",
+  "https://linux.do/t/topic/3425121": "1",
+  "https://linux.do/t/topic/3425144": "1",
+  "https://linux.do/t/topic/3425148": "1",
+  "https://linux.do/t/topic/3425166": "1",
+  "https://linux.do/t/topic/3425176": "1",
+  "https://linux.do/t/topic/3425190": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2555,6 +2577,7 @@
   "https://meta.appinn.net/t/topic/99873": "1",
   "https://meta.appinn.net/t/topic/99875": "1",
   "https://meta.appinn.net/t/topic/99887": "1",
+  "https://meta.appinn.net/t/topic/99907": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/business/customer-stories/qodo": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
@@ -4634,6 +4657,7 @@
   "linux.do-最新:1d1f49f48386": "大家有没有体会到Claude额度降低了",
   "linux.do-最新:1d5334f05eff": "关于 OPENAI 的 API 额度以及 dot 无法开 6.3 astra 问题",
   "linux.do-最新:1e00cf3dc82e": "GAO御三家现阶段额度实测/能力评价/组合建议",
+  "linux.do-最新:1e1b5893d6a5": "老马送的两周grok会员竟然取消就没了！",
   "linux.do-最新:1e2c086d973a": "GPT 合并后，plus额度太不经用了",
   "linux.do-最新:1e7ca694cbc0": "免费使用知网的图书馆大全（可自由探索其他的电子资源哦~也可能对你有帮助",
   "linux.do-最新:1e7fdf7c3d41": "“我薅羊毛咋了，薅羊毛不能问？”",
@@ -4751,6 +4775,7 @@
   "linux.do-最新:512b504c5a45": "哈基米5x，使用carbon的token用量是多少",
   "linux.do-最新:51ac00d76340": "Gemini agent 推送情况",
   "linux.do-最新:5305cfbf88ae": "Gemini的额度是不是暗削了，以前hydrogen的额度都用不完，现在用hy模型周上限给我花完了",
+  "linux.do-最新:532651c52c8b": "终于被“灰度”（全量推送）反重力官方中文了",
   "linux.do-最新:53390ba1c97e": "反重力的额度太奇怪了，周限从1%弹回30%",
   "linux.do-最新:53c8dd7f5cbd": "谈笑间被Coursera反薅羊毛了，痛失14刀",
   "linux.do-最新:554cebb270c3": "实测反重力砍额度",
@@ -4836,6 +4861,7 @@
   "linux.do-最新:7cb20255e138": "避雷快跑AI（kuai pao AI）：低价引流严重降智、耗完额度零产出，反馈问题还纵容群员辱骂踢人",
   "linux.do-最新:7cec49307c06": "gemini额度实在用不完,真心话大冒险",
   "linux.do-最新:7d0befdbc896": "【自荐】开发了几个月的输入法：有拼音/双拼、86版五笔、拼音五笔可以同时输入的（免费，将程序给你们使用反馈问题，将问题修复后再整理开源）",
+  "linux.do-最新:7d0d02278e8f": "有没有办法几个小时花完反重力额度呀……",
   "linux.do-最新:7d915a797985": "ds1214的token效率怎么样",
   "linux.do-最新:7ddcfcdb2e96": "福利羊毛区的帖子到底应该是什么内容",
   "linux.do-最新:7df848e9cd63": "google免费学生pro现在能用高级模型了吗",
@@ -5045,6 +5071,7 @@
   "linux.do-最新:cb1c5ca36f64": "用Dot让OAI爆了277亿token 6.3 astra的金币",
   "linux.do-最新:cbfffb97e2b9": "muse额度刷不满了怎么办？有两次佬友帮忙刷，多个只刷成功一个",
   "linux.do-最新:cc46214318b6": "muse邮箱目前三个字母的还不少，免费用户可开",
+  "linux.do-最新:cc584cf00330": "得出一个事实： Plus订阅 ≈ Free用户",
   "linux.do-最新:cc6b1eecb470": "购买Gemini Team 高级席位的都注意了，所有席位为共享额度",
   "linux.do-最新:ccd5a80ea28e": "gemini team的额度大公布了。",
   "linux.do-最新:cd32880723a7": "注意：kiro白嫖一万积分被挂，但最恶心的是，他可能超额收你的费。",
@@ -5247,6 +5274,7 @@
   "linux.do-福利羊毛板块:25331e4476ea": "AMD免费领10美元，可以完成任务获取更多的积分",
   "linux.do-福利羊毛板块:260d0f4be41d": "如果去香港开卡和券商可以薅很多羊毛",
   "linux.do-福利羊毛板块:267ecd35e09c": "江西电信福利",
+  "linux.do-福利羊毛板块:270c8eb9ae90": "【圣诞节福利，100个注册码】Magius生图公益站注册码抽奖",
   "linux.do-福利羊毛板块:2731beae5adf": "送25个谷歌号，两个月前买的（已无）",
   "linux.do-福利羊毛板块:2785e55527da": "Hue write 文章降 AI免费代改",
   "linux.do-福利羊毛板块:27ac7afa3b52": "【Arena】GPT6.3Astra限时72小时免费使用",
@@ -5636,6 +5664,7 @@
   "linux.do-福利羊毛板块:f624e680b09f": "每天赠送5美元使用claude，支持fable5.2 opus5.5等【纯公益】",
   "linux.do-福利羊毛板块:f62cb2159844": "湖南移动的流量羊毛（10+GB）",
   "linux.do-福利羊毛板块:f6b76bea8e27": "支付宝免费领体脂称了",
+  "linux.do-福利羊毛板块:f7b33b77212c": "Grok Bot免费试用",
   "linux.do-福利羊毛板块:f85f25720547": "【上班摸鱼中】送 10 张UU远程 VIP 年卡！",
   "linux.do-福利羊毛板块:f86bfc21d958": "ChatGpt Free账号100个，先到先得",
   "linux.do-福利羊毛板块:fadd1d4a874c": "截至今天21点免费使用MinxMaxH3，最高6秒，可以玩一下",
@@ -5731,6 +5760,7 @@
   "小众软件论坛:3f5a91c47aef": "Epic 限时免费（最早截至北京时间 12 月 25 日 0 点）",
   "小众软件论坛:3f754c8b0505": "DeepSeek为上午的宕机，补偿了7天的token",
   "小众软件论坛:3f9ac1480f84": "【开发者自荐】FloatNote+：悬浮在任意窗口上方的 Windows 便签，完全免费",
+  "小众软件论坛:3fc834c7d135": "Epic 限时免费 截止于2026/12/26 00:00",
   "小众软件论坛:4131f23c2a10": "你被微软推送更新了吗？突然被删除的win11“照片”软件",
   "小众软件论坛:45ae40c39997": "【开发者自荐】KimiCat & KimiFish：15MB 免费无广桌面打字猫 & 4K 像素共创桌面鱼缸",
   "小众软件论坛:4974e6e142cc": "【开发者自荐】慢记 SlowRecap：按遗忘曲线安排复习的记忆工具（免费开源，Windows/Linux/Web/小程序）",

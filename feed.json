@@ -2,6 +2,48 @@
  "items": [
   {
    "ai": {
+    "amount": "限时免费",
+    "deadline": "2026-12-26 00:00",
+    "start": null,
+    "urgent": true,
+    "value": 30,
+    "vendor": "Epic"
+   },
+   "d": "12-25 02:32",
+   "link": "https://meta.appinn.net/t/topic/99907",
+   "t": "2026-12-24 19:04:46",
+   "title": "Epic 限时免费 截止于2026/12/26 00:00"
+  },
+  {
+   "ai": {
+    "amount": "100个注册码",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 20,
+    "vendor": "Magius生图公益站"
+   },
+   "d": "12-25 02:27",
+   "link": "https://linux.do/t/topic/3425176",
+   "t": "2026-12-24 19:04:46",
+   "title": "【圣诞节福利，100个注册码】Magius生图公益站注册码抽奖"
+  },
+  {
+   "ai": {
+    "amount": "免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Grok Bot"
+   },
+   "d": "12-25 02:39",
+   "link": "https://linux.do/t/topic/3425190",
+   "t": "2026-12-24 19:04:46",
+   "title": "Grok Bot免费试用"
+  },
+  {
+   "ai": {
     "amount": "《星之海：日落版》",
     "deadline": "2026-12-26 00:00",
     "start": "2026-12-25 00:00",
@@ -797,48 +839,6 @@
    "link": "https://linux.do/t/topic/3416754",
    "t": "2026-12-23 12:00:55",
    "title": "antinuous 注册送一周免费Pro"
-  },
-  {
-   "ai": {
-    "amount": "null",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "fireworks"
-   },
-   "d": "12-23 19:52",
-   "link": "https://linux.do/t/topic/3416747",
-   "t": "2026-12-23 12:00:55",
-   "title": "fireworks拉新活动"
-  },
-  {
-   "ai": {
-    "amount": "10刀",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "entrim"
-   },
-   "d": "12-23 17:53",
-   "link": "https://linux.do/t/topic/3416193",
-   "t": "2026-12-23 09:57:09",
-   "title": "entrim 绑卡送10刀"
-  },
-  {
-   "ai": {
-    "amount": "双倍额度+免费重置",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Anthropic"
-   },
-   "d": "12-23 17:54",
-   "link": "https://linux.do/t/topic/3416200",
-   "t": "2026-12-23 09:57:09",
-   "title": "Claude发双倍额度+免费重置卡了"
   }
  ]
 }
