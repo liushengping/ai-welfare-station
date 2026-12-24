@@ -319,10 +319,40 @@
    "id": "linux.do-福利羊毛板块:f7b33b77212c",
    "link": "https://linux.do/t/topic/3425190",
    "title": "Grok Bot免费试用"
+  },
+  {
+   "_age": 0.00046637131944444446,
+   "ai": {
+    "amount": "免费Teams",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 30,
+    "vendor": "OpenHands"
+   },
+   "date": "Thu, 24 Dec 2026 19:32:23 +0000",
+   "date_str": "12-25 03:32",
+   "id": "linux.do-福利羊毛板块:9053cf8779a0",
+   "link": "https://linux.do/t/topic/3425226",
+   "title": "OpenHands免费Teams"
   }
  ],
  "digest_date": "2026-12-24",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费Teams",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 30,
+    "vendor": "OpenHands"
+   },
+   "d": "12-25 03:32",
+   "link": "https://linux.do/t/topic/3425226",
+   "t": "2026-12-24 19:33:22",
+   "title": "OpenHands免费Teams"
+  },
   {
    "ai": {
     "amount": "限时免费",
@@ -1148,20 +1178,6 @@
    "link": "https://linux.do/t/topic/3416803",
    "t": "2026-12-23 12:31:18",
    "title": "免费deepseek 邮箱随便注册每天1亿额度"
-  },
-  {
-   "ai": {
-    "amount": "Pro 1周免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 20,
-    "vendor": "antinuous"
-   },
-   "d": "12-23 19:54",
-   "link": "https://linux.do/t/topic/3416754",
-   "t": "2026-12-23 12:00:55",
-   "title": "antinuous 注册送一周免费Pro"
   }
  ],
  "links": {
@@ -2318,6 +2334,7 @@
   "https://linux.do/t/topic/3425166": "1",
   "https://linux.do/t/topic/3425176": "1",
   "https://linux.do/t/topic/3425190": "1",
+  "https://linux.do/t/topic/3425226": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5477,6 +5494,7 @@
   "linux.do-福利羊毛板块:8ce991f68dff": "ChatGPT 订阅用户均可免费使用 Devin 30 天。",
   "linux.do-福利羊毛板块:8db36adb111d": "【富可敌国】中转站VelaMost双十一钜惠！佬友注册即送$2 评论ID再送$5 加群再送$2！充50送50，充100送100！支持对公",
   "linux.do-福利羊毛板块:8fa9f1639b9d": "咨询：轻量邮件客户端，本地按月单文件存储 + AI 搜索/发送",
+  "linux.do-福利羊毛板块:9053cf8779a0": "OpenHands免费Teams",
   "linux.do-福利羊毛板块:90b0ddf568fd": "海南的发票抽奖活动又开始了",
   "linux.do-福利羊毛板块:91235903a197": "【富可敌国】【抽奖中！】【TPSRouter】爽蹬一整天！6.3astra 上线 × Astra专享 0.1x｜回帖抽 10 刀 API 额度",
   "linux.do-福利羊毛板块:9163036a5373": "领取两周gorkbot 会员",

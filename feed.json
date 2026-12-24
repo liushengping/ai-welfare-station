@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费Teams",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 30,
+    "vendor": "OpenHands"
+   },
+   "d": "12-25 03:32",
+   "link": "https://linux.do/t/topic/3425226",
+   "t": "2026-12-24 19:33:22",
+   "title": "OpenHands免费Teams"
+  },
+  {
+   "ai": {
     "amount": "限时免费",
     "deadline": "2026-12-26 00:00",
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3416803",
    "t": "2026-12-23 12:31:18",
    "title": "免费deepseek 邮箱随便注册每天1亿额度"
-  },
-  {
-   "ai": {
-    "amount": "Pro 1周免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 20,
-    "vendor": "antinuous"
-   },
-   "d": "12-23 19:54",
-   "link": "https://linux.do/t/topic/3416754",
-   "t": "2026-12-23 12:00:55",
-   "title": "antinuous 注册送一周免费Pro"
   }
  ]
 }
