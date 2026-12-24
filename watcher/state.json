@@ -69,6 +69,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "$100",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "FastAI"
+   },
+   "d": "12-24 14:00",
+   "link": "https://linux.do/t/topic/3421207",
+   "t": "2026-12-24 06:06:26",
+   "title": "【FastAI·双旦年末福利】$5,000 豪华奖池来袭！最高 $100 额度大奖，次次有奖，首次十连再享 8 折！"
+  },
+  {
+   "ai": {
     "amount": "30000积分",
     "deadline": null,
     "start": null,
@@ -892,20 +906,6 @@
    "link": "https://linux.do/t/topic/3408061",
    "t": "2026-12-22 09:07:34",
    "title": "Claude圣诞福利"
-  },
-  {
-   "ai": {
-    "amount": "限时免费使用",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 90,
-    "vendor": "openai skydive"
-   },
-   "d": "12-22 16:24",
-   "link": "https://linux.do/t/topic/3407840",
-   "t": "2026-12-22 08:37:37",
-   "title": "openai skydive 限时免费使用"
   }
  ],
  "links": {
@@ -1988,6 +1988,13 @@
   "https://linux.do/t/topic/3421015": "1",
   "https://linux.do/t/topic/3421019": "1",
   "https://linux.do/t/topic/3421053": "1",
+  "https://linux.do/t/topic/3421121": "1",
+  "https://linux.do/t/topic/3421156": "1",
+  "https://linux.do/t/topic/3421162": "1",
+  "https://linux.do/t/topic/3421207": "1",
+  "https://linux.do/t/topic/3421216": "1",
+  "https://linux.do/t/topic/3421226": "1",
+  "https://linux.do/t/topic/3421235": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4247,6 +4254,7 @@
   "linux.do-最新:074cfbb93db2": "antigravity三周的额度花了2000RMB",
   "linux.do-最新:080476c67f0c": "请教下 Plus / Business 标准的 5h 与周额度大概多少？另外合并后怎么单独查 Chat 消耗？",
   "linux.do-最新:08195f88e6b9": "muse生成视频额度从每天重置变成7天了",
+  "linux.do-最新:087778df0f2e": "ChatGPT额度到了，现在图都没法生成了？",
   "linux.do-最新:0883840f5ca8": "如何疯狂消耗Gemini 20x 的 Task 额度？？？？是实在是用不完了、任务都做完了才消耗了周限的1%？？？？？",
   "linux.do-最新:08f647b53ad0": "注册WhatsApp无法发送验证码了",
   "linux.do-最新:091675e5a726": "gemini 今天突然问我要不要12月免费pro",
@@ -4385,6 +4393,7 @@
   "linux.do-最新:4267f44e8918": "Gemini 4 Carbon的消耗额度太快吧,你们的怎么样?",
   "linux.do-最新:4283fd33ab64": "薅Hubsopt羊毛,差点反被薅。",
   "linux.do-最新:442265a1ddc2": "ChatGPT Web Chat 额度居然还没有被合并",
+  "linux.do-最新:450e171a22a3": "MiniMax今天额度重置+额外赠送了一次重置吗",
   "linux.do-最新:451dab2e3789": "Claude Opus 5.6 和Sonnet 5.6 现已正式发布（web已正式上线，圣诞节享双倍额度和重置卡）",
   "linux.do-最新:457dee01ff73": "现在Gemini 还有什么优惠或者羊毛渠道吗",
   "linux.do-最新:46272944968a": "现在dot还是无限额度吗？子代理扣的不会是账号codex额度吧？",
@@ -4894,6 +4903,7 @@
   "linux.do-福利羊毛板块:2dd2044d4757": "天翼那个免费的云电脑有佬用过吗，好用吗",
   "linux.do-福利羊毛板块:2f66010774c9": "请问哪里有免费的千问大模型的 API 或者公益站呢？",
   "linux.do-福利羊毛板块:2f7f640d3264": "【LV中转】周五了，福利接着送：充值 8.8 折，10 元免费额度别漏领！周末快乐！",
+  "linux.do-福利羊毛板块:3063d135a610": "浙江联通 每月一次的抽羊毛，大部分都是1块话费",
   "linux.do-福利羊毛板块:3096a0074620": "【MoonUp API】 AZ GPT 分组 6.2 模型已同步上线, 倍率0.8x。进群回帖送 5 刀，反馈再送 3 刀",
   "linux.do-福利羊毛板块:313419c66641": "EPIC喜+1 | 假日特卖第6款免费领取《我在地府打麻将》【仅24小时】【截止至12月23日0点】",
   "linux.do-福利羊毛板块:325c6fdf2183": "华硕咕咕嘎嘎领取成功",
@@ -4995,6 +5005,7 @@
   "linux.do-福利羊毛板块:69090119e66e": "BLG夺冠，B站送大会员啦",
   "linux.do-福利羊毛板块:698b269e79ed": "[失效]Cursor + Grok Bot 可以免费白嫖一个月",
   "linux.do-福利羊毛板块:69be62d85d9e": "b站免费大会员限时领取",
+  "linux.do-福利羊毛板块:69fb6981abb1": "网易云音乐最高7天，我这显示是可以送出258天，佬们凭运气了",
   "linux.do-福利羊毛板块:6a78c4729af2": "【高级推广】Alpha Code｜Claude、GPT、Gemini三家额度通用，注册留言送5额度，有效反馈送10-20额度，深度体验送50额度",
   "linux.do-福利羊毛板块:6af76bf96c8d": "领今日最大份羊毛-虾蹬联合国全球至尊版 1000份",
   "linux.do-福利羊毛板块:6b0155a97d49": "Solare 免费领服务器",
@@ -5017,6 +5028,7 @@
   "linux.do-福利羊毛板块:759aaeeb995c": "qwen code 1.x preview + qoder auth 可以领 500 credit",
   "linux.do-福利羊毛板块:75f878905a64": "【富可敌国】PQH｜CCMAX 0注入现签 1.75x，可蒸馏、可溯源、能给管理｜Gemini 4 Hydrogen、Neon 上新｜新用户留 ID 送 $3",
   "linux.do-福利羊毛板块:762928512c48": "2G 内存免费容器 Uppcoder，不绑卡，常驻不休眠",
+  "linux.do-福利羊毛板块:77bbbc53c25a": "支付宝AI福利社领各种AI积分和会员了",
   "linux.do-福利羊毛板块:7844b65de825": "【富可敌国】【LLMlux】12/14｜GPT-6.3 Astra、MAGI-2 上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:7868924c5513": "【Vomni】分享免费抠图，无水印不限次｜上新Claude Fable 5.2、Gemini 4 Carbon｜留 ID 送人民币3.5元额度",
   "linux.do-福利羊毛板块:78a7fec258e5": "zcode周末撒福利了",
@@ -5082,6 +5094,7 @@
   "linux.do-福利羊毛板块:97098a48e111": "Keenable 每月 10 万次免费搜索 API，实测接 Muse 能用",
   "linux.do-福利羊毛板块:97336ab74e1e": "EPIC喜+1 | 假日特卖第7款免费领取《抓抓地牢》【仅24小时】【截止至12月24日0点】",
   "linux.do-福利羊毛板块:97ad6a1ca48d": "送一个 IProyal 的 ISP IP，S5 的，21 号过期了",
+  "linux.do-福利羊毛板块:98e201c63b8f": "免费板烧鸡腿堡，麦当劳随单满20送",
   "linux.do-福利羊毛板块:993e1cee0bd5": "【富可敌国】嘀嘀嘀 AI 注册就能用 Gemini Helium Neon Carbon，GPT 绘图和 Luna 免费用，新用户评论再送 ¥3",
   "linux.do-福利羊毛板块:995e31e0f4e8": "免费领取bitdefender vpn一个月",
   "linux.do-福利羊毛板块:9962fb94626a": "谷歌0元team的额度还真不少",
@@ -5164,6 +5177,7 @@
   "linux.do-福利羊毛板块:cb7cd5d40e15": "【富可敌国】【TPSRouter】庆祝 6.3astra 上线！「Astra专享」分组仅 0.1x！｜白嫖 6 刀 API 额度｜抽 3 台 4 核 8G 独立 KVM",
   "linux.do-福利羊毛板块:cc009f3b7243": "【富可敌国】Gemini 4 Argon / Carbon / Hydrogen / Neon 稳定调用，GPT / Claude / Grok 等也能用，支持企业开票，新用户评论送 ¥3",
   "linux.do-福利羊毛板块:cc42b3ce12e9": "Epic 免费游戏《碧海黑帆》豪华版",
+  "linux.do-福利羊毛板块:cc662e8eae9d": "【FastAI·双旦年末福利】$5,000 豪华奖池来袭！最高 $100 额度大奖，次次有奖，首次十连再享 8 折！",
   "linux.do-福利羊毛板块:ce476f89c735": "分享一个白嫖500MB eSIM流量的方法，而且永久有效",
   "linux.do-福利羊毛板块:cf58b06f4811": "送1000000刀为止，原 FoxCode 已焕新 RunToken，每天签到领 2～20 元，评论领10元",
   "linux.do-福利羊毛板块:cfbe49ebd3d6": "hub站免费6.1 sol",
