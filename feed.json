@@ -2,6 +2,62 @@
  "items": [
   {
    "ai": {
+    "amount": "千问办公会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "阿里"
+   },
+   "d": "12-24 23:43",
+   "link": "https://linux.do/t/topic/3424745",
+   "t": "2026-12-24 15:46:44",
+   "title": "阿里 126 元赛博鸡蛋！千问办公 28+98 会员免费领，DeepSeek V4.1 Flash 1214 版可用"
+  },
+  {
+   "ai": {
+    "amount": "FLASH模型",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "hy"
+   },
+   "d": "12-24 23:37",
+   "link": "https://linux.do/t/topic/3424703",
+   "t": "2026-12-24 15:46:44",
+   "title": "hy4.1FLASH免费了，开始薅！！！"
+  },
+  {
+   "ai": {
+    "amount": "额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "deepseek"
+   },
+   "d": "12-24 23:33",
+   "link": "https://linux.do/t/topic/3424690",
+   "t": "2026-12-24 15:46:44",
+   "title": "不知道哪里还能薅点deepseek额度"
+  },
+  {
+   "ai": {
+    "amount": "额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "muse"
+   },
+   "d": "12-24 23:41",
+   "link": "https://linux.do/t/topic/3424736",
+   "t": "2026-12-24 15:46:44",
+   "title": "muse周额度"
+  },
+  {
+   "ai": {
     "amount": "200美元额度",
     "deadline": null,
     "start": null,
@@ -783,62 +839,6 @@
    "link": "https://linux.do/t/topic/3415210",
    "t": "2026-12-23 08:27:46",
    "title": "送几个muse账号（好像要过人脸了）"
-  },
-  {
-   "ai": {
-    "amount": "100",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "OpenHands"
-   },
-   "d": "12-23 15:38",
-   "link": "https://linux.do/t/topic/3415040",
-   "t": "2026-12-23 07:43:04",
-   "title": "OpenHands $100 免费额度"
-  },
-  {
-   "ai": {
-    "amount": "周限",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "Kimi"
-   },
-   "d": "12-23 15:29",
-   "link": "https://linux.do/t/topic/3414960",
-   "t": "2026-12-23 07:43:04",
-   "title": "Kimi 即将取消老用户周限并重置一周额度"
-  },
-  {
-   "ai": {
-    "amount": "周额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Kimi"
-   },
-   "d": "12-23 14:39",
-   "link": "https://www.ithome.com/1/046/204.htm",
-   "t": "2026-12-23 06:58:46",
-   "title": "Kimi 将为所有会员重置周额度，助大家畅蹬 Kimi K3.2 Flash"
-  },
-  {
-   "ai": {
-    "amount": "Go套餐额度 ds用量统计",
-    "deadline": "2026-12-23 23:59",
-    "start": null,
-    "urgent": false,
-    "value": 20,
-    "vendor": "Command Code"
-   },
-   "d": "12-23 14:24",
-   "link": "https://linux.do/t/topic/3414422",
-   "t": "2026-12-23 06:28:29",
-   "title": "Command Code，Go套餐额度 ds用量统计（今天到期）"
   }
  ]
 }

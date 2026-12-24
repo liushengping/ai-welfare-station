@@ -223,10 +223,130 @@
    "id": "linux.do-福利羊毛板块:fd1c7333562d",
    "link": "https://linux.do/t/topic/3424269",
    "title": "ChatGPT 关联 Devin领免费送的 200 美元额度，实测可以用 Opus 5. 6 / GPT6.3-Astra /Gemini 4 Neno"
+  },
+  {
+   "_age": 0.0018633341550925928,
+   "ai": {
+    "amount": "千问办公会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "阿里"
+   },
+   "date": "Thu, 24 Dec 2026 15:43:03 +0000",
+   "date_str": "12-24 23:43",
+   "id": "linux.do-福利羊毛板块:23c8dcfc59fb",
+   "link": "https://linux.do/t/topic/3424745",
+   "title": "阿里 126 元赛博鸡蛋！千问办公 28+98 会员免费领，DeepSeek V4.1 Flash 1214 版可用"
+  },
+  {
+   "_age": 0.005938500347222222,
+   "ai": {
+    "amount": "FLASH模型",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "hy"
+   },
+   "date": "Thu, 24 Dec 2026 15:37:11 +0000",
+   "date_str": "12-24 23:37",
+   "id": "linux.do-最新:c0e0d44b9d6c",
+   "link": "https://linux.do/t/topic/3424703",
+   "title": "hy4.1FLASH免费了，开始薅！！！"
+  },
+  {
+   "_age": 0.008253315335648149,
+   "ai": {
+    "amount": "额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "deepseek"
+   },
+   "date": "Thu, 24 Dec 2026 15:33:51 +0000",
+   "date_str": "12-24 23:33",
+   "id": "linux.do-最新:fc90fa5a5ff8",
+   "link": "https://linux.do/t/topic/3424690",
+   "title": "不知道哪里还能薅点deepseek额度"
+  },
+  {
+   "_age": 0.0029060925694444446,
+   "ai": {
+    "amount": "额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "muse"
+   },
+   "date": "Thu, 24 Dec 2026 15:41:33 +0000",
+   "date_str": "12-24 23:41",
+   "id": "linux.do-最新:05ffae34038e",
+   "link": "https://linux.do/t/topic/3424736",
+   "title": "muse周额度"
   }
  ],
  "digest_date": "2026-12-24",
  "feed": [
+  {
+   "ai": {
+    "amount": "千问办公会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "阿里"
+   },
+   "d": "12-24 23:43",
+   "link": "https://linux.do/t/topic/3424745",
+   "t": "2026-12-24 15:46:44",
+   "title": "阿里 126 元赛博鸡蛋！千问办公 28+98 会员免费领，DeepSeek V4.1 Flash 1214 版可用"
+  },
+  {
+   "ai": {
+    "amount": "FLASH模型",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "hy"
+   },
+   "d": "12-24 23:37",
+   "link": "https://linux.do/t/topic/3424703",
+   "t": "2026-12-24 15:46:44",
+   "title": "hy4.1FLASH免费了，开始薅！！！"
+  },
+  {
+   "ai": {
+    "amount": "额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "deepseek"
+   },
+   "d": "12-24 23:33",
+   "link": "https://linux.do/t/topic/3424690",
+   "t": "2026-12-24 15:46:44",
+   "title": "不知道哪里还能薅点deepseek额度"
+  },
+  {
+   "ai": {
+    "amount": "额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "muse"
+   },
+   "d": "12-24 23:41",
+   "link": "https://linux.do/t/topic/3424736",
+   "t": "2026-12-24 15:46:44",
+   "title": "muse周额度"
+  },
   {
    "ai": {
     "amount": "200美元额度",
@@ -1010,62 +1130,6 @@
    "link": "https://linux.do/t/topic/3415210",
    "t": "2026-12-23 08:27:46",
    "title": "送几个muse账号（好像要过人脸了）"
-  },
-  {
-   "ai": {
-    "amount": "100",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "OpenHands"
-   },
-   "d": "12-23 15:38",
-   "link": "https://linux.do/t/topic/3415040",
-   "t": "2026-12-23 07:43:04",
-   "title": "OpenHands $100 免费额度"
-  },
-  {
-   "ai": {
-    "amount": "周限",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "Kimi"
-   },
-   "d": "12-23 15:29",
-   "link": "https://linux.do/t/topic/3414960",
-   "t": "2026-12-23 07:43:04",
-   "title": "Kimi 即将取消老用户周限并重置一周额度"
-  },
-  {
-   "ai": {
-    "amount": "周额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Kimi"
-   },
-   "d": "12-23 14:39",
-   "link": "https://www.ithome.com/1/046/204.htm",
-   "t": "2026-12-23 06:58:46",
-   "title": "Kimi 将为所有会员重置周额度，助大家畅蹬 Kimi K3.2 Flash"
-  },
-  {
-   "ai": {
-    "amount": "Go套餐额度 ds用量统计",
-    "deadline": "2026-12-23 23:59",
-    "start": null,
-    "urgent": false,
-    "value": 20,
-    "vendor": "Command Code"
-   },
-   "d": "12-23 14:24",
-   "link": "https://linux.do/t/topic/3414422",
-   "t": "2026-12-23 06:28:29",
-   "title": "Command Code，Go套餐额度 ds用量统计（今天到期）"
   }
  ],
  "links": {
@@ -2204,6 +2268,10 @@
   "https://linux.do/t/topic/3424506": "1",
   "https://linux.do/t/topic/3424555": "1",
   "https://linux.do/t/topic/3424599": "1",
+  "https://linux.do/t/topic/3424690": "1",
+  "https://linux.do/t/topic/3424703": "1",
+  "https://linux.do/t/topic/3424736": "1",
+  "https://linux.do/t/topic/3424745": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3439,6 +3507,7 @@
   "https://www.ithome.com/1/047/038.htm": "1",
   "https://www.ithome.com/1/047/067.htm": "1",
   "https://www.ithome.com/1/047/224.htm": "1",
+  "https://www.ithome.com/1/047/232.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3604,6 +3673,7 @@
   "IT之家:1fdb105e6d84": "英特尔为第 11~14 代酷睿处理器核显推送 7092 驱动，修复《永劫无间》问题",
   "IT之家:20165c87c886": "月之暗面首个 Flash 模型 Kimi K3.2 Flash 发布：百万 Tokens 上下文，针对国产芯片优化适配",
   "IT之家:202849f055b7": "Epic 喜加一：坦克射击游戏《Zi》免费领",
+  "IT之家:204bf6db2799": "三星 Galaxy S24 系列国行版手机推送 One UI 9.0 大版本：盖乐世 AI 升级，三星健康换新",
   "IT之家:205178b1040a": "开发者将破解后的索尼 PS5 当作本地 AI 服务器：利用 GPU 加速运行 27B 参数 Qwen3.8-27B 模型，速度达 20.9 token/s",
   "IT之家:20c1c927df1b": "不法分子冒名发送虚假短信谎称车辆涉气囊召回，上汽通用官方发布声明提醒车主提高警惕",
   "IT之家:20fa9ef26251": "德国国防工业缺人手，汽车行业裁员潮送来“急需人才”",
@@ -4469,6 +4539,7 @@
   "linux.do-最新:0566f07c9935": "O\\合并额度后还有没有增加额度的可能？",
   "linux.do-最新:05beacdb152d": "chatgpt免费试用一个月plus，付款失败",
   "linux.do-最新:05f7af77799e": "超算互联网deepseek 1毛得1亿token",
+  "linux.do-最新:05ffae34038e": "muse周额度",
   "linux.do-最新:06305785300a": "退订pro后付的首月免费plus 为啥没有deep research",
   "linux.do-最新:06a79437d88c": "GPT额度重置了（有个重置卡也要到期了）",
   "linux.do-最新:074a574a9dad": "Tibo送pro",
@@ -4912,6 +4983,7 @@
   "linux.do-最新:c00961abd188": "chatgpt的额度怎么兑换到codex的池子中",
   "linux.do-最新:c0362e0bfb38": "whatsapp 登录无法发送短信求解",
   "linux.do-最新:c0a62d3d29f5": "关于免费pro hydrogen 额度消耗",
+  "linux.do-最新:c0e0d44b9d6c": "hy4.1FLASH免费了，开始薅！！！",
   "linux.do-最新:c1249259bdd7": "谷歌承认因为需求过大，在黑五之前结束了黑五活动",
   "linux.do-最新:c191ce735380": "有需要数据API调用的佬吗，可以给免费额度",
   "linux.do-最新:c28c756d64d3": "Antigravity 重置了Gemini的额度",
@@ -5064,6 +5136,7 @@
   "linux.do-最新:fafde372b160": "gpt team的额度翻倍了吗？感觉很耐用",
   "linux.do-最新:fb1c1e85c841": "ChatGPT额度合并网页端和手机端是分开的吗🤔",
   "linux.do-最新:fb9593863353": "谷歌员工回应白嫖Gemini Ultra事件",
+  "linux.do-最新:fc90fa5a5ff8": "不知道哪里还能薅点deepseek额度",
   "linux.do-最新:fd55264c2b27": "Mistral的反代消耗的是“Included API usage”了，即使创建的是Vibe API，也无法使用“Included Vibe usage”额度，后者只能在Vibe CLI/Desktop中使用",
   "linux.do-最新:fd6fe1364333": "各位佬友们，有无量大，性价比高的ds的token plan平台推荐？",
   "linux.do-最新:fdaefe98e8d7": "谷歌邮箱收到12个月免费学生计划，要不要点。",
@@ -5137,6 +5210,7 @@
   "linux.do-福利羊毛板块:20b859d5724b": "200$ Devin 额度｜连 ChatGPT 就送，免绑卡，1月3日截止！",
   "linux.do-福利羊毛板块:222b737ec9f5": "[求助] 现在 GPT Plus 0元试用怎么开通领取",
   "linux.do-福利羊毛板块:238dda6e3e8a": "（无了）抽个奖吧！claude访客通行证可免费使用一周",
+  "linux.do-福利羊毛板块:23c8dcfc59fb": "阿里 126 元赛博鸡蛋！千问办公 28+98 会员免费领，DeepSeek V4.1 Flash 1214 版可用",
   "linux.do-福利羊毛板块:24ed692783e9": "速薅，gpt team 送 500刀积分(Codex可用)",
   "linux.do-福利羊毛板块:25208516f91c": "免费接码一次 muse实测可用（附提示词）",
   "linux.do-福利羊毛板块:25331e4476ea": "AMD免费领10美元，可以完成任务获取更多的积分",
