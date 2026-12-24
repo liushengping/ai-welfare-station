@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "＄5 GPT6.3：0.16x Seedance2.6系列：0.3元/秒 HappyWan：0.2元/秒",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Xoras AI"
+   },
+   "d": "12-24 16:03",
+   "link": "https://linux.do/t/topic/3422024",
+   "t": "2026-12-24 08:08:19",
+   "title": "【富可敌国】Xoras AI活动持续中丨注册就送＄5！丨GPT6.3：0.16x丨Seedance2.6系列现已上线：0.3元/秒丨HappyWan：0.2元/秒"
+  },
+  {
+   "ai": {
     "amount": "10美元",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3411027",
    "t": "2026-12-22 17:48:49",
    "title": "Keenable 每月 10 万次免费搜索 API，实测接 Muse 能用"
-  },
-  {
-   "ai": {
-    "amount": "10万次/月",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Keenable"
-   },
-   "d": "12-23 01:03",
-   "link": "https://linux.do/t/topic/3410913",
-   "t": "2026-12-22 17:05:51",
-   "title": "分享一个每月 10 万次免费的搜索 API：Keenable，免绑卡，实测能通！"
   }
  ]
 }

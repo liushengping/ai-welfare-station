@@ -143,10 +143,40 @@
    "id": "linux.do-福利羊毛板块:70d1dd57da55",
    "link": "https://linux.do/t/topic/3421901",
    "title": "【快跑 AI】Claude 5.6 系列模型 上线啦！！！注册送10$"
+  },
+  {
+   "_age": 0.0029330516319444446,
+   "ai": {
+    "amount": "＄5 GPT6.3：0.16x Seedance2.6系列：0.3元/秒 HappyWan：0.2元/秒",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Xoras AI"
+   },
+   "date": "Thu, 24 Dec 2026 08:03:09 +0000",
+   "date_str": "12-24 16:03",
+   "id": "linux.do-福利羊毛板块:92ba1086b1fc",
+   "link": "https://linux.do/t/topic/3422024",
+   "title": "【富可敌国】Xoras AI活动持续中丨注册就送＄5！丨GPT6.3：0.16x丨Seedance2.6系列现已上线：0.3元/秒丨HappyWan：0.2元/秒"
   }
  ],
  "digest_date": "2026-12-24",
  "feed": [
+  {
+   "ai": {
+    "amount": "＄5 GPT6.3：0.16x Seedance2.6系列：0.3元/秒 HappyWan：0.2元/秒",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Xoras AI"
+   },
+   "d": "12-24 16:03",
+   "link": "https://linux.do/t/topic/3422024",
+   "t": "2026-12-24 08:08:19",
+   "title": "【富可敌国】Xoras AI活动持续中丨注册就送＄5！丨GPT6.3：0.16x丨Seedance2.6系列现已上线：0.3元/秒丨HappyWan：0.2元/秒"
+  },
   {
    "ai": {
     "amount": "10美元",
@@ -972,20 +1002,6 @@
    "link": "https://linux.do/t/topic/3411027",
    "t": "2026-12-22 17:48:49",
    "title": "Keenable 每月 10 万次免费搜索 API，实测接 Muse 能用"
-  },
-  {
-   "ai": {
-    "amount": "10万次/月",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Keenable"
-   },
-   "d": "12-23 01:03",
-   "link": "https://linux.do/t/topic/3410913",
-   "t": "2026-12-22 17:05:51",
-   "title": "分享一个每月 10 万次免费的搜索 API：Keenable，免绑卡，实测能通！"
   }
  ],
  "links": {
@@ -2100,6 +2116,7 @@
   "https://linux.do/t/topic/3421830": "1",
   "https://linux.do/t/topic/3421846": "1",
   "https://linux.do/t/topic/3421901": "1",
+  "https://linux.do/t/topic/3422024": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5215,6 +5232,7 @@
   "linux.do-福利羊毛板块:91a2f36f1d67": "智谱7天GLM coding Plan的体验卡，感兴趣可以领取一下哦",
   "linux.do-福利羊毛板块:91c6442531eb": "Kiro又要送积分了？",
   "linux.do-福利羊毛板块:91f157db22ac": "Cline快到期了 免费分享 已上hub deepseek-v4.1-flash-1017",
+  "linux.do-福利羊毛板块:92ba1086b1fc": "【富可敌国】Xoras AI活动持续中丨注册就送＄5！丨GPT6.3：0.16x丨Seedance2.6系列现已上线：0.3元/秒丨HappyWan：0.2元/秒",
   "linux.do-福利羊毛板块:9339553443b7": "中国移动的话费羊毛",
   "linux.do-福利羊毛板块:934f9d7cdabe": "【抽奖送att】",
   "linux.do-福利羊毛板块:94b4c77c452c": "【富可敌国】飓星API 此帖认错+赔偿，遇到问题绝不推诿。5000元差价补偿+500亿0.01倍率gpt补偿。只求诚信经营，长期发展；欢迎所有用户的监督，也欢迎诚信优质的供应商入驻；顶帖送5刀，欢迎大家来体验",
