@@ -127,10 +127,40 @@
    "id": "linux.do-福利羊毛板块:6c25bafc58b2",
    "link": "https://linux.do/t/topic/3421846",
    "title": "Workbuddy 接入 HY 4.1 Flash免费到 1 月底。"
+  },
+  {
+   "_age": 0.005220228622685185,
+   "ai": {
+    "amount": "10美元",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Claude"
+   },
+   "date": "Thu, 24 Dec 2026 07:45:14 +0000",
+   "date_str": "12-24 15:45",
+   "id": "linux.do-福利羊毛板块:70d1dd57da55",
+   "link": "https://linux.do/t/topic/3421901",
+   "title": "【快跑 AI】Claude 5.6 系列模型 上线啦！！！注册送10$"
   }
  ],
  "digest_date": "2026-12-24",
  "feed": [
+  {
+   "ai": {
+    "amount": "10美元",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Claude"
+   },
+   "d": "12-24 15:45",
+   "link": "https://linux.do/t/topic/3421901",
+   "t": "2026-12-24 07:53:19",
+   "title": "【快跑 AI】Claude 5.6 系列模型 上线啦！！！注册送10$"
+  },
   {
    "ai": {
     "amount": "200$",
@@ -956,20 +986,6 @@
    "link": "https://linux.do/t/topic/3410913",
    "t": "2026-12-22 17:05:51",
    "title": "分享一个每月 10 万次免费的搜索 API：Keenable，免绑卡，实测能通！"
-  },
-  {
-   "ai": {
-    "amount": "免费一个月Plus会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "ChatGPT"
-   },
-   "d": "12-23 00:21",
-   "link": "https://linux.do/t/topic/3410782",
-   "t": "2026-12-22 16:35:16",
-   "title": "救助geeksforgeeks联合chapgpt看90分钟直播领的免费一个月plus付款未或批准"
   }
  ],
  "links": {
@@ -2083,6 +2099,7 @@
   "https://linux.do/t/topic/3421806": "1",
   "https://linux.do/t/topic/3421830": "1",
   "https://linux.do/t/topic/3421846": "1",
+  "https://linux.do/t/topic/3421901": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5128,6 +5145,7 @@
   "linux.do-福利羊毛板块:6d9194fa10f1": "【快跑AI】 Qwen Audio 系列多款音频模型 72 折 已上线 注册送10$",
   "linux.do-福利羊毛板块:6f622b635276": "【已无】某付费站前两天送的10.88亿dsh，还一个小时过期了",
   "linux.do-福利羊毛板块:70172dfd0ad8": "【富可敌国】回帖送 1,000 万 Token（晒实测图再送 5,000 万）：国产大厂直供 128K+ 实测前缀保留 99.98%，防吞缓存",
+  "linux.do-福利羊毛板块:70d1dd57da55": "【快跑 AI】Claude 5.6 系列模型 上线啦！！！注册送10$",
   "linux.do-福利羊毛板块:7120260fb7be": "免费的grok bot",
   "linux.do-福利羊毛板块:71384bfe4eba": "中啦！招行卡年底活动底价抢拍成功~",
   "linux.do-福利羊毛板块:71b8a508f47f": "送两条 ISP，美国的，需要的私聊我就行～",

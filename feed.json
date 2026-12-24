@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "10美元",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Claude"
+   },
+   "d": "12-24 15:45",
+   "link": "https://linux.do/t/topic/3421901",
+   "t": "2026-12-24 07:53:19",
+   "title": "【快跑 AI】Claude 5.6 系列模型 上线啦！！！注册送10$"
+  },
+  {
+   "ai": {
     "amount": "200$",
     "deadline": "2026-01-03 23:59",
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3410913",
    "t": "2026-12-22 17:05:51",
    "title": "分享一个每月 10 万次免费的搜索 API：Keenable，免绑卡，实测能通！"
-  },
-  {
-   "ai": {
-    "amount": "免费一个月Plus会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "ChatGPT"
-   },
-   "d": "12-23 00:21",
-   "link": "https://linux.do/t/topic/3410782",
-   "t": "2026-12-22 16:35:16",
-   "title": "救助geeksforgeeks联合chapgpt看90分钟直播领的免费一个月plus付款未或批准"
   }
  ]
 }
