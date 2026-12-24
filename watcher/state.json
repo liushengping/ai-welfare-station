@@ -117,6 +117,48 @@
  "feed": [
   {
    "ai": {
+    "amount": "额度翻倍",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 90,
+    "vendor": "claude"
+   },
+   "d": "12-24 15:20",
+   "link": "https://linux.do/t/topic/3421732",
+   "t": "2026-12-24 07:23:29",
+   "title": "claude这额度翻倍也太爽了吧，反观gpt的pro200两天就用完了"
+  },
+  {
+   "ai": {
+    "amount": "会员",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "千问办公"
+   },
+   "d": "12-24 15:17",
+   "link": "https://linux.do/t/topic/3421723",
+   "t": "2026-12-24 07:23:29",
+   "title": "千问办公的羊毛，送会员还能抽咖啡"
+  },
+  {
+   "ai": {
+    "amount": "免费使用",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 70,
+    "vendor": "哈基米Pro"
+   },
+   "d": "12-24 15:12",
+   "link": "https://linux.do/t/topic/3421696",
+   "t": "2026-12-24 07:23:29",
+   "title": "新人，学生免费薅的哈基米Pro用不了反重力有什么邪修能蹬到NEON吗"
+  },
+  {
+   "ai": {
     "amount": "DeepSeek token",
     "deadline": null,
     "start": null,
@@ -912,48 +954,6 @@
    "link": "https://linux.do/t/topic/3410345",
    "t": "2026-12-22 15:06:46",
    "title": "Google Gemini 客户端的额度是真多"
-  },
-  {
-   "ai": {
-    "amount": "免费畅享12个月",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "Google"
-   },
-   "d": "12-22 22:44",
-   "link": "https://linux.do/t/topic/3410262",
-   "t": "2026-12-22 14:52:06",
-   "title": "有谁收到 Gemini免费畅享12个月 邮件么？"
-  },
-  {
-   "ai": {
-    "amount": "免费一个月",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Grok"
-   },
-   "d": "12-22 21:26",
-   "link": "https://linux.do/t/topic/3409807",
-   "t": "2026-12-22 13:39:16",
-   "title": "grok新人免费一个月活动（存疑）"
-  },
-  {
-   "ai": {
-    "amount": "月卡",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "Echobox"
-   },
-   "d": "12-22 20:48",
-   "link": "https://linux.do/t/topic/3409567",
-   "t": "2026-12-22 13:09:27",
-   "title": "送Echobox月卡，苹果商店兑换"
   }
  ],
  "links": {
@@ -2056,6 +2056,12 @@
   "https://linux.do/t/topic/3421595": "1",
   "https://linux.do/t/topic/3421598": "1",
   "https://linux.do/t/topic/3421616": "1",
+  "https://linux.do/t/topic/3421638": "1",
+  "https://linux.do/t/topic/3421639": "1",
+  "https://linux.do/t/topic/3421664": "1",
+  "https://linux.do/t/topic/3421696": "1",
+  "https://linux.do/t/topic/3421723": "1",
+  "https://linux.do/t/topic/3421732": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4331,6 +4337,7 @@
   "linux.do-最新:0efef1f8b2ef": "看见羊毛，我要忍住",
   "linux.do-最新:0f6ba47bbd47": "【开源分享】给佬推荐我平时在mac上用的全免费4MB多的typeless ai语音输入法工具-Tarobird Voice-清语。",
   "linux.do-最新:108cca6669f3": "佬们，咨询一下有没有免费的Windows和macOS应用发布签名的渠道？",
+  "linux.do-最新:10bced823d50": "claude这额度翻倍也太爽了吧，反观gpt的pro200两天就用完了",
   "linux.do-最新:11232f70fb8a": "GPT是不是又砍额度了?pro200只有 864.50了",
   "linux.do-最新:1170ff2392af": "DOT信息推送没翻墙手机疑问",
   "linux.do-最新:11a379fa7b04": "办万事达借记卡小羊毛",
@@ -4618,6 +4625,7 @@
   "linux.do-最新:90477a0f81ef": "智谱送鸡蛋了",
   "linux.do-最新:90588eef08aa": "圣诞活动demo！",
   "linux.do-最新:90687cd630fb": "内塔尼亚胡下台后，号召民众反对新政府，反对游行演变为暴力活动",
+  "linux.do-最新:90f72010c80e": "GPT的重置卡额度是有毒的吧",
   "linux.do-最新:919ce3f75369": "OpenAI Codex 负责人宣布将重置用量额度",
   "linux.do-最新:92735762d3a7": "腾讯服务器拼团，我已开团拼团成功送3个月时长",
   "linux.do-最新:92f718846a26": "羊毛没了吗～我的羊毛token啊～ 啊啊啊 求",
@@ -4690,17 +4698,20 @@
   "linux.do-最新:afbee150a6d8": "智谱的coding plan免费送【7天体验卡】",
   "linux.do-最新:b00212401644": "ChatGPT 额度全量合并了吗？",
   "linux.do-最新:b014efd956f5": "有没有免费的DS 1214可以白嫖，推荐几个呗，各位大帅",
+  "linux.do-最新:b09f677c0c86": "kimicode免费账号无法执行base命令",
   "linux.do-最新:b0f699a26708": "plus 5 小时额度砍成啥样了，3 倍取消了吗",
   "linux.do-最新:b1969e21e0a0": "gpt team周额度最新测试是100刀左右一周，纯用6.3astra",
   "linux.do-最新:b1d87ddbb728": "日区学生pro推送agent了",
   "linux.do-最新:b211130c098c": "Helium在十项全能限时测试差点斩杀Neon？",
   "linux.do-最新:b21a6926371e": "Gemini team standard额度问题【解决方案奖励100LDC】",
+  "linux.do-最新:b2874a84ab63": "新人，学生免费薅的哈基米Pro用不了反重力有什么邪修能蹬到NEON吗",
   "linux.do-最新:b326798c86c0": "谷歌账号异常活动需要恢复",
   "linux.do-最新:b342b9d3c98a": "freefall就是个垃圾，不接受反驳。",
   "linux.do-最新:b362af3f36cc": "怎么确定自己claude是否会封 一个免费的用到现在还正常 是不是冲pro就很大概率被封？（普通梯子环境）",
   "linux.do-最新:b402283833ac": "【开源推广】Pymss Studio：免费开源、跨平台的本地 AI 音乐分轨与混音工具",
   "linux.do-最新:b46ecf542d77": "GPT圣诞活动 Team 席位买1送1 真的划算吗？",
   "linux.do-最新:b4b767796b39": "GPT合并额度生图是不是出bug了",
+  "linux.do-最新:b53e325d56e8": "谷歌team彻底结束了？有额度但显示达到上限",
   "linux.do-最新:b5711baa72a3": "claude setup-token登录也可以看到限额了",
   "linux.do-最新:b5b29b5141b9": "现在个人用的token订阅, api管理啥的, 是不是magpie最好了",
   "linux.do-最新:b6b90d6f46ee": "不懂就问，sub2api,你们绑定pro100的额度是多少啊？",
@@ -5226,6 +5237,7 @@
   "linux.do-福利羊毛板块:b7ebe5ef9d90": "【富可敌国】CUN.AI 【限量200份｜首充低至3.55折】实充 $119 拿下 GPT‑6 / Claude Fable 5.1 的 $335 额度！新用户注册就送5.8刀！内附300张兑换码",
   "linux.do-福利羊毛板块:b853562a330f": "炸崩了 GPT开源项目免费送6个月200刀Pro，真申请下来了",
   "linux.do-福利羊毛板块:b86ccfe5dd8d": "cloudflare支持部署更大的 Worker——免费和付费方案均支持高达 64 MiB 的容量。",
+  "linux.do-福利羊毛板块:b97260dff4b0": "千问办公的羊毛，送会员还能抽咖啡",
   "linux.do-福利羊毛板块:b998ffb121fc": "昨夜用了大佬的喵萌邮箱，有感而发，于是连夜搓了一个邮局，用自建邮箱搓了几个muse,抽五个送了，可以长久持有，非日抛号，咋没人评论呢",
   "linux.do-福利羊毛板块:bad7a92192b3": "跟风送几个muse号",
   "linux.do-福利羊毛板块:bdd2aa84a226": "请问现在还有免费薅gemini ultra的方法么",

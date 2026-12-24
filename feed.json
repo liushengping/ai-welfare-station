@@ -2,6 +2,48 @@
  "items": [
   {
    "ai": {
+    "amount": "额度翻倍",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 90,
+    "vendor": "claude"
+   },
+   "d": "12-24 15:20",
+   "link": "https://linux.do/t/topic/3421732",
+   "t": "2026-12-24 07:23:29",
+   "title": "claude这额度翻倍也太爽了吧，反观gpt的pro200两天就用完了"
+  },
+  {
+   "ai": {
+    "amount": "会员",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "千问办公"
+   },
+   "d": "12-24 15:17",
+   "link": "https://linux.do/t/topic/3421723",
+   "t": "2026-12-24 07:23:29",
+   "title": "千问办公的羊毛，送会员还能抽咖啡"
+  },
+  {
+   "ai": {
+    "amount": "免费使用",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 70,
+    "vendor": "哈基米Pro"
+   },
+   "d": "12-24 15:12",
+   "link": "https://linux.do/t/topic/3421696",
+   "t": "2026-12-24 07:23:29",
+   "title": "新人，学生免费薅的哈基米Pro用不了反重力有什么邪修能蹬到NEON吗"
+  },
+  {
+   "ai": {
     "amount": "DeepSeek token",
     "deadline": null,
     "start": null,
@@ -797,48 +839,6 @@
    "link": "https://linux.do/t/topic/3410345",
    "t": "2026-12-22 15:06:46",
    "title": "Google Gemini 客户端的额度是真多"
-  },
-  {
-   "ai": {
-    "amount": "免费畅享12个月",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "Google"
-   },
-   "d": "12-22 22:44",
-   "link": "https://linux.do/t/topic/3410262",
-   "t": "2026-12-22 14:52:06",
-   "title": "有谁收到 Gemini免费畅享12个月 邮件么？"
-  },
-  {
-   "ai": {
-    "amount": "免费一个月",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Grok"
-   },
-   "d": "12-22 21:26",
-   "link": "https://linux.do/t/topic/3409807",
-   "t": "2026-12-22 13:39:16",
-   "title": "grok新人免费一个月活动（存疑）"
-  },
-  {
-   "ai": {
-    "amount": "月卡",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "Echobox"
-   },
-   "d": "12-22 20:48",
-   "link": "https://linux.do/t/topic/3409567",
-   "t": "2026-12-22 13:09:27",
-   "title": "送Echobox月卡，苹果商店兑换"
   }
  ]
 }
