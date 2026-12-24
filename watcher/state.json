@@ -191,10 +191,40 @@
    "id": "linux.do-最新:d24fdb4b0c7e",
    "link": "https://linux.do/t/topic/3424081",
    "title": "双倍额度的opus5.6真是蹬爽了、、"
+  },
+  {
+   "_age": 0.004339226400462963,
+   "ai": {
+    "amount": "$100额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "OpenHands"
+   },
+   "date": "Thu, 24 Dec 2026 13:55:10 +0000",
+   "date_str": "12-24 21:55",
+   "id": "linux.do-福利羊毛板块:d2e03db668fb",
+   "link": "https://linux.do/t/topic/3424182",
+   "title": "OpenHands 申请领 $100 额度，实测能用 6.3a、opus5.6"
   }
  ],
  "digest_date": "2026-12-24",
  "feed": [
+  {
+   "ai": {
+    "amount": "$100额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "OpenHands"
+   },
+   "d": "12-24 21:55",
+   "link": "https://linux.do/t/topic/3424182",
+   "t": "2026-12-24 14:02:41",
+   "title": "OpenHands 申请领 $100 额度，实测能用 6.3a、opus5.6"
+  },
   {
    "ai": {
     "amount": "双倍额度",
@@ -1020,20 +1050,6 @@
    "link": "https://linux.do/t/topic/3414352",
    "t": "2026-12-23 06:28:29",
    "title": "Muse 15个需要过人机验证的，送15个"
-  },
-  {
-   "ai": {
-    "amount": "GPT Plus会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 30,
-    "vendor": "OpenAI"
-   },
-   "d": "12-23 13:24",
-   "link": "https://linux.do/t/topic/3414002",
-   "t": "2026-12-23 05:29:37",
-   "title": "下了张u卡，顺手拿了免费的gpt plus"
   }
  ],
  "links": {
@@ -2164,6 +2180,7 @@
   "https://linux.do/t/topic/3423979": "1",
   "https://linux.do/t/topic/3424041": "1",
   "https://linux.do/t/topic/3424081": "1",
+  "https://linux.do/t/topic/3424182": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5407,6 +5424,7 @@
   "linux.do-福利羊毛板块:d21816e6de91": "【富可敌国】CUN.AI L站账号注册的登录每天领 $0.50，会员并发升级，首充再送 50%，首充 $66 拿下 GPT，Claude 套餐，累计 $200 额度 | 低至3.3折！内附300张兑换码！",
   "linux.do-福利羊毛板块:d22472ab13c2": "localhost.cc 加入PSL的免费二级域名",
   "linux.do-福利羊毛板块:d2acd1be33b5": "支付宝国模token 1000Credit 额度",
+  "linux.do-福利羊毛板块:d2e03db668fb": "OpenHands 申请领 $100 额度，实测能用 6.3a、opus5.6",
   "linux.do-福利羊毛板块:d38fe2399213": "免费ds10.17（11.15 16：）网站半宕机",
   "linux.do-福利羊毛板块:d3daadc826db": "【富可敌国】【LLMlux】12/19｜Gemini Helium、GPT-5.2 Codex 等上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:d567ce0d16e3": "腾讯羊毛，1小时左右100元，18号结束",

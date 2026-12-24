@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "$100额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "OpenHands"
+   },
+   "d": "12-24 21:55",
+   "link": "https://linux.do/t/topic/3424182",
+   "t": "2026-12-24 14:02:41",
+   "title": "OpenHands 申请领 $100 额度，实测能用 6.3a、opus5.6"
+  },
+  {
+   "ai": {
     "amount": "双倍额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3414352",
    "t": "2026-12-23 06:28:29",
    "title": "Muse 15个需要过人机验证的，送15个"
-  },
-  {
-   "ai": {
-    "amount": "GPT Plus会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 30,
-    "vendor": "OpenAI"
-   },
-   "d": "12-23 13:24",
-   "link": "https://linux.do/t/topic/3414002",
-   "t": "2026-12-23 05:29:37",
-   "title": "下了张u卡，顺手拿了免费的gpt plus"
   }
  ]
 }
