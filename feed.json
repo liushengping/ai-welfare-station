@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "200美金额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "devin"
+   },
+   "d": "12-24 14:45",
+   "link": "https://linux.do/t/topic/3421504",
+   "t": "2026-12-24 06:51:57",
+   "title": "devin只要有gpt会员就可以领200美金的额度"
+  },
+  {
+   "ai": {
+    "amount": "3天免费",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "wb国际版"
+   },
+   "d": "12-24 14:36",
+   "link": "https://linux.do/t/topic/3421455",
+   "t": "2026-12-24 06:51:57",
+   "title": "wb国际版k3.2f免费三天，雷速蹬"
+  },
+  {
+   "ai": {
     "amount": "免费使用",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3408781",
    "t": "2026-12-22 10:37:21",
    "title": "免费Grok Premium会员一个月"
-  },
-  {
-   "ai": {
-    "amount": "免费额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 20,
-    "vendor": "linux.do"
-   },
-   "d": "12-22 18:03",
-   "link": "https://linux.do/t/topic/3408625",
-   "t": "2026-12-22 10:07:44",
-   "title": "有需要数据API调用的佬吗，可以给免费额度"
-  },
-  {
-   "ai": {
-    "amount": "grok bot",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "linux.do"
-   },
-   "d": "12-22 17:51",
-   "link": "https://linux.do/t/topic/3408534",
-   "t": "2026-12-22 10:07:44",
-   "title": "免费的grok bot"
   }
  ]
 }

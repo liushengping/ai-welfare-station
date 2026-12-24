@@ -79,10 +79,54 @@
    "id": "linux.do-最新:7f981d76af1a",
    "link": "https://linux.do/t/topic/3421438",
    "title": "Workbuddy 国内/海外 版本都已上线 Hy4.1 Flash （免费使用）"
+  },
+  {
+   "_age": 0.0040585325462962965,
+   "ai": {
+    "amount": "200美金额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "devin"
+   },
+   "date": "Thu, 24 Dec 2026 06:45:08 +0000",
+   "date_str": "12-24 14:45",
+   "id": "linux.do-最新:35409329d7e5",
+   "link": "https://linux.do/t/topic/3421504",
+   "title": "devin只要有gpt会员就可以领200美金的额度"
   }
  ],
  "digest_date": "2026-12-24",
  "feed": [
+  {
+   "ai": {
+    "amount": "200美金额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "devin"
+   },
+   "d": "12-24 14:45",
+   "link": "https://linux.do/t/topic/3421504",
+   "t": "2026-12-24 06:51:57",
+   "title": "devin只要有gpt会员就可以领200美金的额度"
+  },
+  {
+   "ai": {
+    "amount": "3天免费",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "wb国际版"
+   },
+   "d": "12-24 14:36",
+   "link": "https://linux.do/t/topic/3421455",
+   "t": "2026-12-24 06:51:57",
+   "title": "wb国际版k3.2f免费三天，雷速蹬"
+  },
   {
    "ai": {
     "amount": "免费使用",
@@ -894,34 +938,6 @@
    "link": "https://linux.do/t/topic/3408781",
    "t": "2026-12-22 10:37:21",
    "title": "免费Grok Premium会员一个月"
-  },
-  {
-   "ai": {
-    "amount": "免费额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 20,
-    "vendor": "linux.do"
-   },
-   "d": "12-22 18:03",
-   "link": "https://linux.do/t/topic/3408625",
-   "t": "2026-12-22 10:07:44",
-   "title": "有需要数据API调用的佬吗，可以给免费额度"
-  },
-  {
-   "ai": {
-    "amount": "grok bot",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "linux.do"
-   },
-   "d": "12-22 17:51",
-   "link": "https://linux.do/t/topic/3408534",
-   "t": "2026-12-22 10:07:44",
-   "title": "免费的grok bot"
   }
  ],
  "links": {
@@ -2016,6 +2032,9 @@
   "https://linux.do/t/topic/3421335": "1",
   "https://linux.do/t/topic/3421341": "1",
   "https://linux.do/t/topic/3421438": "1",
+  "https://linux.do/t/topic/3421455": "1",
+  "https://linux.do/t/topic/3421484": "1",
+  "https://linux.do/t/topic/3421504": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4383,6 +4402,7 @@
   "linux.do-最新:32ca268c4f71": "类似于今天的ultra羊毛bug，佬们这种大薅羊的处罚是什么呀",
   "linux.do-最新:34cffa805b36": "Gemini 20x 前三个月100刀的活动还在嘛？？？",
   "linux.do-最新:35181fb97c99": "最新美股可投资额度 20261217",
+  "linux.do-最新:35409329d7e5": "devin只要有gpt会员就可以领200美金的额度",
   "linux.do-最新:35632d3ba71e": "etherfi圣诞活动开始，记录一次注册流程",
   "linux.do-最新:357e9af637a8": "佬哥们你们国内安卓机在Google play上下载的APP信息推送实时精准吗？",
   "linux.do-最新:359f3616b6f6": "这个额度感觉我这24X才刚好够用",
@@ -4519,6 +4539,7 @@
   "linux.do-最新:763fc8b95beb": "claude额度真的是双倍额度吗？感觉pro额度和GPT的5X差不多了",
   "linux.do-最新:7642006949d8": "之前那个northwest的免费com域名终于弄下来了",
   "linux.do-最新:76ad903eb061": "6.2 Astra发布了，会重置额度吗",
+  "linux.do-最新:76f9242f6bb6": "Muse被盗与找回经过-警惕Cue的free手机接码",
   "linux.do-最新:7705b34f0800": "Gemini team 5x额度问题",
   "linux.do-最新:7726409c9621": "gpt的额度苦苦自己掉",
   "linux.do-最新:77e3ae2af0f9": "Claude pro周额度有15~19个5h额度，感觉不太合理",
@@ -4965,6 +4986,7 @@
   "linux.do-福利羊毛板块:43de3435b62b": "gorkbot可以免费使用了？？",
   "linux.do-福利羊毛板块:440f1f0e2dab": "【富可敌国】【LLMlux】11/29｜Gemini 4 Neon、Gemini 3.8 Flash等上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:4440a04cd269": "【富可敌国】再抽 100 台服务器！回帖送 30 刀试用套餐，上回漏选「抽奖」，差点被老板一键蒸馏｜GLM、Kimi、DS、Claude 上新，DS 低至 0.35 倍率，长上下文不加价！",
+  "linux.do-福利羊毛板块:4538318ff1a0": "wb国际版k3.2f免费三天，雷速蹬",
   "linux.do-福利羊毛板块:462c12af6edc": "免费发放100000张！苏州NFC交通卡可领5折叠加券",
   "linux.do-福利羊毛板块:4660312e2e7d": "entrim 绑卡送10刀",
   "linux.do-福利羊毛板块:471ca3630fbd": "亚美尼亚 税号 非居民 可邮件 免费申请",
