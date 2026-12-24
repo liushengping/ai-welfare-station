@@ -111,10 +111,68 @@
    "id": "linux.do-福利羊毛板块:2d6c2551d460",
    "link": "https://linux.do/t/topic/3421598",
    "title": "dl.new 送羊毛了 每周1000万 DeepSeek token，免绑卡 GitHub 登录即可"
+  },
+  {
+   "_age": 0.0005063789814814814,
+   "ai": {
+    "amount": "HY 4.1 Flash免费",
+    "deadline": "2027-01-31 23:59",
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Workbuddy"
+   },
+   "date": "Thu, 24 Dec 2026 07:36:49 +0000",
+   "date_str": "12-24 15:36",
+   "id": "linux.do-福利羊毛板块:6c25bafc58b2",
+   "link": "https://linux.do/t/topic/3421846",
+   "title": "Workbuddy 接入 HY 4.1 Flash免费到 1 月底。"
   }
  ],
  "digest_date": "2026-12-24",
  "feed": [
+  {
+   "ai": {
+    "amount": "200$",
+    "deadline": "2026-01-03 23:59",
+    "start": null,
+    "urgent": true,
+    "value": 90,
+    "vendor": "Devin"
+   },
+   "d": "12-24 15:31",
+   "link": "https://linux.do/t/topic/3421806",
+   "t": "2026-12-24 07:38:41",
+   "title": "200$ Devin 额度｜连 ChatGPT 就送，免绑卡，1月3日截止！"
+  },
+  {
+   "ai": {
+    "amount": "100刀",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 85,
+    "vendor": "OpenHands"
+   },
+   "d": "12-24 15:22",
+   "link": "https://linux.do/t/topic/3421743",
+   "t": "2026-12-24 07:38:41",
+   "title": "OpenHands中opus5.6是满智商吗？送100刀"
+  },
+  {
+   "ai": {
+    "amount": "HY 4.1 Flash免费",
+    "deadline": "2027-01-31 23:59",
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Workbuddy"
+   },
+   "d": "12-24 15:36",
+   "link": "https://linux.do/t/topic/3421846",
+   "t": "2026-12-24 07:38:41",
+   "title": "Workbuddy 接入 HY 4.1 Flash免费到 1 月底。"
+  },
   {
    "ai": {
     "amount": "额度翻倍",
@@ -912,48 +970,6 @@
    "link": "https://linux.do/t/topic/3410782",
    "t": "2026-12-22 16:35:16",
    "title": "救助geeksforgeeks联合chapgpt看90分钟直播领的免费一个月plus付款未或批准"
-  },
-  {
-   "ai": {
-    "amount": "1年GPT Team",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Hubspot"
-   },
-   "d": "12-23 00:17",
-   "link": "https://linux.do/t/topic/3410768",
-   "t": "2026-12-22 16:20:48",
-   "title": "Hubspot主动退款，相当于白嫖一年GPT team"
-  },
-  {
-   "ai": {
-    "amount": "Gemini Team",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "Google"
-   },
-   "d": "12-23 00:11",
-   "link": "https://linux.do/t/topic/3410743",
-   "t": "2026-12-22 16:20:48",
-   "title": "薅gemini team羊毛的佬，有收到google payments邮件吗？【需要采取行动：请登录您的账号并采取行动】"
-  },
-  {
-   "ai": {
-    "amount": "额度很多",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "Google"
-   },
-   "d": "12-22 23:00",
-   "link": "https://linux.do/t/topic/3410345",
-   "t": "2026-12-22 15:06:46",
-   "title": "Google Gemini 客户端的额度是真多"
   }
  ],
  "links": {
@@ -2062,6 +2078,11 @@
   "https://linux.do/t/topic/3421696": "1",
   "https://linux.do/t/topic/3421723": "1",
   "https://linux.do/t/topic/3421732": "1",
+  "https://linux.do/t/topic/3421743": "1",
+  "https://linux.do/t/topic/3421762": "1",
+  "https://linux.do/t/topic/3421806": "1",
+  "https://linux.do/t/topic/3421830": "1",
+  "https://linux.do/t/topic/3421846": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4463,6 +4484,7 @@
   "linux.do-最新:4231c248ac1b": "合并额度后太糟心了......plus还值得吗？",
   "linux.do-最新:4267f44e8918": "Gemini 4 Carbon的消耗额度太快吧,你们的怎么样?",
   "linux.do-最新:4283fd33ab64": "薅Hubsopt羊毛,差点反被薅。",
+  "linux.do-最新:4309c73f10dd": "OpenHands中opus5.6是满智商吗？送100刀",
   "linux.do-最新:442265a1ddc2": "ChatGPT Web Chat 额度居然还没有被合并",
   "linux.do-最新:450e171a22a3": "MiniMax今天额度重置+额外赠送了一次重置吗",
   "linux.do-最新:451dab2e3789": "Claude Opus 5.6 和Sonnet 5.6 现已正式发布（web已正式上线，圣诞节享双倍额度和重置卡）",
@@ -4964,6 +4986,7 @@
   "linux.do-福利羊毛板块:1e5b71b4cb0a": "50个 gpt free +了 50个 ，这种没有接码的，不过大伙可以去看看是不是有试用",
   "linux.do-福利羊毛板块:1e9ff5e545ec": "送一个geeksforgeeks渠道的GPT一个月plus链接",
   "linux.do-福利羊毛板块:2057b25babe1": "免费向量化ai搜索每月10美金",
+  "linux.do-福利羊毛板块:20b859d5724b": "200$ Devin 额度｜连 ChatGPT 就送，免绑卡，1月3日截止！",
   "linux.do-福利羊毛板块:222b737ec9f5": "[求助] 现在 GPT Plus 0元试用怎么开通领取",
   "linux.do-福利羊毛板块:238dda6e3e8a": "（无了）抽个奖吧！claude访客通行证可免费使用一周",
   "linux.do-福利羊毛板块:24ed692783e9": "速薅，gpt team 送 500刀积分(Codex可用)",
@@ -5090,12 +5113,14 @@
   "linux.do-福利羊毛板块:6702d2484500": "想问下最近有什么不封号不掉订阅的Gemini羊毛吗",
   "linux.do-福利羊毛板块:69090119e66e": "BLG夺冠，B站送大会员啦",
   "linux.do-福利羊毛板块:698b269e79ed": "[失效]Cursor + Grok Bot 可以免费白嫖一个月",
+  "linux.do-福利羊毛板块:69a5ca039c82": "圣诞&年末各AI厂商大促销与福利羊毛汇总，力度很大，不要错过！持续更新。(1月3日起福利陆续结束)",
   "linux.do-福利羊毛板块:69be62d85d9e": "b站免费大会员限时领取",
   "linux.do-福利羊毛板块:69fb6981abb1": "网易云音乐最高7天，我这显示是可以送出258天，佬们凭运气了",
   "linux.do-福利羊毛板块:6a78c4729af2": "【高级推广】Alpha Code｜Claude、GPT、Gemini三家额度通用，注册留言送5额度，有效反馈送10-20额度，深度体验送50额度",
   "linux.do-福利羊毛板块:6af76bf96c8d": "领今日最大份羊毛-虾蹬联合国全球至尊版 1000份",
   "linux.do-福利羊毛板块:6b0155a97d49": "Solare 免费领服务器",
   "linux.do-福利羊毛板块:6be6cf714339": "𝕏 Premium 蓝V会员免费领14天！",
+  "linux.do-福利羊毛板块:6c25bafc58b2": "Workbuddy 接入 HY 4.1 Flash免费到 1 月底。",
   "linux.do-福利羊毛板块:6c4cdad60dad": "Firefox火狐浏览器内置免费VPN更新支持无限流量",
   "linux.do-福利羊毛板块:6c8f7b674e00": "送点gog激活码，2026-12-23",
   "linux.do-福利羊毛板块:6caf84d8bb8d": "免费DeepSeek-V4.1-Flash-1214、GLM-5.4",
@@ -5334,6 +5359,7 @@
   "linux.do-福利羊毛板块:ef0fde005c6f": "【富可敌国】PQH中转站｜GPT Pro 0.15x、CCMax 0.8x起，新用户可领$5体验额度｜支持Claude Code、Codex及多种模型统一接入，团队采购以及定制化服务可以进一步沟通。",
   "linux.do-福利羊毛板块:ef94890e087b": "华为云的积分羊毛维护了，不能兑换了",
   "linux.do-福利羊毛板块:efe9cc4801ea": "免费 .com 白嫖成功",
+  "linux.do-福利羊毛板块:f105e90ac753": "（免费薅美国手机号）Visible官方免费试用注册（15天，无需信用卡，无需自动续订）",
   "linux.do-福利羊毛板块:f1aae516239b": "【富可敌国】【崇澈ChongChe Api 】｜99+ 模型 · 倍率 0.1x起 L站新用户最高可领$10额度 【可对公，可开票】",
   "linux.do-福利羊毛板块:f1c44ccc45c6": "ds羊毛，蹬不动，给能者尝试",
   "linux.do-福利羊毛板块:f216125a49ec": "免费获取一个US手机号一个月",

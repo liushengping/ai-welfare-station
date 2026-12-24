@@ -2,6 +2,48 @@
  "items": [
   {
    "ai": {
+    "amount": "200$",
+    "deadline": "2026-01-03 23:59",
+    "start": null,
+    "urgent": true,
+    "value": 90,
+    "vendor": "Devin"
+   },
+   "d": "12-24 15:31",
+   "link": "https://linux.do/t/topic/3421806",
+   "t": "2026-12-24 07:38:41",
+   "title": "200$ Devin 额度｜连 ChatGPT 就送，免绑卡，1月3日截止！"
+  },
+  {
+   "ai": {
+    "amount": "100刀",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 85,
+    "vendor": "OpenHands"
+   },
+   "d": "12-24 15:22",
+   "link": "https://linux.do/t/topic/3421743",
+   "t": "2026-12-24 07:38:41",
+   "title": "OpenHands中opus5.6是满智商吗？送100刀"
+  },
+  {
+   "ai": {
+    "amount": "HY 4.1 Flash免费",
+    "deadline": "2027-01-31 23:59",
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Workbuddy"
+   },
+   "d": "12-24 15:36",
+   "link": "https://linux.do/t/topic/3421846",
+   "t": "2026-12-24 07:38:41",
+   "title": "Workbuddy 接入 HY 4.1 Flash免费到 1 月底。"
+  },
+  {
+   "ai": {
     "amount": "额度翻倍",
     "deadline": null,
     "start": null,
@@ -797,48 +839,6 @@
    "link": "https://linux.do/t/topic/3410782",
    "t": "2026-12-22 16:35:16",
    "title": "救助geeksforgeeks联合chapgpt看90分钟直播领的免费一个月plus付款未或批准"
-  },
-  {
-   "ai": {
-    "amount": "1年GPT Team",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Hubspot"
-   },
-   "d": "12-23 00:17",
-   "link": "https://linux.do/t/topic/3410768",
-   "t": "2026-12-22 16:20:48",
-   "title": "Hubspot主动退款，相当于白嫖一年GPT team"
-  },
-  {
-   "ai": {
-    "amount": "Gemini Team",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "Google"
-   },
-   "d": "12-23 00:11",
-   "link": "https://linux.do/t/topic/3410743",
-   "t": "2026-12-22 16:20:48",
-   "title": "薅gemini team羊毛的佬，有收到google payments邮件吗？【需要采取行动：请登录您的账号并采取行动】"
-  },
-  {
-   "ai": {
-    "amount": "额度很多",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "Google"
-   },
-   "d": "12-22 23:00",
-   "link": "https://linux.do/t/topic/3410345",
-   "t": "2026-12-22 15:06:46",
-   "title": "Google Gemini 客户端的额度是真多"
   }
  ]
 }
