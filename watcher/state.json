@@ -207,10 +207,40 @@
    "id": "linux.do-福利羊毛板块:d2e03db668fb",
    "link": "https://linux.do/t/topic/3424182",
    "title": "OpenHands 申请领 $100 额度，实测能用 6.3a、opus5.6"
+  },
+  {
+   "_age": 0.002213250775462963,
+   "ai": {
+    "amount": "200美元额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "ChatGPT"
+   },
+   "date": "Thu, 24 Dec 2026 14:13:33 +0000",
+   "date_str": "12-24 22:13",
+   "id": "linux.do-福利羊毛板块:fd1c7333562d",
+   "link": "https://linux.do/t/topic/3424269",
+   "title": "ChatGPT 关联 Devin领免费送的 200 美元额度，实测可以用 Opus 5. 6 / GPT6.3-Astra /Gemini 4 Neno"
   }
  ],
  "digest_date": "2026-12-24",
  "feed": [
+  {
+   "ai": {
+    "amount": "200美元额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "ChatGPT"
+   },
+   "d": "12-24 22:13",
+   "link": "https://linux.do/t/topic/3424269",
+   "t": "2026-12-24 14:17:12",
+   "title": "ChatGPT 关联 Devin领免费送的 200 美元额度，实测可以用 Opus 5. 6 / GPT6.3-Astra /Gemini 4 Neno"
+  },
   {
    "ai": {
     "amount": "$100额度",
@@ -1036,20 +1066,6 @@
    "link": "https://linux.do/t/topic/3414422",
    "t": "2026-12-23 06:28:29",
    "title": "Command Code，Go套餐额度 ds用量统计（今天到期）"
-  },
-  {
-   "ai": {
-    "amount": "15个",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 10,
-    "vendor": "Muse"
-   },
-   "d": "12-23 14:15",
-   "link": "https://linux.do/t/topic/3414352",
-   "t": "2026-12-23 06:28:29",
-   "title": "Muse 15个需要过人机验证的，送15个"
   }
  ],
  "links": {
@@ -2181,6 +2197,7 @@
   "https://linux.do/t/topic/3424041": "1",
   "https://linux.do/t/topic/3424081": "1",
   "https://linux.do/t/topic/3424182": "1",
+  "https://linux.do/t/topic/3424269": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5509,6 +5526,7 @@
   "linux.do-福利羊毛板块:fca637387cd3": "免费分享一个glm5.3和glm5.3Flash的ApiKey密钥",
   "linux.do-福利羊毛板块:fcba72bb4dce": "还有人没有muse号嘛？免费送几个",
   "linux.do-福利羊毛板块:fcc8504d3f23": "华住会金卡2张送，再送两张，四张已无了",
+  "linux.do-福利羊毛板块:fd1c7333562d": "ChatGPT 关联 Devin领免费送的 200 美元额度，实测可以用 Opus 5. 6 / GPT6.3-Astra /Gemini 4 Neno",
   "linux.do-福利羊毛板块:fd6964aef1bc": "超算MaaS特惠专场新用户¥0.1得1亿DSV4-1214 (旧活动 但是有新模型)",
   "linux.do-福利羊毛板块:fe31c0bef072": "6Luna免费Key",
   "linux.do-福利羊毛板块:fe8d10b33bd4": "十七公益生图提醒+24号福利即将开始",
