@@ -159,10 +159,70 @@
    "id": "linux.do-福利羊毛板块:873953508b40",
    "link": "https://linux.do/t/topic/3428915",
    "title": "Epic圣诞免费领"
+  },
+  {
+   "_age": 0.009152202708333333,
+   "ai": {
+    "amount": "百炼套餐额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 15,
+    "vendor": "阿里云"
+   },
+   "date": "Fri, 25 Dec 2026 08:35:31 +0000",
+   "date_str": "12-25 16:35",
+   "id": "linux.do-最新:ee3fdaa71c1a",
+   "link": "https://linux.do/t/topic/3429073",
+   "title": "阿里百炼套餐额度，现在这么慷慨了？"
+  },
+  {
+   "_age": 0.0016507602430555555,
+   "ai": {
+    "amount": "圣诞/元旦活动",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Linux Do"
+   },
+   "date": "Fri, 25 Dec 2026 08:46:19 +0000",
+   "date_str": "12-25 16:46",
+   "id": "linux.do-福利羊毛板块:3faf0920f8cf",
+   "link": "https://linux.do/t/topic/3429152",
+   "title": "圣诞/元旦活动"
   }
  ],
  "digest_date": "2026-12-25",
  "feed": [
+  {
+   "ai": {
+    "amount": "百炼套餐额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 15,
+    "vendor": "阿里云"
+   },
+   "d": "12-25 16:35",
+   "link": "https://linux.do/t/topic/3429073",
+   "t": "2026-12-25 08:49:39",
+   "title": "阿里百炼套餐额度，现在这么慷慨了？"
+  },
+  {
+   "ai": {
+    "amount": "圣诞/元旦活动",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Linux Do"
+   },
+   "d": "12-25 16:46",
+   "link": "https://linux.do/t/topic/3429152",
+   "t": "2026-12-25 08:49:39",
+   "title": "圣诞/元旦活动"
+  },
   {
    "ai": {
     "amount": "100%免费pro一个月",
@@ -974,34 +1034,6 @@
    "link": "https://linux.do/t/topic/3420973",
    "t": "2026-12-24 05:20:52",
    "title": "NBAPI公益站：这就是佬们的实力 今天目前蹬了13B(130亿)token"
-  },
-  {
-   "ai": {
-    "amount": "网页版额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Gemini"
-   },
-   "d": "12-24 13:05",
-   "link": "https://linux.do/t/topic/3420925",
-   "t": "2026-12-24 05:20:52",
-   "title": "【开源推广】 榨干网页版 Gemini 额度！一器两用！把网页端变成原生本地 MCP + 多 Agent 蜂群工作台（支持 Git Worktree 隔离改码、终端 PTY、防 429 自动接续、Win 单文件 EXE）"
-  },
-  {
-   "ai": {
-    "amount": "免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "噗叽搭子"
-   },
-   "d": "12-24 13:17",
-   "link": "https://meta.appinn.net/t/topic/99815",
-   "t": "2026-12-24 05:20:52",
-   "title": "[开发者自荐] 噗叽搭子 v1.2.0 - 可以跨屏去同事屏幕举牌带话的像素办公桌宠（Win / Mac，免费）"
   }
  ],
  "links": {
@@ -2220,6 +2252,10 @@
   "https://linux.do/t/topic/3428994": "1",
   "https://linux.do/t/topic/3429004": "1",
   "https://linux.do/t/topic/3429034": "1",
+  "https://linux.do/t/topic/3429073": "1",
+  "https://linux.do/t/topic/3429075": "1",
+  "https://linux.do/t/topic/3429091": "1",
+  "https://linux.do/t/topic/3429152": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5107,6 +5143,7 @@
   "linux.do-最新:ed45efb65044": "家庭组账号无法登录 antigravity 怎么办，free 账号可以登录",
   "linux.do-最新:ed5b89759440": "workbuddy又免费3日kimi3.2flash",
   "linux.do-最新:ed5f8212a62b": "大家GPT送的额度用得怎么样了",
+  "linux.do-最新:ee3fdaa71c1a": "阿里百炼套餐额度，现在这么慷慨了？",
   "linux.do-最新:eec4010228e8": "注册了个muse 请问现在还能白嫖token吗",
   "linux.do-最新:ef828cd95c1e": "Tibo 额度又要重置了：周末通宵肝代码，还是直接摆烂？",
   "linux.do-最新:ef8f17e15415": "GPT免费版真是不经用，突然给了一个月免费PLUS",
@@ -5140,6 +5177,7 @@
   "linux.do-最新:fb9593863353": "谷歌员工回应白嫖Gemini Ultra事件",
   "linux.do-最新:fc90fa5a5ff8": "不知道哪里还能薅点deepseek额度",
   "linux.do-最新:fcc9bbeee5ac": "百度搭子（Dumate）里的 DeepSeek羊毛 是被薅秃了吗？",
+  "linux.do-最新:fcee7087c3a6": "Vercel Token Pass注册出现Your account requires further verification. Complete theaccount recovery form for further assistance.",
   "linux.do-最新:fd55264c2b27": "Mistral的反代消耗的是“Included API usage”了，即使创建的是Vibe API，也无法使用“Included Vibe usage”额度，后者只能在Vibe CLI/Desktop中使用",
   "linux.do-最新:fd6fe1364333": "各位佬友们，有无量大，性价比高的ds的token plan平台推荐？",
   "linux.do-最新:fdaefe98e8d7": "谷歌邮箱收到12个月免费学生计划，要不要点。",
@@ -5182,6 +5220,7 @@
   "linux.do-福利羊毛板块:0f28b89fd46e": "【富可敌国】【OpenLux】12/20｜Gemini Helium、jev-1.16.0 等上新，留 ID 送 3.5 元",
   "linux.do-福利羊毛板块:0fdd16dcce7d": "Oracle免费服务器",
   "linux.do-福利羊毛板块:0fed6609daa4": "众安银行lv2拼团，免费领实体卡、股票返现",
+  "linux.do-福利羊毛板块:108cb8245561": "快毕业了薅一下大学生福利",
   "linux.do-福利羊毛板块:10f1d22785c4": "支付宝ai福利社可以领体验卡",
   "linux.do-福利羊毛板块:10f8f83cbed5": "【RelayRouter】留 ID 送最高价值人民币 50 元额度｜gemini-helium 已上架，最高比官方优惠 85%｜送 CDK 持续补量",
   "linux.do-福利羊毛板块:11a4aa80f3cb": "抓包了下gemini team标准版和高级版的额度和共享信息",
@@ -5270,6 +5309,7 @@
   "linux.do-福利羊毛板块:3c0d6b0f2888": "Epic2026 假日特卖连送第八款神秘游戏《Fortune Seller》",
   "linux.do-福利羊毛板块:3c624cfbde46": "neoheberg v6免费鸡",
   "linux.do-福利羊毛板块:3c8b5b70bca8": "OpenHands $100 免费额度",
+  "linux.do-福利羊毛板块:3faf0920f8cf": "圣诞/元旦活动",
   "linux.do-福利羊毛板块:400b42377705": "发现一个新平台 Adaption Labs，提供 1000 免费额度，可白嫖 DeepSeek 和 Qwen",
   "linux.do-福利羊毛板块:4025f0a8fd32": "zcode周末福利来了",
   "linux.do-福利羊毛板块:4039932c3eab": "kiro圣诞特惠，送1w积分",

@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "百炼套餐额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 15,
+    "vendor": "阿里云"
+   },
+   "d": "12-25 16:35",
+   "link": "https://linux.do/t/topic/3429073",
+   "t": "2026-12-25 08:49:39",
+   "title": "阿里百炼套餐额度，现在这么慷慨了？"
+  },
+  {
+   "ai": {
+    "amount": "圣诞/元旦活动",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Linux Do"
+   },
+   "d": "12-25 16:46",
+   "link": "https://linux.do/t/topic/3429152",
+   "t": "2026-12-25 08:49:39",
+   "title": "圣诞/元旦活动"
+  },
+  {
+   "ai": {
     "amount": "100%免费pro一个月",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3420973",
    "t": "2026-12-24 05:20:52",
    "title": "NBAPI公益站：这就是佬们的实力 今天目前蹬了13B(130亿)token"
-  },
-  {
-   "ai": {
-    "amount": "网页版额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Gemini"
-   },
-   "d": "12-24 13:05",
-   "link": "https://linux.do/t/topic/3420925",
-   "t": "2026-12-24 05:20:52",
-   "title": "【开源推广】 榨干网页版 Gemini 额度！一器两用！把网页端变成原生本地 MCP + 多 Agent 蜂群工作台（支持 Git Worktree 隔离改码、终端 PTY、防 429 自动接续、Win 单文件 EXE）"
-  },
-  {
-   "ai": {
-    "amount": "免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "噗叽搭子"
-   },
-   "d": "12-24 13:17",
-   "link": "https://meta.appinn.net/t/topic/99815",
-   "t": "2026-12-24 05:20:52",
-   "title": "[开发者自荐] 噗叽搭子 v1.2.0 - 可以跨屏去同事屏幕举牌带话的像素办公桌宠（Win / Mac，免费）"
   }
  ]
 }
