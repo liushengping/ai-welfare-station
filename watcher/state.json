@@ -303,10 +303,70 @@
    "id": "linux.do-福利羊毛板块:856eced77070",
    "link": "https://linux.do/t/topic/3430212",
    "title": "【Emrank 公益】圣诞小福利"
+  },
+  {
+   "_age": 0.0035546049189814815,
+   "ai": {
+    "amount": "100亿token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 95,
+    "vendor": "腾讯"
+   },
+   "date": "Fri, 25 Dec 2026 12:32:49 +0000",
+   "date_str": "12-25 20:32",
+   "id": "linux.do-福利羊毛板块:fc6a0ae4bb3d",
+   "link": "https://linux.do/t/topic/3430239",
+   "title": "腾讯活动参赛有机会领100亿token"
+  },
+  {
+   "_age": 0.003670346018518518,
+   "ai": {
+    "amount": "一个月会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 85,
+    "vendor": "OpenAI"
+   },
+   "date": "Fri, 25 Dec 2026 12:32:39 +0000",
+   "date_str": "12-25 20:32",
+   "id": "linux.do-福利羊毛板块:4ed774462473",
+   "link": "https://linux.do/t/topic/3430237",
+   "title": "GPT Business 白嫖一个月"
   }
  ],
  "digest_date": "2026-12-25",
  "feed": [
+  {
+   "ai": {
+    "amount": "100亿token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 95,
+    "vendor": "腾讯"
+   },
+   "d": "12-25 20:32",
+   "link": "https://linux.do/t/topic/3430239",
+   "t": "2026-12-25 12:38:45",
+   "title": "腾讯活动参赛有机会领100亿token"
+  },
+  {
+   "ai": {
+    "amount": "一个月会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 85,
+    "vendor": "OpenAI"
+   },
+   "d": "12-25 20:32",
+   "link": "https://linux.do/t/topic/3430237",
+   "t": "2026-12-25 12:38:45",
+   "title": "GPT Business 白嫖一个月"
+  },
   {
    "ai": {
     "amount": "token极其耐用",
@@ -1118,34 +1178,6 @@
    "link": "https://linux.do/t/topic/3421846",
    "t": "2026-12-24 07:38:41",
    "title": "Workbuddy 接入 HY 4.1 Flash免费到 1 月底。"
-  },
-  {
-   "ai": {
-    "amount": "额度翻倍",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 90,
-    "vendor": "claude"
-   },
-   "d": "12-24 15:20",
-   "link": "https://linux.do/t/topic/3421732",
-   "t": "2026-12-24 07:23:29",
-   "title": "claude这额度翻倍也太爽了吧，反观gpt的pro200两天就用完了"
-  },
-  {
-   "ai": {
-    "amount": "会员",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "千问办公"
-   },
-   "d": "12-24 15:17",
-   "link": "https://linux.do/t/topic/3421723",
-   "t": "2026-12-24 07:23:29",
-   "title": "千问办公的羊毛，送会员还能抽咖啡"
   }
  ],
  "links": {
@@ -2384,6 +2416,9 @@
   "https://linux.do/t/topic/3430199": "1",
   "https://linux.do/t/topic/3430212": "1",
   "https://linux.do/t/topic/3430229": "1",
+  "https://linux.do/t/topic/3430237": "1",
+  "https://linux.do/t/topic/3430239": "1",
+  "https://linux.do/t/topic/3430245": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4696,6 +4731,7 @@
   "linux.do-最新:1170ff2392af": "DOT信息推送没翻墙手机疑问",
   "linux.do-最新:11a379fa7b04": "办万事达借记卡小羊毛",
   "linux.do-最新:1209dfabcb7e": "Vercel token pass 偶现漏思考链，输出循环",
+  "linux.do-最新:120bf27e9aba": "圣诞节GPT难道没有任何重置/优惠活动的宣发？😨",
   "linux.do-最新:12498021c08d": "codex额度为什么消耗这么快？看看你的缓存命中吧。",
   "linux.do-最新:126df8e9f8d6": "谷歌Antigravity免费号突然变香：默认给 Helium，新开放了手机遥控和 /swarm 多智能体模式（附防扣费指南）",
   "linux.do-最新:127107623a33": "经济继续下滑，薅羊毛将越来越难",
@@ -5484,6 +5520,7 @@
   "linux.do-福利羊毛板块:4dabe92b014a": "Kiro圣诞福利",
   "linux.do-福利羊毛板块:4de09c8ac145": "送100个谷歌账号",
   "linux.do-福利羊毛板块:4de7157305a7": "国区 App Store 充值优惠又来了，赠送 10%，约 91 折。",
+  "linux.do-福利羊毛板块:4ed774462473": "GPT Business 白嫖一个月",
   "linux.do-福利羊毛板块:4ed923a1b164": "豆包除了教师还有医护活动",
   "linux.do-福利羊毛板块:4f600d40691b": "再送一个muse号，已经有的佬点麻烦让给没有的",
   "linux.do-福利羊毛板块:4f7a7662ece9": "建行速领取滴滴11.01-11卷*2，可以薅实物",
@@ -5835,6 +5872,7 @@
   "linux.do-福利羊毛板块:fbf4ff3ec3d8": "无限次数白嫖gpt-image2.6以及低价seedance2.0和高质量minimax-h3",
   "linux.do-福利羊毛板块:fbf667ebe31a": "快跑 AI｜11.11 幸运大转盘抽奖活动 每天豪送 $2,000 美元，连续狂欢 3 天！",
   "linux.do-福利羊毛板块:fc18b6ec7ced": "【NewCodex】充值 1:1｜GPT 0.06 倍率不降智 缓存80+！｜Cursor逆向 0.25倍率支持全模型｜进群送 3 刀 首冲反50%活动持续派送中~｜",
+  "linux.do-福利羊毛板块:fc6a0ae4bb3d": "腾讯活动参赛有机会领100亿token",
   "linux.do-福利羊毛板块:fca637387cd3": "免费分享一个glm5.3和glm5.3Flash的ApiKey密钥",
   "linux.do-福利羊毛板块:fcba72bb4dce": "还有人没有muse号嘛？免费送几个",
   "linux.do-福利羊毛板块:fcc8504d3f23": "华住会金卡2张送，再送两张，四张已无了",

@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "100亿token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 95,
+    "vendor": "腾讯"
+   },
+   "d": "12-25 20:32",
+   "link": "https://linux.do/t/topic/3430239",
+   "t": "2026-12-25 12:38:45",
+   "title": "腾讯活动参赛有机会领100亿token"
+  },
+  {
+   "ai": {
+    "amount": "一个月会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 85,
+    "vendor": "OpenAI"
+   },
+   "d": "12-25 20:32",
+   "link": "https://linux.do/t/topic/3430237",
+   "t": "2026-12-25 12:38:45",
+   "title": "GPT Business 白嫖一个月"
+  },
+  {
+   "ai": {
     "amount": "token极其耐用",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3421846",
    "t": "2026-12-24 07:38:41",
    "title": "Workbuddy 接入 HY 4.1 Flash免费到 1 月底。"
-  },
-  {
-   "ai": {
-    "amount": "额度翻倍",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 90,
-    "vendor": "claude"
-   },
-   "d": "12-24 15:20",
-   "link": "https://linux.do/t/topic/3421732",
-   "t": "2026-12-24 07:23:29",
-   "title": "claude这额度翻倍也太爽了吧，反观gpt的pro200两天就用完了"
-  },
-  {
-   "ai": {
-    "amount": "会员",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "千问办公"
-   },
-   "d": "12-24 15:17",
-   "link": "https://linux.do/t/topic/3421723",
-   "t": "2026-12-24 07:23:29",
-   "title": "千问办公的羊毛，送会员还能抽咖啡"
   }
  ]
 }
