@@ -277,6 +277,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "1月免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "GPT"
+   },
+   "d": "12-25 20:17",
+   "link": "https://linux.do/t/topic/3430189",
+   "t": "2026-12-25 12:20:57",
+   "title": "GPTplus试用/免费一月支付成功"
+  },
+  {
+   "ai": {
     "amount": "免费调用gpt-6.2-astra及gpt-6.2-sol",
     "deadline": null,
     "start": null,
@@ -1100,20 +1114,6 @@
    "link": "https://linux.do/t/topic/3421598",
    "t": "2026-12-24 07:07:45",
    "title": "dl.new 送羊毛了 每周1000万 DeepSeek token，免绑卡 GitHub 登录即可"
-  },
-  {
-   "ai": {
-    "amount": "混元 Hy4.1 flash 模型",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "腾讯 WorkBuddy"
-   },
-   "d": "12-24 14:44",
-   "link": "https://www.ithome.com/1/046/823.htm",
-   "t": "2026-12-24 07:07:45",
-   "title": "腾讯 WorkBuddy 接入混元 Hy4.1 flash 模型，限时免费"
   }
  ],
  "links": {
@@ -2348,6 +2348,7 @@
   "https://linux.do/t/topic/3429795": "1",
   "https://linux.do/t/topic/3430000": "1",
   "https://linux.do/t/topic/3430116": "1",
+  "https://linux.do/t/topic/3430189": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5476,6 +5477,7 @@
   "linux.do-福利羊毛板块:59af891fe599": "蚂蚁maas注册送积分谁有邀请码给一个",
   "linux.do-福利羊毛板块:5a1bef9c701f": "我的极品muse号的2fa丢了，我决定送给佬友30个muse1B账号😫",
   "linux.do-福利羊毛板块:5c790d644b17": "【富可敌国】淘淘AI-已有佬友上架 gpt-6.3-astra 专属特价004倍率，欢迎佬友注册，回复主帖送5元测试额度！",
+  "linux.do-福利羊毛板块:5cfc84205221": "GPTplus试用/免费一月支付成功",
   "linux.do-福利羊毛板块:5e4003eff1e5": "白嫖seedance 30000 积分（价值官方价1000元），直接复制丢给muse",
   "linux.do-福利羊毛板块:5e8177874bdd": "京东余额羊毛",
   "linux.do-福利羊毛板块:5edd580bd8b5": "【富可敌国】SoleAPI｜Claude 5.6 系列上线：Opus 5.6 / Sonnet 5.6 | 新人注册送 $5，回帖加群再送 $5",

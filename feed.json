@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "1月免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "GPT"
+   },
+   "d": "12-25 20:17",
+   "link": "https://linux.do/t/topic/3430189",
+   "t": "2026-12-25 12:20:57",
+   "title": "GPTplus试用/免费一月支付成功"
+  },
+  {
+   "ai": {
     "amount": "免费调用gpt-6.2-astra及gpt-6.2-sol",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3421598",
    "t": "2026-12-24 07:07:45",
    "title": "dl.new 送羊毛了 每周1000万 DeepSeek token，免绑卡 GitHub 登录即可"
-  },
-  {
-   "ai": {
-    "amount": "混元 Hy4.1 flash 模型",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "腾讯 WorkBuddy"
-   },
-   "d": "12-24 14:44",
-   "link": "https://www.ithome.com/1/046/823.htm",
-   "t": "2026-12-24 07:07:45",
-   "title": "腾讯 WorkBuddy 接入混元 Hy4.1 flash 模型，限时免费"
   }
  ]
 }
