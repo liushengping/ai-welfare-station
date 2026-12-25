@@ -31,10 +31,84 @@
    "id": "linux.do-最新:5b8295c662cf",
    "link": "https://linux.do/t/topic/3427586",
    "title": "年终TOKEN总结，1000亿+啦"
+  },
+  {
+   "_age": 0.003500188541666667,
+   "ai": {
+    "amount": "20羊毛",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "上海中银"
+   },
+   "date": "Fri, 25 Dec 2026 05:43:30 +0000",
+   "date_str": "12-25 13:43",
+   "id": "linux.do-福利羊毛板块:4175c1271d54",
+   "link": "https://linux.do/t/topic/3427798",
+   "title": "上海中银 20 羊毛"
+  },
+  {
+   "_age": 0.012747873900462963,
+   "ai": {
+    "amount": "20刀",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "infini lite"
+   },
+   "date": "Fri, 25 Dec 2026 05:30:11 +0000",
+   "date_str": "12-25 13:30",
+   "id": "linux.do-福利羊毛板块:bea310e27540",
+   "link": "https://linux.do/t/topic/3427728",
+   "title": "开了infini lite卡的 有一个羊毛可以薅（20刀）"
   }
  ],
  "digest_date": "2026-12-25",
  "feed": [
+  {
+   "ai": {
+    "amount": "两周免费",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 70,
+    "vendor": "grok bot"
+   },
+   "d": "12-25 13:20",
+   "link": "https://linux.do/t/topic/3427680",
+   "t": "2026-12-25 05:49:36",
+   "title": "grok bot 两周免费邀请试用"
+  },
+  {
+   "ai": {
+    "amount": "20羊毛",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "上海中银"
+   },
+   "d": "12-25 13:43",
+   "link": "https://linux.do/t/topic/3427798",
+   "t": "2026-12-25 05:49:36",
+   "title": "上海中银 20 羊毛"
+  },
+  {
+   "ai": {
+    "amount": "20刀",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "infini lite"
+   },
+   "d": "12-25 13:30",
+   "link": "https://linux.do/t/topic/3427728",
+   "t": "2026-12-25 05:49:36",
+   "title": "开了infini lite卡的 有一个羊毛可以薅（20刀）"
+  },
   {
    "ai": {
     "amount": "1000亿+",
@@ -832,48 +906,6 @@
    "link": "https://linux.do/t/topic/3418242",
    "t": "2026-12-23 19:03:56",
    "title": "MegaSeek实测，每天一亿Token免费，但它说自己是Claude,测完发现有点猫腻……"
-  },
-  {
-   "ai": {
-    "amount": "Kimi-K3.2-Flash三天免费",
-    "deadline": "2026-12-27 23:59",
-    "start": "2026-12-24 00:00",
-    "urgent": true,
-    "value": 10,
-    "vendor": "WorkBuddy"
-   },
-   "d": "12-24 00:38",
-   "link": "https://linux.do/t/topic/3418029",
-   "t": "2026-12-23 16:40:24",
-   "title": "WorkBuddy国际版Kimi-K3.2-Flash三天免费"
-  },
-  {
-   "ai": {
-    "amount": "免费开玩",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 20,
-    "vendor": "GPT-6.3 Astra"
-   },
-   "d": "12-24 00:21",
-   "link": "https://linux.do/t/topic/3417970",
-   "t": "2026-12-23 16:25:25",
-   "title": "【key ruo公益站开闸】不画饼，不谈情怀，GPT-6.3 Astra 免费开玩！"
-  },
-  {
-   "ai": {
-    "amount": "免费使用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 15,
-    "vendor": "gorkbot"
-   },
-   "d": "12-24 00:11",
-   "link": "https://linux.do/t/topic/3417932",
-   "t": "2026-12-23 16:25:25",
-   "title": "gorkbot可以免费使用了？？"
   }
  ],
  "links": {
@@ -2057,6 +2089,12 @@
   "https://linux.do/t/topic/3427474": "1",
   "https://linux.do/t/topic/3427486": "1",
   "https://linux.do/t/topic/3427586": "1",
+  "https://linux.do/t/topic/3427680": "1",
+  "https://linux.do/t/topic/3427728": "1",
+  "https://linux.do/t/topic/3427766": "1",
+  "https://linux.do/t/topic/3427792": "1",
+  "https://linux.do/t/topic/3427798": "1",
+  "https://linux.do/t/topic/3427817": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4498,6 +4536,7 @@
   "linux.do-最新:47ea80c387fa": "建议所有自费 Token 上班的 AI 严格遵守",
   "linux.do-最新:48260fd3e4fc": "gpt6.3astra做的圣诞节活动demo",
   "linux.do-最新:4863c14b4e9d": "现在还有team免费5席位么",
+  "linux.do-最新:48e7d1f2214e": "NorthWest白嫖的域名 他这个dns动不了怎么回事啊啊？",
   "linux.do-最新:494ca2abc374": "我注册了muse，谁给我送10亿token",
   "linux.do-最新:4ad1217035f9": "kimi3.2 flash 订阅额度严重倒挂",
   "linux.do-最新:4b0f44fd3fca": "ChatGPT绝对暗降额度了",
@@ -4576,6 +4615,7 @@
   "linux.do-最新:6a145e3ccb85": "Google新号送中换区后一直没有学生优惠，求解答。",
   "linux.do-最新:6a58e66b9cc8": "我嘞个2000+tokens/s",
   "linux.do-最新:6ab9e266ca9b": "现在gpt team 6.3 astra多少额度呀",
+  "linux.do-最新:6b06f8d9c242": "谷歌Antigravity额度增加了吗？",
   "linux.do-最新:6b9c93cfe713": "deepseek貌似对企业账号推送了网络安全模型申请",
   "linux.do-最新:6cf4f97da6a0": "Claude Code 开启 Code Mode 一周实测：Token、速度、压缩与体感变化整理",
   "linux.do-最新:6dc0f2e3208a": "gpt plus好像把聊天合并额度了",
@@ -4956,6 +4996,7 @@
   "linux.do-最新:fd55264c2b27": "Mistral的反代消耗的是“Included API usage”了，即使创建的是Vibe API，也无法使用“Included Vibe usage”额度，后者只能在Vibe CLI/Desktop中使用",
   "linux.do-最新:fd6fe1364333": "各位佬友们，有无量大，性价比高的ds的token plan平台推荐？",
   "linux.do-最新:fdaefe98e8d7": "谷歌邮箱收到12个月免费学生计划，要不要点。",
+  "linux.do-最新:fdcaaa065942": "现在 dot 哪怕让他用自己内置 codex 也会消耗额度了？",
   "linux.do-最新:fe7381903bd8": "Northwest薅的免费域名可以改NS了",
   "linux.do-最新:feea6761b2ba": "codex没使用额度消失？",
   "linux.do-最新:ff139a86f8f4": "内塔尼亚胡呼吁推翻艾森科特政府，特拉维夫的抗议活动再次演变为暴力冲突",
@@ -5084,6 +5125,7 @@
   "linux.do-福利羊毛板块:4025f0a8fd32": "zcode周末福利来了",
   "linux.do-福利羊毛板块:4039932c3eab": "kiro圣诞特惠，送1w积分",
   "linux.do-福利羊毛板块:409079a7e2a0": "白嫖DeepSeek-V4.1-Flash-1214",
+  "linux.do-福利羊毛板块:4175c1271d54": "上海中银 20 羊毛",
   "linux.do-福利羊毛板块:41d63c52e309": "薅羊毛，十天WPS大会员，已经没了",
   "linux.do-福利羊毛板块:42584e566dcf": "送个Gmail EDU教育邮箱短租",
   "linux.do-福利羊毛板块:425d3db0a98d": "免费抽100万罐旺仔牛奶",
@@ -5215,6 +5257,7 @@
   "linux.do-福利羊毛板块:809fead26512": "【富可敌国】daNew ai，祝贺各位佬友圣诞快乐，上线充值抽奖活动！！！",
   "linux.do-福利羊毛板块:80cdd35bfb73": "快讯，智谱又发3亿token",
   "linux.do-福利羊毛板块:8105e1dfc16b": "workbuddyai免费调用kimi-3.2-flash",
+  "linux.do-福利羊毛板块:8127fd38860f": "grok bot 两周免费邀请试用",
   "linux.do-福利羊毛板块:8175bf58dfeb": "URnetwork免费领每日30G家宽(貌似会跳？)，速度是真的顶啊",
   "linux.do-福利羊毛板块:8252198ce764": "【富可敌国】PQH｜CCMAX 0注入现签 1.75x，可蒸馏、可溯源、能给管理｜支持 Fable 5.2｜新用户留 ID 送 $3",
   "linux.do-福利羊毛板块:826039819478": "豆包工作入职礼——1000额度（直接领）+瑞幸咖啡券（需拉新）",
@@ -5327,6 +5370,7 @@
   "linux.do-福利羊毛板块:bad7a92192b3": "跟风送几个muse号",
   "linux.do-福利羊毛板块:bdd2aa84a226": "请问现在还有免费薅gemini ultra的方法么",
   "linux.do-福利羊毛板块:be88b4ae56c0": "今天发现之前免费订阅的Google AI Pro 12/18个月都掉了",
+  "linux.do-福利羊毛板块:bea310e27540": "开了infini lite卡的 有一个羊毛可以薅（20刀）",
   "linux.do-福利羊毛板块:befe623a087e": "【富可敌国】冬至快乐！PoloAPI 站点介绍｜长期采购 Claude、GPT、Gemini 一手资源，附佬友免费测试额度",
   "linux.do-福利羊毛板块:bf3ad9ac348b": "Google给Scientist送了6个月Antigravity Ultra",
   "linux.do-福利羊毛板块:c182b5ad40f7": "新号福利奶茶",
