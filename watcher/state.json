@@ -405,6 +405,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "0.01倍率",
+    "deadline": "2026-12-25 12:00",
+    "start": "2026-12-25 00:00",
+    "urgent": true,
+    "value": 10,
+    "vendor": "deepseek"
+   },
+   "d": "12-25 23:36",
+   "link": "https://linux.do/t/topic/3431095",
+   "t": "2026-12-25 15:42:31",
+   "title": "圣诞快乐 福利第二波 到12点拉闸 0.01倍率 deepseek 12.14 可破限"
+  },
+  {
+   "ai": {
     "amount": "1000美元编程智能体额度",
     "deadline": "2027-01-02",
     "start": null,
@@ -1228,20 +1242,6 @@
    "link": "https://linux.do/t/topic/3424081",
    "t": "2026-12-24 13:47:21",
    "title": "双倍额度的opus5.6真是蹬爽了、、"
-  },
-  {
-   "ai": {
-    "amount": "用多少返多少",
-    "deadline": "2026-12-24 02:00",
-    "start": "2026-12-24 00:00",
-    "urgent": true,
-    "value": 80,
-    "vendor": "飓星API"
-   },
-   "d": "12-24 20:37",
-   "link": "https://linux.do/t/topic/3423768",
-   "t": "2026-12-24 12:49:16",
-   "title": "🎄【双旦福利】飓星API 圣诞限时 2 小时用多少返多少 + 每充 50 拆礼盒 + 元旦砸金蛋｜顶帖送3刀，进群领5刀！"
   }
  ],
  "links": {
@@ -2503,6 +2503,7 @@
   "https://linux.do/t/topic/3430948": "1",
   "https://linux.do/t/topic/3430957": "1",
   "https://linux.do/t/topic/3431044": "1",
+  "https://linux.do/t/topic/3431095": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5529,6 +5530,7 @@
   "linux.do-福利羊毛板块:1db6de298d32": "分享一个可以免费进行AI 3d建模的网站",
   "linux.do-福利羊毛板块:1e5b71b4cb0a": "50个 gpt free +了 50个 ，这种没有接码的，不过大伙可以去看看是不是有试用",
   "linux.do-福利羊毛板块:1e9ff5e545ec": "送一个geeksforgeeks渠道的GPT一个月plus链接",
+  "linux.do-福利羊毛板块:1ea807a60de2": "圣诞快乐 福利第二波 到12点拉闸 0.01倍率 deepseek 12.14 可破限",
   "linux.do-福利羊毛板块:2057b25babe1": "免费向量化ai搜索每月10美金",
   "linux.do-福利羊毛板块:20b859d5724b": "200$ Devin 额度｜连 ChatGPT 就送，免绑卡，1月3日截止！",
   "linux.do-福利羊毛板块:216082f73e0e": "钉钉送霸王茶姬咯（已停水）",
