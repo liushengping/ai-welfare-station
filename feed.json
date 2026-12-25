@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "免费模型+云主机",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 85,
+    "vendor": "Argonaut"
+   },
+   "d": "12-26 00:48",
+   "link": "https://linux.do/t/topic/3431329",
+   "t": "2026-12-25 17:03:09",
+   "title": "Argonaut 免费 GPT-6.1 Sol、Qwen4 35B Abliterated 等模型，附送一台 1核0.5G 20G 硬盘云主机"
+  },
+  {
+   "ai": {
+    "amount": "订阅送积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Perplexity"
+   },
+   "d": "12-26 01:00",
+   "link": "https://linux.do/t/topic/3431360",
+   "t": "2026-12-25 17:03:09",
+   "title": "perplexity pro/max订阅送积分了"
+  },
+  {
+   "ai": {
     "amount": "1000美元编程智能体额度",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3424690",
    "t": "2026-12-24 15:46:44",
    "title": "不知道哪里还能薅点deepseek额度"
-  },
-  {
-   "ai": {
-    "amount": "额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "muse"
-   },
-   "d": "12-24 23:41",
-   "link": "https://linux.do/t/topic/3424736",
-   "t": "2026-12-24 15:46:44",
-   "title": "muse周额度"
-  },
-  {
-   "ai": {
-    "amount": "200美元额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "ChatGPT"
-   },
-   "d": "12-24 22:13",
-   "link": "https://linux.do/t/topic/3424269",
-   "t": "2026-12-24 14:17:12",
-   "title": "ChatGPT 关联 Devin领免费送的 200 美元额度，实测可以用 Opus 5. 6 / GPT6.3-Astra /Gemini 4 Neno"
   }
  ]
 }

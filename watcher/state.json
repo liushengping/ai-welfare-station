@@ -415,10 +415,70 @@
    "id": "linux.do-最新:7a2c7f70302d",
    "link": "https://linux.do/t/topic/3431257",
    "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期"
+  },
+  {
+   "_age": 0.009877700115740741,
+   "ai": {
+    "amount": "免费模型+云主机",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 85,
+    "vendor": "Argonaut"
+   },
+   "date": "Fri, 25 Dec 2026 16:48:12 +0000",
+   "date_str": "12-26 00:48",
+   "id": "linux.do-最新:32c8915220f1",
+   "link": "https://linux.do/t/topic/3431329",
+   "title": "Argonaut 免费 GPT-6.1 Sol、Qwen4 35B Abliterated 等模型，附送一台 1核0.5G 20G 硬盘云主机"
+  },
+  {
+   "_age": 0.0011508478472222223,
+   "ai": {
+    "amount": "订阅送积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Perplexity"
+   },
+   "date": "Fri, 25 Dec 2026 17:00:46 +0000",
+   "date_str": "12-26 01:00",
+   "id": "linux.do-最新:5dfe5f452f61",
+   "link": "https://linux.do/t/topic/3431360",
+   "title": "perplexity pro/max订阅送积分了"
   }
  ],
  "digest_date": "2026-12-25",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费模型+云主机",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 85,
+    "vendor": "Argonaut"
+   },
+   "d": "12-26 00:48",
+   "link": "https://linux.do/t/topic/3431329",
+   "t": "2026-12-25 17:03:09",
+   "title": "Argonaut 免费 GPT-6.1 Sol、Qwen4 35B Abliterated 等模型，附送一台 1核0.5G 20G 硬盘云主机"
+  },
+  {
+   "ai": {
+    "amount": "订阅送积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Perplexity"
+   },
+   "d": "12-26 01:00",
+   "link": "https://linux.do/t/topic/3431360",
+   "t": "2026-12-25 17:03:09",
+   "title": "perplexity pro/max订阅送积分了"
+  },
   {
    "ai": {
     "amount": "1000美元编程智能体额度",
@@ -1230,34 +1290,6 @@
    "link": "https://linux.do/t/topic/3424690",
    "t": "2026-12-24 15:46:44",
    "title": "不知道哪里还能薅点deepseek额度"
-  },
-  {
-   "ai": {
-    "amount": "额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "muse"
-   },
-   "d": "12-24 23:41",
-   "link": "https://linux.do/t/topic/3424736",
-   "t": "2026-12-24 15:46:44",
-   "title": "muse周额度"
-  },
-  {
-   "ai": {
-    "amount": "200美元额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "ChatGPT"
-   },
-   "d": "12-24 22:13",
-   "link": "https://linux.do/t/topic/3424269",
-   "t": "2026-12-24 14:17:12",
-   "title": "ChatGPT 关联 Devin领免费送的 200 美元额度，实测可以用 Opus 5. 6 / GPT6.3-Astra /Gemini 4 Neno"
   }
  ],
  "links": {
@@ -2528,6 +2560,8 @@
   "https://linux.do/t/topic/3431257": "1",
   "https://linux.do/t/topic/3431289": "1",
   "https://linux.do/t/topic/3431324": "1",
+  "https://linux.do/t/topic/3431329": "1",
+  "https://linux.do/t/topic/3431360": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
@@ -4947,6 +4981,7 @@
   "linux.do-最新:316109fa500b": "女朋友还有一周就生日了，我该送什么礼物呢？",
   "linux.do-最新:316443122ce1": "【开源推广】30天烧了274亿token，被AI气到写了个专门教AI怎么干活的开源项目——偏好工程",
   "linux.do-最新:318810399ccf": "土区plus开了免费的team后回到plus还是原价吗？",
+  "linux.do-最新:32c8915220f1": "Argonaut 免费 GPT-6.1 Sol、Qwen4 35B Abliterated 等模型，附送一台 1核0.5G 20G 硬盘云主机",
   "linux.do-最新:32ca268c4f71": "类似于今天的ultra羊毛bug，佬们这种大薅羊的处罚是什么呀",
   "linux.do-最新:34cffa805b36": "Gemini 20x 前三个月100刀的活动还在嘛？？？",
   "linux.do-最新:35181fb97c99": "最新美股可投资额度 20261217",
@@ -5048,6 +5083,7 @@
   "linux.do-最新:5cd3602f5587": "magpie不显示agy额度了，大家现在用的啥？",
   "linux.do-最新:5d5c93f79e6a": "🫪 所以 AMD token Factory 也会禁止用户使用吗",
   "linux.do-最新:5ddd77748d7f": "年度 AI 搭子：纯本地生成你的 2026 AI 年度回忆（开源免费 / 零上传）",
+  "linux.do-最新:5dfe5f452f61": "perplexity pro/max订阅送积分了",
   "linux.do-最新:5e7e72728688": "理论上ChatGPT可以无限白嫖？",
   "linux.do-最新:5ea0a161515d": "为什么有些谷歌号什么羊毛都薅不了",
   "linux.do-最新:5ec21ed1ede3": "微软发布的token消耗优化插件TokenEconomizer有佬体验过吗",
