@@ -207,10 +207,114 @@
    "id": "linux.do-福利羊毛板块:c242207ae182",
    "link": "https://linux.do/t/topic/3429316",
    "title": "【十七公益】Free生图GPT 2.6系列-12.25"
+  },
+  {
+   "_age": 0.006941897118055556,
+   "ai": {
+    "amount": "50元额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "RelayRouter"
+   },
+   "date": "Fri, 25 Dec 2026 09:24:47 +0000",
+   "date_str": "12-25 17:24",
+   "id": "linux.do-福利羊毛板块:8d17afff1584",
+   "link": "https://linux.do/t/topic/3429404",
+   "title": "【RelayRouter】Seedance 2.6 flash、Kling 4.5 上架，兑换码免费领！留ID领最高价值人民币 50 元额度 | 支持开票对公"
+  },
+  {
+   "_age": 0.003426046099537037,
+   "ai": {
+    "amount": "免费AI回忆",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "年度AI搭子"
+   },
+   "date": "Fri, 25 Dec 2026 09:29:51 +0000",
+   "date_str": "12-25 17:29",
+   "id": "linux.do-最新:5ddd77748d7f",
+   "link": "https://linux.do/t/topic/3429436",
+   "title": "年度 AI 搭子：纯本地生成你的 2026 AI 年度回忆（开源免费 / 零上传）"
+  },
+  {
+   "_age": 0.0017709532523148147,
+   "ai": {
+    "amount": "额度+桌宠",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "magpie"
+   },
+   "date": "Fri, 25 Dec 2026 09:32:14 +0000",
+   "date_str": "12-25 17:32",
+   "id": "linux.do-最新:4afcfd336d42",
+   "link": "https://linux.do/t/topic/3429449",
+   "title": "magpie 插件分享， 额度悬浮窗+桌宠"
   }
  ],
  "digest_date": "2026-12-25",
  "feed": [
+  {
+   "ai": {
+    "amount": "50元额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "RelayRouter"
+   },
+   "d": "12-25 17:24",
+   "link": "https://linux.do/t/topic/3429404",
+   "t": "2026-12-25 09:35:48",
+   "title": "【RelayRouter】Seedance 2.6 flash、Kling 4.5 上架，兑换码免费领！留ID领最高价值人民币 50 元额度 | 支持开票对公"
+  },
+  {
+   "ai": {
+    "amount": "免费AI回忆",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "年度AI搭子"
+   },
+   "d": "12-25 17:29",
+   "link": "https://linux.do/t/topic/3429436",
+   "t": "2026-12-25 09:35:48",
+   "title": "年度 AI 搭子：纯本地生成你的 2026 AI 年度回忆（开源免费 / 零上传）"
+  },
+  {
+   "ai": {
+    "amount": "免费试用2周",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 25,
+    "vendor": "grok"
+   },
+   "d": "12-25 17:27",
+   "link": "https://linux.do/t/topic/3429422",
+   "t": "2026-12-25 09:35:48",
+   "title": "grok 免费试用两周"
+  },
+  {
+   "ai": {
+    "amount": "额度+桌宠",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "magpie"
+   },
+   "d": "12-25 17:32",
+   "link": "https://linux.do/t/topic/3429449",
+   "t": "2026-12-25 09:35:48",
+   "title": "magpie 插件分享， 额度悬浮窗+桌宠"
+  },
   {
    "ai": {
     "amount": "未提及",
@@ -994,62 +1098,6 @@
    "link": "https://linux.do/t/topic/3421504",
    "t": "2026-12-24 06:51:57",
    "title": "devin只要有gpt会员就可以领200美金的额度"
-  },
-  {
-   "ai": {
-    "amount": "3天免费",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "wb国际版"
-   },
-   "d": "12-24 14:36",
-   "link": "https://linux.do/t/topic/3421455",
-   "t": "2026-12-24 06:51:57",
-   "title": "wb国际版k3.2f免费三天，雷速蹬"
-  },
-  {
-   "ai": {
-    "amount": "免费使用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "Workbuddy"
-   },
-   "d": "12-24 14:33",
-   "link": "https://linux.do/t/topic/3421438",
-   "t": "2026-12-24 06:36:55",
-   "title": "Workbuddy 国内/海外 版本都已上线 Hy4.1 Flash （免费使用）"
-  },
-  {
-   "ai": {
-    "amount": "$100",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "FastAI"
-   },
-   "d": "12-24 14:00",
-   "link": "https://linux.do/t/topic/3421207",
-   "t": "2026-12-24 06:06:26",
-   "title": "【FastAI·双旦年末福利】$5,000 豪华奖池来袭！最高 $100 额度大奖，次次有奖，首次十连再享 8 折！"
-  },
-  {
-   "ai": {
-    "amount": "30000积分",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Seedance"
-   },
-   "d": "12-24 13:26",
-   "link": "https://linux.do/t/topic/3421015",
-   "t": "2026-12-24 05:35:35",
-   "title": "白嫖seedance 30000 积分（价值官方价1000元），直接复制丢给muse"
   }
  ],
  "links": {
@@ -2275,6 +2323,12 @@
   "https://linux.do/t/topic/3429177": "1",
   "https://linux.do/t/topic/3429205": "1",
   "https://linux.do/t/topic/3429316": "1",
+  "https://linux.do/t/topic/3429380": "1",
+  "https://linux.do/t/topic/3429404": "1",
+  "https://linux.do/t/topic/3429422": "1",
+  "https://linux.do/t/topic/3429436": "1",
+  "https://linux.do/t/topic/3429445": "1",
+  "https://linux.do/t/topic/3429449": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4549,6 +4603,7 @@
   "linux.do-最新:02e8abeef32c": "Token plan求推荐",
   "linux.do-最新:038e7c7a0320": "问下各位佬，反重力在hermes里面的额度是每周更新吗？",
   "linux.do-最新:040fda88289a": "我想问怎么解决ChatGPT的免费订阅的哪个银行卡怎么过的",
+  "linux.do-最新:0462df363474": "grok 免费试用两周",
   "linux.do-最新:04638cfa6b6e": "每周工作完还有剩余的Codex额度，请教怎么不浪费",
   "linux.do-最新:04a2d13a27c1": "Siri ai经常报告额度不足，原因可能是ip不干净导致风控？",
   "linux.do-最新:04c14b7c0f60": "GPT 要重置了，额度还没跑完的赶紧跑吧。",
@@ -4724,6 +4779,7 @@
   "linux.do-最新:48e7d1f2214e": "NorthWest白嫖的域名 他这个dns动不了怎么回事啊啊？",
   "linux.do-最新:494ca2abc374": "我注册了muse，谁给我送10亿token",
   "linux.do-最新:4ad1217035f9": "kimi3.2 flash 订阅额度严重倒挂",
+  "linux.do-最新:4afcfd336d42": "magpie 插件分享， 额度悬浮窗+桌宠",
   "linux.do-最新:4b0f44fd3fca": "ChatGPT绝对暗降额度了",
   "linux.do-最新:4b2c4c53b6ae": "MLH 领取您的SpaceXAI促销代码",
   "linux.do-最新:4b785eeeb42b": "几个gmail地区都被送中了，想买个vps自己搭用什么地区的比较好？",
@@ -4770,6 +4826,7 @@
   "linux.do-最新:5ca97f1c0ffa": "Google Antigravity 免费版也开放云端 Remote Agents 了，合上电脑也能挂着跑",
   "linux.do-最新:5cd3602f5587": "magpie不显示agy额度了，大家现在用的啥？",
   "linux.do-最新:5d5c93f79e6a": "🫪 所以 AMD token Factory 也会禁止用户使用吗",
+  "linux.do-最新:5ddd77748d7f": "年度 AI 搭子：纯本地生成你的 2026 AI 年度回忆（开源免费 / 零上传）",
   "linux.do-最新:5e7e72728688": "理论上ChatGPT可以无限白嫖？",
   "linux.do-最新:5ea0a161515d": "为什么有些谷歌号什么羊毛都薅不了",
   "linux.do-最新:5ec21ed1ede3": "微软发布的token消耗优化插件TokenEconomizer有佬体验过吗",
@@ -4863,6 +4920,7 @@
   "linux.do-最新:8021554742d2": "大佬们 那个 ai 模型能做视频啊 我找好多免费都不行啊",
   "linux.do-最新:806cc0d004fb": "Antigravity验证使用安卓手机不用发送短信/扫描人脸的方法",
   "linux.do-最新:807a197a2f54": "越来越多的苏格兰年轻人申领残疾福利金",
+  "linux.do-最新:813b320e8347": "Northwest 免费 .com 实测成功：首年 $0、续费免费带隐私，德国 IP 一次过风控",
   "linux.do-最新:81551543b5fe": "gemini pro（包括jio）的Neon每周有10-20亿token（实测估算）",
   "linux.do-最新:815c463b81e4": "GPT免费试用一个月应该怎么领取",
   "linux.do-最新:81aa4eb663ed": "ai额度用完了",
@@ -5177,6 +5235,7 @@
   "linux.do-最新:f17a1c3f1194": "gemini的ultra和Pro,除了额度区别之外,模型的能力和智力也有区别?",
   "linux.do-最新:f22b64a65835": "gemini team标准版是不是也没了，现在有额度却提示到达限制",
   "linux.do-最新:f3f7661d85c5": "Gemini 20x活动结束了？下个月拼车时候可以涨价吗？哈哈哈",
+  "linux.do-最新:f451f50d5cb2": "纯小白用GPT6.3A生成了个2秒视频，斥资23.5Mtoken，行不行？",
   "linux.do-最新:f48f657c66a9": "ChatGPT Plus 额度是真少啊，合并后是真不够用",
   "linux.do-最新:f4f9a749b59d": "11.13 Codex又送重置了?",
   "linux.do-最新:f5411e8edec9": "gemini额度重置了，但没有重置时间",
@@ -5500,6 +5559,7 @@
   "linux.do-福利羊毛板块:8c1ed427b3bf": "（十七公益）17号free生图GPT 2w+",
   "linux.do-福利羊毛板块:8c5e7cb4d567": "【富可敌国】【抽奖中！】【TPSRouter】佬友们太热情了，API 额度再抽一轮！｜6.3 Astra 仅 0.1x｜隔壁还有独立 KVM 抽奖！",
   "linux.do-福利羊毛板块:8ce991f68dff": "ChatGPT 订阅用户均可免费使用 Devin 30 天。",
+  "linux.do-福利羊毛板块:8d17afff1584": "【RelayRouter】Seedance 2.6 flash、Kling 4.5 上架，兑换码免费领！留ID领最高价值人民币 50 元额度 | 支持开票对公",
   "linux.do-福利羊毛板块:8db36adb111d": "【富可敌国】中转站VelaMost双十一钜惠！佬友注册即送$2 评论ID再送$5 加群再送$2！充50送50，充100送100！支持对公",
   "linux.do-福利羊毛板块:8fa9f1639b9d": "咨询：轻量邮件客户端，本地按月单文件存储 + AI 搜索/发送",
   "linux.do-福利羊毛板块:9053cf8779a0": "OpenHands免费Teams",

@@ -2,6 +2,62 @@
  "items": [
   {
    "ai": {
+    "amount": "50元额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "RelayRouter"
+   },
+   "d": "12-25 17:24",
+   "link": "https://linux.do/t/topic/3429404",
+   "t": "2026-12-25 09:35:48",
+   "title": "【RelayRouter】Seedance 2.6 flash、Kling 4.5 上架，兑换码免费领！留ID领最高价值人民币 50 元额度 | 支持开票对公"
+  },
+  {
+   "ai": {
+    "amount": "免费AI回忆",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "年度AI搭子"
+   },
+   "d": "12-25 17:29",
+   "link": "https://linux.do/t/topic/3429436",
+   "t": "2026-12-25 09:35:48",
+   "title": "年度 AI 搭子：纯本地生成你的 2026 AI 年度回忆（开源免费 / 零上传）"
+  },
+  {
+   "ai": {
+    "amount": "免费试用2周",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 25,
+    "vendor": "grok"
+   },
+   "d": "12-25 17:27",
+   "link": "https://linux.do/t/topic/3429422",
+   "t": "2026-12-25 09:35:48",
+   "title": "grok 免费试用两周"
+  },
+  {
+   "ai": {
+    "amount": "额度+桌宠",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "magpie"
+   },
+   "d": "12-25 17:32",
+   "link": "https://linux.do/t/topic/3429449",
+   "t": "2026-12-25 09:35:48",
+   "title": "magpie 插件分享， 额度悬浮窗+桌宠"
+  },
+  {
+   "ai": {
     "amount": "未提及",
     "deadline": null,
     "start": "2026-12-25 00:00",
@@ -783,62 +839,6 @@
    "link": "https://linux.do/t/topic/3421504",
    "t": "2026-12-24 06:51:57",
    "title": "devin只要有gpt会员就可以领200美金的额度"
-  },
-  {
-   "ai": {
-    "amount": "3天免费",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "wb国际版"
-   },
-   "d": "12-24 14:36",
-   "link": "https://linux.do/t/topic/3421455",
-   "t": "2026-12-24 06:51:57",
-   "title": "wb国际版k3.2f免费三天，雷速蹬"
-  },
-  {
-   "ai": {
-    "amount": "免费使用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "Workbuddy"
-   },
-   "d": "12-24 14:33",
-   "link": "https://linux.do/t/topic/3421438",
-   "t": "2026-12-24 06:36:55",
-   "title": "Workbuddy 国内/海外 版本都已上线 Hy4.1 Flash （免费使用）"
-  },
-  {
-   "ai": {
-    "amount": "$100",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "FastAI"
-   },
-   "d": "12-24 14:00",
-   "link": "https://linux.do/t/topic/3421207",
-   "t": "2026-12-24 06:06:26",
-   "title": "【FastAI·双旦年末福利】$5,000 豪华奖池来袭！最高 $100 额度大奖，次次有奖，首次十连再享 8 折！"
-  },
-  {
-   "ai": {
-    "amount": "30000积分",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Seedance"
-   },
-   "d": "12-24 13:26",
-   "link": "https://linux.do/t/topic/3421015",
-   "t": "2026-12-24 05:35:35",
-   "title": "白嫖seedance 30000 积分（价值官方价1000元），直接复制丢给muse"
   }
  ]
 }
