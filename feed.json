@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "1 亿 Token",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "智谱 ZCode"
+   },
+   "d": "12-25 22:03",
+   "link": "https://linux.do/t/topic/3430673",
+   "t": "2026-12-25 14:09:01",
+   "title": "智谱 ZCode 发放圣诞 GLM-5.4 大礼包：每账号 1 亿 Token，先到先得"
+  },
+  {
+   "ai": {
     "amount": "免费2周",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3423524",
    "t": "2026-12-24 12:04:25",
    "title": "【富可敌国】SoleAPI｜元旦充值加赠 12.24–1.3：累计最高加赠 1,200 Credits，充 ¥500 到账 ¥565 | 新人注册送 $5，回帖加群再送 $5"
-  },
-  {
-   "ai": {
-    "amount": "10刀额度",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 50,
-    "vendor": "全站"
-   },
-   "d": "12-24 16:49",
-   "link": "https://linux.do/t/topic/3422315",
-   "t": "2026-12-24 12:04:25",
-   "title": "【鸟站】月末了，一堆羊毛没干干净，全站加10刀额度，新开100名额。速登啊😭"
   }
  ]
 }
