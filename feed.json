@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "token极其耐用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "Claude"
+   },
+   "d": "12-25 20:21",
+   "link": "https://linux.do/t/topic/3430199",
+   "t": "2026-12-25 12:26:58",
+   "title": "今天Claude 的token极其耐用"
+  },
+  {
+   "ai": {
+    "amount": "token福利",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Emrank"
+   },
+   "d": "12-25 20:25",
+   "link": "https://linux.do/t/topic/3430212",
+   "t": "2026-12-25 12:26:58",
+   "title": "【Emrank 公益】圣诞小福利"
+  },
+  {
+   "ai": {
     "amount": "1月免费试用",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3421723",
    "t": "2026-12-24 07:23:29",
    "title": "千问办公的羊毛，送会员还能抽咖啡"
-  },
-  {
-   "ai": {
-    "amount": "免费使用",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 70,
-    "vendor": "哈基米Pro"
-   },
-   "d": "12-24 15:12",
-   "link": "https://linux.do/t/topic/3421696",
-   "t": "2026-12-24 07:23:29",
-   "title": "新人，学生免费薅的哈基米Pro用不了反重力有什么邪修能蹬到NEON吗"
-  },
-  {
-   "ai": {
-    "amount": "DeepSeek token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "dl.new"
-   },
-   "d": "12-24 15:00",
-   "link": "https://linux.do/t/topic/3421598",
-   "t": "2026-12-24 07:07:45",
-   "title": "dl.new 送羊毛了 每周1000万 DeepSeek token，免绑卡 GitHub 登录即可"
   }
  ]
 }

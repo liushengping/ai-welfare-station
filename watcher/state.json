@@ -271,10 +271,70 @@
    "id": "linux.do-福利羊毛板块:c209a327055b",
    "link": "https://linux.do/t/topic/3430000",
    "title": "【Crab Ai】暖冬福利，全站用户可免费调用gpt-6.2-astra及gpt-6.2-sol。每人每天限量使用"
+  },
+  {
+   "_age": 0.0030832769097222223,
+   "ai": {
+    "amount": "token极其耐用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "Claude"
+   },
+   "date": "Fri, 25 Dec 2026 12:21:34 +0000",
+   "date_str": "12-25 20:21",
+   "id": "linux.do-福利羊毛板块:c83229ba068d",
+   "link": "https://linux.do/t/topic/3430199",
+   "title": "今天Claude 的token极其耐用"
+  },
+  {
+   "_age": 0.00023605431712962963,
+   "ai": {
+    "amount": "token福利",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Emrank"
+   },
+   "date": "Fri, 25 Dec 2026 12:25:40 +0000",
+   "date_str": "12-25 20:25",
+   "id": "linux.do-福利羊毛板块:856eced77070",
+   "link": "https://linux.do/t/topic/3430212",
+   "title": "【Emrank 公益】圣诞小福利"
   }
  ],
  "digest_date": "2026-12-25",
  "feed": [
+  {
+   "ai": {
+    "amount": "token极其耐用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "Claude"
+   },
+   "d": "12-25 20:21",
+   "link": "https://linux.do/t/topic/3430199",
+   "t": "2026-12-25 12:26:58",
+   "title": "今天Claude 的token极其耐用"
+  },
+  {
+   "ai": {
+    "amount": "token福利",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Emrank"
+   },
+   "d": "12-25 20:25",
+   "link": "https://linux.do/t/topic/3430212",
+   "t": "2026-12-25 12:26:58",
+   "title": "【Emrank 公益】圣诞小福利"
+  },
   {
    "ai": {
     "amount": "1月免费试用",
@@ -1086,34 +1146,6 @@
    "link": "https://linux.do/t/topic/3421723",
    "t": "2026-12-24 07:23:29",
    "title": "千问办公的羊毛，送会员还能抽咖啡"
-  },
-  {
-   "ai": {
-    "amount": "免费使用",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 70,
-    "vendor": "哈基米Pro"
-   },
-   "d": "12-24 15:12",
-   "link": "https://linux.do/t/topic/3421696",
-   "t": "2026-12-24 07:23:29",
-   "title": "新人，学生免费薅的哈基米Pro用不了反重力有什么邪修能蹬到NEON吗"
-  },
-  {
-   "ai": {
-    "amount": "DeepSeek token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "dl.new"
-   },
-   "d": "12-24 15:00",
-   "link": "https://linux.do/t/topic/3421598",
-   "t": "2026-12-24 07:07:45",
-   "title": "dl.new 送羊毛了 每周1000万 DeepSeek token，免绑卡 GitHub 登录即可"
   }
  ],
  "links": {
@@ -2349,6 +2381,8 @@
   "https://linux.do/t/topic/3430000": "1",
   "https://linux.do/t/topic/3430116": "1",
   "https://linux.do/t/topic/3430189": "1",
+  "https://linux.do/t/topic/3430199": "1",
+  "https://linux.do/t/topic/3430212": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5561,6 +5595,7 @@
   "linux.do-福利羊毛板块:839c91f98b48": "【公益API】MengMa AI：注册送 100 余额，每天随机加赠保底 30",
   "linux.do-福利羊毛板块:83e8c71ebbe0": "【两元羊毛】支付宝点击就送",
   "linux.do-福利羊毛板块:8566911b7d5d": "【公益推广】免费！免费！还是XX的免费！",
+  "linux.do-福利羊毛板块:856eced77070": "【Emrank 公益】圣诞小福利",
   "linux.do-福利羊毛板块:859131f4a9c4": "众安银行lv2拼团， anonaddy.com 域名群组认证免费领实体卡",
   "linux.do-福利羊毛板块:85f4a3696a5c": "抽【Premier League Live英超官方线下观赛活动】 12月21日（周日）阿森纳 vs 曼联 观赛入场资格！",
   "linux.do-福利羊毛板块:86a4039773ef": "numes.ai多个模型限时免费（超级慢，分享给有能者用）",
@@ -5688,6 +5723,7 @@
   "linux.do-福利羊毛板块:c634add44b02": "ChatGPT 圣诞福利，送一个月 Team 订阅",
   "linux.do-福利羊毛板块:c6b9a74f395f": "一加15海外版免费领取3个月gemini pro有大佬研究吗",
   "linux.do-福利羊毛板块:c80cef728ee5": "GPT 深度思考，站长深度检讨：17号服务中断的补偿已发，再补偿100台香港4核4G云服务器，0.05 倍率套餐继续开，回帖送 30 刀试用卡！",
+  "linux.do-福利羊毛板块:c83229ba068d": "今天Claude 的token极其耐用",
   "linux.do-福利羊毛板块:c960d143e0a6": "bing rewards 有抽奖活动,大家可以试一试",
   "linux.do-福利羊毛板块:caaf379498d5": "【富可敌国 | 抽奖】 Adal AI 试运营，纯血官渠，注册就送 $2，福利抽奖，1 * $200，2 * $100，3 * $20",
   "linux.do-福利羊毛板块:cab9ecf385a1": "NBAPI公益站正式接入LinuxDO登录 新用户送10$(很抗用) 不定时发放兑换码福利(不开放充值！纯福利！)",
