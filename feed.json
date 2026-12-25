@@ -2,6 +2,76 @@
  "items": [
   {
    "ai": {
+    "amount": "AI文字跑团引擎",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "万象引擎"
+   },
+   "d": "12-25 09:47",
+   "link": "https://meta.appinn.net/t/topic/99913",
+   "t": "2026-12-25 04:34:04",
+   "title": "【AI 工具】万象引擎：本地运行的 AI 文字跑团引擎（开源免费）"
+  },
+  {
+   "ai": {
+    "amount": "1个月Team订阅",
+    "deadline": null,
+    "start": "2026-12-25 00:00",
+    "urgent": false,
+    "value": 80,
+    "vendor": "ChatGPT"
+   },
+   "d": "12-25 11:33",
+   "link": "https://linux.do/t/topic/3427119",
+   "t": "2026-12-25 04:34:04",
+   "title": "ChatGPT 圣诞福利，送一个月 Team 订阅"
+  },
+  {
+   "ai": {
+    "amount": "0.1x倍体验金",
+    "deadline": null,
+    "start": "2026-12-25 00:00",
+    "urgent": true,
+    "value": 70,
+    "vendor": "崇澈Api"
+   },
+   "d": "12-25 10:57",
+   "link": "https://linux.do/t/topic/3426744",
+   "t": "2026-12-25 04:34:04",
+   "title": "【富可敌国】崇澈 Api ｜100+ 模型 · 0.1x倍，L站新用户可领取体验金，圣诞节充值多送10% 【可对公，可开票】"
+  },
+  {
+   "ai": {
+    "amount": "3.5元体验额度",
+    "deadline": null,
+    "start": "2026-12-25 00:00",
+    "urgent": false,
+    "value": 60,
+    "vendor": "OpenLux"
+   },
+   "d": "12-25 10:55",
+   "link": "https://linux.do/t/topic/3426724",
+   "t": "2026-12-25 04:34:04",
+   "title": "【OpenLux】12/25｜客户端GPT-4o 免费用，留 ID 送 3.5 元体验额度"
+  },
+  {
+   "ai": {
+    "amount": "免费两周试用",
+    "deadline": "2026-01-07 00:00",
+    "start": "2026-12-25 00:00",
+    "urgent": false,
+    "value": 50,
+    "vendor": "grok bot"
+   },
+   "d": "12-25 11:03",
+   "link": "https://linux.do/t/topic/3426806",
+   "t": "2026-12-25 04:34:04",
+   "title": "grok bot免费两周试用"
+  },
+  {
+   "ai": {
     "amount": "额度重置",
     "deadline": null,
     "start": null,
@@ -769,76 +839,6 @@
    "link": "https://linux.do/t/topic/3417929",
    "t": "2026-12-23 16:25:25",
    "title": "Kimi 取消老套餐周额度限制，同步为全体订阅用户重置一周额度"
-  },
-  {
-   "ai": {
-    "amount": "1个月GPT Plus",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "GeeksforGeeks/OpenAI"
-   },
-   "d": "12-24 00:05",
-   "link": "https://linux.do/t/topic/3417907",
-   "t": "2026-12-23 16:10:22",
-   "title": "GeeksforGeeks 印度活动一个月gpt plus，有能力的佬来领吧！"
-  },
-  {
-   "ai": {
-    "amount": "gog激活码",
-    "deadline": "2026-12-23 23:59",
-    "start": "2026-12-23 00:00",
-    "urgent": false,
-    "value": 10,
-    "vendor": "Linux.do"
-   },
-   "d": "12-23 23:38",
-   "link": "https://linux.do/t/topic/3417809",
-   "t": "2026-12-23 15:55:33",
-   "title": "送点gog激活码，2026-12-23"
-  },
-  {
-   "ai": {
-    "amount": "一周额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 95,
-    "vendor": "Kimi"
-   },
-   "d": "12-23 23:15",
-   "link": "https://www.ithome.com/1/046/596.htm",
-   "t": "2026-12-23 15:26:40",
-   "title": "Kimi 取消老套餐周额度限制，同步为全体订阅用户重置一周额度"
-  },
-  {
-   "ai": {
-    "amount": "0.01倍率",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "deepseek"
-   },
-   "d": "12-23 22:47",
-   "link": "https://linux.do/t/topic/3417578",
-   "t": "2026-12-23 14:57:56",
-   "title": "晚睡福利 0.01倍率 deepseek 1214 和 opus-4-5"
-  },
-  {
-   "ai": {
-    "amount": "14天",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "X"
-   },
-   "d": "12-23 21:49",
-   "link": "https://linux.do/t/topic/3417297",
-   "t": "2026-12-23 14:00:05",
-   "title": "X permium 14天 for free，好像需要外卡？"
   }
  ]
 }
