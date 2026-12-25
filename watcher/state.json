@@ -367,10 +367,70 @@
    "id": "linux.do-最新:513881e96f50",
    "link": "https://linux.do/t/topic/3430631",
    "title": "为什么发个免费2周的grok bot也被人举报？"
+  },
+  {
+   "_age": 0.014549277430555554,
+   "ai": {
+    "amount": "1000美元编程智能体额度",
+    "deadline": "2027-01-02",
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Perplexity"
+   },
+   "date": "Fri, 25 Dec 2026 14:46:30 GMT",
+   "date_str": "12-25 22:46",
+   "id": "IT之家:a92760e48c19",
+   "link": "https://www.ithome.com/1/047/753.htm",
+   "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期"
+  },
+  {
+   "_age": 0.003152739710648148,
+   "ai": {
+    "amount": "30天274亿token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "偏好工程"
+   },
+   "date": "Fri, 25 Dec 2026 15:02:55 +0000",
+   "date_str": "12-25 23:02",
+   "id": "linux.do-最新:316443122ce1",
+   "link": "https://linux.do/t/topic/3430948",
+   "title": "【开源推广】30天烧了274亿token，被AI气到写了个专门教AI怎么干活的开源项目——偏好工程"
   }
  ],
  "digest_date": "2026-12-25",
  "feed": [
+  {
+   "ai": {
+    "amount": "1000美元编程智能体额度",
+    "deadline": "2027-01-02",
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Perplexity"
+   },
+   "d": "12-25 22:46",
+   "link": "https://www.ithome.com/1/047/753.htm",
+   "t": "2026-12-25 15:08:23",
+   "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期"
+  },
+  {
+   "ai": {
+    "amount": "30天274亿token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "偏好工程"
+   },
+   "d": "12-25 23:02",
+   "link": "https://linux.do/t/topic/3430948",
+   "t": "2026-12-25 15:08:23",
+   "title": "【开源推广】30天烧了274亿token，被AI气到写了个专门教AI怎么干活的开源项目——偏好工程"
+  },
   {
    "ai": {
     "amount": "1 亿 Token",
@@ -1182,34 +1242,6 @@
    "link": "https://linux.do/t/topic/3423768",
    "t": "2026-12-24 12:49:16",
    "title": "🎄【双旦福利】飓星API 圣诞限时 2 小时用多少返多少 + 每充 50 拆礼盒 + 元旦砸金蛋｜顶帖送3刀，进群领5刀！"
-  },
-  {
-   "ai": {
-    "amount": "免费使用高性能模型",
-    "deadline": null,
-    "start": "2027-01-04 00:00",
-    "urgent": false,
-    "value": 100,
-    "vendor": "韩国首尔政府"
-   },
-   "d": "12-24 17:34",
-   "link": "https://www.ithome.com/1/047/038.htm",
-   "t": "2026-12-24 12:04:25",
-   "title": "韩国首尔将发放“AI 成长券”：2027 年 1 月 4 日起所有居住青年均可申请，免费使用高性能模型"
-  },
-  {
-   "ai": {
-    "amount": "1,200 Credits",
-    "deadline": "2027-01-03 23:59",
-    "start": "2026-12-24 00:00",
-    "urgent": true,
-    "value": 100,
-    "vendor": "SoleAPI"
-   },
-   "d": "12-24 19:51",
-   "link": "https://linux.do/t/topic/3423524",
-   "t": "2026-12-24 12:04:25",
-   "title": "【富可敌国】SoleAPI｜元旦充值加赠 12.24–1.3：累计最高加赠 1,200 Credits，充 ¥500 到账 ¥565 | 新人注册送 $5，回帖加群再送 $5"
   }
  ],
  "links": {
@@ -2468,6 +2500,8 @@
   "https://linux.do/t/topic/3430752": "1",
   "https://linux.do/t/topic/3430798": "1",
   "https://linux.do/t/topic/3430924": "1",
+  "https://linux.do/t/topic/3430948": "1",
+  "https://linux.do/t/topic/3430957": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3717,6 +3751,7 @@
   "https://www.ithome.com/1/047/323.htm": "1",
   "https://www.ithome.com/1/047/324.htm": "1",
   "https://www.ithome.com/1/047/736.htm": "1",
+  "https://www.ithome.com/1/047/753.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -4385,6 +4420,7 @@
   "IT之家:a85098e8daab": "英伟达为 G-Sync Pulsar 显示器推送 1.1.10 固件，240Hz 下 MPRT 响应速度可降至 0.97ms",
   "IT之家:a8911c301e63": "全新奔驰纯电 GLC SUV 上市：限时 25.49~36.22 万元，标配 800V 架构与 Momenta 智驾",
   "IT之家:a8e64036077f": "Meta 为 Quest 系列头显推送 Horizon OS 2.10 公测版：全新虚拟影院环境、小改系统启动器布局...",
+  "IT之家:a92760e48c19": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期",
   "IT之家:a9c60774ccde": "联想杨元庆预测：未来 80% Token 将在终端和边缘生成，每个人都将需要一台家用服务器或 AI 中心",
   "IT之家:a9e071d6c824": "实况平台 Twitch 联动《GTA 6》推出限定活动，将赠送超 1 万组游戏激活码",
   "IT之家:aa07826cc36e": "肯德基西班牙推出营销活动，玩家带《GTA6》实体包装盒可免费领光盘形状炸鸡",
@@ -4879,6 +4915,7 @@
   "linux.do-最新:30ceb5d694bb": "限时的小鸡都可以干嘛？",
   "linux.do-最新:30f9aa3a35d0": "Thinking Machines 开放免费预览 Inkling Interaction",
   "linux.do-最新:316109fa500b": "女朋友还有一周就生日了，我该送什么礼物呢？",
+  "linux.do-最新:316443122ce1": "【开源推广】30天烧了274亿token，被AI气到写了个专门教AI怎么干活的开源项目——偏好工程",
   "linux.do-最新:318810399ccf": "土区plus开了免费的team后回到plus还是原价吗？",
   "linux.do-最新:32ca268c4f71": "类似于今天的ultra羊毛bug，佬们这种大薅羊的处罚是什么呀",
   "linux.do-最新:34cffa805b36": "Gemini 20x 前三个月100刀的活动还在嘛？？？",
@@ -5316,6 +5353,7 @@
   "linux.do-最新:d62443133683": "【开源】接上篇 Skydive 测评：两个开源平替 Freefall 和 OpenSky，我也整理了一份离线评估报告",
   "linux.do-最新:d6e399d2c29e": "我发现workbuddy也送了个云主机",
   "linux.do-最新:d701a787dc88": "openai skydive 限时免费使用",
+  "linux.do-最新:d7c4374dcf5b": "不是说反重力双倍额度么，我咋没感觉出来",
   "linux.do-最新:d86daeb03539": "巧了.刚蹬完俩号.谷歌突然把所有额度全重置了",
   "linux.do-最新:d9d29f67265e": "【开源推广】Ramo（千枝）v0.16：纯 Rust 免费开源 Xmind 替代品，实测打开 .xmind 快 8 倍（0.31s vs 2.56s）",
   "linux.do-最新:da43cd61d09f": "claude 额度是不是大砍了",
