@@ -351,10 +351,40 @@
    "id": "linux.do-最新:f681f3dc9b19",
    "link": "https://linux.do/t/topic/3430506",
    "title": "Vercel Token Pass DeepSeek 固定供应商"
+  },
+  {
+   "_age": 0.0017501051388888887,
+   "ai": {
+    "amount": "免费2周",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "xAI"
+   },
+   "date": "Fri, 25 Dec 2026 13:53:35 +0000",
+   "date_str": "12-25 21:53",
+   "id": "linux.do-最新:513881e96f50",
+   "link": "https://linux.do/t/topic/3430631",
+   "title": "为什么发个免费2周的grok bot也被人举报？"
   }
  ],
  "digest_date": "2026-12-25",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费2周",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "xAI"
+   },
+   "d": "12-25 21:53",
+   "link": "https://linux.do/t/topic/3430631",
+   "t": "2026-12-25 13:57:24",
+   "title": "为什么发个免费2周的grok bot也被人举报？"
+  },
   {
    "ai": {
     "amount": "100个注册码",
@@ -1180,20 +1210,6 @@
    "link": "https://linux.do/t/topic/3422315",
    "t": "2026-12-24 12:04:25",
    "title": "【鸟站】月末了，一堆羊毛没干干净，全站加10刀额度，新开100名额。速登啊😭"
-  },
-  {
-   "ai": {
-    "amount": "＄5 GPT6.3：0.16x Seedance2.6系列：0.3元/秒 HappyWan：0.2元/秒",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Xoras AI"
-   },
-   "d": "12-24 16:03",
-   "link": "https://linux.do/t/topic/3422024",
-   "t": "2026-12-24 08:08:19",
-   "title": "【富可敌国】Xoras AI活动持续中丨注册就送＄5！丨GPT6.3：0.16x丨Seedance2.6系列现已上线：0.3元/秒丨HappyWan：0.2元/秒"
   }
  ],
  "links": {
@@ -2442,6 +2458,9 @@
   "https://linux.do/t/topic/3430506": "1",
   "https://linux.do/t/topic/3430544": "1",
   "https://linux.do/t/topic/3430551": "1",
+  "https://linux.do/t/topic/3430613": "1",
+  "https://linux.do/t/topic/3430631": "1",
+  "https://linux.do/t/topic/3430632": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4810,6 +4829,7 @@
   "linux.do-最新:1ee67b5463c2": "codex推送年终总结啦",
   "linux.do-最新:1f5761ade365": "我想问一下我gpt plus 用着用着没思考完就没额度暂停了，那等到时间了还能把截断接上吗",
   "linux.do-最新:1fa600f4a8bf": "cline-pass 一个月额度蹬完，汇报一下用量给大家参考",
+  "linux.do-最新:1faa137b03d4": "马斯克是不是玩不起啊！x免费蓝v 14天给停掉了！！",
   "linux.do-最新:205f69f60dca": "有没有大佬可以割爱一下？我想买个拉满额度的 muse 账号",
   "linux.do-最新:2172edf764c4": "最近token有点剩余了，有什么值得做的吗？",
   "linux.do-最新:2235e7f4c4ff": "我用colab额度生成了更高清的奶蛙艺术",
@@ -4925,6 +4945,7 @@
   "linux.do-最新:50b05b194a1a": "那个hubspot薅羊毛成功的佬能发下你的hubspot账户与账单页面吗,我怀疑我买的版本已经把gpt bussiness那个去掉了",
   "linux.do-最新:50fbd9a820b8": "gemini team高级版陨落 享年10亿token",
   "linux.do-最新:512b504c5a45": "哈基米5x，使用carbon的token用量是多少",
+  "linux.do-最新:513881e96f50": "为什么发个免费2周的grok bot也被人举报？",
   "linux.do-最新:51ac00d76340": "Gemini agent 推送情况",
   "linux.do-最新:5305cfbf88ae": "Gemini的额度是不是暗削了，以前hydrogen的额度都用不完，现在用hy模型周上限给我花完了",
   "linux.do-最新:532651c52c8b": "终于被“灰度”（全量推送）反重力官方中文了",
@@ -5765,6 +5786,7 @@
   "linux.do-福利羊毛板块:b6bcfcc93832": "中国移动羊毛,年度通信人设福利,至少5张流量或者话费卷,什么卷都有,看运气了",
   "linux.do-福利羊毛板块:b6c50f9029fb": "亲测到手：参加一场直播，白嫖 1 个月 ChatGPT Plus（GeeksforGeeks × OpenAI）",
   "linux.do-福利羊毛板块:b6f944227bc7": "Epic2026 假日特卖连送第七款神秘游戏《抓抓地牢》",
+  "linux.do-福利羊毛板块:b771de65c356": "[apple music]限时免费3个月～",
   "linux.do-福利羊毛板块:b7e168f9dae3": "Replit领取两个月pro",
   "linux.do-福利羊毛板块:b7ebe5ef9d90": "【富可敌国】CUN.AI 【限量200份｜首充低至3.55折】实充 $119 拿下 GPT‑6 / Claude Fable 5.1 的 $335 额度！新用户注册就送5.8刀！内附300张兑换码",
   "linux.do-福利羊毛板块:b853562a330f": "炸崩了 GPT开源项目免费送6个月200刀Pro，真申请下来了",

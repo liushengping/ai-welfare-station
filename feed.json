@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费2周",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "xAI"
+   },
+   "d": "12-25 21:53",
+   "link": "https://linux.do/t/topic/3430631",
+   "t": "2026-12-25 13:57:24",
+   "title": "为什么发个免费2周的grok bot也被人举报？"
+  },
+  {
+   "ai": {
     "amount": "100个注册码",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3422315",
    "t": "2026-12-24 12:04:25",
    "title": "【鸟站】月末了，一堆羊毛没干干净，全站加10刀额度，新开100名额。速登啊😭"
-  },
-  {
-   "ai": {
-    "amount": "＄5 GPT6.3：0.16x Seedance2.6系列：0.3元/秒 HappyWan：0.2元/秒",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Xoras AI"
-   },
-   "d": "12-24 16:03",
-   "link": "https://linux.do/t/topic/3422024",
-   "t": "2026-12-24 08:08:19",
-   "title": "【富可敌国】Xoras AI活动持续中丨注册就送＄5！丨GPT6.3：0.16x丨Seedance2.6系列现已上线：0.3元/秒丨HappyWan：0.2元/秒"
   }
  ]
 }
