@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "1亿glm5.4",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "zcode"
+   },
+   "d": "12-25 21:01",
+   "link": "https://linux.do/t/topic/3430360",
+   "t": "2026-12-25 13:06:36",
+   "title": "zcode的weekend 福利 1亿glm5.4抓紧领"
+  },
+  {
+   "ai": {
     "amount": "100亿token",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3421743",
    "t": "2026-12-24 07:38:41",
    "title": "OpenHands中opus5.6是满智商吗？送100刀"
-  },
-  {
-   "ai": {
-    "amount": "HY 4.1 Flash免费",
-    "deadline": "2027-01-31 23:59",
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Workbuddy"
-   },
-   "d": "12-24 15:36",
-   "link": "https://linux.do/t/topic/3421846",
-   "t": "2026-12-24 07:38:41",
-   "title": "Workbuddy 接入 HY 4.1 Flash免费到 1 月底。"
   }
  ]
 }
