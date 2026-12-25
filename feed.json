@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "一个月 Team 订阅",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "ChatGPT"
+   },
+   "d": "12-25 16:14",
+   "link": "https://linux.do/t/topic/3428923",
+   "t": "2026-12-25 08:18:58",
+   "title": "ChatGPT 圣诞福利，送一个月 Team 订阅(实测bybit卡秒过)"
+  },
+  {
+   "ai": {
+    "amount": "免费额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Epic"
+   },
+   "d": "12-25 16:14",
+   "link": "https://linux.do/t/topic/3428915",
+   "t": "2026-12-25 08:18:58",
+   "title": "Epic圣诞免费领"
+  },
+  {
+   "ai": {
     "amount": "9LDC",
     "deadline": "2026-12-25 23:59",
     "start": "2026-12-25 00:00",
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3420715",
    "t": "2026-12-24 04:36:34",
    "title": "【高级推广】Alpha Code｜Claude、GPT、Gemini三家额度通用，注册留言送5额度，有效反馈送10-20额度，深度体验送50额度"
-  },
-  {
-   "ai": {
-    "amount": "4.34元额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "Vomni"
-   },
-   "d": "12-24 11:39",
-   "link": "https://linux.do/t/topic/3419772",
-   "t": "2026-12-24 04:36:34",
-   "title": "【Vomni】Opus 5.6 / Seedance 2.6 已上线 | 支持开发票、调用清单、对公合作，回帖领最高价值 4.34 元额度 | 送CDK体验新模型"
-  },
-  {
-   "ai": {
-    "amount": "kimi-3.2-flash调用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 40,
-    "vendor": "workbuddyai"
-   },
-   "d": "12-24 10:26",
-   "link": "https://linux.do/t/topic/3419208",
-   "t": "2026-12-24 04:36:34",
-   "title": "workbuddyai免费调用kimi-3.2-flash"
   }
  ]
 }
