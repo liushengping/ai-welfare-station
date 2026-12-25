@@ -447,10 +447,54 @@
    "id": "linux.do-最新:5dfe5f452f61",
    "link": "https://linux.do/t/topic/3431360",
    "title": "perplexity pro/max订阅送积分了"
+  },
+  {
+   "_age": 0.007721659687499999,
+   "ai": {
+    "amount": "重置额度",
+    "deadline": null,
+    "start": "2026-12-26 05:00",
+    "urgent": false,
+    "value": 70,
+    "vendor": "Codex"
+   },
+   "date": "Fri, 25 Dec 2026 19:42:32 +0000",
+   "date_str": "12-26 03:42",
+   "id": "linux.do-最新:3a4b6c87dc49",
+   "link": "https://linux.do/t/topic/3431581",
+   "title": "今天北京时间凌晨5点，Codex将重置额度"
   }
  ],
  "digest_date": "2026-12-25",
  "feed": [
+  {
+   "ai": {
+    "amount": "大模型节点,API KEY",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "linux.do"
+   },
+   "d": "12-26 03:50",
+   "link": "https://linux.do/t/topic/3431591",
+   "t": "2026-12-25 19:55:16",
+   "title": "深夜给大家发福利，白嫖的大模型节点,API KEY直接接入"
+  },
+  {
+   "ai": {
+    "amount": "重置额度",
+    "deadline": null,
+    "start": "2026-12-26 05:00",
+    "urgent": false,
+    "value": 70,
+    "vendor": "Codex"
+   },
+   "d": "12-26 03:42",
+   "link": "https://linux.do/t/topic/3431581",
+   "t": "2026-12-25 19:55:16",
+   "title": "今天北京时间凌晨5点，Codex将重置额度"
+  },
   {
    "ai": {
     "amount": "免费模型+云主机",
@@ -1262,34 +1306,6 @@
    "link": "https://linux.do/t/topic/3424745",
    "t": "2026-12-24 15:46:44",
    "title": "阿里 126 元赛博鸡蛋！千问办公 28+98 会员免费领，DeepSeek V4.1 Flash 1214 版可用"
-  },
-  {
-   "ai": {
-    "amount": "FLASH模型",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "hy"
-   },
-   "d": "12-24 23:37",
-   "link": "https://linux.do/t/topic/3424703",
-   "t": "2026-12-24 15:46:44",
-   "title": "hy4.1FLASH免费了，开始薅！！！"
-  },
-  {
-   "ai": {
-    "amount": "额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "deepseek"
-   },
-   "d": "12-24 23:33",
-   "link": "https://linux.do/t/topic/3424690",
-   "t": "2026-12-24 15:46:44",
-   "title": "不知道哪里还能薅点deepseek额度"
   }
  ],
  "links": {
@@ -2566,6 +2582,8 @@
   "https://linux.do/t/topic/3431428": "1",
   "https://linux.do/t/topic/3431475": "1",
   "https://linux.do/t/topic/3431497": "1",
+  "https://linux.do/t/topic/3431581": "1",
+  "https://linux.do/t/topic/3431591": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
@@ -5004,6 +5022,7 @@
   "linux.do-最新:37c8d8e704b6": "GPT plus额度不够用",
   "linux.do-最新:3832d7504a28": "Gemini和Antigravity的额度是分开的吗？",
   "linux.do-最新:3a36d4e4fb70": "claude 5.6上新送的pro重置卡 现在升级到max 还可以用不？",
+  "linux.do-最新:3a4b6c87dc49": "今天北京时间凌晨5点，Codex将重置额度",
   "linux.do-最新:3ad25e68322d": "【开源推广】把 Qwen4-35B 塞进 8G 显存 / 16G Mac 本地干活：支持多 Agent、控浏览器和免费会议转写",
   "linux.do-最新:3b10017ff411": "之前注册的免费二级域名打不开官网",
   "linux.do-最新:3bf807f9be31": "有无 qwen4 免费低价渠道",
@@ -5751,6 +5770,7 @@
   "linux.do-福利羊毛板块:662061bf9fad": "River AI 推出的开源多智能体编程工具 River Pilot 可以免费使用Kimi 3.1 Pro",
   "linux.do-福利羊毛板块:667f0cfbd86e": "薅羊毛，旺仔牛奶30周年活动送100w份牛奶",
   "linux.do-福利羊毛板块:66c9535e3db2": "【富可敌国】【OxWork】抽200 份 49 元标准版 Plus 会员。双十一特惠！注册送等值5元积分。限量 2000 份 99 元套餐额外赠送 500 积分， H3 低至0.03 元/秒起，DeepSeek 高速API 低至五折。",
+  "linux.do-福利羊毛板块:66eaeed15fe6": "深夜给大家发福利，白嫖的大模型节点,API KEY直接接入",
   "linux.do-福利羊毛板块:6702d2484500": "想问下最近有什么不封号不掉订阅的Gemini羊毛吗",
   "linux.do-福利羊毛板块:69090119e66e": "BLG夺冠，B站送大会员啦",
   "linux.do-福利羊毛板块:698b269e79ed": "[失效]Cursor + Grok Bot 可以免费白嫖一个月",

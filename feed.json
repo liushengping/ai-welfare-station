@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "大模型节点,API KEY",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "linux.do"
+   },
+   "d": "12-26 03:50",
+   "link": "https://linux.do/t/topic/3431591",
+   "t": "2026-12-25 19:55:16",
+   "title": "深夜给大家发福利，白嫖的大模型节点,API KEY直接接入"
+  },
+  {
+   "ai": {
+    "amount": "重置额度",
+    "deadline": null,
+    "start": "2026-12-26 05:00",
+    "urgent": false,
+    "value": 70,
+    "vendor": "Codex"
+   },
+   "d": "12-26 03:42",
+   "link": "https://linux.do/t/topic/3431581",
+   "t": "2026-12-25 19:55:16",
+   "title": "今天北京时间凌晨5点，Codex将重置额度"
+  },
+  {
+   "ai": {
     "amount": "免费模型+云主机",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3424745",
    "t": "2026-12-24 15:46:44",
    "title": "阿里 126 元赛博鸡蛋！千问办公 28+98 会员免费领，DeepSeek V4.1 Flash 1214 版可用"
-  },
-  {
-   "ai": {
-    "amount": "FLASH模型",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "hy"
-   },
-   "d": "12-24 23:37",
-   "link": "https://linux.do/t/topic/3424703",
-   "t": "2026-12-24 15:46:44",
-   "title": "hy4.1FLASH免费了，开始薅！！！"
-  },
-  {
-   "ai": {
-    "amount": "额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "deepseek"
-   },
-   "d": "12-24 23:33",
-   "link": "https://linux.do/t/topic/3424690",
-   "t": "2026-12-24 15:46:44",
-   "title": "不知道哪里还能薅点deepseek额度"
   }
  ]
 }
