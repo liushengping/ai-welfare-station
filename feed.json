@@ -3,6 +3,20 @@
   {
    "ai": {
     "amount": "0.01倍率",
+    "deadline": null,
+    "start": "2026-12-27 00:00",
+    "urgent": true,
+    "value": 10,
+    "vendor": "astra"
+   },
+   "d": "12-26 00:12",
+   "link": "https://linux.do/t/topic/3431236",
+   "t": "2026-12-25 16:19:08",
+   "title": "圣诞节后福利第一波（第三波吧） 0.01倍率的6.3 astra ，开了fast看看快不快些"
+  },
+  {
+   "ai": {
+    "amount": "0.01倍率",
     "deadline": "2026-12-25 12:00",
     "start": "2026-12-25 00:00",
     "urgent": true,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3424182",
    "t": "2026-12-24 14:02:41",
    "title": "OpenHands 申请领 $100 额度，实测能用 6.3a、opus5.6"
-  },
-  {
-   "ai": {
-    "amount": "双倍额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "Opus"
-   },
-   "d": "12-24 21:35",
-   "link": "https://linux.do/t/topic/3424081",
-   "t": "2026-12-24 13:47:21",
-   "title": "双倍额度的opus5.6真是蹬爽了、、"
   }
  ]
 }

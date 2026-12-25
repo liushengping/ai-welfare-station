@@ -406,6 +406,20 @@
   {
    "ai": {
     "amount": "0.01倍率",
+    "deadline": null,
+    "start": "2026-12-27 00:00",
+    "urgent": true,
+    "value": 10,
+    "vendor": "astra"
+   },
+   "d": "12-26 00:12",
+   "link": "https://linux.do/t/topic/3431236",
+   "t": "2026-12-25 16:19:08",
+   "title": "圣诞节后福利第一波（第三波吧） 0.01倍率的6.3 astra ，开了fast看看快不快些"
+  },
+  {
+   "ai": {
+    "amount": "0.01倍率",
     "deadline": "2026-12-25 12:00",
     "start": "2026-12-25 00:00",
     "urgent": true,
@@ -1228,20 +1242,6 @@
    "link": "https://linux.do/t/topic/3424182",
    "t": "2026-12-24 14:02:41",
    "title": "OpenHands 申请领 $100 额度，实测能用 6.3a、opus5.6"
-  },
-  {
-   "ai": {
-    "amount": "双倍额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "Opus"
-   },
-   "d": "12-24 21:35",
-   "link": "https://linux.do/t/topic/3424081",
-   "t": "2026-12-24 13:47:21",
-   "title": "双倍额度的opus5.6真是蹬爽了、、"
   }
  ],
  "links": {
@@ -2505,6 +2505,10 @@
   "https://linux.do/t/topic/3431044": "1",
   "https://linux.do/t/topic/3431095": "1",
   "https://linux.do/t/topic/3431143": "1",
+  "https://linux.do/t/topic/3431199": "1",
+  "https://linux.do/t/topic/3431223": "1",
+  "https://linux.do/t/topic/3431236": "1",
+  "https://linux.do/t/topic/3431242": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5028,6 +5032,7 @@
   "linux.do-最新:5f11ddac8d42": "gemini的team额度有点离谱了，太恐怖了",
   "linux.do-最新:5f46af444a06": "聊一聊自己对l站羊毛之风的一点感受",
   "linux.do-最新:5f90a3e97b40": "为什么我的Codex有2000多美刀的额度？",
+  "linux.do-最新:5f9c48c67db9": "tps 和 每百万token价格不是衡量模型速度或 价格的好指标",
   "linux.do-最新:60448349b843": "od完反重力team额度后",
   "linux.do-最新:60de5b35ff5c": "悲，workbuddy的hy3&4结束免费了",
   "linux.do-最新:60e78c4f9758": "圣诞小网页活动游戏初版可以联机了，还在加内容，各位来玩",
@@ -5653,6 +5658,7 @@
   "linux.do-福利羊毛板块:5709cdbade75": "火山今晚到期，还有40%额度",
   "linux.do-福利羊毛板块:570a4bc20263": "enzonic官方的VPN免费节点，每个月50个g。",
   "linux.do-福利羊毛板块:570b55784818": "Google AI Pro 又有免费领取渠道了",
+  "linux.do-福利羊毛板块:58059de1a7d2": "已薅4个 实测白嫖 Northwest 首年免费 .com 域名 + 美区虚拟号+域名邮箱（Muse & 手搓双方案避坑）",
   "linux.do-福利羊毛板块:584a6a8dcc17": "白嫖cursor搞定！上图！用的被佬友唾弃的edu",
   "linux.do-福利羊毛板块:587664c5dbe1": "EPIC喜+1 | 假日特卖第9款免费领取《星之海：日落版》【仅24小时】【截止至12月26日0点】",
   "linux.do-福利羊毛板块:58f742344be6": "mlh联合Grok Premium 免费一个月",
@@ -5915,6 +5921,7 @@
   "linux.do-福利羊毛板块:dc0f7b5535b6": "Keenable 直接送 $400 搜索额度，免绑卡，刚用 Muse 实测全通",
   "linux.do-福利羊毛板块:dc181800891d": "EPIC喜+1 | 假日特卖第8款免费领取《算命商》【仅24小时】【截止至12月25日0点】",
   "linux.do-福利羊毛板块:dc6209ed1756": "GPT活动免费领Team：Business标准席位首月$0",
+  "linux.do-福利羊毛板块:dc7ed49df091": "EPIC喜+1 | 假日特卖第10款免费领取《死亡循环》【仅24小时】【截止至12月27日0点】",
   "linux.do-福利羊毛板块:dd313ee2f675": "Muse的竞争对手？免费用 Claude Opus 5.5",
   "linux.do-福利羊毛板块:ddf14b766786": "第一次发福利羊毛，周六啦给佬友们准备了点token",
   "linux.do-福利羊毛板块:dea2fe1b042f": "【Moonup 双11】今日充值最高加赠 18.2%｜GPT 0.06 倍率｜抽 11 位各送 $50",
@@ -5971,6 +5978,7 @@
   "linux.do-福利羊毛板块:f484b6d7fe71": "不限额度deepseek v4.1 flash，切了机器，速蹬！",
   "linux.do-福利羊毛板块:f4b3d220ae6d": "muse免费白嫖资源一条龙",
   "linux.do-福利羊毛板块:f51c36cc0771": "华为云的羊毛以后不好薅了？",
+  "linux.do-福利羊毛板块:f594e6cbf5ad": "圣诞节后福利第一波（第三波吧） 0.01倍率的6.3 astra ，开了fast看看快不快些",
   "linux.do-福利羊毛板块:f624e680b09f": "每天赠送5美元使用claude，支持fable5.2 opus5.5等【纯公益】",
   "linux.do-福利羊毛板块:f62cb2159844": "湖南移动的流量羊毛（10+GB）",
   "linux.do-福利羊毛板块:f6b76bea8e27": "支付宝免费领体脂称了",
