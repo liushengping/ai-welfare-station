@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费调用gpt-6.2-astra及gpt-6.2-sol",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Crab Ai"
+   },
+   "d": "12-25 19:28",
+   "link": "https://linux.do/t/topic/3430000",
+   "t": "2026-12-25 11:53:27",
+   "title": "【Crab Ai】暖冬福利，全站用户可免费调用gpt-6.2-astra及gpt-6.2-sol。每人每天限量使用"
+  },
+  {
+   "ai": {
     "amount": "50元额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://www.ithome.com/1/046/823.htm",
    "t": "2026-12-24 07:07:45",
    "title": "腾讯 WorkBuddy 接入混元 Hy4.1 flash 模型，限时免费"
-  },
-  {
-   "ai": {
-    "amount": "200美金额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "devin"
-   },
-   "d": "12-24 14:45",
-   "link": "https://linux.do/t/topic/3421504",
-   "t": "2026-12-24 06:51:57",
-   "title": "devin只要有gpt会员就可以领200美金的额度"
   }
  ]
 }

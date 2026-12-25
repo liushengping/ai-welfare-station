@@ -255,10 +255,40 @@
    "id": "linux.do-最新:4afcfd336d42",
    "link": "https://linux.do/t/topic/3429449",
    "title": "magpie 插件分享， 额度悬浮窗+桌宠"
+  },
+  {
+   "_age": 0.01726361590277778,
+   "ai": {
+    "amount": "免费调用gpt-6.2-astra及gpt-6.2-sol",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Crab Ai"
+   },
+   "date": "Fri, 25 Dec 2026 11:28:05 +0000",
+   "date_str": "12-25 19:28",
+   "id": "linux.do-福利羊毛板块:c209a327055b",
+   "link": "https://linux.do/t/topic/3430000",
+   "title": "【Crab Ai】暖冬福利，全站用户可免费调用gpt-6.2-astra及gpt-6.2-sol。每人每天限量使用"
   }
  ],
  "digest_date": "2026-12-25",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费调用gpt-6.2-astra及gpt-6.2-sol",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Crab Ai"
+   },
+   "d": "12-25 19:28",
+   "link": "https://linux.do/t/topic/3430000",
+   "t": "2026-12-25 11:53:27",
+   "title": "【Crab Ai】暖冬福利，全站用户可免费调用gpt-6.2-astra及gpt-6.2-sol。每人每天限量使用"
+  },
   {
    "ai": {
     "amount": "50元额度",
@@ -1084,20 +1114,6 @@
    "link": "https://www.ithome.com/1/046/823.htm",
    "t": "2026-12-24 07:07:45",
    "title": "腾讯 WorkBuddy 接入混元 Hy4.1 flash 模型，限时免费"
-  },
-  {
-   "ai": {
-    "amount": "200美金额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "devin"
-   },
-   "d": "12-24 14:45",
-   "link": "https://linux.do/t/topic/3421504",
-   "t": "2026-12-24 06:51:57",
-   "title": "devin只要有gpt会员就可以领200美金的额度"
   }
  ],
  "links": {
@@ -2329,6 +2345,8 @@
   "https://linux.do/t/topic/3429436": "1",
   "https://linux.do/t/topic/3429445": "1",
   "https://linux.do/t/topic/3429449": "1",
+  "https://linux.do/t/topic/3429795": "1",
+  "https://linux.do/t/topic/3430000": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5601,6 +5619,7 @@
   "linux.do-福利羊毛板块:a1a51fc8d597": "救助geeksforgeeks联合chapgpt看90分钟直播领的免费一个月plus付款未或批准",
   "linux.do-福利羊毛板块:a21e0f132441": "（已送出）有个家宽还有10来G流量，来个佬友帮测试下问题",
   "linux.do-福利羊毛板块:a2348d8e075e": "谁闲着呢？快来帮我用用我的TOKEN，就到今天16:30到期，不到一小时到期还有80%没用，快一点用",
+  "linux.do-福利羊毛板块:a2ae2915373e": "【续期提醒】Ascsonoway 免费ipv6服务器， 30天到了，记得续期",
   "linux.do-福利羊毛板块:a2bfff8c6f55": "【LV中转】双十一福利接着来：充值 8.8 折，GPT（不降智）0.08，免费额度也能领！",
   "linux.do-福利羊毛板块:a2da9d7002f9": "ZCode 又送3亿token了",
   "linux.do-福利羊毛板块:a2dea106bda9": "前2送100t的机场订阅(同一个/临期)",
@@ -5650,6 +5669,7 @@
   "linux.do-福利羊毛板块:bf3ad9ac348b": "Google给Scientist送了6个月Antigravity Ultra",
   "linux.do-福利羊毛板块:c182b5ad40f7": "新号福利奶茶",
   "linux.do-福利羊毛板块:c19dad5b59bd": "深夜福利2000刀key，可以用模型gpt",
+  "linux.do-福利羊毛板块:c209a327055b": "【Crab Ai】暖冬福利，全站用户可免费调用gpt-6.2-astra及gpt-6.2-sol。每人每天限量使用",
   "linux.do-福利羊毛板块:c20e745edcb3": "抖音商城免费喝奶茶",
   "linux.do-福利羊毛板块:c224c8857a6e": "【Vomni】Opus 5.6 / Seedance 2.6 已上线 | 支持开发票、调用清单、对公合作，回帖领最高价值 4.34 元额度 | 送CDK体验新模型",
   "linux.do-福利羊毛板块:c23572dcb9c4": "送五张QQ音乐会员体验卡",
