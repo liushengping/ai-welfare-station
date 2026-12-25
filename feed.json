@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "1000美元编程智能体额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Perplexity"
+   },
+   "d": "12-26 00:23",
+   "link": "https://linux.do/t/topic/3431257",
+   "t": "2026-12-25 16:33:38",
+   "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期"
+  },
+  {
+   "ai": {
     "amount": "0.01倍率",
     "deadline": null,
     "start": "2026-12-27 00:00",
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3424269",
    "t": "2026-12-24 14:17:12",
    "title": "ChatGPT 关联 Devin领免费送的 200 美元额度，实测可以用 Opus 5. 6 / GPT6.3-Astra /Gemini 4 Neno"
-  },
-  {
-   "ai": {
-    "amount": "$100额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "OpenHands"
-   },
-   "d": "12-24 21:55",
-   "link": "https://linux.do/t/topic/3424182",
-   "t": "2026-12-24 14:02:41",
-   "title": "OpenHands 申请领 $100 额度，实测能用 6.3a、opus5.6"
   }
  ]
 }

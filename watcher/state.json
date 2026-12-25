@@ -399,10 +399,40 @@
    "id": "linux.do-最新:316443122ce1",
    "link": "https://linux.do/t/topic/3430948",
    "title": "【开源推广】30天烧了274亿token，被AI气到写了个专门教AI怎么干活的开源项目——偏好工程"
+  },
+  {
+   "_age": 0.0067989735069444454,
+   "ai": {
+    "amount": "1000美元编程智能体额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Perplexity"
+   },
+   "date": "Fri, 25 Dec 2026 16:23:24 +0000",
+   "date_str": "12-26 00:23",
+   "id": "linux.do-最新:7a2c7f70302d",
+   "link": "https://linux.do/t/topic/3431257",
+   "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期"
   }
  ],
  "digest_date": "2026-12-25",
  "feed": [
+  {
+   "ai": {
+    "amount": "1000美元编程智能体额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Perplexity"
+   },
+   "d": "12-26 00:23",
+   "link": "https://linux.do/t/topic/3431257",
+   "t": "2026-12-25 16:33:38",
+   "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期"
+  },
   {
    "ai": {
     "amount": "0.01倍率",
@@ -1228,20 +1258,6 @@
    "link": "https://linux.do/t/topic/3424269",
    "t": "2026-12-24 14:17:12",
    "title": "ChatGPT 关联 Devin领免费送的 200 美元额度，实测可以用 Opus 5. 6 / GPT6.3-Astra /Gemini 4 Neno"
-  },
-  {
-   "ai": {
-    "amount": "$100额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "OpenHands"
-   },
-   "d": "12-24 21:55",
-   "link": "https://linux.do/t/topic/3424182",
-   "t": "2026-12-24 14:02:41",
-   "title": "OpenHands 申请领 $100 额度，实测能用 6.3a、opus5.6"
   }
  ],
  "links": {
@@ -2509,6 +2525,7 @@
   "https://linux.do/t/topic/3431223": "1",
   "https://linux.do/t/topic/3431236": "1",
   "https://linux.do/t/topic/3431242": "1",
+  "https://linux.do/t/topic/3431257": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3759,6 +3776,7 @@
   "https://www.ithome.com/1/047/324.htm": "1",
   "https://www.ithome.com/1/047/736.htm": "1",
   "https://www.ithome.com/1/047/753.htm": "1",
+  "https://www.ithome.com/1/047/763.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3816,6 +3834,7 @@
   "IT之家:065d2d8920bc": "蔚来乐道 L90“星瀚金辉设计套装”发售，限时惊喜价 6000 元",
   "IT之家:068d173c0f52": "买 TCL 电视送爱奇艺“终身会员”结果 12 年失效，客服称电视超出“安全使用期限”",
   "IT之家:06977de99ffb": "小米澎程 OTA 1.20 开启全量推送：新增 iPhone 数字钥匙功能，城区领航辅助解锁门槛降至 100 公里",
+  "IT之家:06ab967b0b8d": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取",
   "IT之家:06b7e34af2e0": "豆包工作官宣给医护工作人员免费送会员：面向全国医生、护士群体发放 6 个月体验套餐",
   "IT之家:06f0bb67ef8c": "微信打击传销、诈骗等违法活动组织者及推广者，违规将处以封群、封号等",
   "IT之家:0713fedac787": "MINI PAUL SMITH 设计师款燃油版上市，限时礼遇价 27.78 万元起",
@@ -5096,6 +5115,7 @@
   "linux.do-最新:784564112b52": "【开源自荐】我的ai额度娘，监督你的ai使用节奏！",
   "linux.do-最新:78c0a879b340": "codex 旧推理 token 计算重复导致提前压缩",
   "linux.do-最新:796d05c49339": "Chatgpt 免费试用一个月",
+  "linux.do-最新:7a2c7f70302d": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期",
   "linux.do-最新:7a637fd1457c": "dot额度都用光了",
   "linux.do-最新:7b4608f7492c": "怎么还不重置啊？圣诞节一点表示没有么？额度告急啦～～～",
   "linux.do-最新:7c47c6488f5d": "antinuous 注册送一周免费Pro",
