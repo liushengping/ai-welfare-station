@@ -2,6 +2,48 @@
  "items": [
   {
    "ai": {
+    "amount": "＄5额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Xoras"
+   },
+   "d": "12-25 14:48",
+   "link": "https://linux.do/t/topic/3428313",
+   "t": "2026-12-25 07:05:22",
+   "title": "【富可敌国】Xoras API：视频模型统一降价丨注册就送＄5额度丨Seedance2.6已上线：0.6元/秒、HaapyWan：0.2元/秒、Seedacne2.5:0.4元/秒"
+  },
+  {
+   "ai": {
+    "amount": "免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 75,
+    "vendor": "DeepSeek"
+   },
+   "d": "12-25 14:53",
+   "link": "https://linux.do/t/topic/3428340",
+   "t": "2026-12-25 07:05:22",
+   "title": "免费办公，还得是良民豆包，DeepSeek v4.1 Flash 1214一直免费用，已重度使用2周，还在用，付费的都停了，免费办公真不烧心。"
+  },
+  {
+   "ai": {
+    "amount": "免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "muse"
+   },
+   "d": "12-25 14:58",
+   "link": "https://linux.do/t/topic/3428372",
+   "t": "2026-12-25 07:05:22",
+   "title": "免费的muse帮我撬开了龟壳"
+  },
+  {
+   "ai": {
     "amount": "2000万 token",
     "deadline": null,
     "start": null,
@@ -797,48 +839,6 @@
    "link": "https://linux.do/t/topic/3418375",
    "t": "2026-12-23 23:39:55",
    "title": "ChatGPT 订阅用户均可免费使用 Devin 30 天。"
-  },
-  {
-   "ai": {
-    "amount": "$500",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "ChatGPT"
-   },
-   "d": "12-24 06:26",
-   "link": "https://linux.do/t/topic/3418335",
-   "t": "2026-12-23 22:41:16",
-   "title": "ChatGPT Pro 用户别忘了领 API 额度，每月最高 $500，无需绑卡！！！"
-  },
-  {
-   "ai": {
-    "amount": "200 GPT 额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 25,
-    "vendor": "Devin"
-   },
-   "d": "12-24 05:03",
-   "link": "https://linux.do/t/topic/3418312",
-   "t": "2026-12-23 21:13:47",
-   "title": "Devin 送羊毛了 200🔪gpt 额度，只需要订阅 chatgpt 的账号即可"
-  },
-  {
-   "ai": {
-    "amount": "额度200",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 60,
-    "vendor": "智谱AI"
-   },
-   "d": "12-24 04:29",
-   "link": "https://linux.do/t/topic/3418291",
-   "t": "2026-12-23 20:45:04",
-   "title": "【赶快来蹬】大肥鱼1214和glm5.3/超高速200t/s 额度200我起床后会关闭。"
   }
  ]
 }

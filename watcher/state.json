@@ -79,10 +79,100 @@
    "id": "linux.do-福利羊毛板块:422e0338ca7d",
    "link": "https://linux.do/t/topic/3428280",
    "title": "【富可敌国】A6API 中转站比价网｜同一个模型上万家摆一起比，价格、缓存、成功率自己挑｜注册+留言送 2000 万 token"
+  },
+  {
+   "_age": 0.010469579085648148,
+   "ai": {
+    "amount": "＄5额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Xoras"
+   },
+   "date": "Fri, 25 Dec 2026 06:48:31 +0000",
+   "date_str": "12-25 14:48",
+   "id": "linux.do-福利羊毛板块:f290484615af",
+   "link": "https://linux.do/t/topic/3428313",
+   "title": "【富可敌国】Xoras API：视频模型统一降价丨注册就送＄5额度丨Seedance2.6已上线：0.6元/秒、HaapyWan：0.2元/秒、Seedacne2.5:0.4元/秒"
+  },
+  {
+   "_age": 0.007241868611111112,
+   "ai": {
+    "amount": "免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 75,
+    "vendor": "DeepSeek"
+   },
+   "date": "Fri, 25 Dec 2026 06:53:10 +0000",
+   "date_str": "12-25 14:53",
+   "id": "linux.do-最新:cfebbb0a11b6",
+   "link": "https://linux.do/t/topic/3428340",
+   "title": "免费办公，还得是良民豆包，DeepSeek v4.1 Flash 1214一直免费用，已重度使用2周，还在用，付费的都停了，免费办公真不烧心。"
+  },
+  {
+   "_age": 0.003584460613425926,
+   "ai": {
+    "amount": "免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "muse"
+   },
+   "date": "Fri, 25 Dec 2026 06:58:26 +0000",
+   "date_str": "12-25 14:58",
+   "id": "linux.do-最新:7fcf680d5d75",
+   "link": "https://linux.do/t/topic/3428372",
+   "title": "免费的muse帮我撬开了龟壳"
   }
  ],
  "digest_date": "2026-12-25",
  "feed": [
+  {
+   "ai": {
+    "amount": "＄5额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Xoras"
+   },
+   "d": "12-25 14:48",
+   "link": "https://linux.do/t/topic/3428313",
+   "t": "2026-12-25 07:05:22",
+   "title": "【富可敌国】Xoras API：视频模型统一降价丨注册就送＄5额度丨Seedance2.6已上线：0.6元/秒、HaapyWan：0.2元/秒、Seedacne2.5:0.4元/秒"
+  },
+  {
+   "ai": {
+    "amount": "免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 75,
+    "vendor": "DeepSeek"
+   },
+   "d": "12-25 14:53",
+   "link": "https://linux.do/t/topic/3428340",
+   "t": "2026-12-25 07:05:22",
+   "title": "免费办公，还得是良民豆包，DeepSeek v4.1 Flash 1214一直免费用，已重度使用2周，还在用，付费的都停了，免费办公真不烧心。"
+  },
+  {
+   "ai": {
+    "amount": "免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "muse"
+   },
+   "d": "12-25 14:58",
+   "link": "https://linux.do/t/topic/3428372",
+   "t": "2026-12-25 07:05:22",
+   "title": "免费的muse帮我撬开了龟壳"
+  },
   {
    "ai": {
     "amount": "2000万 token",
@@ -880,48 +970,6 @@
    "link": "https://linux.do/t/topic/3418375",
    "t": "2026-12-23 23:39:55",
    "title": "ChatGPT 订阅用户均可免费使用 Devin 30 天。"
-  },
-  {
-   "ai": {
-    "amount": "$500",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "ChatGPT"
-   },
-   "d": "12-24 06:26",
-   "link": "https://linux.do/t/topic/3418335",
-   "t": "2026-12-23 22:41:16",
-   "title": "ChatGPT Pro 用户别忘了领 API 额度，每月最高 $500，无需绑卡！！！"
-  },
-  {
-   "ai": {
-    "amount": "200 GPT 额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 25,
-    "vendor": "Devin"
-   },
-   "d": "12-24 05:03",
-   "link": "https://linux.do/t/topic/3418312",
-   "t": "2026-12-23 21:13:47",
-   "title": "Devin 送羊毛了 200🔪gpt 额度，只需要订阅 chatgpt 的账号即可"
-  },
-  {
-   "ai": {
-    "amount": "额度200",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 60,
-    "vendor": "智谱AI"
-   },
-   "d": "12-24 04:29",
-   "link": "https://linux.do/t/topic/3418291",
-   "t": "2026-12-23 20:45:04",
-   "title": "【赶快来蹬】大肥鱼1214和glm5.3/超高速200t/s 额度200我起床后会关闭。"
   }
  ],
  "links": {
@@ -2121,6 +2169,11 @@
   "https://linux.do/t/topic/3428188": "1",
   "https://linux.do/t/topic/3428230": "1",
   "https://linux.do/t/topic/3428280": "1",
+  "https://linux.do/t/topic/3428313": "1",
+  "https://linux.do/t/topic/3428324": "1",
+  "https://linux.do/t/topic/3428340": "1",
+  "https://linux.do/t/topic/3428372": "1",
+  "https://linux.do/t/topic/3428395": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2385,6 +2438,7 @@
   "https://meta.appinn.net/t/topic/99933": "1",
   "https://meta.appinn.net/t/topic/99942": "1",
   "https://meta.appinn.net/t/topic/99945": "1",
+  "https://meta.appinn.net/t/topic/99952": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/business/customer-stories/qodo": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
@@ -4698,6 +4752,7 @@
   "linux.do-最新:7ef9c5b313de": "gpt6.3a纯代码写一张动图就花费了我11.5M token,太离谱了，这正常吗？",
   "linux.do-最新:7f136f959d7b": "Gemini Team额度哪里是x5了? 加4人在试用期也不会共享额度",
   "linux.do-最新:7f981d76af1a": "Workbuddy 国内/海外 版本都已上线 Hy4.1 Flash （免费使用）",
+  "linux.do-最新:7fcf680d5d75": "免费的muse帮我撬开了龟壳",
   "linux.do-最新:8006804ac630": "现在一个普通GPTteam的五小时额度有120M？",
   "linux.do-最新:8021554742d2": "大佬们 那个 ai 模型能做视频啊 我找好多免费都不行啊",
   "linux.do-最新:806cc0d004fb": "Antigravity验证使用安卓手机不用发送短信/扫描人脸的方法",
@@ -4752,6 +4807,7 @@
   "linux.do-最新:961c3951cdbe": "请教各位佬，订阅周额度剩一点点都怎么处理的？",
   "linux.do-最新:9671d92499aa": "grokbot免费试用14天如何支付呀?",
   "linux.do-最新:967bfdf7719c": "Perplexity送我1000刀？",
+  "linux.do-最新:96d52138f1e1": "原来agy这次圣诞活动是无限爽用？",
   "linux.do-最新:9711924e6c0f": "Command Code，Go套餐额度 ds用量统计（今天到期）",
   "linux.do-最新:971d9cab0ccb": "credit登录提示服务器错误，为哈啊",
   "linux.do-最新:978e6fd802fc": "急，很急，免费 GPT Pro 就差一步",
@@ -4908,6 +4964,7 @@
   "linux.do-最新:ce5202b6d52b": "做了个免费AI模型雷达：每天自动扫 OpenRouter + OpenCode，哪些免费、哪些刚下架、哪些真的能调",
   "linux.do-最新:cecaa0b9dbbd": "codex有没有什么省额度的妙招？",
   "linux.do-最新:cf5aa5dc009b": "【开源推广】账号7d额度是多少？号池里谁降智了？额度被用在哪里了？好看又好用的CPA二开： Hachimi Gateway",
+  "linux.do-最新:cfebbb0a11b6": "免费办公，还得是良民豆包，DeepSeek v4.1 Flash 1214一直免费用，已重度使用2周，还在用，付费的都停了，免费办公真不烧心。",
   "linux.do-最新:d05456da462b": "聚合查看AI供应商额度,支持 一键导入 magpie/cpa/9router/cc-switch",
   "linux.do-最新:d0bc482797a5": "Jetbrain 取消非商业许可免费AI额度",
   "linux.do-最新:d1204ad1b3ae": "阿里魔搭永久免费8核32G使用的问题",
@@ -4967,6 +5024,7 @@
   "linux.do-最新:e307f69f5157": "PLUS 和 TEAM已经推送6.2 都来测测耐用不",
   "linux.do-最新:e32f0574cde2": "【开源推广】通过本地工具薅Web端AI的羊毛，AIHelper新增截图及多标签切换",
   "linux.do-最新:e439e9257ed5": "Google Gemini 客户端的额度是真多",
+  "linux.do-最新:e45aaed1121e": "【友情提醒】OpenAI Pro 200刀账号之前赠送的Credit即将过期",
   "linux.do-最新:e4db7eb99a46": "我有个 google账号刚刚被送美了，啥情况",
   "linux.do-最新:e53fdbf34a10": "大佬们请问下现在还有哪个地区有新用户免费GPT PLUS",
   "linux.do-最新:e5bc7cebcb18": "Gemini PRO 只用Neon 5H和周额度能跑多少token",
@@ -5512,6 +5570,7 @@
   "linux.do-福利羊毛板块:f216125a49ec": "免费获取一个US手机号一个月",
   "linux.do-福利羊毛板块:f2304df5a617": "【富可敌国】星驰公益每天放福利啦 送1000刀 送1000刀 无任何充值",
   "linux.do-福利羊毛板块:f28dd88bdbc3": "送一个月印度的chatgpt plus",
+  "linux.do-福利羊毛板块:f290484615af": "【富可敌国】Xoras API：视频模型统一降价丨注册就送＄5额度丨Seedance2.6已上线：0.6元/秒、HaapyWan：0.2元/秒、Seedacne2.5:0.4元/秒",
   "linux.do-福利羊毛板块:f3938f081ea2": "Magic NTFS for Mac Basic 终身授权激活码送出（没 Mac 用不上）",
   "linux.do-福利羊毛板块:f4274f1787ca": "【NEXA】双11特惠分组 不降脂0.11xGPT 0.6x CCMAX神秘渠道 | fable5.2上线 香蕉8分 image2.6 1分 | 1：1充值 | 高智 稳定 5分钟测智 | 谁来都送2体验额度",
   "linux.do-福利羊毛板块:f476f40b7829": "京东领取8元建行支付立减券",
@@ -5576,6 +5635,7 @@
   "小众软件论坛:216bb38b9ff7": "【开发者自荐】Codex客户端账号管理面板，一键切号，额度监控，体积小巧，绿色免安装",
   "小众软件论坛:2278a6aa2ece": "Linkit 一款跨平台免费的AI驱动的本地书签管理器",
   "小众软件论坛:22e042ab4b9f": "【免费工具】SoSo 批量文件重命名 v3.0",
+  "小众软件论坛:23f227ea5f57": "【开发者自荐】FontTry：免安装在线预览免费商用字体，直接导出透明 PNG 标题",
   "小众软件论坛:2455ddf47d8e": "Epic 免费游戏 2026-10-16",
   "小众软件论坛:246d26d5d88d": "【开发者自荐】Mac 屏幕边缘的弹出式工作台，还有桌面宠物！附免费体验码",
   "小众软件论坛:24f25c048911": "【开源自荐】FreeFolio 支持空间管理与单文件浏览的本地优先原生工作台",
