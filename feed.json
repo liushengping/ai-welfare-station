@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "Token Pass",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Vercel"
+   },
+   "d": "12-25 21:30",
+   "link": "https://linux.do/t/topic/3430506",
+   "t": "2026-12-25 13:34:43",
+   "title": "Vercel Token Pass DeepSeek 固定供应商"
+  },
+  {
+   "ai": {
     "amount": "1亿 Token",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3421901",
    "t": "2026-12-24 07:53:19",
    "title": "【快跑 AI】Claude 5.6 系列模型 上线啦！！！注册送10$"
-  },
-  {
-   "ai": {
-    "amount": "200$",
-    "deadline": "2026-01-03 23:59",
-    "start": null,
-    "urgent": true,
-    "value": 90,
-    "vendor": "Devin"
-   },
-   "d": "12-24 15:31",
-   "link": "https://linux.do/t/topic/3421806",
-   "t": "2026-12-24 07:38:41",
-   "title": "200$ Devin 额度｜连 ChatGPT 就送，免绑卡，1月3日截止！"
   }
  ]
 }

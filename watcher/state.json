@@ -335,10 +335,40 @@
    "id": "linux.do-福利羊毛板块:4ed774462473",
    "link": "https://linux.do/t/topic/3430237",
    "title": "GPT Business 白嫖一个月"
+  },
+  {
+   "_age": 0.002298406284722222,
+   "ai": {
+    "amount": "Token Pass",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Vercel"
+   },
+   "date": "Fri, 25 Dec 2026 13:30:24 +0000",
+   "date_str": "12-25 21:30",
+   "id": "linux.do-最新:f681f3dc9b19",
+   "link": "https://linux.do/t/topic/3430506",
+   "title": "Vercel Token Pass DeepSeek 固定供应商"
   }
  ],
  "digest_date": "2026-12-25",
  "feed": [
+  {
+   "ai": {
+    "amount": "Token Pass",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Vercel"
+   },
+   "d": "12-25 21:30",
+   "link": "https://linux.do/t/topic/3430506",
+   "t": "2026-12-25 13:34:43",
+   "title": "Vercel Token Pass DeepSeek 固定供应商"
+  },
   {
    "ai": {
     "amount": "1亿 Token",
@@ -1164,20 +1194,6 @@
    "link": "https://linux.do/t/topic/3421901",
    "t": "2026-12-24 07:53:19",
    "title": "【快跑 AI】Claude 5.6 系列模型 上线啦！！！注册送10$"
-  },
-  {
-   "ai": {
-    "amount": "200$",
-    "deadline": "2026-01-03 23:59",
-    "start": null,
-    "urgent": true,
-    "value": 90,
-    "vendor": "Devin"
-   },
-   "d": "12-24 15:31",
-   "link": "https://linux.do/t/topic/3421806",
-   "t": "2026-12-24 07:38:41",
-   "title": "200$ Devin 额度｜连 ChatGPT 就送，免绑卡，1月3日截止！"
   }
  ],
  "links": {
@@ -2423,6 +2439,7 @@
   "https://linux.do/t/topic/3430330": "1",
   "https://linux.do/t/topic/3430360": "1",
   "https://linux.do/t/topic/3430401": "1",
+  "https://linux.do/t/topic/3430506": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5348,6 +5365,7 @@
   "linux.do-最新:f5eb8b6abc62": "震惊!你只需要花 105r，你就能够获得 7 天每天 3 小时共 21 小时的 skydive 额度！额外附赠 21 个Plus周限额",
   "linux.do-最新:f61a0c51fec2": "做了一个前端UI组件网站，里面有很多免费组件。",
   "linux.do-最新:f65c7ea96d50": "佬们gemini的team免费的5席位是不是周限啊",
+  "linux.do-最新:f681f3dc9b19": "Vercel Token Pass DeepSeek 固定供应商",
   "linux.do-最新:f6b0ddd3eeb9": "Google AI Ultra的额度这么多吗？",
   "linux.do-最新:f750eaf08fc6": "感谢佬友，薅到kiro的羊毛了",
   "linux.do-最新:f917a9380e7e": "反重力调用Gemini额度",
