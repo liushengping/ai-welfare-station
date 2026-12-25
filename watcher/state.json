@@ -463,10 +463,40 @@
    "id": "linux.do-最新:3a4b6c87dc49",
    "link": "https://linux.do/t/topic/3431581",
    "title": "今天北京时间凌晨5点，Codex将重置额度"
+  },
+  {
+   "_age": 0.004838348784722222,
+   "ai": {
+    "amount": "额度池重置",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "OpenAI"
+   },
+   "date": "Fri, 25 Dec 2026 23:08:42 +0000",
+   "date_str": "12-26 07:08",
+   "id": "linux.do-最新:8f03f1d1271d",
+   "link": "https://linux.do/t/topic/3431691",
+   "title": "gpt plus skydive 额度池重置了吗"
   }
  ],
  "digest_date": "2026-12-25",
  "feed": [
+  {
+   "ai": {
+    "amount": "额度池重置",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "OpenAI"
+   },
+   "d": "12-26 07:08",
+   "link": "https://linux.do/t/topic/3431691",
+   "t": "2026-12-25 23:16:29",
+   "title": "gpt plus skydive 额度池重置了吗"
+  },
   {
    "ai": {
     "amount": "大模型节点,API KEY",
@@ -1292,20 +1322,6 @@
    "link": "https://linux.do/t/topic/3424854",
    "t": "2026-12-24 16:16:35",
    "title": "马斯克发邮箱送两周grok bot"
-  },
-  {
-   "ai": {
-    "amount": "千问办公会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "阿里"
-   },
-   "d": "12-24 23:43",
-   "link": "https://linux.do/t/topic/3424745",
-   "t": "2026-12-24 15:46:44",
-   "title": "阿里 126 元赛博鸡蛋！千问办公 28+98 会员免费领，DeepSeek V4.1 Flash 1214 版可用"
   }
  ],
  "links": {
@@ -2586,6 +2602,8 @@
   "https://linux.do/t/topic/3431591": "1",
   "https://linux.do/t/topic/3431641": "1",
   "https://linux.do/t/topic/3431679": "1",
+  "https://linux.do/t/topic/3431687": "1",
+  "https://linux.do/t/topic/3431691": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
@@ -5239,6 +5257,7 @@
   "linux.do-最新:8cf25233d4a6": "百度官方也弄中转站了（大模型交易平台词元所，日均调用Token超7000亿）",
   "linux.do-最新:8dc74ad9bb89": "gpt chat 和 work 合并的话 free 号额度会不会变高",
   "linux.do-最新:8e7347c5ecaa": "O/的羊毛没有那么好薅 日抛plus降智到5.6luna了",
+  "linux.do-最新:8f03f1d1271d": "gpt plus skydive 额度池重置了吗",
   "linux.do-最新:90030b969104": "【开源推广】WebsiteGPS：给 AI 浏览器 Agent 装上确定性导航与 0-Token 自愈雷达（DOM Token 直降 93%+，零依赖）",
   "linux.do-最新:90477a0f81ef": "智谱送鸡蛋了",
   "linux.do-最新:90588eef08aa": "圣诞活动demo！",
@@ -5383,6 +5402,7 @@
   "linux.do-最新:c28c756d64d3": "Antigravity 重置了Gemini的额度",
   "linux.do-最新:c28feda8a433": "[Mistarl实测] mistrarl pro额度、速率、首字各方面实测",
   "linux.do-最新:c2efa51d58f4": "Northwest免费域名绑卡咨询",
+  "linux.do-最新:c30fd53cb666": "Claude账号没有躲过圣诞活动",
   "linux.do-最新:c32c15631515": "Dario 大善人了？Fable重置 居然也会重置周额度 出 bug 了！",
   "linux.do-最新:c33e815b1c41": "什么意思啊，这是给降额度了？",
   "linux.do-最新:c3b332f43d65": "Claude送贴纸了，但是只有美国",
