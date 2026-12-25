@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "未提及",
+    "deadline": null,
+    "start": "2026-12-25 00:00",
+    "urgent": false,
+    "value": 60,
+    "vendor": "十七公益"
+   },
+   "d": "12-25 17:10",
+   "link": "https://linux.do/t/topic/3429316",
+   "t": "2026-12-25 09:20:43",
+   "title": "【十七公益】Free生图GPT 2.6系列-12.25"
+  },
+  {
+   "ai": {
     "amount": "百炼套餐额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3421015",
    "t": "2026-12-24 05:35:35",
    "title": "白嫖seedance 30000 积分（价值官方价1000元），直接复制丢给muse"
-  },
-  {
-   "ai": {
-    "amount": "13B token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "NBAPI"
-   },
-   "d": "12-24 13:17",
-   "link": "https://linux.do/t/topic/3420973",
-   "t": "2026-12-24 05:20:52",
-   "title": "NBAPI公益站：这就是佬们的实力 今天目前蹬了13B(130亿)token"
   }
  ]
 }

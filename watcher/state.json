@@ -191,10 +191,40 @@
    "id": "linux.do-福利羊毛板块:3faf0920f8cf",
    "link": "https://linux.do/t/topic/3429152",
    "title": "圣诞/元旦活动"
+  },
+  {
+   "_age": 0.00646253994212963,
+   "ai": {
+    "amount": "未提及",
+    "deadline": null,
+    "start": "2026-12-25 00:00",
+    "urgent": false,
+    "value": 60,
+    "vendor": "十七公益"
+   },
+   "date": "Fri, 25 Dec 2026 09:10:05 +0000",
+   "date_str": "12-25 17:10",
+   "id": "linux.do-福利羊毛板块:c242207ae182",
+   "link": "https://linux.do/t/topic/3429316",
+   "title": "【十七公益】Free生图GPT 2.6系列-12.25"
   }
  ],
  "digest_date": "2026-12-25",
  "feed": [
+  {
+   "ai": {
+    "amount": "未提及",
+    "deadline": null,
+    "start": "2026-12-25 00:00",
+    "urgent": false,
+    "value": 60,
+    "vendor": "十七公益"
+   },
+   "d": "12-25 17:10",
+   "link": "https://linux.do/t/topic/3429316",
+   "t": "2026-12-25 09:20:43",
+   "title": "【十七公益】Free生图GPT 2.6系列-12.25"
+  },
   {
    "ai": {
     "amount": "百炼套餐额度",
@@ -1020,20 +1050,6 @@
    "link": "https://linux.do/t/topic/3421015",
    "t": "2026-12-24 05:35:35",
    "title": "白嫖seedance 30000 积分（价值官方价1000元），直接复制丢给muse"
-  },
-  {
-   "ai": {
-    "amount": "13B token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "NBAPI"
-   },
-   "d": "12-24 13:17",
-   "link": "https://linux.do/t/topic/3420973",
-   "t": "2026-12-24 05:20:52",
-   "title": "NBAPI公益站：这就是佬们的实力 今天目前蹬了13B(130亿)token"
   }
  ],
  "links": {
@@ -2258,6 +2274,7 @@
   "https://linux.do/t/topic/3429152": "1",
   "https://linux.do/t/topic/3429177": "1",
   "https://linux.do/t/topic/3429205": "1",
+  "https://linux.do/t/topic/3429316": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5576,6 +5593,7 @@
   "linux.do-福利羊毛板块:c20e745edcb3": "抖音商城免费喝奶茶",
   "linux.do-福利羊毛板块:c224c8857a6e": "【Vomni】Opus 5.6 / Seedance 2.6 已上线 | 支持开发票、调用清单、对公合作，回帖领最高价值 4.34 元额度 | 送CDK体验新模型",
   "linux.do-福利羊毛板块:c23572dcb9c4": "送五张QQ音乐会员体验卡",
+  "linux.do-福利羊毛板块:c242207ae182": "【十七公益】Free生图GPT 2.6系列-12.25",
   "linux.do-福利羊毛板块:c29d7402a356": "Codex额度畅用体验卡是怎么做到0消耗的",
   "linux.do-福利羊毛板块:c3168f49c88f": "免费 API：Inferway 每天送 200 万 token",
   "linux.do-福利羊毛板块:c42de39ed72c": "【福利】动态流量用不完，给大家免费送点",
