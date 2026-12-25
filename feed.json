@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "100个注册码",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "Magius"
+   },
+   "d": "12-25 21:39",
+   "link": "https://linux.do/t/topic/3430551",
+   "t": "2026-12-25 13:40:29",
+   "title": "【圣诞节福利，100个注册码】Magius生图公益站注册码——领奖"
+  },
+  {
+   "ai": {
     "amount": "Token Pass",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3422024",
    "t": "2026-12-24 08:08:19",
    "title": "【富可敌国】Xoras AI活动持续中丨注册就送＄5！丨GPT6.3：0.16x丨Seedance2.6系列现已上线：0.3元/秒丨HappyWan：0.2元/秒"
-  },
-  {
-   "ai": {
-    "amount": "10美元",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Claude"
-   },
-   "d": "12-24 15:45",
-   "link": "https://linux.do/t/topic/3421901",
-   "t": "2026-12-24 07:53:19",
-   "title": "【快跑 AI】Claude 5.6 系列模型 上线啦！！！注册送10$"
   }
  ]
 }

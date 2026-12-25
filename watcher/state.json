@@ -357,6 +357,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "100个注册码",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "Magius"
+   },
+   "d": "12-25 21:39",
+   "link": "https://linux.do/t/topic/3430551",
+   "t": "2026-12-25 13:40:29",
+   "title": "【圣诞节福利，100个注册码】Magius生图公益站注册码——领奖"
+  },
+  {
+   "ai": {
     "amount": "Token Pass",
     "deadline": null,
     "start": null,
@@ -1180,20 +1194,6 @@
    "link": "https://linux.do/t/topic/3422024",
    "t": "2026-12-24 08:08:19",
    "title": "【富可敌国】Xoras AI活动持续中丨注册就送＄5！丨GPT6.3：0.16x丨Seedance2.6系列现已上线：0.3元/秒丨HappyWan：0.2元/秒"
-  },
-  {
-   "ai": {
-    "amount": "10美元",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Claude"
-   },
-   "d": "12-24 15:45",
-   "link": "https://linux.do/t/topic/3421901",
-   "t": "2026-12-24 07:53:19",
-   "title": "【快跑 AI】Claude 5.6 系列模型 上线啦！！！注册送10$"
   }
  ],
  "links": {
@@ -2440,6 +2440,8 @@
   "https://linux.do/t/topic/3430360": "1",
   "https://linux.do/t/topic/3430401": "1",
   "https://linux.do/t/topic/3430506": "1",
+  "https://linux.do/t/topic/3430544": "1",
+  "https://linux.do/t/topic/3430551": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -5492,6 +5494,7 @@
   "linux.do-福利羊毛板块:325c6fdf2183": "华硕咕咕嘎嘎领取成功",
   "linux.do-福利羊毛板块:329ff831f2ab": "（已失效）送一个月x premium",
   "linux.do-福利羊毛板块:33033c6f31f8": "免费试用Canva可画高级版45天",
+  "linux.do-福利羊毛板块:343423527d50": "求助gpt team圣诞活动bybit支付失败",
   "linux.do-福利羊毛板块:345e0f647129": "Muse 抽拉满 token",
   "linux.do-福利羊毛板块:34975e61bd41": "GPT6.1和一些其他模型，情况未知，自测吧。hub免费-0.01倍",
   "linux.do-福利羊毛板块:34d962c311c8": "免费送一个云悠洛杉矶4837ISP-TCVM - Mini NTT伪家宽",
@@ -5837,6 +5840,7 @@
   "linux.do-福利羊毛板块:dea2fe1b042f": "【Moonup 双11】今日充值最高加赠 18.2%｜GPT 0.06 倍率｜抽 11 位各送 $50",
   "linux.do-福利羊毛板块:debd0491dfc4": "ZCodex 3亿token 23：00后可用",
   "linux.do-福利羊毛板块:dec6840c819b": "送个闲置机场订阅",
+  "linux.do-福利羊毛板块:deff6910db06": "【圣诞节福利，100个注册码】Magius生图公益站注册码——领奖",
   "linux.do-福利羊毛板块:dfdca9e369df": "【富可敌国 】CUN.AI 算力补贴上线！每人每周最高 $18 补贴，让 Coding 多一份底气！L站账号注册就送3.8刀！",
   "linux.do-福利羊毛板块:e03c17d44253": "抖音商城 app 送奶茶卷",
   "linux.do-福利羊毛板块:e043bafba349": "RelayRouter 双十一充值福利：最高省 7%，新人留 ID 领 ¥3.5 体验额度",
