@@ -1,7 +1,38 @@
 {
- "digest": [],
+ "digest": [
+  {
+   "_age": 0.005553632615740741,
+   "ai": {
+    "amount": "0.5x Claude",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "SoleAPI"
+   },
+   "date": "Fri, 25 Dec 2026 04:40:07 +0000",
+   "date_str": "12-25 12:40",
+   "id": "linux.do-福利羊毛板块:d22b58140b30",
+   "link": "https://linux.do/t/topic/3427486",
+   "title": "【富可敌国】SoleAPI｜Kiro Claude 分组恢复：0.5x 倍率、纯血企业号，约一折使用 Claude | 新人注册送 $5，回帖加群再送 $5"
+  }
+ ],
  "digest_date": "2026-12-25",
  "feed": [
+  {
+   "ai": {
+    "amount": "0.5x Claude",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "SoleAPI"
+   },
+   "d": "12-25 12:40",
+   "link": "https://linux.do/t/topic/3427486",
+   "t": "2026-12-25 04:49:48",
+   "title": "【富可敌国】SoleAPI｜Kiro Claude 分组恢复：0.5x 倍率、纯血企业号，约一折使用 Claude | 新人注册送 $5，回帖加群再送 $5"
+  },
   {
    "ai": {
     "amount": "AI文字跑团引擎",
@@ -827,20 +858,6 @@
    "link": "https://www.ithome.com/1/046/605.htm",
    "t": "2026-12-23 16:25:25",
    "title": "Epic 喜加一：《Fortune Seller》游戏免费领取"
-  },
-  {
-   "ai": {
-    "amount": "重置一周额度",
-    "deadline": "2026-12-30 23:59",
-    "start": "2026-12-24 00:00",
-    "urgent": true,
-    "value": 5,
-    "vendor": "Kimi"
-   },
-   "d": "12-24 00:09",
-   "link": "https://linux.do/t/topic/3417929",
-   "t": "2026-12-23 16:25:25",
-   "title": "Kimi 取消老套餐周额度限制，同步为全体订阅用户重置一周额度"
   }
  ],
  "links": {
@@ -2020,6 +2037,9 @@
   "https://linux.do/t/topic/3427119": "1",
   "https://linux.do/t/topic/3427363": "1",
   "https://linux.do/t/topic/3427425": "1",
+  "https://linux.do/t/topic/3427468": "1",
+  "https://linux.do/t/topic/3427474": "1",
+  "https://linux.do/t/topic/3427486": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2281,6 +2301,7 @@
   "https://meta.appinn.net/t/topic/99887": "1",
   "https://meta.appinn.net/t/topic/99907": "1",
   "https://meta.appinn.net/t/topic/99913": "1",
+  "https://meta.appinn.net/t/topic/99933": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/business/customer-stories/qodo": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
@@ -4839,6 +4860,7 @@
   "linux.do-最新:de6239d4ab06": "【开源自荐】实测 5 款终端 Coding Agent 后，我用 Zig 0.17 写了个 4.2 MB、2.7 ms 启动的原生 Agent（自带 OS 沙箱 / BM25 省 Token / 纯 Zig 无头浏览器插件）",
   "linux.do-最新:dec41eab5544": "收到了gpt的免费试用，这个需要外卡吗",
   "linux.do-最新:dedbbda5194b": "Google这个大学生优惠是怎么出来的?我好像不是学生了,但是白嫖了一年Pro",
+  "linux.do-最新:dee0beabbfdd": "佬们我发现反重力每次刚重置额度后用的很快",
   "linux.do-最新:deea17cda9ed": "Google AI 学生 12 个月免费试用已生效，请问现在就能取消订阅吗？还是等快到期？",
   "linux.do-最新:df9e43bf6025": "原来 astra6.3 的视频理解本质还是抽帧，一直以为是直接将视频作变成Token 输入",
   "linux.do-最新:dfa73f79fad8": "大家有遇到过Grok bot到期变FREE后还能继续用的情况吗",
@@ -5046,6 +5068,7 @@
   "linux.do-福利羊毛板块:409079a7e2a0": "白嫖DeepSeek-V4.1-Flash-1214",
   "linux.do-福利羊毛板块:41d63c52e309": "薅羊毛，十天WPS大会员，已经没了",
   "linux.do-福利羊毛板块:42584e566dcf": "送个Gmail EDU教育邮箱短租",
+  "linux.do-福利羊毛板块:425d3db0a98d": "免费抽100万罐旺仔牛奶",
   "linux.do-福利羊毛板块:42aa19a0b27a": "梳理下目前的谷歌羊毛",
   "linux.do-福利羊毛板块:42b8d3f7a6c9": "不限额度deepseek v4.1 flash，已叠加破甲提示词，速蹬！",
   "linux.do-福利羊毛板块:4317875bce7e": "免费Grok Premium会员一个月",
@@ -5320,6 +5343,7 @@
   "linux.do-福利羊毛板块:d2169ec42b29": "google赠送每月$10",
   "linux.do-福利羊毛板块:d21816e6de91": "【富可敌国】CUN.AI L站账号注册的登录每天领 $0.50，会员并发升级，首充再送 50%，首充 $66 拿下 GPT，Claude 套餐，累计 $200 额度 | 低至3.3折！内附300张兑换码！",
   "linux.do-福利羊毛板块:d22472ab13c2": "localhost.cc 加入PSL的免费二级域名",
+  "linux.do-福利羊毛板块:d22b58140b30": "【富可敌国】SoleAPI｜Kiro Claude 分组恢复：0.5x 倍率、纯血企业号，约一折使用 Claude | 新人注册送 $5，回帖加群再送 $5",
   "linux.do-福利羊毛板块:d2acd1be33b5": "支付宝国模token 1000Credit 额度",
   "linux.do-福利羊毛板块:d2e03db668fb": "OpenHands 申请领 $100 额度，实测能用 6.3a、opus5.6",
   "linux.do-福利羊毛板块:d33f08bd5aa4": "马斯克发邮箱送两周grok bot",
@@ -5531,6 +5555,7 @@
   "小众软件论坛:66ac3c73cd0e": "开发者自荐：苹果原生思维导图工具，邀请 Mac 用户参加免费内测",
   "小众软件论坛:67f1797c43e8": "【开发者自荐】【送Pro会员】 告别 Finder 抓狂折腾：macOS 键盘流双栏文件管理器 ATBCmder",
   "小众软件论坛:6acf798ef344": "【开发者自荐】ViiTor Memo：免费 AI 录音与项目记忆工具，让对话成为 Personal Agent 的长期记忆",
+  "小众软件论坛:6c11b2e9fb32": "收费软件的末日，免费软件的好时代！",
   "小众软件论坛:6e16e16774e9": "【开发者自荐】TweetLen：免费下载公开的 Twitter/X 视频、图片和 GIF，无需注册",
   "小众软件论坛:7015ff74cba8": "【开发者自荐】sorta：动画特效一流的——黑胶相册清理工具；限时优惠！",
   "小众软件论坛:713755872042": "【Windows】寻找【轻量】【免费】【离线】的 .xlsx 电子表格软件",
