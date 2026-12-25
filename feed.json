@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "Team",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 50,
+    "vendor": "GPT"
+   },
+   "d": "12-25 14:08",
+   "link": "https://linux.do/t/topic/3427971",
+   "t": "2026-12-25 06:19:31",
+   "title": "GPT免费Team 绑卡经验"
+  },
+  {
+   "ai": {
     "amount": "两周免费",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3418257",
    "t": "2026-12-23 19:18:29",
    "title": "Keenable每月10万次免费AI搜索额度，免绑卡实测可用"
-  },
-  {
-   "ai": {
-    "amount": "每天一亿Token",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "MegaSeek"
-   },
-   "d": "12-24 03:00",
-   "link": "https://linux.do/t/topic/3418242",
-   "t": "2026-12-23 19:03:56",
-   "title": "MegaSeek实测，每天一亿Token免费，但它说自己是Claude,测完发现有点猫腻……"
   }
  ]
 }

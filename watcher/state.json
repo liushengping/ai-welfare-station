@@ -69,6 +69,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "Team",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 50,
+    "vendor": "GPT"
+   },
+   "d": "12-25 14:08",
+   "link": "https://linux.do/t/topic/3427971",
+   "t": "2026-12-25 06:19:31",
+   "title": "GPT免费Team 绑卡经验"
+  },
+  {
+   "ai": {
     "amount": "两周免费",
     "deadline": null,
     "start": null,
@@ -892,20 +906,6 @@
    "link": "https://linux.do/t/topic/3418257",
    "t": "2026-12-23 19:18:29",
    "title": "Keenable每月10万次免费AI搜索额度，免绑卡实测可用"
-  },
-  {
-   "ai": {
-    "amount": "每天一亿Token",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "MegaSeek"
-   },
-   "d": "12-24 03:00",
-   "link": "https://linux.do/t/topic/3418242",
-   "t": "2026-12-23 19:03:56",
-   "title": "MegaSeek实测，每天一亿Token免费，但它说自己是Claude,测完发现有点猫腻……"
   }
  ],
  "links": {
@@ -2096,6 +2096,11 @@
   "https://linux.do/t/topic/3427798": "1",
   "https://linux.do/t/topic/3427817": "1",
   "https://linux.do/t/topic/3427926": "1",
+  "https://linux.do/t/topic/3427948": "1",
+  "https://linux.do/t/topic/3427971": "1",
+  "https://linux.do/t/topic/3427978": "1",
+  "https://linux.do/t/topic/3428002": "1",
+  "https://linux.do/t/topic/3428024": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -2359,6 +2364,7 @@
   "https://meta.appinn.net/t/topic/99913": "1",
   "https://meta.appinn.net/t/topic/99933": "1",
   "https://meta.appinn.net/t/topic/99942": "1",
+  "https://meta.appinn.net/t/topic/99945": "1",
   "https://modelstudio.console.aliyun.com/?tab=globalset": "1",
   "https://openai.com/business/customer-stories/qodo": "1",
   "https://openai.com/global-affairs/intellectual-freedom-by-design": "1",
@@ -4548,6 +4554,7 @@
   "linux.do-最新:4badeeea9b1a": "codex额度合并之后对话框变了",
   "linux.do-最新:4bdb54d25e62": "为什么 Meta IP 被送中，Muse 照常能使用？",
   "linux.do-最新:4be077c4a179": "🔥白嫖 InstaBox 免费云电脑，4核8G不绑卡，亲测能用",
+  "linux.do-最新:4c37ebdaa149": "魔搭的服务器大家都领了吗？据说这个月底活动就结束了，没有领的快去领吧",
   "linux.do-最新:4d5a4d6eeecf": "【水】mistral刚才开了2席位的team，50刀，里面vibe额度是600刀，api额度60刀，应该是两人共有这么多，我的评价是不如两个pro 额度一样 还更便宜，只许30刀",
   "linux.do-最新:4d6a19c55172": "【消息推送 For 小米VoIP】有没有用小米的佬，来帮忙测试一下原生来电通知？",
   "linux.do-最新:4d95215aa581": "Gemini team标准版额度刷新到底是像个人订阅那样使用后开始倒计时七天还是用完冷却七天",
@@ -4620,6 +4627,7 @@
   "linux.do-最新:6b06f8d9c242": "谷歌Antigravity额度增加了吗？",
   "linux.do-最新:6b9c93cfe713": "deepseek貌似对企业账号推送了网络安全模型申请",
   "linux.do-最新:6cf4f97da6a0": "Claude Code 开启 Code Mode 一周实测：Token、速度、压缩与体感变化整理",
+  "linux.do-最新:6db3da98459d": "白嫖一年 第一次用上满血6.3a真的好强啊",
   "linux.do-最新:6dc0f2e3208a": "gpt plus好像把聊天合并额度了",
   "linux.do-最新:6e2fc8880b69": "codex剩余额度在没使用情况下突然从33%降到12%",
   "linux.do-最新:6e5c64ce0c42": "GPT plus额度对比Claude Pro",
@@ -5009,6 +5017,7 @@
   "linux.do-最新:ff7aab0ff77e": "用免费的临时手机号注册了个telegram",
   "linux.do-福利羊毛板块:00313c31e640": "今天继续【抽奖】muse20亿token",
   "linux.do-福利羊毛板块:007728a2fe3c": "【福利继续0906】继续发tokens 已上架ldcstore，周日睡醒，评论区random抽几个再送额度吧",
+  "linux.do-福利羊毛板块:00feef8d439d": "GPT免费Team 绑卡经验",
   "linux.do-福利羊毛板块:01308f520012": "9个Muse 10亿号送给大家了",
   "linux.do-福利羊毛板块:028b4c9fcb89": "【富可敌国】【流光AI】11/17｜混元 Hy4 Flash 上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:03341bf11f0b": "免费用 Opus5.5（大概）",
@@ -5058,6 +5067,7 @@
   "linux.do-福利羊毛板块:1867e3846307": "送几个muse账号（好像要过人脸了）",
   "linux.do-福利羊毛板块:188ca2ce929f": "【富可敌国】白嫖 $1.5 先测！spiderai Claude 全部分组 24h 可用率 100%，首字 1.5 秒起｜Gemini新货 已上架",
   "linux.do-福利羊毛板块:18ea7ab6e34c": "GPT又有新羊毛？研究人员计划有免费使用权限",
+  "linux.do-福利羊毛板块:1a2dfda3df33": "免费双层吉士汉堡，麦当劳满20随单送",
   "linux.do-福利羊毛板块:1bc62b96147c": "[Adal AI] Adal AI Agent 试运营，自研 AI Agent，注册就送 2$",
   "linux.do-福利羊毛板块:1c057544b66d": "未接码plus0元试用资格号 | iC邮箱｜账密+2fa | AT | G-free普通号",
   "linux.do-福利羊毛板块:1c8bd344e201": "几年的free老号A\\支付即kyc",
@@ -5488,6 +5498,7 @@
   "linux.do-福利羊毛板块:f62cb2159844": "湖南移动的流量羊毛（10+GB）",
   "linux.do-福利羊毛板块:f6b76bea8e27": "支付宝免费领体脂称了",
   "linux.do-福利羊毛板块:f7b33b77212c": "Grok Bot免费试用",
+  "linux.do-福利羊毛板块:f855b29fc5c0": "🎉免费申请.edu美国正规大学的教育邮箱",
   "linux.do-福利羊毛板块:f85f25720547": "【上班摸鱼中】送 10 张UU远程 VIP 年卡！",
   "linux.do-福利羊毛板块:f86bfc21d958": "ChatGpt Free账号100个，先到先得",
   "linux.do-福利羊毛板块:fadd1d4a874c": "截至今天21点免费使用MinxMaxH3，最高6秒，可以玩一下",
@@ -5680,6 +5691,7 @@
   "小众软件论坛:a60f89275382": "【PI-Desktop】两个月，300 亿 Token，终于把自己想要的 Agent 桌面端搓出来了",
   "小众软件论坛:a815b6ef47f9": "AI 编程卷起来了：OpenCode、Command Code 都在 $10 套餐里送 6 倍 DeepSeek V4.1 Flash 额度",
   "小众软件论坛:a838465674e9": "QuotaBar：在 Mac 菜单栏和刘海上看 Claude Code / Codex / Cursor 的额度还剩多少",
+  "小众软件论坛:a8da884ff190": "20 款免费 Mac 清理工具实测，开源的、带 GUI 的、命令行的都有",
   "小众软件论坛:a9b5e9f54d6d": "Epic 免费游戏 2026-9-18",
   "小众软件论坛:aaa00ac905b8": "〖开发者自荐〗JetAtlas：免费公务机对比、航线估算与 3D 航空体验",
   "小众软件论坛:ab0bed95006d": "椒图AI - 发现一个 AI 生图宝藏网站，新用户直接白嫖35张，每天再送 15 张",
