@@ -15,10 +15,40 @@
    "id": "linux.do-福利羊毛板块:d22b58140b30",
    "link": "https://linux.do/t/topic/3427486",
    "title": "【富可敌国】SoleAPI｜Kiro Claude 分组恢复：0.5x 倍率、纯血企业号，约一折使用 Claude | 新人注册送 $5，回帖加群再送 $5"
+  },
+  {
+   "_age": 0.0022768871412037037,
+   "ai": {
+    "amount": "1000亿+",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "linux.do"
+   },
+   "date": "Fri, 25 Dec 2026 05:00:35 +0000",
+   "date_str": "12-25 13:00",
+   "id": "linux.do-最新:5b8295c662cf",
+   "link": "https://linux.do/t/topic/3427586",
+   "title": "年终TOKEN总结，1000亿+啦"
   }
  ],
  "digest_date": "2026-12-25",
  "feed": [
+  {
+   "ai": {
+    "amount": "1000亿+",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "linux.do"
+   },
+   "d": "12-25 13:00",
+   "link": "https://linux.do/t/topic/3427586",
+   "t": "2026-12-25 05:05:24",
+   "title": "年终TOKEN总结，1000亿+啦"
+  },
   {
    "ai": {
     "amount": "0.5x Claude",
@@ -844,20 +874,6 @@
    "link": "https://linux.do/t/topic/3417932",
    "t": "2026-12-23 16:25:25",
    "title": "gorkbot可以免费使用了？？"
-  },
-  {
-   "ai": {
-    "amount": "《Fortune Seller》游戏",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "Epic"
-   },
-   "d": "12-24 00:05",
-   "link": "https://www.ithome.com/1/046/605.htm",
-   "t": "2026-12-23 16:25:25",
-   "title": "Epic 喜加一：《Fortune Seller》游戏免费领取"
   }
  ],
  "links": {
@@ -2040,6 +2056,7 @@
   "https://linux.do/t/topic/3427468": "1",
   "https://linux.do/t/topic/3427474": "1",
   "https://linux.do/t/topic/3427486": "1",
+  "https://linux.do/t/topic/3427586": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4523,6 +4540,7 @@
   "linux.do-最新:5b0d1317ad58": "Google Team 凭证现在已经返回官方 5 小时额度和周额度",
   "linux.do-最新:5b65ae5e936c": "还有福利站可以去吗",
   "linux.do-最新:5b70166f818b": "券商万一免五开户！【联名】[Sidrune AI中转站]低至0.13/刀，评论留id送额度！新老用户都送！",
+  "linux.do-最新:5b8295c662cf": "年终TOKEN总结，1000亿+啦",
   "linux.do-最新:5ca97f1c0ffa": "Google Antigravity 免费版也开放云端 Remote Agents 了，合上电脑也能挂着跑",
   "linux.do-最新:5cd3602f5587": "magpie不显示agy额度了，大家现在用的啥？",
   "linux.do-最新:5d5c93f79e6a": "🫪 所以 AMD token Factory 也会禁止用户使用吗",

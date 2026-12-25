@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "1000亿+",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "linux.do"
+   },
+   "d": "12-25 13:00",
+   "link": "https://linux.do/t/topic/3427586",
+   "t": "2026-12-25 05:05:24",
+   "title": "年终TOKEN总结，1000亿+啦"
+  },
+  {
+   "ai": {
     "amount": "0.5x Claude",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3417932",
    "t": "2026-12-23 16:25:25",
    "title": "gorkbot可以免费使用了？？"
-  },
-  {
-   "ai": {
-    "amount": "《Fortune Seller》游戏",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "Epic"
-   },
-   "d": "12-24 00:05",
-   "link": "https://www.ithome.com/1/046/605.htm",
-   "t": "2026-12-23 16:25:25",
-   "title": "Epic 喜加一：《Fortune Seller》游戏免费领取"
   }
  ]
 }
