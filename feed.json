@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "2000万 token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "A6API"
+   },
+   "d": "12-25 14:44",
+   "link": "https://linux.do/t/topic/3428280",
+   "t": "2026-12-25 06:49:32",
+   "title": "【富可敌国】A6API 中转站比价网｜同一个模型上万家摆一起比，价格、缓存、成功率自己挑｜注册+留言送 2000 万 token"
+  },
+  {
+   "ai": {
     "amount": "Team",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3418291",
    "t": "2026-12-23 20:45:04",
    "title": "【赶快来蹬】大肥鱼1214和glm5.3/超高速200t/s 额度200我起床后会关闭。"
-  },
-  {
-   "ai": {
-    "amount": "每月10万次免费AI搜索",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "Keenable"
-   },
-   "d": "12-24 03:17",
-   "link": "https://linux.do/t/topic/3418257",
-   "t": "2026-12-23 19:18:29",
-   "title": "Keenable每月10万次免费AI搜索额度，免绑卡实测可用"
   }
  ]
 }

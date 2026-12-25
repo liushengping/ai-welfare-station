@@ -63,10 +63,40 @@
    "id": "linux.do-福利羊毛板块:bea310e27540",
    "link": "https://linux.do/t/topic/3427728",
    "title": "开了infini lite卡的 有一个羊毛可以薅（20刀）"
+  },
+  {
+   "_age": 0.0028018891898148146,
+   "ai": {
+    "amount": "2000万 token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "A6API"
+   },
+   "date": "Fri, 25 Dec 2026 06:44:32 +0000",
+   "date_str": "12-25 14:44",
+   "id": "linux.do-福利羊毛板块:422e0338ca7d",
+   "link": "https://linux.do/t/topic/3428280",
+   "title": "【富可敌国】A6API 中转站比价网｜同一个模型上万家摆一起比，价格、缓存、成功率自己挑｜注册+留言送 2000 万 token"
   }
  ],
  "digest_date": "2026-12-25",
  "feed": [
+  {
+   "ai": {
+    "amount": "2000万 token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "A6API"
+   },
+   "d": "12-25 14:44",
+   "link": "https://linux.do/t/topic/3428280",
+   "t": "2026-12-25 06:49:32",
+   "title": "【富可敌国】A6API 中转站比价网｜同一个模型上万家摆一起比，价格、缓存、成功率自己挑｜注册+留言送 2000 万 token"
+  },
   {
    "ai": {
     "amount": "Team",
@@ -892,20 +922,6 @@
    "link": "https://linux.do/t/topic/3418291",
    "t": "2026-12-23 20:45:04",
    "title": "【赶快来蹬】大肥鱼1214和glm5.3/超高速200t/s 额度200我起床后会关闭。"
-  },
-  {
-   "ai": {
-    "amount": "每月10万次免费AI搜索",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "Keenable"
-   },
-   "d": "12-24 03:17",
-   "link": "https://linux.do/t/topic/3418257",
-   "t": "2026-12-23 19:18:29",
-   "title": "Keenable每月10万次免费AI搜索额度，免绑卡实测可用"
   }
  ],
  "links": {
@@ -2102,6 +2118,9 @@
   "https://linux.do/t/topic/3428002": "1",
   "https://linux.do/t/topic/3428024": "1",
   "https://linux.do/t/topic/3428114": "1",
+  "https://linux.do/t/topic/3428188": "1",
+  "https://linux.do/t/topic/3428230": "1",
+  "https://linux.do/t/topic/3428280": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4583,6 +4602,7 @@
   "linux.do-最新:563869e96121": "佬们觉得GPT6.2Sol/Astra哪个推理等级用起来最舒服？额度消耗快吗？",
   "linux.do-最新:564a2873c081": "gemini team 羊毛被封号",
   "linux.do-最新:56669d21e421": "猜测一下最近的GPT额度异常问题来源",
+  "linux.do-最新:56f32769d083": "来猜猜今年Tibo准备什么圣诞活动",
   "linux.do-最新:5758aea3bdbe": "谷谷歌歌取消了Team订阅的免费1月试用",
   "linux.do-最新:5942e8d8c6ca": "谷歌5x和20x的差距好大啊 5x的额度消耗非常快 20x的用不完",
   "linux.do-最新:5a17ecc3e52a": "Claude圣诞福利",
@@ -4661,6 +4681,7 @@
   "linux.do-最新:78c0a879b340": "codex 旧推理 token 计算重复导致提前压缩",
   "linux.do-最新:796d05c49339": "Chatgpt 免费试用一个月",
   "linux.do-最新:7a637fd1457c": "dot额度都用光了",
+  "linux.do-最新:7b4608f7492c": "怎么还不重置啊？圣诞节一点表示没有么？额度告急啦～～～",
   "linux.do-最新:7c47c6488f5d": "antinuous 注册送一周免费Pro",
   "linux.do-最新:7cb20255e138": "避雷快跑AI（kuai pao AI）：低价引流严重降智、耗完额度零产出，反馈问题还纵容群员辱骂踢人",
   "linux.do-最新:7cec49307c06": "gemini额度实在用不完,真心话大冒险",
@@ -5141,6 +5162,7 @@
   "linux.do-福利羊毛板块:409079a7e2a0": "白嫖DeepSeek-V4.1-Flash-1214",
   "linux.do-福利羊毛板块:4175c1271d54": "上海中银 20 羊毛",
   "linux.do-福利羊毛板块:41d63c52e309": "薅羊毛，十天WPS大会员，已经没了",
+  "linux.do-福利羊毛板块:422e0338ca7d": "【富可敌国】A6API 中转站比价网｜同一个模型上万家摆一起比，价格、缓存、成功率自己挑｜注册+留言送 2000 万 token",
   "linux.do-福利羊毛板块:42584e566dcf": "送个Gmail EDU教育邮箱短租",
   "linux.do-福利羊毛板块:425d3db0a98d": "免费抽100万罐旺仔牛奶",
   "linux.do-福利羊毛板块:42aa19a0b27a": "梳理下目前的谷歌羊毛",
