@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "100%免费pro一个月",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 90,
+    "vendor": "gemini pro"
+   },
+   "d": "12-25 16:23",
+   "link": "https://linux.do/t/topic/3428992",
+   "t": "2026-12-25 08:34:38",
+   "title": "gemini pro 特殊IOS渠道100%开出免费pro一个月"
+  },
+  {
+   "ai": {
+    "amount": "20小时免费DeepSeek-V4.1-Flash",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "DeepSeek"
+   },
+   "d": "12-25 16:29",
+   "link": "https://linux.do/t/topic/3429034",
+   "t": "2026-12-25 08:34:38",
+   "title": "还有20小时可用免费DeepSeek-V4.1-Flash-1214"
+  },
+  {
+   "ai": {
     "amount": "一个月 Team 订阅",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://meta.appinn.net/t/topic/99815",
    "t": "2026-12-24 05:20:52",
    "title": "[开发者自荐] 噗叽搭子 v1.2.0 - 可以跨屏去同事屏幕举牌带话的像素办公桌宠（Win / Mac，免费）"
-  },
-  {
-   "ai": {
-    "amount": "openrouter模型",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "netlify"
-   },
-   "d": "12-24 12:20",
-   "link": "https://linux.do/t/topic/3420743",
-   "t": "2026-12-24 04:36:34",
-   "title": "[小渠道][netlify]白嫖几乎所有openrouter模型 6.3astra opus5.6 4neon ds1214"
-  },
-  {
-   "ai": {
-    "amount": "Claude、GPT、Gemini额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Alpha Code"
-   },
-   "d": "12-24 12:15",
-   "link": "https://linux.do/t/topic/3420715",
-   "t": "2026-12-24 04:36:34",
-   "title": "【高级推广】Alpha Code｜Claude、GPT、Gemini三家额度通用，注册留言送5额度，有效反馈送10-20额度，深度体验送50额度"
   }
  ]
 }

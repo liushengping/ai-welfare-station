@@ -165,6 +165,34 @@
  "feed": [
   {
    "ai": {
+    "amount": "100%免费pro一个月",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 90,
+    "vendor": "gemini pro"
+   },
+   "d": "12-25 16:23",
+   "link": "https://linux.do/t/topic/3428992",
+   "t": "2026-12-25 08:34:38",
+   "title": "gemini pro 特殊IOS渠道100%开出免费pro一个月"
+  },
+  {
+   "ai": {
+    "amount": "20小时免费DeepSeek-V4.1-Flash",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "DeepSeek"
+   },
+   "d": "12-25 16:29",
+   "link": "https://linux.do/t/topic/3429034",
+   "t": "2026-12-25 08:34:38",
+   "title": "还有20小时可用免费DeepSeek-V4.1-Flash-1214"
+  },
+  {
+   "ai": {
     "amount": "一个月 Team 订阅",
     "deadline": null,
     "start": null,
@@ -974,34 +1002,6 @@
    "link": "https://meta.appinn.net/t/topic/99815",
    "t": "2026-12-24 05:20:52",
    "title": "[开发者自荐] 噗叽搭子 v1.2.0 - 可以跨屏去同事屏幕举牌带话的像素办公桌宠（Win / Mac，免费）"
-  },
-  {
-   "ai": {
-    "amount": "openrouter模型",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "netlify"
-   },
-   "d": "12-24 12:20",
-   "link": "https://linux.do/t/topic/3420743",
-   "t": "2026-12-24 04:36:34",
-   "title": "[小渠道][netlify]白嫖几乎所有openrouter模型 6.3astra opus5.6 4neon ds1214"
-  },
-  {
-   "ai": {
-    "amount": "Claude、GPT、Gemini额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Alpha Code"
-   },
-   "d": "12-24 12:15",
-   "link": "https://linux.do/t/topic/3420715",
-   "t": "2026-12-24 04:36:34",
-   "title": "【高级推广】Alpha Code｜Claude、GPT、Gemini三家额度通用，注册留言送5额度，有效反馈送10-20额度，深度体验送50额度"
   }
  ],
  "links": {
@@ -2215,6 +2215,11 @@
   "https://linux.do/t/topic/3428915": "1",
   "https://linux.do/t/topic/3428920": "1",
   "https://linux.do/t/topic/3428923": "1",
+  "https://linux.do/t/topic/3428972": "1",
+  "https://linux.do/t/topic/3428992": "1",
+  "https://linux.do/t/topic/3428994": "1",
+  "https://linux.do/t/topic/3429004": "1",
+  "https://linux.do/t/topic/3429034": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4732,6 +4737,7 @@
   "linux.do-最新:66bee824cc15": "阿斯加特内存能个人送保吗",
   "linux.do-最新:67a989146152": "薅gemini team羊毛的佬，有收到google payments邮件吗？【需要采取行动：请登录您的账号并采取行动】",
   "linux.do-最新:67ed15b20cff": "马斯克获股份禁售限制豁免，将送持有“特朗普账户”的符合条件儿童每人一股 SpaceX 股票",
+  "linux.do-最新:688eb0859140": "用 AI 搓了个免费线上摸鱼小客厅，能一起看/听/玩",
   "linux.do-最新:68ba146ed415": "gpt pro100x送的100刀要不要领？会不会封号",
   "linux.do-最新:68e87d936629": "【纯水 娱乐】tibo合并额度的真相找到了！",
   "linux.do-最新:6941d517e1eb": "Gemini Team 免费试用取消了？",
@@ -4909,6 +4915,7 @@
   "linux.do-最新:ad26ffdaf3e2": "现2026年11月。在还有什么可以白嫖gemini pro的方式吗？",
   "linux.do-最新:adbb1b4d4ca4": "视频模型中，除了MUSE还有什么能薅羊毛的吗？",
   "linux.do-最新:ae22137b22b2": "chat work合并后还有没有pro免费次数？如果扣的话那削麻了吧",
+  "linux.do-最新:ae40df1935a9": "避雷vercel的token pass",
   "linux.do-最新:ae995b36add9": "谷歌 Gemini 提高闲时可用额度：对应北京时间 4 时至 14 时",
   "linux.do-最新:aeb5205ff172": "TOKEN枯竭时代，逼我走上自部署的心路历程",
   "linux.do-最新:aeb55a0c9697": "薅谷歌羊毛薅到 2029 年了）",
@@ -5112,6 +5119,7 @@
   "linux.do-最新:f17a1c3f1194": "gemini的ultra和Pro,除了额度区别之外,模型的能力和智力也有区别?",
   "linux.do-最新:f22b64a65835": "gemini team标准版是不是也没了，现在有额度却提示到达限制",
   "linux.do-最新:f3f7661d85c5": "Gemini 20x活动结束了？下个月拼车时候可以涨价吗？哈哈哈",
+  "linux.do-最新:f48f657c66a9": "ChatGPT Plus 额度是真少啊，合并后是真不够用",
   "linux.do-最新:f4f9a749b59d": "11.13 Codex又送重置了?",
   "linux.do-最新:f5411e8edec9": "gemini额度重置了，但没有重置时间",
   "linux.do-最新:f597c9073afb": "gemini砍额度",
@@ -5400,6 +5408,7 @@
   "linux.do-福利羊毛板块:807d7bd67ef9": "【富可敌国】之前免费组放了 Luna，这次把 GPT 绘图也加进来了，常规组支持大量生图欢迎体验。Gemini 4 稳定。新注册用户评论再送 ¥3",
   "linux.do-福利羊毛板块:809fead26512": "【富可敌国】daNew ai，祝贺各位佬友圣诞快乐，上线充值抽奖活动！！！",
   "linux.do-福利羊毛板块:80cdd35bfb73": "快讯，智谱又发3亿token",
+  "linux.do-福利羊毛板块:8104cb63c118": "还有20小时可用免费DeepSeek-V4.1-Flash-1214",
   "linux.do-福利羊毛板块:8105e1dfc16b": "workbuddyai免费调用kimi-3.2-flash",
   "linux.do-福利羊毛板块:8127fd38860f": "grok bot 两周免费邀请试用",
   "linux.do-福利羊毛板块:8175bf58dfeb": "URnetwork免费领每日30G家宽(貌似会跳？)，速度是真的顶啊",
@@ -5594,6 +5603,7 @@
   "linux.do-福利羊毛板块:e270681f1d1e": "qoder国际版SOTA积分领取",
   "linux.do-福利羊毛板块:e27d9a1066e1": "深夜福利，发100个额度盲盒",
   "linux.do-福利羊毛板块:e38d3ffed6c2": "【富可敌国】Sidrune AI中转站｜评论送$3，注册再送$3，盖楼抽$10美元现金或$100余额丨Router升级：全站分组价格不变 & 稳定性再上一层楼（爬楼中未完成）",
+  "linux.do-福利羊毛板块:e57deb6e3492": "gemini pro 特殊IOS渠道100%开出免费pro一个月",
   "linux.do-福利羊毛板块:e69f975135b7": "Muse 15个需要过人机验证的，送15个",
   "linux.do-福利羊毛板块:e76869ca0c75": "Workbuddy AI国际版DeepSeek-V4.1-Flash 免费",
   "linux.do-福利羊毛板块:e7b6dfa4abbb": "X免费一个月的vps--散了散了，不如撬🐢壳",
