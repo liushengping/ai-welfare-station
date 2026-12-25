@@ -341,6 +341,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "1亿 Token",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "智谱 ZCode"
+   },
+   "d": "12-25 20:59",
+   "link": "https://www.ithome.com/1/047/736.htm",
+   "t": "2026-12-25 13:17:48",
+   "title": "智谱 ZCode 发放圣诞 GLM-5.4 大礼包：每账号 1 亿 Token，先到先得"
+  },
+  {
+   "ai": {
     "amount": "1亿glm5.4",
     "deadline": null,
     "start": null,
@@ -1164,20 +1178,6 @@
    "link": "https://linux.do/t/topic/3421806",
    "t": "2026-12-24 07:38:41",
    "title": "200$ Devin 额度｜连 ChatGPT 就送，免绑卡，1月3日截止！"
-  },
-  {
-   "ai": {
-    "amount": "100刀",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 85,
-    "vendor": "OpenHands"
-   },
-   "d": "12-24 15:22",
-   "link": "https://linux.do/t/topic/3421743",
-   "t": "2026-12-24 07:38:41",
-   "title": "OpenHands中opus5.6是满智商吗？送100刀"
   }
  ],
  "links": {
@@ -2422,6 +2422,7 @@
   "https://linux.do/t/topic/3430300": "1",
   "https://linux.do/t/topic/3430330": "1",
   "https://linux.do/t/topic/3430360": "1",
+  "https://linux.do/t/topic/3430401": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -3669,6 +3670,7 @@
   "https://www.ithome.com/1/047/277.htm": "1",
   "https://www.ithome.com/1/047/323.htm": "1",
   "https://www.ithome.com/1/047/324.htm": "1",
+  "https://www.ithome.com/1/047/736.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -4305,6 +4307,7 @@
   "IT之家:a30a279076e4": "资金足够撑到明年底，美国造车新势力 Lucid 获最大股东 17.5 亿美元贷款额度",
   "IT之家:a31b66aa400a": "小米用户专属：Goodnotes 宣布可在小米平板限时领永久会员",
   "IT之家:a34497e4f9e6": "OpenCode 宣布为 DeepSeek V4.1 Flash 永久提供 60 美元额度",
+  "IT之家:a380a1690278": "智谱 ZCode 发放圣诞 GLM-5.4 大礼包：每账号 1 亿 Token，先到先得",
   "IT之家:a3c2ed23b09f": "黄仁勋卸任英伟达 CEO 后 X 账号企业徽章等被移除，马斯克回应免费恢复蓝标",
   "IT之家:a3cf98bd99fe": "41 年微软元老应用告别纯免费：Win11 版记事本和画图竖起登录 / 付费高墙",
   "IT之家:a3d6a8f8c3d1": "蜂巢能源严正声明：不法分子冒名发布虚假信息、涉嫌从事非法集资活动，将追究其全部法律责任",
@@ -5079,6 +5082,7 @@
   "linux.do-最新:98ead4f7b4b2": "GPT 免费账号的修图效果也还行",
   "linux.do-最新:9976191d3180": "gemini team额度查询",
   "linux.do-最新:9984ef163ad4": "GPT的额度突然就被砍了百分之30",
+  "linux.do-最新:9a471fbe8034": "各位佬，今天用了2.45亿gemini模型的token还是没有产出，是我用错了吗？",
   "linux.do-最新:9acc33b0d6be": "MUSE新号的周额度有没有变少？",
   "linux.do-最新:9ad4f13b30f5": "[开源自荐] 千亿Token在燃烧，全自动影视制作Film Director Skill开源，大家快来当导演",
   "linux.do-最新:9ba667108dd5": "devin送的200刀没用，别去了，不是token额度，是云电脑",

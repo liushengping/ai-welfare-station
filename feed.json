@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "1亿 Token",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "智谱 ZCode"
+   },
+   "d": "12-25 20:59",
+   "link": "https://www.ithome.com/1/047/736.htm",
+   "t": "2026-12-25 13:17:48",
+   "title": "智谱 ZCode 发放圣诞 GLM-5.4 大礼包：每账号 1 亿 Token，先到先得"
+  },
+  {
+   "ai": {
     "amount": "1亿glm5.4",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3421806",
    "t": "2026-12-24 07:38:41",
    "title": "200$ Devin 额度｜连 ChatGPT 就送，免绑卡，1月3日截止！"
-  },
-  {
-   "ai": {
-    "amount": "100刀",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 85,
-    "vendor": "OpenHands"
-   },
-   "d": "12-24 15:22",
-   "link": "https://linux.do/t/topic/3421743",
-   "t": "2026-12-24 07:38:41",
-   "title": "OpenHands中opus5.6是满智商吗？送100刀"
   }
  ]
 }
