@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "9LDC",
+    "deadline": "2026-12-25 23:59",
+    "start": "2026-12-25 00:00",
+    "urgent": true,
+    "value": 10,
+    "vendor": "提肛打卡站"
+   },
+   "d": "12-25 15:17",
+   "link": "https://linux.do/t/topic/3428532",
+   "t": "2026-12-25 07:20:26",
+   "title": "【提肛打卡站】今天圣诞大送 LDC 啦！今天前十打卡最低 9LDC（连续打卡按比例增多最高双倍哦～）"
+  },
+  {
+   "ai": {
     "amount": "＄5额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3419208",
    "t": "2026-12-24 04:36:34",
    "title": "workbuddyai免费调用kimi-3.2-flash"
-  },
-  {
-   "ai": {
-    "amount": "30天免费使用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "ChatGPT/Devin"
-   },
-   "d": "12-24 07:37",
-   "link": "https://linux.do/t/topic/3418375",
-   "t": "2026-12-23 23:39:55",
-   "title": "ChatGPT 订阅用户均可免费使用 Devin 30 天。"
   }
  ]
 }

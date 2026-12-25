@@ -133,6 +133,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "9LDC",
+    "deadline": "2026-12-25 23:59",
+    "start": "2026-12-25 00:00",
+    "urgent": true,
+    "value": 10,
+    "vendor": "提肛打卡站"
+   },
+   "d": "12-25 15:17",
+   "link": "https://linux.do/t/topic/3428532",
+   "t": "2026-12-25 07:20:26",
+   "title": "【提肛打卡站】今天圣诞大送 LDC 啦！今天前十打卡最低 9LDC（连续打卡按比例增多最高双倍哦～）"
+  },
+  {
+   "ai": {
     "amount": "＄5额度",
     "deadline": null,
     "start": null,
@@ -956,20 +970,6 @@
    "link": "https://linux.do/t/topic/3419208",
    "t": "2026-12-24 04:36:34",
    "title": "workbuddyai免费调用kimi-3.2-flash"
-  },
-  {
-   "ai": {
-    "amount": "30天免费使用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "ChatGPT/Devin"
-   },
-   "d": "12-24 07:37",
-   "link": "https://linux.do/t/topic/3418375",
-   "t": "2026-12-23 23:39:55",
-   "title": "ChatGPT 订阅用户均可免费使用 Devin 30 天。"
   }
  ],
  "links": {
@@ -2174,6 +2174,9 @@
   "https://linux.do/t/topic/3428340": "1",
   "https://linux.do/t/topic/3428372": "1",
   "https://linux.do/t/topic/3428395": "1",
+  "https://linux.do/t/topic/3428511": "1",
+  "https://linux.do/t/topic/3428518": "1",
+  "https://linux.do/t/topic/3428532": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
@@ -4502,6 +4505,7 @@
   "linux.do-最新:159e287ae640": "佬们有没有感觉gemini反重力额度变多了",
   "linux.do-最新:15bafa9132bc": "创新的软件许可：禁止Claude使用免费获取代码",
   "linux.do-最新:15dcf96b8f42": "周末实测 Gemini：一天把 Windows 本地 AI 会议翻译工具移植到了安卓端（免费开源）",
+  "linux.do-最新:1605c36ac914": "【提肛打卡站】今天圣诞大送 LDC 啦！今天前十打卡最低 9LDC（连续打卡按比例增多最高双倍哦～）",
   "linux.do-最新:161bb9025016": "向日葵当前免费通道繁忙",
   "linux.do-最新:179c1f4a8cb4": "这就是O/的圣诞礼物嘛？给我送别人礼品卡的权利？？？",
   "linux.do-最新:17e588429d12": "Cursor送的这个云电脑，有任何用嘛",
@@ -4770,6 +4774,7 @@
   "linux.do-最新:8569f3a08bde": "实测Claude Code接第三方模型多费40%-100%额度还菜",
   "linux.do-最新:8610695f578c": "cursor 30美金的套餐 一个月大概有多少token",
   "linux.do-最新:867c0dd8b3e9": "claude提示OAuth token revoked · Please run /login",
+  "linux.do-最新:86afd0141ec3": "有没有大佬能共享下 colab 的额度？",
   "linux.do-最新:870d82e4788c": "平安夜（的前一夜）到了（，佬们觉得圣诞都有什么例行活动呢？",
   "linux.do-最新:87490ab4a9dc": "后知后觉，原来chatgpt 48 team可以取消一个席位免费的啊？",
   "linux.do-最新:879f56fc13cb": "现在 哪个渠道能薅到 gemini 羊毛",
@@ -4982,6 +4987,7 @@
   "linux.do-最新:d43db1cb9fa6": "Gemini20X额度太多 怎么办？",
   "linux.do-最新:d459a75c65d4": "muse真好用，一句话部署自己的免费鸡场",
   "linux.do-最新:d48d4a1501cc": "Droid额度异常被官方解决了",
+  "linux.do-最新:d4a32ab8066e": "【开源推广】Vibe Coding 这一年，你烧了多少 token？生成一份你的年度回顾",
   "linux.do-最新:d4ac06db4b01": "剩蛋老人送token了/Claude套餐用量翻倍+重置卡",
   "linux.do-最新:d4b92d184e65": "可恶啊，openai的圣诞节活动怎么一点动静都没有",
   "linux.do-最新:d525040f874d": "话说有佬知道谷歌黑五当天的活动是啥么",
