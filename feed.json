@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "4G/1.25核/15G NVMe",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Altare"
+   },
+   "d": "12-26 20:23",
+   "link": "https://linux.do/t/topic/3434837",
+   "t": "2026-12-26 12:24:59",
+   "title": "佬速！Altare 直接送免费服务器，全程免绑卡Always Free 1台 4G/1.25核/15G NVMe，"
+  },
+  {
+   "ai": {
+    "amount": "10790 credit",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Kiro"
+   },
+   "d": "12-26 20:11",
+   "link": "https://linux.do/t/topic/3434795",
+   "t": "2026-12-26 12:24:59",
+   "title": "Kiro 10790 credit 新用户 0$ 升 PRO 拿，国卡+国址+直连拿下，快去冲！！"
+  },
+  {
+   "ai": {
     "amount": "学生订阅额度",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3428372",
    "t": "2026-12-25 07:05:22",
    "title": "免费的muse帮我撬开了龟壳"
-  },
-  {
-   "ai": {
-    "amount": "2000万 token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "A6API"
-   },
-   "d": "12-25 14:44",
-   "link": "https://linux.do/t/topic/3428280",
-   "t": "2026-12-25 06:49:32",
-   "title": "【富可敌国】A6API 中转站比价网｜同一个模型上万家摆一起比，价格、缓存、成功率自己挑｜注册+留言送 2000 万 token"
-  },
-  {
-   "ai": {
-    "amount": "Team",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 50,
-    "vendor": "GPT"
-   },
-   "d": "12-25 14:08",
-   "link": "https://linux.do/t/topic/3427971",
-   "t": "2026-12-25 06:19:31",
-   "title": "GPT免费Team 绑卡经验"
   }
  ]
 }

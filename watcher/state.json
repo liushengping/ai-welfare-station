@@ -143,10 +143,70 @@
    "id": "linux.do-福利羊毛板块:9f366bffed44",
    "link": "https://linux.do/t/topic/3434752",
    "title": "闲置的 mistral 学生订阅，还有点额度没用完，放 hub 了，0.15 倍率"
+  },
+  {
+   "_age": 0.0006976010879629629,
+   "ai": {
+    "amount": "4G/1.25核/15G NVMe",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Altare"
+   },
+   "date": "Sat, 26 Dec 2026 12:23:01 +0000",
+   "date_str": "12-26 20:23",
+   "id": "linux.do-福利羊毛板块:2f1f1e3349f1",
+   "link": "https://linux.do/t/topic/3434837",
+   "title": "佬速！Altare 直接送免费服务器，全程免绑卡Always Free 1台 4G/1.25核/15G NVMe，"
+  },
+  {
+   "_age": 0.009019360729166667,
+   "ai": {
+    "amount": "10790 credit",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Kiro"
+   },
+   "date": "Sat, 26 Dec 2026 12:11:02 +0000",
+   "date_str": "12-26 20:11",
+   "id": "linux.do-福利羊毛板块:9e7d4b6e0f04",
+   "link": "https://linux.do/t/topic/3434795",
+   "title": "Kiro 10790 credit 新用户 0$ 升 PRO 拿，国卡+国址+直连拿下，快去冲！！"
   }
  ],
  "digest_date": "2026-12-26",
  "feed": [
+  {
+   "ai": {
+    "amount": "4G/1.25核/15G NVMe",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Altare"
+   },
+   "d": "12-26 20:23",
+   "link": "https://linux.do/t/topic/3434837",
+   "t": "2026-12-26 12:24:59",
+   "title": "佬速！Altare 直接送免费服务器，全程免绑卡Always Free 1台 4G/1.25核/15G NVMe，"
+  },
+  {
+   "ai": {
+    "amount": "10790 credit",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Kiro"
+   },
+   "d": "12-26 20:11",
+   "link": "https://linux.do/t/topic/3434795",
+   "t": "2026-12-26 12:24:59",
+   "title": "Kiro 10790 credit 新用户 0$ 升 PRO 拿，国卡+国址+直连拿下，快去冲！！"
+  },
   {
    "ai": {
     "amount": "学生订阅额度",
@@ -958,34 +1018,6 @@
    "link": "https://linux.do/t/topic/3428372",
    "t": "2026-12-25 07:05:22",
    "title": "免费的muse帮我撬开了龟壳"
-  },
-  {
-   "ai": {
-    "amount": "2000万 token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "A6API"
-   },
-   "d": "12-25 14:44",
-   "link": "https://linux.do/t/topic/3428280",
-   "t": "2026-12-25 06:49:32",
-   "title": "【富可敌国】A6API 中转站比价网｜同一个模型上万家摆一起比，价格、缓存、成功率自己挑｜注册+留言送 2000 万 token"
-  },
-  {
-   "ai": {
-    "amount": "Team",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 50,
-    "vendor": "GPT"
-   },
-   "d": "12-25 14:08",
-   "link": "https://linux.do/t/topic/3427971",
-   "t": "2026-12-25 06:19:31",
-   "title": "GPT免费Team 绑卡经验"
   }
  ],
  "links": {
@@ -2313,9 +2345,13 @@
   "https://linux.do/t/topic/3434529": "1",
   "https://linux.do/t/topic/3434530": "1",
   "https://linux.do/t/topic/3434589": "1",
+  "https://linux.do/t/topic/3434684": "1",
   "https://linux.do/t/topic/3434716": "1",
   "https://linux.do/t/topic/3434720": "1",
   "https://linux.do/t/topic/3434752": "1",
+  "https://linux.do/t/topic/3434795": "1",
+  "https://linux.do/t/topic/3434837": "1",
+  "https://linux.do/t/topic/3434838": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5052,6 +5088,7 @@
   "linux.do-最新:9ba667108dd5": "devin送的200刀没用，别去了，不是token额度，是云电脑",
   "linux.do-最新:9d68629765d3": "亚马逊与 Zipline 达成首个无人机送货合作协议",
   "linux.do-最新:9ed717337a63": "Arena API 说送 25 刀额度，我账号余额还是 0，有佬友到账了吗",
+  "linux.do-最新:9ed7663fe556": "奶蛙-浪费GPT的额度",
   "linux.do-最新:9f21e9f6fc61": "【开源】很多佬友想要基于现有的圣诞树添加自己的创意，我直接把原版发出来给佬友们省点token",
   "linux.do-最新:9f53cb3ab48c": "合并后第二周，两个号不到3天周额度又归0了",
   "linux.do-最新:9facdf61da7d": "gpt送的api额度你们一般用来干嘛",
@@ -5450,6 +5487,7 @@
   "linux.do-福利羊毛板块:2d6c2551d460": "dl.new 送羊毛了 每周1000万 DeepSeek token，免绑卡 GitHub 登录即可",
   "linux.do-福利羊毛板块:2d7d97f8532c": "Gigsky × Visa 免费领取esim流量卡 中国可用",
   "linux.do-福利羊毛板块:2dd2044d4757": "天翼那个免费的云电脑有佬用过吗，好用吗",
+  "linux.do-福利羊毛板块:2f1f1e3349f1": "佬速！Altare 直接送免费服务器，全程免绑卡Always Free 1台 4G/1.25核/15G NVMe，",
   "linux.do-福利羊毛板块:2f66010774c9": "请问哪里有免费的千问大模型的 API 或者公益站呢？",
   "linux.do-福利羊毛板块:2f7f640d3264": "【LV中转】周五了，福利接着送：充值 8.8 折，10 元免费额度别漏领！周末快乐！",
   "linux.do-福利羊毛板块:3063d135a610": "浙江联通 每月一次的抽羊毛，大部分都是1块话费",
@@ -5700,6 +5738,7 @@
   "linux.do-福利羊毛板块:9c5eb3458ca5": "蚂蚁数科 DTMaaS 免费领 AI Credits，主流模型可用，标准 API 调用",
   "linux.do-福利羊毛板块:9c6f118467f5": "支付宝免费送三日5GB流量，可在78个国家使用",
   "linux.do-福利羊毛板块:9e548abea3f4": "（已结束）蚂蚁数科邀人可以得额度",
+  "linux.do-福利羊毛板块:9e7d4b6e0f04": "Kiro 10790 credit 新用户 0$ 升 PRO 拿，国卡+国址+直连拿下，快去冲！！",
   "linux.do-福利羊毛板块:9e80572e3b86": "书生的是不是白嫖不了了，需要补充手机号才能激活每月 token",
   "linux.do-福利羊毛板块:9ecda7f2a25d": "【富可敌国】daNew ai 上线daNew中转，gpt、claude、gemini一应俱全，评论区回复ID，即可送5$，gpt最低0.06",
   "linux.do-福利羊毛板块:9f366bffed44": "闲置的 mistral 学生订阅，还有点额度没用完，放 hub 了，0.15 倍率",
@@ -5748,6 +5787,7 @@
   "linux.do-福利羊毛板块:b6c50f9029fb": "亲测到手：参加一场直播，白嫖 1 个月 ChatGPT Plus（GeeksforGeeks × OpenAI）",
   "linux.do-福利羊毛板块:b6f944227bc7": "Epic2026 假日特卖连送第七款神秘游戏《抓抓地牢》",
   "linux.do-福利羊毛板块:b771de65c356": "[apple music]限时免费3个月～",
+  "linux.do-福利羊毛板块:b7ce526155e1": "【已无】抽几个佬友送月抛Apple Music家庭组（美区）",
   "linux.do-福利羊毛板块:b7e168f9dae3": "Replit领取两个月pro",
   "linux.do-福利羊毛板块:b7ebe5ef9d90": "【富可敌国】CUN.AI 【限量200份｜首充低至3.55折】实充 $119 拿下 GPT‑6 / Claude Fable 5.1 的 $335 额度！新用户注册就送5.8刀！内附300张兑换码",
   "linux.do-福利羊毛板块:b853562a330f": "炸崩了 GPT开源项目免费送6个月200刀Pro，真申请下来了",
