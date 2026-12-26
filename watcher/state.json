@@ -111,10 +111,40 @@
    "id": "linux.do-福利羊毛板块:7e0979b2c6b0",
    "link": "https://linux.do/t/topic/3434530",
    "title": "【亲测开通】ChatGPT Business 首月0美元：1个标准席位免费一个月，附完整步骤和避坑提醒"
+  },
+  {
+   "_age": 0.0023468727546296295,
+   "ai": {
+    "amount": "2周",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "xAI"
+   },
+   "date": "Sat, 26 Dec 2026 11:51:27 +0000",
+   "date_str": "12-26 19:51",
+   "id": "linux.do-福利羊毛板块:73bf8ea26e71",
+   "link": "https://linux.do/t/topic/3434720",
+   "title": "赠送2周grok bot，免费领"
   }
  ],
  "digest_date": "2026-12-26",
  "feed": [
+  {
+   "ai": {
+    "amount": "2周",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "xAI"
+   },
+   "d": "12-26 19:51",
+   "link": "https://linux.do/t/topic/3434720",
+   "t": "2026-12-26 11:55:16",
+   "title": "赠送2周grok bot，免费领"
+  },
   {
    "ai": {
     "amount": "1个月免费",
@@ -940,20 +970,6 @@
    "link": "https://linux.do/t/topic/3427680",
    "t": "2026-12-25 05:49:36",
    "title": "grok bot 两周免费邀请试用"
-  },
-  {
-   "ai": {
-    "amount": "20羊毛",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "上海中银"
-   },
-   "d": "12-25 13:43",
-   "link": "https://linux.do/t/topic/3427798",
-   "t": "2026-12-25 05:49:36",
-   "title": "上海中银 20 羊毛"
   }
  ],
  "links": {
@@ -2281,6 +2297,8 @@
   "https://linux.do/t/topic/3434529": "1",
   "https://linux.do/t/topic/3434530": "1",
   "https://linux.do/t/topic/3434589": "1",
+  "https://linux.do/t/topic/3434716": "1",
+  "https://linux.do/t/topic/3434720": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -3545,6 +3563,7 @@
   "https://www.ithome.com/1/047/867.htm": "1",
   "https://www.ithome.com/1/047/871.htm": "1",
   "https://www.ithome.com/1/047/925.htm": "1",
+  "https://www.ithome.com/1/047/968.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -4093,6 +4112,7 @@
   "IT之家:8834204c14f2": "小米澎湃 OS 4 Beta 版 10 月 14 日截止招募，正式版 10 月 15 日起分批推送",
   "IT之家:8869f9e91cab": "限时权益价 14.99 万元起，别克全新君越车型上市",
   "IT之家:88b2542974d8": "2027 款凯迪拉克 XT5 上市：限时 21.59 万元起，标配蜂鸟底盘、33 英寸 9K 屏 + 2.0T 轻混",
+  "IT之家:88fa4ecd1db6": "长城全新坦克 300 首次 OTA 开启推送：新增苹果 CarPlay、数字钥匙等",
   "IT之家:892e35466031": "苹果推送 iOS 27.1 更新，其首款折叠 iPhone Duo 独享",
   "IT之家:895167636a8b": "Anthropic 推出 OSS Scanner：用 AI 为开源软件免费扫漏洞",
   "IT之家:8989178482ba": "仅面向开发者开放：华为鸿蒙 HarmonyOS 7 (API 26.0.1) Developer Beta 版本推送",
@@ -4630,6 +4650,7 @@
   "linux.do-最新:11a379fa7b04": "办万事达借记卡小羊毛",
   "linux.do-最新:1209dfabcb7e": "Vercel token pass 偶现漏思考链，输出循环",
   "linux.do-最新:120bf27e9aba": "圣诞节GPT难道没有任何重置/优惠活动的宣发？😨",
+  "linux.do-最新:12332fe81466": "【自荐】自己撸了个 Vibe Coding 网页游戏聚合站 NorGamer，收录 3,000+ 款 AI 搓出来的免费小游戏，摸鱼即点即玩",
   "linux.do-最新:12498021c08d": "codex额度为什么消耗这么快？看看你的缓存命中吧。",
   "linux.do-最新:126df8e9f8d6": "谷歌Antigravity免费号突然变香：默认给 Helium，新开放了手机遥控和 /swarm 多智能体模式（附防扣费指南）",
   "linux.do-最新:127107623a33": "经济继续下滑，薅羊毛将越来越难",
@@ -5554,6 +5575,7 @@
   "linux.do-福利羊毛板块:71384bfe4eba": "中啦！招行卡年底活动底价抢拍成功~",
   "linux.do-福利羊毛板块:71b8a508f47f": "送两条 ISP，美国的，需要的私聊我就行～",
   "linux.do-福利羊毛板块:71e0a639f712": "支付宝领取邮储信用卡6（3元✖️2）元碰一碰红包",
+  "linux.do-福利羊毛板块:73bf8ea26e71": "赠送2周grok bot，免费领",
   "linux.do-福利羊毛板块:73d21fb8d63c": "【已无】送个腾讯视频体验 vip",
   "linux.do-福利羊毛板块:74ce61143893": "支付宝羊毛18元消费红包，已亲测，已消费，需要的自行薅",
   "linux.do-福利羊毛板块:751c8ed17cc8": "Northwest 免费域名注册攻略（实测版）",

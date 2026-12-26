@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "2周",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "xAI"
+   },
+   "d": "12-26 19:51",
+   "link": "https://linux.do/t/topic/3434720",
+   "t": "2026-12-26 11:55:16",
+   "title": "赠送2周grok bot，免费领"
+  },
+  {
+   "ai": {
     "amount": "1个月免费",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3427680",
    "t": "2026-12-25 05:49:36",
    "title": "grok bot 两周免费邀请试用"
-  },
-  {
-   "ai": {
-    "amount": "20羊毛",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "上海中银"
-   },
-   "d": "12-25 13:43",
-   "link": "https://linux.do/t/topic/3427798",
-   "t": "2026-12-25 05:49:36",
-   "title": "上海中银 20 羊毛"
   }
  ]
 }
