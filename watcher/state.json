@@ -207,10 +207,40 @@
    "id": "linux.do-最新:a387b8e7ee2d",
    "link": "https://linux.do/t/topic/3435334",
    "title": "claude pro周额度真多啊"
+  },
+  {
+   "_age": 0.006007464722222222,
+   "ai": {
+    "amount": "免费AI Agent",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Oak Video Editor"
+   },
+   "date": "Sat, 26 Dec 2026 16:09:35 +0000",
+   "date_str": "12-27 00:09",
+   "id": "小众软件论坛:e584bd11e6b9",
+   "link": "https://meta.appinn.net/t/topic/100108",
+   "title": "【开发者自荐】Oak Video Editor：一款免费开源的跨平台视频剪辑软件，内置可直接操作时间线的 AI Agent，支持多机位剪辑、专业色彩管理、OpenFX 插件、本地语音转写及多人协作。"
   }
  ],
  "digest_date": "2026-12-26",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费AI Agent",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Oak Video Editor"
+   },
+   "d": "12-27 00:09",
+   "link": "https://meta.appinn.net/t/topic/100108",
+   "t": "2026-12-26 16:19:08",
+   "title": "【开发者自荐】Oak Video Editor：一款免费开源的跨平台视频剪辑软件，内置可直接操作时间线的 AI Agent，支持多机位剪辑、专业色彩管理、OpenFX 插件、本地语音转写及多人协作。"
+  },
   {
    "ai": {
     "amount": "周额度",
@@ -1036,20 +1066,6 @@
    "link": "https://linux.do/t/topic/3428915",
    "t": "2026-12-25 08:18:58",
    "title": "Epic圣诞免费领"
-  },
-  {
-   "ai": {
-    "amount": "9LDC",
-    "deadline": "2026-12-25 23:59",
-    "start": "2026-12-25 00:00",
-    "urgent": true,
-    "value": 10,
-    "vendor": "提肛打卡站"
-   },
-   "d": "12-25 15:17",
-   "link": "https://linux.do/t/topic/3428532",
-   "t": "2026-12-25 07:20:26",
-   "title": "【提肛打卡站】今天圣诞大送 LDC 啦！今天前十打卡最低 9LDC（连续打卡按比例增多最高双倍哦～）"
   }
  ],
  "links": {
@@ -2398,9 +2414,12 @@
   "https://linux.do/t/topic/3435569": "1",
   "https://linux.do/t/topic/3435699": "1",
   "https://linux.do/t/topic/3435773": "1",
+  "https://linux.do/t/topic/3435800": "1",
+  "https://linux.do/t/topic/3435848": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
+  "https://meta.appinn.net/t/topic/100108": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
   "https://meta.appinn.net/t/topic/91304": "1",
@@ -4902,6 +4921,7 @@
   "linux.do-最新:4231c248ac1b": "合并额度后太糟心了......plus还值得吗？",
   "linux.do-最新:4267f44e8918": "Gemini 4 Carbon的消耗额度太快吧,你们的怎么样?",
   "linux.do-最新:4283fd33ab64": "薅Hubsopt羊毛,差点反被薅。",
+  "linux.do-最新:42a6c832a087": "请教下各位佬反重力额度，我这个号太少了",
   "linux.do-最新:4309c73f10dd": "OpenHands中opus5.6是满智商吗？送100刀",
   "linux.do-最新:442265a1ddc2": "ChatGPT Web Chat 额度居然还没有被合并",
   "linux.do-最新:450e171a22a3": "MiniMax今天额度重置+额外赠送了一次重置吗",
@@ -5212,6 +5232,7 @@
   "linux.do-最新:b342b9d3c98a": "freefall就是个垃圾，不接受反驳。",
   "linux.do-最新:b362af3f36cc": "怎么确定自己claude是否会封 一个免费的用到现在还正常 是不是冲pro就很大概率被封？（普通梯子环境）",
   "linux.do-最新:b374cf8293a9": "免费领取了一个一年的.com域名",
+  "linux.do-最新:b37ff8cef41d": "40 岁，蹬了 33 亿 token，按儿子的二次元审美搓了个站，佬们点评一下",
   "linux.do-最新:b402283833ac": "【开源推广】Pymss Studio：免费开源、跨平台的本地 AI 音乐分轨与混音工具",
   "linux.do-最新:b46ecf542d77": "GPT圣诞活动 Team 席位买1送1 真的划算吗？",
   "linux.do-最新:b4b767796b39": "GPT合并额度生图是不是出bug了",
@@ -6248,6 +6269,7 @@
   "小众软件论坛:e22fd408739c": "【开发者自荐】Flappy Car：点击喷气穿过星舰的免费网页小游戏",
   "小众软件论坛:e2ff16aad4ee": "Epic 免费游戏 2026-9-11",
   "小众软件论坛:e577d06650ac": "【开发者自荐】DigiLoveLetter：用九种模板写数字情书，封缄后用链接或二维码送给对方",
+  "小众软件论坛:e584bd11e6b9": "【开发者自荐】Oak Video Editor：一款免费开源的跨平台视频剪辑软件，内置可直接操作时间线的 AI Agent，支持多机位剪辑、专业色彩管理、OpenFX 插件、本地语音转写及多人协作。",
   "小众软件论坛:e5a3ebf3198b": "波波倍速：免费的网页视频倍速扩展，0.1x–16x",
   "小众软件论坛:e5db38ea8bec": "新途福标签打印软件 - 免费标签批量打印工具",
   "小众软件论坛:e63761560006": "2026年10月9日起，Gemini网页版和App免费用户只能使用Flash-Lite，Plus会员只能使用Flash-Lite和Flash",

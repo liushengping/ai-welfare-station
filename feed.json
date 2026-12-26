@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费AI Agent",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Oak Video Editor"
+   },
+   "d": "12-27 00:09",
+   "link": "https://meta.appinn.net/t/topic/100108",
+   "t": "2026-12-26 16:19:08",
+   "title": "【开发者自荐】Oak Video Editor：一款免费开源的跨平台视频剪辑软件，内置可直接操作时间线的 AI Agent，支持多机位剪辑、专业色彩管理、OpenFX 插件、本地语音转写及多人协作。"
+  },
+  {
+   "ai": {
     "amount": "周额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3428915",
    "t": "2026-12-25 08:18:58",
    "title": "Epic圣诞免费领"
-  },
-  {
-   "ai": {
-    "amount": "9LDC",
-    "deadline": "2026-12-25 23:59",
-    "start": "2026-12-25 00:00",
-    "urgent": true,
-    "value": 10,
-    "vendor": "提肛打卡站"
-   },
-   "d": "12-25 15:17",
-   "link": "https://linux.do/t/topic/3428532",
-   "t": "2026-12-25 07:20:26",
-   "title": "【提肛打卡站】今天圣诞大送 LDC 啦！今天前十打卡最低 9LDC（连续打卡按比例增多最高双倍哦～）"
   }
  ]
 }
