@@ -95,10 +95,68 @@
    "id": "linux.do-福利羊毛板块:07f46b0a6985",
    "link": "https://linux.do/t/topic/3434144",
    "title": "nubobot免费用云电脑"
+  },
+  {
+   "_age": 0.013763440138888888,
+   "ai": {
+    "amount": "1个月免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "ChatGPT Business"
+   },
+   "date": "Sat, 26 Dec 2026 10:51:26 +0000",
+   "date_str": "12-26 18:51",
+   "id": "linux.do-福利羊毛板块:7e0979b2c6b0",
+   "link": "https://linux.do/t/topic/3434530",
+   "title": "【亲测开通】ChatGPT Business 首月0美元：1个标准席位免费一个月，附完整步骤和避坑提醒"
   }
  ],
  "digest_date": "2026-12-26",
  "feed": [
+  {
+   "ai": {
+    "amount": "1个月免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "ChatGPT Business"
+   },
+   "d": "12-26 18:51",
+   "link": "https://linux.do/t/topic/3434530",
+   "t": "2026-12-26 11:12:16",
+   "title": "【亲测开通】ChatGPT Business 首月0美元：1个标准席位免费一个月，附完整步骤和避坑提醒"
+  },
+  {
+   "ai": {
+    "amount": "200个token",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "gpt"
+   },
+   "d": "12-26 19:09",
+   "link": "https://linux.do/t/topic/3434589",
+   "t": "2026-12-26 11:12:16",
+   "title": "gpt free账号 可用来反代生图 一共200个 不够再补"
+  },
+  {
+   "ai": {
+    "amount": "3元",
+    "deadline": "2026-12-26 23:59",
+    "start": "2026-12-26 00:00",
+    "urgent": true,
+    "value": 50,
+    "vendor": "LLMlux"
+   },
+   "d": "12-26 17:55",
+   "link": "https://linux.do/t/topic/3434347",
+   "t": "2026-12-26 11:12:16",
+   "title": "【富可敌国】【LLMlux】12/26｜claude-opus-5-6、claude-sonnet-5-6 等上新，留 ID 送 3 元"
+  },
   {
    "ai": {
     "amount": "14天",
@@ -896,48 +954,6 @@
    "link": "https://linux.do/t/topic/3427798",
    "t": "2026-12-25 05:49:36",
    "title": "上海中银 20 羊毛"
-  },
-  {
-   "ai": {
-    "amount": "20刀",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "infini lite"
-   },
-   "d": "12-25 13:30",
-   "link": "https://linux.do/t/topic/3427728",
-   "t": "2026-12-25 05:49:36",
-   "title": "开了infini lite卡的 有一个羊毛可以薅（20刀）"
-  },
-  {
-   "ai": {
-    "amount": "1000亿+",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "linux.do"
-   },
-   "d": "12-25 13:00",
-   "link": "https://linux.do/t/topic/3427586",
-   "t": "2026-12-25 05:05:24",
-   "title": "年终TOKEN总结，1000亿+啦"
-  },
-  {
-   "ai": {
-    "amount": "0.5x Claude",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "SoleAPI"
-   },
-   "d": "12-25 12:40",
-   "link": "https://linux.do/t/topic/3427486",
-   "t": "2026-12-25 04:49:48",
-   "title": "【富可敌国】SoleAPI｜Kiro Claude 分组恢复：0.5x 倍率、纯血企业号，约一折使用 Claude | 新人注册送 $5，回帖加群再送 $5"
   }
  ],
  "links": {
@@ -2260,6 +2276,11 @@
   "https://linux.do/t/topic/3434226": "1",
   "https://linux.do/t/topic/3434241": "1",
   "https://linux.do/t/topic/3434266": "1",
+  "https://linux.do/t/topic/3434347": "1",
+  "https://linux.do/t/topic/3434419": "1",
+  "https://linux.do/t/topic/3434529": "1",
+  "https://linux.do/t/topic/3434530": "1",
+  "https://linux.do/t/topic/3434589": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5433,6 +5454,7 @@
   "linux.do-福利羊毛板块:43de3435b62b": "gorkbot可以免费使用了？？",
   "linux.do-福利羊毛板块:440f1f0e2dab": "【富可敌国】【LLMlux】11/29｜Gemini 4 Neon、Gemini 3.8 Flash等上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:4440a04cd269": "【富可敌国】再抽 100 台服务器！回帖送 30 刀试用套餐，上回漏选「抽奖」，差点被老板一键蒸馏｜GLM、Kimi、DS、Claude 上新，DS 低至 0.35 倍率，长上下文不加价！",
+  "linux.do-福利羊毛板块:453128496cdf": "WonderFox 圣诞 2026 免费送 5 款软件 1 年授权",
   "linux.do-福利羊毛板块:4538318ff1a0": "wb国际版k3.2f免费三天，雷速蹬",
   "linux.do-福利羊毛板块:462c12af6edc": "免费发放100000张！苏州NFC交通卡可领5折叠加券",
   "linux.do-福利羊毛板块:4660312e2e7d": "entrim 绑卡送10刀",
@@ -5490,6 +5512,7 @@
   "linux.do-福利羊毛板块:5e8177874bdd": "京东余额羊毛",
   "linux.do-福利羊毛板块:5edd580bd8b5": "【富可敌国】SoleAPI｜Claude 5.6 系列上线：Opus 5.6 / Sonnet 5.6 | 新人注册送 $5，回帖加群再送 $5",
   "linux.do-福利羊毛板块:5f11cb344596": "龟壳撬开了，完全不清楚免费额度到底是多少",
+  "linux.do-福利羊毛板块:5f4be8ada31a": "gpt free账号 可用来反代生图 一共200个 不够再补",
   "linux.do-福利羊毛板块:5f6cac5d99ca": "免费一级域名一年",
   "linux.do-福利羊毛板块:606c35b33439": "晚睡福利 0.01倍率 deepseek 1214 和 opus-4-5",
   "linux.do-福利羊毛板块:622bb00fc654": "【富可敌国】【流光AI】11/13｜Kling V4 Flash、Gemini 4 Carbon 等上新，留 ID 送 3 元",
@@ -5556,6 +5579,7 @@
   "linux.do-福利羊毛板块:7c3ea048f3b9": "Epic 喜加二：《天空奇兵》《星界战士》游戏免费领取",
   "linux.do-福利羊毛板块:7ccf1847852b": "找的哈基米的渠道，目前额度无限制",
   "linux.do-福利羊毛板块:7cd35f44076d": "【抽奖】送一台香港 4核4G / 80G盘 / 不限流量服务器（用至 2027-01-08）",
+  "linux.do-福利羊毛板块:7e0979b2c6b0": "【亲测开通】ChatGPT Business 首月0美元：1个标准席位免费一个月，附完整步骤和避坑提醒",
   "linux.do-福利羊毛板块:7e45309730f7": "【Vomni】留 ID 领 3.3 元｜一只猫变 6 格连贯分镜，预设点选即可，不用手写提示词，抠图免费不限次",
   "linux.do-福利羊毛板块:7e67898c7cf3": "DediRock 服务商 支持已有订单申请带宽翻倍+免费ipv6",
   "linux.do-福利羊毛板块:7fcda0da6c77": "免费nat小鸡 速领",
@@ -5818,6 +5842,7 @@
   "linux.do-福利羊毛板块:f855b29fc5c0": "🎉免费申请.edu美国正规大学的教育邮箱",
   "linux.do-福利羊毛板块:f85f25720547": "【上班摸鱼中】送 10 张UU远程 VIP 年卡！",
   "linux.do-福利羊毛板块:f86bfc21d958": "ChatGpt Free账号100个，先到先得",
+  "linux.do-福利羊毛板块:f9195b56b2bc": "免费获取 民航局无人机 操作员 合格证",
   "linux.do-福利羊毛板块:fadd1d4a874c": "截至今天21点免费使用MinxMaxH3，最高6秒，可以玩一下",
   "linux.do-福利羊毛板块:fb108f4393b0": "免费福利！每天白嫖 30GB 流量，还能用全球住宅 IP",
   "linux.do-福利羊毛板块:fb153b417291": "kiro又送10000积分",
@@ -5825,6 +5850,7 @@
   "linux.do-福利羊毛板块:fbf4ff3ec3d8": "无限次数白嫖gpt-image2.6以及低价seedance2.0和高质量minimax-h3",
   "linux.do-福利羊毛板块:fbf667ebe31a": "快跑 AI｜11.11 幸运大转盘抽奖活动 每天豪送 $2,000 美元，连续狂欢 3 天！",
   "linux.do-福利羊毛板块:fc18b6ec7ced": "【NewCodex】充值 1:1｜GPT 0.06 倍率不降智 缓存80+！｜Cursor逆向 0.25倍率支持全模型｜进群送 3 刀 首冲反50%活动持续派送中~｜",
+  "linux.do-福利羊毛板块:fc204ddfc8a7": "【富可敌国】【LLMlux】12/26｜claude-opus-5-6、claude-sonnet-5-6 等上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:fc6a0ae4bb3d": "腾讯活动参赛有机会领100亿token",
   "linux.do-福利羊毛板块:fca637387cd3": "免费分享一个glm5.3和glm5.3Flash的ApiKey密钥",
   "linux.do-福利羊毛板块:fcba72bb4dce": "还有人没有muse号嘛？免费送几个",

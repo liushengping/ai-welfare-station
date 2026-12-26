@@ -2,6 +2,48 @@
  "items": [
   {
    "ai": {
+    "amount": "1个月免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "ChatGPT Business"
+   },
+   "d": "12-26 18:51",
+   "link": "https://linux.do/t/topic/3434530",
+   "t": "2026-12-26 11:12:16",
+   "title": "【亲测开通】ChatGPT Business 首月0美元：1个标准席位免费一个月，附完整步骤和避坑提醒"
+  },
+  {
+   "ai": {
+    "amount": "200个token",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "gpt"
+   },
+   "d": "12-26 19:09",
+   "link": "https://linux.do/t/topic/3434589",
+   "t": "2026-12-26 11:12:16",
+   "title": "gpt free账号 可用来反代生图 一共200个 不够再补"
+  },
+  {
+   "ai": {
+    "amount": "3元",
+    "deadline": "2026-12-26 23:59",
+    "start": "2026-12-26 00:00",
+    "urgent": true,
+    "value": 50,
+    "vendor": "LLMlux"
+   },
+   "d": "12-26 17:55",
+   "link": "https://linux.do/t/topic/3434347",
+   "t": "2026-12-26 11:12:16",
+   "title": "【富可敌国】【LLMlux】12/26｜claude-opus-5-6、claude-sonnet-5-6 等上新，留 ID 送 3 元"
+  },
+  {
+   "ai": {
     "amount": "14天",
     "deadline": null,
     "start": null,
@@ -797,48 +839,6 @@
    "link": "https://linux.do/t/topic/3427798",
    "t": "2026-12-25 05:49:36",
    "title": "上海中银 20 羊毛"
-  },
-  {
-   "ai": {
-    "amount": "20刀",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "infini lite"
-   },
-   "d": "12-25 13:30",
-   "link": "https://linux.do/t/topic/3427728",
-   "t": "2026-12-25 05:49:36",
-   "title": "开了infini lite卡的 有一个羊毛可以薅（20刀）"
-  },
-  {
-   "ai": {
-    "amount": "1000亿+",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "linux.do"
-   },
-   "d": "12-25 13:00",
-   "link": "https://linux.do/t/topic/3427586",
-   "t": "2026-12-25 05:05:24",
-   "title": "年终TOKEN总结，1000亿+啦"
-  },
-  {
-   "ai": {
-    "amount": "0.5x Claude",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "SoleAPI"
-   },
-   "d": "12-25 12:40",
-   "link": "https://linux.do/t/topic/3427486",
-   "t": "2026-12-25 04:49:48",
-   "title": "【富可敌国】SoleAPI｜Kiro Claude 分组恢复：0.5x 倍率、纯血企业号，约一折使用 Claude | 新人注册送 $5，回帖加群再送 $5"
   }
  ]
 }
