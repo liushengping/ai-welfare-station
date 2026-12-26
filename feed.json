@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "5小时额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "OpenAI"
+   },
+   "d": "12-27 04:37",
+   "link": "https://linux.do/t/topic/3436243",
+   "t": "2026-12-26 20:46:52",
+   "title": "ChatGPT Plus 留着无味弃之可惜，5 小时额度到底能干什么？"
+  },
+  {
+   "ai": {
     "amount": "免费key",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3428992",
    "t": "2026-12-25 08:34:38",
    "title": "gemini pro 特殊IOS渠道100%开出免费pro一个月"
-  },
-  {
-   "ai": {
-    "amount": "20小时免费DeepSeek-V4.1-Flash",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "DeepSeek"
-   },
-   "d": "12-25 16:29",
-   "link": "https://linux.do/t/topic/3429034",
-   "t": "2026-12-25 08:34:38",
-   "title": "还有20小时可用免费DeepSeek-V4.1-Flash-1214"
   }
  ]
 }

@@ -255,10 +255,40 @@
    "id": "linux.do-最新:b2a0f3142ed2",
    "link": "https://linux.do/t/topic/3436120",
    "title": "10刀openai官方api额度"
+  },
+  {
+   "_age": 0.006147798622685185,
+   "ai": {
+    "amount": "5小时额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "OpenAI"
+   },
+   "date": "Sat, 26 Dec 2026 20:37:36 +0000",
+   "date_str": "12-27 04:37",
+   "id": "linux.do-最新:9323c6c6d4b6",
+   "link": "https://linux.do/t/topic/3436243",
+   "title": "ChatGPT Plus 留着无味弃之可惜，5 小时额度到底能干什么？"
   }
  ],
  "digest_date": "2026-12-26",
  "feed": [
+  {
+   "ai": {
+    "amount": "5小时额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "OpenAI"
+   },
+   "d": "12-27 04:37",
+   "link": "https://linux.do/t/topic/3436243",
+   "t": "2026-12-26 20:46:52",
+   "title": "ChatGPT Plus 留着无味弃之可惜，5 小时额度到底能干什么？"
+  },
   {
    "ai": {
     "amount": "免费key",
@@ -1084,20 +1114,6 @@
    "link": "https://linux.do/t/topic/3428992",
    "t": "2026-12-25 08:34:38",
    "title": "gemini pro 特殊IOS渠道100%开出免费pro一个月"
-  },
-  {
-   "ai": {
-    "amount": "20小时免费DeepSeek-V4.1-Flash",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "DeepSeek"
-   },
-   "d": "12-25 16:29",
-   "link": "https://linux.do/t/topic/3429034",
-   "t": "2026-12-25 08:34:38",
-   "title": "还有20小时可用免费DeepSeek-V4.1-Flash-1214"
   }
  ],
  "links": {
@@ -2454,6 +2470,7 @@
   "https://linux.do/t/topic/3436099": "1",
   "https://linux.do/t/topic/3436120": "1",
   "https://linux.do/t/topic/3436121": "1",
+  "https://linux.do/t/topic/3436243": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5178,6 +5195,7 @@
   "linux.do-最新:92735762d3a7": "腾讯服务器拼团，我已开团拼团成功送3个月时长",
   "linux.do-最新:927d52f62c2e": "佬啊，我还能白嫖哈基米的学生Pro吗？",
   "linux.do-最新:92f718846a26": "羊毛没了吗～我的羊毛token啊～ 啊啊啊 求",
+  "linux.do-最新:9323c6c6d4b6": "ChatGPT Plus 留着无味弃之可惜，5 小时额度到底能干什么？",
   "linux.do-最新:9340e89cfb3e": "1000亿TokenUsage即将达成,就在今晚",
   "linux.do-最新:9379f9458039": "最简单的方式，定时刷新 5H 额度，只需通过 Antigravity 网页端设置定时任务",
   "linux.do-最新:93a60e374df7": "我的 VM 被黑，token被转走：一个 Vite 开发服务器引发的事故",
