@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "100美刀api额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "linux.do"
+   },
+   "d": "12-26 14:16",
+   "link": "https://linux.do/t/topic/3433362",
+   "t": "2026-12-26 06:27:23",
+   "title": "免费领100美刀api额度，opus5.6和astra6.3可用"
+  },
+  {
+   "ai": {
     "amount": "羊毛邀请",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3425427",
    "t": "2026-12-24 23:08:40",
    "title": "Gemini 额度重置了"
-  },
-  {
-   "ai": {
-    "amount": "Business标准席位首月免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "OpenAI"
-   },
-   "d": "12-25 06:28",
-   "link": "https://linux.do/t/topic/3425407",
-   "t": "2026-12-24 22:39:56",
-   "title": "GPT活动免费领Team：Business标准席位首月$0"
   }
  ]
 }

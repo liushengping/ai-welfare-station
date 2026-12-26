@@ -31,10 +31,40 @@
    "id": "linux.do-福利羊毛板块:1fa823d40373",
    "link": "https://linux.do/t/topic/3433292",
    "title": "Grok 免费试用 14 天"
+  },
+  {
+   "_age": 0.006690429884259259,
+   "ai": {
+    "amount": "100美刀api额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "linux.do"
+   },
+   "date": "Sat, 26 Dec 2026 06:16:10 +0000",
+   "date_str": "12-26 14:16",
+   "id": "linux.do-福利羊毛板块:f14f3978c3f3",
+   "link": "https://linux.do/t/topic/3433362",
+   "title": "免费领100美刀api额度，opus5.6和astra6.3可用"
   }
  ],
  "digest_date": "2026-12-26",
  "feed": [
+  {
+   "ai": {
+    "amount": "100美刀api额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "linux.do"
+   },
+   "d": "12-26 14:16",
+   "link": "https://linux.do/t/topic/3433362",
+   "t": "2026-12-26 06:27:23",
+   "title": "免费领100美刀api额度，opus5.6和astra6.3可用"
+  },
   {
    "ai": {
     "amount": "羊毛邀请",
@@ -860,20 +890,6 @@
    "link": "https://linux.do/t/topic/3425427",
    "t": "2026-12-24 23:08:40",
    "title": "Gemini 额度重置了"
-  },
-  {
-   "ai": {
-    "amount": "Business标准席位首月免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "OpenAI"
-   },
-   "d": "12-25 06:28",
-   "link": "https://linux.do/t/topic/3425407",
-   "t": "2026-12-24 22:39:56",
-   "title": "GPT活动免费领Team：Business标准席位首月$0"
   }
  ],
  "links": {
@@ -2172,6 +2188,7 @@
   "https://linux.do/t/topic/3433268": "1",
   "https://linux.do/t/topic/3433292": "1",
   "https://linux.do/t/topic/3433328": "1",
+  "https://linux.do/t/topic/3433362": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
@@ -3433,6 +3450,7 @@
   "https://www.ithome.com/1/047/793.htm": "1",
   "https://www.ithome.com/1/047/822.htm": "1",
   "https://www.ithome.com/1/047/867.htm": "1",
+  "https://www.ithome.com/1/047/871.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3686,6 +3704,7 @@
   "IT之家:3a5a1815bb7e": "自动“喜加一”：开发者推出 Free Game Claimer 浏览器扩展，可自动领取各大平台限免游戏",
   "IT之家:3a5d3839f2aa": "Steam 喜加一：卡牌 Roguelike 游戏《Hex Reverse》限时免费领",
   "IT之家:3ae99ec7780b": "苹果为第四代 Apple TV 4K 推送专属 24K154 更新，可启用 Siri AI",
+  "IT之家:3b0fc3238061": "iOS 27.3.1 已部分修复：苹果隔空投送“零点击”漏洞被披露",
   "IT之家:3b2d8c0da13a": "谷歌推送 Android 17 QPR1 更新，覆盖 Pixel 6 至 Pixel 11 系列",
   "IT之家:3b9b0db8a9da": "零跑全新 Lafa5 上市：限时 10.28 万-12.88 万元，全域 800V 加持",
   "IT之家:3bbb0d43dc1a": "“像一大群蜜蜂”：亚马逊 Prime Air 送货无人机噪音过大，遭当地居民投诉",
@@ -5681,6 +5700,7 @@
   "linux.do-福利羊毛板块:ef94890e087b": "华为云的积分羊毛维护了，不能兑换了",
   "linux.do-福利羊毛板块:efe9cc4801ea": "免费 .com 白嫖成功",
   "linux.do-福利羊毛板块:f105e90ac753": "（免费薅美国手机号）Visible官方免费试用注册（15天，无需信用卡，无需自动续订）",
+  "linux.do-福利羊毛板块:f14f3978c3f3": "免费领100美刀api额度，opus5.6和astra6.3可用",
   "linux.do-福利羊毛板块:f1aae516239b": "【富可敌国】【崇澈ChongChe Api 】｜99+ 模型 · 倍率 0.1x起 L站新用户最高可领$10额度 【可对公，可开票】",
   "linux.do-福利羊毛板块:f1c44ccc45c6": "ds羊毛，蹬不动，给能者尝试",
   "linux.do-福利羊毛板块:f216125a49ec": "免费获取一个US手机号一个月",
