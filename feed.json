@@ -2,6 +2,62 @@
  "items": [
   {
    "ai": {
+    "amount": "AI额度",
+    "deadline": "2026-12-27 08:00",
+    "start": null,
+    "urgent": true,
+    "value": 10,
+    "vendor": "OpenAI"
+   },
+   "d": "12-26 07:24",
+   "link": "https://www.ithome.com/1/047/771.htm",
+   "t": "2026-12-26 04:15:18",
+   "title": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地"
+  },
+  {
+   "ai": {
+    "amount": "1B token",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 8,
+    "vendor": "Spark"
+   },
+   "d": "12-26 12:02",
+   "link": "https://linux.do/t/topic/3432845",
+   "t": "2026-12-26 04:15:18",
+   "title": "【圣诞体验福】Spark-X2.6 1B 体验token分享"
+  },
+  {
+   "ai": {
+    "amount": "免费额度",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 7,
+    "vendor": "ChatGPT Business"
+   },
+   "d": "12-26 10:45",
+   "link": "https://linux.do/t/topic/3432529",
+   "t": "2026-12-26 04:15:18",
+   "title": "免费一个月ChatGPT Business"
+  },
+  {
+   "ai": {
+    "amount": "节点",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 6,
+    "vendor": "免费节点"
+   },
+   "d": "12-26 09:11",
+   "link": "https://linux.do/t/topic/3432050",
+   "t": "2026-12-26 04:15:18",
+   "title": "免费节点分享,不会发ldc免费送了（名额有限，送满50为止）"
+  },
+  {
+   "ai": {
     "amount": "额度池重置",
     "deadline": null,
     "start": null,
@@ -783,62 +839,6 @@
    "link": "https://linux.do/t/topic/3425176",
    "t": "2026-12-24 19:04:46",
    "title": "【圣诞节福利，100个注册码】Magius生图公益站注册码抽奖"
-  },
-  {
-   "ai": {
-    "amount": "免费试用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "Grok Bot"
-   },
-   "d": "12-25 02:39",
-   "link": "https://linux.do/t/topic/3425190",
-   "t": "2026-12-24 19:04:46",
-   "title": "Grok Bot免费试用"
-  },
-  {
-   "ai": {
-    "amount": "《星之海：日落版》",
-    "deadline": "2026-12-26 00:00",
-    "start": "2026-12-25 00:00",
-    "urgent": true,
-    "value": 10,
-    "vendor": "EPIC"
-   },
-   "d": "12-25 01:04",
-   "link": "https://linux.do/t/topic/3425009",
-   "t": "2026-12-24 17:15:10",
-   "title": "EPIC喜+1 | 假日特卖第9款免费领取《星之海：日落版》【仅24小时】【截止至12月26日0点】"
-  },
-  {
-   "ai": {
-    "amount": "$500 Duet credit",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "Claude"
-   },
-   "d": "12-25 00:53",
-   "link": "https://linux.do/t/topic/3424983",
-   "t": "2026-12-24 17:00:04",
-   "title": "Claude 给$500 额度的 Duet credit"
-  },
-  {
-   "ai": {
-    "amount": "grok bot",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "马斯克"
-   },
-   "d": "12-25 00:14",
-   "link": "https://linux.do/t/topic/3424854",
-   "t": "2026-12-24 16:16:35",
-   "title": "马斯克发邮箱送两周grok bot"
   }
  ]
 }
