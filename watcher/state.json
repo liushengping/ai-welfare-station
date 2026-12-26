@@ -223,10 +223,70 @@
    "id": "小众软件论坛:e584bd11e6b9",
    "link": "https://meta.appinn.net/t/topic/100108",
    "title": "【开发者自荐】Oak Video Editor：一款免费开源的跨平台视频剪辑软件，内置可直接操作时间线的 AI Agent，支持多机位剪辑、专业色彩管理、OpenFX 插件、本地语音转写及多人协作。"
+  },
+  {
+   "_age": 0.0009887755439814815,
+   "ai": {
+    "amount": "免费key",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 95,
+    "vendor": "Astra"
+   },
+   "date": "Sat, 26 Dec 2026 18:21:50 +0000",
+   "date_str": "12-27 02:21",
+   "id": "linux.do-福利羊毛板块:2c2f6b9766e6",
+   "link": "https://linux.do/t/topic/3436121",
+   "title": "astra6.3免费key，开发者计划"
+  },
+  {
+   "_age": 0.0012909828472222223,
+   "ai": {
+    "amount": "10刀",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 95,
+    "vendor": "OpenAI"
+   },
+   "date": "Sat, 26 Dec 2026 18:21:24 +0000",
+   "date_str": "12-27 02:21",
+   "id": "linux.do-最新:b2a0f3142ed2",
+   "link": "https://linux.do/t/topic/3436120",
+   "title": "10刀openai官方api额度"
   }
  ],
  "digest_date": "2026-12-26",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费key",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 95,
+    "vendor": "Astra"
+   },
+   "d": "12-27 02:21",
+   "link": "https://linux.do/t/topic/3436121",
+   "t": "2026-12-26 18:23:42",
+   "title": "astra6.3免费key，开发者计划"
+  },
+  {
+   "ai": {
+    "amount": "10刀",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 95,
+    "vendor": "OpenAI"
+   },
+   "d": "12-27 02:21",
+   "link": "https://linux.do/t/topic/3436120",
+   "t": "2026-12-26 18:23:42",
+   "title": "10刀openai官方api额度"
+  },
   {
    "ai": {
     "amount": "免费AI Agent",
@@ -1038,34 +1098,6 @@
    "link": "https://linux.do/t/topic/3429034",
    "t": "2026-12-25 08:34:38",
    "title": "还有20小时可用免费DeepSeek-V4.1-Flash-1214"
-  },
-  {
-   "ai": {
-    "amount": "一个月 Team 订阅",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "ChatGPT"
-   },
-   "d": "12-25 16:14",
-   "link": "https://linux.do/t/topic/3428923",
-   "t": "2026-12-25 08:18:58",
-   "title": "ChatGPT 圣诞福利，送一个月 Team 订阅(实测bybit卡秒过)"
-  },
-  {
-   "ai": {
-    "amount": "免费额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Epic"
-   },
-   "d": "12-25 16:14",
-   "link": "https://linux.do/t/topic/3428915",
-   "t": "2026-12-25 08:18:58",
-   "title": "Epic圣诞免费领"
   }
  ],
  "links": {
@@ -2420,6 +2452,8 @@
   "https://linux.do/t/topic/3436024": "1",
   "https://linux.do/t/topic/3436030": "1",
   "https://linux.do/t/topic/3436099": "1",
+  "https://linux.do/t/topic/3436120": "1",
+  "https://linux.do/t/topic/3436121": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5236,6 +5270,7 @@
   "linux.do-最新:b21a6926371e": "Gemini team standard额度问题【解决方案奖励100LDC】",
   "linux.do-最新:b2874a84ab63": "新人，学生免费薅的哈基米Pro用不了反重力有什么邪修能蹬到NEON吗",
   "linux.do-最新:b297aacd6760": "求 K12 用户分享一下目前的实际使用体验和额度",
+  "linux.do-最新:b2a0f3142ed2": "10刀openai官方api额度",
   "linux.do-最新:b326798c86c0": "谷歌账号异常活动需要恢复",
   "linux.do-最新:b342b9d3c98a": "freefall就是个垃圾，不接受反驳。",
   "linux.do-最新:b362af3f36cc": "怎么确定自己claude是否会封 一个免费的用到现在还正常 是不是冲pro就很大概率被封？（普通梯子环境）",
@@ -5577,6 +5612,7 @@
   "linux.do-福利羊毛板块:2b34f4af2f9f": "中国银行 2233 卡活动",
   "linux.do-福利羊毛板块:2be28da1ad96": "送Echobox月卡，苹果商店兑换",
   "linux.do-福利羊毛板块:2bffd068c657": "X permium 14天 for free，好像需要外卡？",
+  "linux.do-福利羊毛板块:2c2f6b9766e6": "astra6.3免费key，开发者计划",
   "linux.do-福利羊毛板块:2d270147f397": "再送两个Muse 10亿token号",
   "linux.do-福利羊毛板块:2d6c2551d460": "dl.new 送羊毛了 每周1000万 DeepSeek token，免绑卡 GitHub 登录即可",
   "linux.do-福利羊毛板块:2d7d97f8532c": "Gigsky × Visa 免费领取esim流量卡 中国可用",

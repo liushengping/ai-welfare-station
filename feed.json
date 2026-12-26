@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "免费key",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 95,
+    "vendor": "Astra"
+   },
+   "d": "12-27 02:21",
+   "link": "https://linux.do/t/topic/3436121",
+   "t": "2026-12-26 18:23:42",
+   "title": "astra6.3免费key，开发者计划"
+  },
+  {
+   "ai": {
+    "amount": "10刀",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 95,
+    "vendor": "OpenAI"
+   },
+   "d": "12-27 02:21",
+   "link": "https://linux.do/t/topic/3436120",
+   "t": "2026-12-26 18:23:42",
+   "title": "10刀openai官方api额度"
+  },
+  {
+   "ai": {
     "amount": "免费AI Agent",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3429034",
    "t": "2026-12-25 08:34:38",
    "title": "还有20小时可用免费DeepSeek-V4.1-Flash-1214"
-  },
-  {
-   "ai": {
-    "amount": "一个月 Team 订阅",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "ChatGPT"
-   },
-   "d": "12-25 16:14",
-   "link": "https://linux.do/t/topic/3428923",
-   "t": "2026-12-25 08:18:58",
-   "title": "ChatGPT 圣诞福利，送一个月 Team 订阅(实测bybit卡秒过)"
-  },
-  {
-   "ai": {
-    "amount": "免费额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Epic"
-   },
-   "d": "12-25 16:14",
-   "link": "https://linux.do/t/topic/3428915",
-   "t": "2026-12-25 08:18:58",
-   "title": "Epic圣诞免费领"
   }
  ]
 }
