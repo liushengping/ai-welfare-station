@@ -47,10 +47,40 @@
    "id": "linux.do-福利羊毛板块:f14f3978c3f3",
    "link": "https://linux.do/t/topic/3433362",
    "title": "免费领100美刀api额度，opus5.6和astra6.3可用"
+  },
+  {
+   "_age": 0.010060580613425926,
+   "ai": {
+    "amount": "ChatGPT TEAM一个月",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "OpenAI"
+   },
+   "date": "Sat, 26 Dec 2026 06:56:04 +0000",
+   "date_str": "12-26 14:56",
+   "id": "linux.do-福利羊毛板块:d20f679d51f5",
+   "link": "https://linux.do/t/topic/3433525",
+   "title": "送一个chatGPT TEAM 一个月"
   }
  ],
  "digest_date": "2026-12-26",
  "feed": [
+  {
+   "ai": {
+    "amount": "ChatGPT TEAM一个月",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "OpenAI"
+   },
+   "d": "12-26 14:56",
+   "link": "https://linux.do/t/topic/3433525",
+   "t": "2026-12-26 07:11:16",
+   "title": "送一个chatGPT TEAM 一个月"
+  },
   {
    "ai": {
     "amount": "100美刀api额度",
@@ -876,20 +906,6 @@
    "link": "https://linux.do/t/topic/3425434",
    "t": "2026-12-24 23:23:47",
    "title": "gemini 重置了 ，重置了额度，没有重置下次自然重置的时间"
-  },
-  {
-   "ai": {
-    "amount": "额度重置",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Google"
-   },
-   "d": "12-25 06:54",
-   "link": "https://linux.do/t/topic/3425427",
-   "t": "2026-12-24 23:08:40",
-   "title": "Gemini 额度重置了"
   }
  ],
  "links": {
@@ -2192,6 +2208,9 @@
   "https://linux.do/t/topic/3433481": "1",
   "https://linux.do/t/topic/3433490": "1",
   "https://linux.do/t/topic/3433516": "1",
+  "https://linux.do/t/topic/3433525": "1",
+  "https://linux.do/t/topic/3433563": "1",
+  "https://linux.do/t/topic/3433564": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
@@ -4733,6 +4752,7 @@
   "linux.do-最新:5942e8d8c6ca": "谷歌5x和20x的差距好大啊 5x的额度消耗非常快 20x的用不完",
   "linux.do-最新:59a412c14a07": "问问佬，哪个agent工具接deepseek模型好使啊？从工作交付能力和节省token两方面评价",
   "linux.do-最新:5a17ecc3e52a": "Claude圣诞福利",
+  "linux.do-最新:5ae1e59baa7e": "gpt的credit怎么消耗的，是5小时用完了自动用credit吗？",
   "linux.do-最新:5b0d1317ad58": "Google Team 凭证现在已经返回官方 5 小时额度和周额度",
   "linux.do-最新:5b65ae5e936c": "还有福利站可以去吗",
   "linux.do-最新:5b70166f818b": "券商万一免五开户！【联名】[Sidrune AI中转站]低至0.13/刀，评论留id送额度！新老用户都送！",
@@ -5090,6 +5110,7 @@
   "linux.do-最新:d62443133683": "【开源】接上篇 Skydive 测评：两个开源平替 Freefall 和 OpenSky，我也整理了一份离线评估报告",
   "linux.do-最新:d6e399d2c29e": "我发现workbuddy也送了个云主机",
   "linux.do-最新:d701a787dc88": "openai skydive 限时免费使用",
+  "linux.do-最新:d78fb5927d06": "GPT 即时模式也消耗额度了吗？",
   "linux.do-最新:d7c4374dcf5b": "不是说反重力双倍额度么，我咋没感觉出来",
   "linux.do-最新:d86daeb03539": "巧了.刚蹬完俩号.谷歌突然把所有额度全重置了",
   "linux.do-最新:d9d29f67265e": "【开源推广】Ramo（千枝）v0.16：纯 Rust 免费开源 Xmind 替代品，实测打开 .xmind 快 8 倍（0.31s vs 2.56s）",
@@ -5635,6 +5656,7 @@
   "linux.do-福利羊毛板块:d0e5c13aa43c": "工行和交行储蓄卡的每周活动各一个(2026.12.21-12.27)",
   "linux.do-福利羊毛板块:d1b06544852e": "豆包app领取优惠券",
   "linux.do-福利羊毛板块:d1f41211a1d5": "华为云白嫖5个月新加坡 VPS 能做什么？",
+  "linux.do-福利羊毛板块:d20f679d51f5": "送一个chatGPT TEAM 一个月",
   "linux.do-福利羊毛板块:d2169ec42b29": "google赠送每月$10",
   "linux.do-福利羊毛板块:d21816e6de91": "【富可敌国】CUN.AI L站账号注册的登录每天领 $0.50，会员并发升级，首充再送 50%，首充 $66 拿下 GPT，Claude 套餐，累计 $200 额度 | 低至3.3折！内附300张兑换码！",
   "linux.do-福利羊毛板块:d22472ab13c2": "localhost.cc 加入PSL的免费二级域名",
