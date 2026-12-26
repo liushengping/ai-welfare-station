@@ -79,10 +79,40 @@
    "id": "linux.do-最新:68100ef768ee",
    "link": "https://linux.do/t/topic/3433610",
    "title": "【富可敌国】崇澈 Api ｜100+ 模型 · 0.1x倍，L站新用户可领取体验额度【可对公，可开票】"
+  },
+  {
+   "_age": 0.008823608020833333,
+   "ai": {
+    "amount": "null",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "nubobot"
+   },
+   "date": "Sat, 26 Dec 2026 09:10:16 +0000",
+   "date_str": "12-26 17:10",
+   "id": "linux.do-福利羊毛板块:07f46b0a6985",
+   "link": "https://linux.do/t/topic/3434144",
+   "title": "nubobot免费用云电脑"
   }
  ],
  "digest_date": "2026-12-26",
  "feed": [
+  {
+   "ai": {
+    "amount": "null",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "nubobot"
+   },
+   "d": "12-26 17:10",
+   "link": "https://linux.do/t/topic/3434144",
+   "t": "2026-12-26 09:24:36",
+   "title": "nubobot免费用云电脑"
+  },
   {
    "ai": {
     "amount": "5个token",
@@ -908,20 +938,6 @@
    "link": "https://linux.do/t/topic/3427119",
    "t": "2026-12-25 04:34:04",
    "title": "ChatGPT 圣诞福利，送一个月 Team 订阅"
-  },
-  {
-   "ai": {
-    "amount": "0.1x倍体验金",
-    "deadline": null,
-    "start": "2026-12-25 00:00",
-    "urgent": true,
-    "value": 70,
-    "vendor": "崇澈Api"
-   },
-   "d": "12-25 10:57",
-   "link": "https://linux.do/t/topic/3426744",
-   "t": "2026-12-25 04:34:04",
-   "title": "【富可敌国】崇澈 Api ｜100+ 模型 · 0.1x倍，L站新用户可领取体验金，圣诞节充值多送10% 【可对公，可开票】"
   }
  ],
  "links": {
@@ -2237,6 +2253,10 @@
   "https://linux.do/t/topic/3433899": "1",
   "https://linux.do/t/topic/3433902": "1",
   "https://linux.do/t/topic/3434055": "1",
+  "https://linux.do/t/topic/3434144": "1",
+  "https://linux.do/t/topic/3434153": "1",
+  "https://linux.do/t/topic/3434177": "1",
+  "https://linux.do/t/topic/3434189": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -3500,6 +3520,7 @@
   "https://www.ithome.com/1/047/822.htm": "1",
   "https://www.ithome.com/1/047/867.htm": "1",
   "https://www.ithome.com/1/047/871.htm": "1",
+  "https://www.ithome.com/1/047/925.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3695,6 +3716,7 @@
   "IT之家:285c39973bf2": "特斯拉上海内环高架斗车事件后续：42 岁司机涉嫌刑事犯罪被移送审查起诉，另一 71 岁司机被罚款",
   "IT之家:28fb20a7a671": "“太空观测大礼包”风云三号 H 星、四号 C 星数据产品发布，普通公众也能领取",
   "IT之家:29566b91cda6": "Epic 喜加二：《Astrea Six Sided Oracles》《钢铁指挥官》游戏免费领",
+  "IT之家:297fc6280b93": "华为 Pura X View 阔直板推送鸿蒙 HarmonyOS 7.0.0.136 SP8 版本：新增轮班制闹钟、智感畅行模式等",
   "IT之家:2a09a17f9bb1": "盘活校园闲置资源：高校将废弃自行车改成共享单车免费骑",
   "IT之家:2a60ba5e9de4": "长城魏牌 V8X / V9X EV 上市：搭载全球首款龙鳞甲混合固液超充电池，限时权益价 26.98 万元起",
   "IT之家:2a9437f2d51f": "前英特尔 CEO 基辛格押注新 AI 内存：Z2RAM 拟绕开 EUV 光刻，4 年内送样",
@@ -5190,6 +5212,7 @@
   "linux.do-最新:e5f2dac06bb8": "往年圣诞节谷歌有哈吉米打折的活动吗？",
   "linux.do-最新:e60f8f1014b8": "开源一个简洁、好用的deepseek harness的token用量看板插件",
   "linux.do-最新:e65a35ffecc2": "Gemini team 额度不再是共享了，还加了5H限额",
+  "linux.do-最新:e6723e4f2b6f": "【开源推广】MailBox 网页端聚合收件 支持多渠道推送 一键复制验证码 支持MCP调用",
   "linux.do-最新:e7903023f292": "claude duet500刀每周额度是否可被重置卡重置",
   "linux.do-最新:e836ac2ab37b": "666 opencode的deepseek额度涨上去了",
   "linux.do-最新:e83a745880ab": "gpt额度耗尽后甚至不能继续之前的instant会话",
@@ -5201,6 +5224,7 @@
   "linux.do-最新:e9c3019c95e5": "啊啊啊啊啊啊啊，额度蹬不完了啊，怎么办怎么办",
   "linux.do-最新:e9d263ca816a": "“天才就是 1% 的灵感加 99% 的 Token”",
   "linux.do-最新:ea33c3be993a": "可恶的谷歌给我代理ip送中了",
+  "linux.do-最新:ea41db32062c": "O/ 在免费送一个月 Plus？",
   "linux.do-最新:ea4c9cca5220": "法国部署7万名警察，禁止在市中心举行示威活动，抗议生活成本上涨的示威者情绪激动",
   "linux.do-最新:eac180f5921c": "最悲伤的莫过于token花了，事没办成",
   "linux.do-最新:eaff83f80ede": "都没有是吧，那我先来！实测Vercel token pass",
@@ -5278,6 +5302,7 @@
   "linux.do-福利羊毛板块:078d7ed8cd46": "【Crab AI 福利第6弹】再送 10,000+ 刀 OpenAI 官渠- standard渠道额度｜🥚鸡蛋不烧心｜回帖留 UID 领 5 刀，新用户入群至高 10 刀｜Plus 代充低至 115 元/月｜全渠道稳定运营",
   "linux.do-福利羊毛板块:07d64c5bde57": "telnyx注册送25刀 白嫖美国手机号接码 还有K3 GLM5.3",
   "linux.do-福利羊毛板块:07e8053a6661": "免费抽一个印度chatgpt plus免费试用，需要自备咖喱节点和银行卡",
+  "linux.do-福利羊毛板块:07f46b0a6985": "nubobot免费用云电脑",
   "linux.do-福利羊毛板块:08c4715a44f1": "grok新人免费一个月活动（存疑）",
   "linux.do-福利羊毛板块:09754691fc8c": "commandcode go不用了免费分享了要的自取",
   "linux.do-福利羊毛板块:0977cd77c18f": "找到一个AI薅羊毛的站点，每天更新",
@@ -5644,6 +5669,7 @@
   "linux.do-福利羊毛板块:b459c3ea1b0a": "chatgpt安装插件获得credit",
   "linux.do-福利羊毛板块:b5de7ffca769": "14号Free生图GPT （剩余1.5w+额度）",
   "linux.do-福利羊毛板块:b663eeaf7867": "中国移动羊毛",
+  "linux.do-福利羊毛板块:b66e20304278": "【富可敌国】工单挂了，我还以为天下无 Bug……继续补偿！每 5 楼抽 1 台 4 核 4G 服务器，回主帖送 30 刀试用！42元可得最高187.5刀+2核4G服务器！最低0.05倍率！",
   "linux.do-福利羊毛板块:b6bcfcc93832": "中国移动羊毛,年度通信人设福利,至少5张流量或者话费卷,什么卷都有,看运气了",
   "linux.do-福利羊毛板块:b6c50f9029fb": "亲测到手：参加一场直播，白嫖 1 个月 ChatGPT Plus（GeeksforGeeks × OpenAI）",
   "linux.do-福利羊毛板块:b6f944227bc7": "Epic2026 假日特卖连送第七款神秘游戏《抓抓地牢》",
