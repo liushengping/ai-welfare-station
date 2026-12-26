@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "14天",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "Grok"
+   },
+   "d": "12-26 17:30",
+   "link": "https://linux.do/t/topic/3434226",
+   "t": "2026-12-26 09:39:41",
+   "title": "Grok新加坡免费14天"
+  },
+  {
+   "ai": {
+    "amount": "2周",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "Grok"
+   },
+   "d": "12-26 17:32",
+   "link": "https://linux.do/t/topic/3434241",
+   "t": "2026-12-26 09:39:41",
+   "title": "grokbot2周免费试用，链接放下面"
+  },
+  {
+   "ai": {
     "amount": "null",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3427486",
    "t": "2026-12-25 04:49:48",
    "title": "【富可敌国】SoleAPI｜Kiro Claude 分组恢复：0.5x 倍率、纯血企业号，约一折使用 Claude | 新人注册送 $5，回帖加群再送 $5"
-  },
-  {
-   "ai": {
-    "amount": "AI文字跑团引擎",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "万象引擎"
-   },
-   "d": "12-25 09:47",
-   "link": "https://meta.appinn.net/t/topic/99913",
-   "t": "2026-12-25 04:34:04",
-   "title": "【AI 工具】万象引擎：本地运行的 AI 文字跑团引擎（开源免费）"
-  },
-  {
-   "ai": {
-    "amount": "1个月Team订阅",
-    "deadline": null,
-    "start": "2026-12-25 00:00",
-    "urgent": false,
-    "value": 80,
-    "vendor": "ChatGPT"
-   },
-   "d": "12-25 11:33",
-   "link": "https://linux.do/t/topic/3427119",
-   "t": "2026-12-25 04:34:04",
-   "title": "ChatGPT 圣诞福利，送一个月 Team 订阅"
   }
  ]
 }
