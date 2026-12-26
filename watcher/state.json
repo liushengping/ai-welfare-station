@@ -1,7 +1,68 @@
 {
- "digest": [],
+ "digest": [
+  {
+   "_age": 0.0004462243402777778,
+   "ai": {
+    "amount": "羊毛邀请",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Grok"
+   },
+   "date": "Sat, 26 Dec 2026 06:10:05 +0000",
+   "date_str": "12-26 14:10",
+   "id": "linux.do-福利羊毛板块:8265ce1d757b",
+   "link": "https://linux.do/t/topic/3433328",
+   "title": "grok bot 羊毛邀请"
+  },
+  {
+   "_age": 0.00698557681712963,
+   "ai": {
+    "amount": "14天免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Grok"
+   },
+   "date": "Sat, 26 Dec 2026 06:00:40 +0000",
+   "date_str": "12-26 14:00",
+   "id": "linux.do-福利羊毛板块:1fa823d40373",
+   "link": "https://linux.do/t/topic/3433292",
+   "title": "Grok 免费试用 14 天"
+  }
+ ],
  "digest_date": "2026-12-26",
  "feed": [
+  {
+   "ai": {
+    "amount": "羊毛邀请",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Grok"
+   },
+   "d": "12-26 14:10",
+   "link": "https://linux.do/t/topic/3433328",
+   "t": "2026-12-26 06:11:45",
+   "title": "grok bot 羊毛邀请"
+  },
+  {
+   "ai": {
+    "amount": "14天免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Grok"
+   },
+   "d": "12-26 14:00",
+   "link": "https://linux.do/t/topic/3433292",
+   "t": "2026-12-26 06:11:45",
+   "title": "Grok 免费试用 14 天"
+  },
   {
    "ai": {
     "amount": "学生Pro",
@@ -813,34 +874,6 @@
    "link": "https://linux.do/t/topic/3425407",
    "t": "2026-12-24 22:39:56",
    "title": "GPT活动免费领Team：Business标准席位首月$0"
-  },
-  {
-   "ai": {
-    "amount": "免费Teams",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 30,
-    "vendor": "OpenHands"
-   },
-   "d": "12-25 03:32",
-   "link": "https://linux.do/t/topic/3425226",
-   "t": "2026-12-24 19:33:22",
-   "title": "OpenHands免费Teams"
-  },
-  {
-   "ai": {
-    "amount": "限时免费",
-    "deadline": "2026-12-26 00:00",
-    "start": null,
-    "urgent": true,
-    "value": 30,
-    "vendor": "Epic"
-   },
-   "d": "12-25 02:32",
-   "link": "https://meta.appinn.net/t/topic/99907",
-   "t": "2026-12-24 19:04:46",
-   "title": "Epic 限时免费 截止于2026/12/26 00:00"
   }
  ],
  "links": {
@@ -2135,6 +2168,10 @@
   "https://linux.do/t/topic/3433101": "1",
   "https://linux.do/t/topic/3433109": "1",
   "https://linux.do/t/topic/3433168": "1",
+  "https://linux.do/t/topic/3433228": "1",
+  "https://linux.do/t/topic/3433268": "1",
+  "https://linux.do/t/topic/3433292": "1",
+  "https://linux.do/t/topic/3433328": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
@@ -3395,6 +3432,7 @@
   "https://www.ithome.com/1/047/781.htm": "1",
   "https://www.ithome.com/1/047/793.htm": "1",
   "https://www.ithome.com/1/047/822.htm": "1",
+  "https://www.ithome.com/1/047/867.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -3932,6 +3970,7 @@
   "IT之家:84194b535e6a": "B站“BLG 夺冠时刻”赠送大会员活动细则公布：可领 7 天、每位用户限领一次",
   "IT之家:846189d8672f": "123 云盘新增专业空间：原空间更名为标准空间，老用户免费配额为 50GB + 2TB",
   "IT之家:8544967d1029": "微软发布 Win11 26320.10137 等预览版更新：重新推送自动隐藏任务栏功能",
+  "IT之家:856a55f472b2": "苹果美国开放圣诞退货通道：无需送礼人出面，收礼人可退货换礼品卡",
   "IT之家:85855301b61e": "《007 初露锋芒》官宣免费 DLC 明日上线",
   "IT之家:858ee673e8dd": "俄罗斯“进步 MS-35”货运飞船与国际空间站对接，将送去超 2.4 吨货物",
   "IT之家:86ca8dca4d54": "Token 支出暴涨约 6 倍，麦肯锡高管联系高用量员工、探讨削减空间",
@@ -4643,6 +4682,7 @@
   "linux.do-最新:4e3d9b39411a": "给 Coding Agent 摘掉眼罩：一个 250 token 的 SessionStart Hook，把本机 rg 使用率从 0 拉到 100%",
   "linux.do-最新:4e5075596b9f": "长期使用GPT，培养了及时复盘和测试的习惯，我称之为GPT降智送给我的礼物",
   "linux.do-最新:4ee0d1e2eb64": "分享一个每月 10 万次免费的搜索 API：Keenable，免绑卡，实测能通！",
+  "linux.do-最新:4f0e7d08cdf7": "佬们有没有薅国内羊毛的途径？",
   "linux.do-最新:4f116fe96102": "gemini studio 额度问题",
   "linux.do-最新:5039f11afb63": "Gemini日区学生认证 领免费plus之后还能720日元升Pro吗 又要发新模型 忍不住想试试",
   "linux.do-最新:5084e1f6dea5": "grok bot现在变成neon了，年付的ultra好久没用了，现在bot周额度还有1000刀吗",
@@ -4909,6 +4949,7 @@
   "linux.do-最新:b326798c86c0": "谷歌账号异常活动需要恢复",
   "linux.do-最新:b342b9d3c98a": "freefall就是个垃圾，不接受反驳。",
   "linux.do-最新:b362af3f36cc": "怎么确定自己claude是否会封 一个免费的用到现在还正常 是不是冲pro就很大概率被封？（普通梯子环境）",
+  "linux.do-最新:b374cf8293a9": "免费领取了一个一年的.com域名",
   "linux.do-最新:b402283833ac": "【开源推广】Pymss Studio：免费开源、跨平台的本地 AI 音乐分轨与混音工具",
   "linux.do-最新:b46ecf542d77": "GPT圣诞活动 Team 席位买1送1 真的划算吗？",
   "linux.do-最新:b4b767796b39": "GPT合并额度生图是不是出bug了",
@@ -5202,6 +5243,7 @@
   "linux.do-福利羊毛板块:1e5b71b4cb0a": "50个 gpt free +了 50个 ，这种没有接码的，不过大伙可以去看看是不是有试用",
   "linux.do-福利羊毛板块:1e9ff5e545ec": "送一个geeksforgeeks渠道的GPT一个月plus链接",
   "linux.do-福利羊毛板块:1ea807a60de2": "圣诞快乐 福利第二波 到12点拉闸 0.01倍率 deepseek 12.14 可破限",
+  "linux.do-福利羊毛板块:1fa823d40373": "Grok 免费试用 14 天",
   "linux.do-福利羊毛板块:2057b25babe1": "免费向量化ai搜索每月10美金",
   "linux.do-福利羊毛板块:20b859d5724b": "200$ Devin 额度｜连 ChatGPT 就送，免绑卡，1月3日截止！",
   "linux.do-福利羊毛板块:216082f73e0e": "钉钉送霸王茶姬咯（已停水）",
@@ -5415,6 +5457,7 @@
   "linux.do-福利羊毛板块:8175bf58dfeb": "URnetwork免费领每日30G家宽(貌似会跳？)，速度是真的顶啊",
   "linux.do-福利羊毛板块:8252198ce764": "【富可敌国】PQH｜CCMAX 0注入现签 1.75x，可蒸馏、可溯源、能给管理｜支持 Fable 5.2｜新用户留 ID 送 $3",
   "linux.do-福利羊毛板块:826039819478": "豆包工作入职礼——1000额度（直接领）+瑞幸咖啡券（需拉新）",
+  "linux.do-福利羊毛板块:8265ce1d757b": "grok bot 羊毛邀请",
   "linux.do-福利羊毛板块:826bc7cba948": "佬友们平时更习惯怎么付款？支付方式征集｜Linux.do 新用户注册送 $10 Token",
   "linux.do-福利羊毛板块:82cf160c7843": "联通云 免费云桌面4C8G（1个月）、ECS 2C4G 50G 3M ¥11.11 6个月",
   "linux.do-福利羊毛板块:839c91f98b48": "【公益API】MengMa AI：注册送 100 余额，每天随机加赠保底 30",
