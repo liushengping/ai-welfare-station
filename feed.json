@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "pro账号",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Google"
+   },
+   "d": "12-26 21:31",
+   "link": "https://linux.do/t/topic/3435191",
+   "t": "2026-12-26 13:38:13",
+   "title": "送一个Google pro账号"
+  },
+  {
+   "ai": {
     "amount": "4G/1.25核/15G NVMe",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3428340",
    "t": "2026-12-25 07:05:22",
    "title": "免费办公，还得是良民豆包，DeepSeek v4.1 Flash 1214一直免费用，已重度使用2周，还在用，付费的都停了，免费办公真不烧心。"
-  },
-  {
-   "ai": {
-    "amount": "免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "muse"
-   },
-   "d": "12-25 14:58",
-   "link": "https://linux.do/t/topic/3428372",
-   "t": "2026-12-25 07:05:22",
-   "title": "免费的muse帮我撬开了龟壳"
   }
  ]
 }
