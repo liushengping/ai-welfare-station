@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "5个token",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "muse"
+   },
+   "d": "12-26 15:40",
+   "link": "https://linux.do/t/topic/3433743",
+   "t": "2026-12-26 07:56:22",
+   "title": "muse弹人脸了来私，免费送五个帮过服务"
+  },
+  {
+   "ai": {
     "amount": "30分钟AI对话",
     "deadline": "2027-01-01 23:59",
     "start": "2026-12-25 00:00",
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3426744",
    "t": "2026-12-25 04:34:04",
    "title": "【富可敌国】崇澈 Api ｜100+ 模型 · 0.1x倍，L站新用户可领取体验金，圣诞节充值多送10% 【可对公，可开票】"
-  },
-  {
-   "ai": {
-    "amount": "3.5元体验额度",
-    "deadline": null,
-    "start": "2026-12-25 00:00",
-    "urgent": false,
-    "value": 60,
-    "vendor": "OpenLux"
-   },
-   "d": "12-25 10:55",
-   "link": "https://linux.do/t/topic/3426724",
-   "t": "2026-12-25 04:34:04",
-   "title": "【OpenLux】12/25｜客户端GPT-4o 免费用，留 ID 送 3.5 元体验额度"
   }
  ]
 }

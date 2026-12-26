@@ -85,6 +85,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "5个token",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "muse"
+   },
+   "d": "12-26 15:40",
+   "link": "https://linux.do/t/topic/3433743",
+   "t": "2026-12-26 07:56:22",
+   "title": "muse弹人脸了来私，免费送五个帮过服务"
+  },
+  {
+   "ai": {
     "amount": "30分钟AI对话",
     "deadline": "2027-01-01 23:59",
     "start": "2026-12-25 00:00",
@@ -908,20 +922,6 @@
    "link": "https://linux.do/t/topic/3426744",
    "t": "2026-12-25 04:34:04",
    "title": "【富可敌国】崇澈 Api ｜100+ 模型 · 0.1x倍，L站新用户可领取体验金，圣诞节充值多送10% 【可对公，可开票】"
-  },
-  {
-   "ai": {
-    "amount": "3.5元体验额度",
-    "deadline": null,
-    "start": "2026-12-25 00:00",
-    "urgent": false,
-    "value": 60,
-    "vendor": "OpenLux"
-   },
-   "d": "12-25 10:55",
-   "link": "https://linux.do/t/topic/3426724",
-   "t": "2026-12-25 04:34:04",
-   "title": "【OpenLux】12/25｜客户端GPT-4o 免费用，留 ID 送 3.5 元体验额度"
   }
  ],
  "links": {
@@ -2231,6 +2231,8 @@
   "https://linux.do/t/topic/3433700": "1",
   "https://linux.do/t/topic/3433711": "1",
   "https://linux.do/t/topic/3433723": "1",
+  "https://linux.do/t/topic/3433743": "1",
+  "https://linux.do/t/topic/3433784": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -4872,6 +4874,7 @@
   "linux.do-最新:7e0126820162": "Grok Bot 周额度打满了？别升级，免费重置成功",
   "linux.do-最新:7e12e2f29a61": "grok bot线下活动是真活动还是一种“猎奇”的盛会？",
   "linux.do-最新:7e95718e1dc9": "昨天A/刚送完2倍和重置，今天就被封了，啥情况啊",
+  "linux.do-最新:7e9c9e63a765": "Plus白嫖到了，Team没嫖到",
   "linux.do-最新:7edac234ea12": "注册了个gemini企业版发现能白嫖",
   "linux.do-最新:7ee4a75a06c3": "tibo 发文了，明天重置 Codex 额度（北京时间周日早上 8 点前）",
   "linux.do-最新:7ef9c5b313de": "gpt6.3a纯代码写一张动图就花费了我11.5M token,太离谱了，这正常吗？",
@@ -5582,6 +5585,7 @@
   "linux.do-福利羊毛板块:995e31e0f4e8": "免费领取bitdefender vpn一个月",
   "linux.do-福利羊毛板块:9962fb94626a": "谷歌0元team的额度还真不少",
   "linux.do-福利羊毛板块:99dff8b437fc": "阿里云每月羊毛-上新了",
+  "linux.do-福利羊毛板块:9a1fa6c40190": "muse弹人脸了来私，免费送五个帮过服务",
   "linux.do-福利羊毛板块:9a83235b0f36": "Pulse汇丰2027年度「最红自主奖赏」活动预登记已开放",
   "linux.do-福利羊毛板块:9a99b2e8f8fb": "送25个谷歌号 两个月前买的",
   "linux.do-福利羊毛板块:9ab9a277376c": "GPT Team的一个月免费5席位的活动还在继续吗？",
