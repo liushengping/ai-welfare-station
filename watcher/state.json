@@ -85,6 +85,34 @@
  "feed": [
   {
    "ai": {
+    "amount": "30分钟AI对话",
+    "deadline": "2027-01-01 23:59",
+    "start": "2026-12-25 00:00",
+    "urgent": true,
+    "value": 80,
+    "vendor": "EasySpeak"
+   },
+   "d": "12-26 15:35",
+   "link": "https://linux.do/t/topic/3433723",
+   "t": "2026-12-26 07:41:23",
+   "title": "【EasySpeak 2026 年度回顾】年度限定徽章 + 30 分钟 AI 对话 + 元旦 8 期打卡营免费领"
+  },
+  {
+   "ai": {
+    "amount": "Codex额度",
+    "deadline": "2026-12-29 23:59",
+    "start": "2026-12-26 00:00",
+    "urgent": true,
+    "value": 70,
+    "vendor": "OpenAI"
+   },
+   "d": "12-26 15:29",
+   "link": "https://linux.do/t/topic/3433700",
+   "t": "2026-12-26 07:41:23",
+   "title": "圣诞快乐：OpenAI 的 Tibo 称未来几天将每天重置 Codex 额度"
+  },
+  {
+   "ai": {
     "amount": "0.1x倍",
     "deadline": null,
     "start": null,
@@ -894,34 +922,6 @@
    "link": "https://linux.do/t/topic/3426724",
    "t": "2026-12-25 04:34:04",
    "title": "【OpenLux】12/25｜客户端GPT-4o 免费用，留 ID 送 3.5 元体验额度"
-  },
-  {
-   "ai": {
-    "amount": "免费两周试用",
-    "deadline": "2026-01-07 00:00",
-    "start": "2026-12-25 00:00",
-    "urgent": false,
-    "value": 50,
-    "vendor": "grok bot"
-   },
-   "d": "12-25 11:03",
-   "link": "https://linux.do/t/topic/3426806",
-   "t": "2026-12-25 04:34:04",
-   "title": "grok bot免费两周试用"
-  },
-  {
-   "ai": {
-    "amount": "额度重置",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Google"
-   },
-   "d": "12-25 07:27",
-   "link": "https://linux.do/t/topic/3425446",
-   "t": "2026-12-24 23:38:56",
-   "title": "gemini额度重置了，但没有重置时间"
   }
  ],
  "links": {
@@ -2228,8 +2228,12 @@
   "https://linux.do/t/topic/3433563": "1",
   "https://linux.do/t/topic/3433564": "1",
   "https://linux.do/t/topic/3433610": "1",
+  "https://linux.do/t/topic/3433700": "1",
+  "https://linux.do/t/topic/3433711": "1",
+  "https://linux.do/t/topic/3433723": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
+  "https://meta.appinn.net/t/topic/100068": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
   "https://meta.appinn.net/t/topic/91304": "1",
@@ -4579,6 +4583,7 @@
   "linux.do-最新:12f4e3578a29": "Gemini 的额度怎么样可以反代出来啊，agy 不够的时候可以用用",
   "linux.do-最新:12f66bd5fdc5": "有好感的女生过生日送什么礼物合适？",
   "linux.do-最新:133a50a9c50d": "记录VPS未被送中但谷歌账号地区被修改为中国问题排查",
+  "linux.do-最新:1349347405ef": "圣诞快乐：OpenAI 的 Tibo 称未来几天将每天重置 Codex 额度",
   "linux.do-最新:135687c75226": "Step Plan 也已经支持调用deepseek-v4.1-flash 使用额度为月额度的10%",
   "linux.do-最新:13d6b20d3e5b": "年底了用同城急送注意，王自如在深圳用顺丰同城被偷了",
   "linux.do-最新:1445222cb62c": "临睡觉看到佬们发 token，一下子熬到现在，洗澡睡觉",
@@ -4774,6 +4779,7 @@
   "linux.do-最新:5b65ae5e936c": "还有福利站可以去吗",
   "linux.do-最新:5b70166f818b": "券商万一免五开户！【联名】[Sidrune AI中转站]低至0.13/刀，评论留id送额度！新老用户都送！",
   "linux.do-最新:5b8295c662cf": "年终TOKEN总结，1000亿+啦",
+  "linux.do-最新:5ca74d796364": "ChatGPT赠送的62500额度你们用了吗？",
   "linux.do-最新:5ca97f1c0ffa": "Google Antigravity 免费版也开放云端 Remote Agents 了，合上电脑也能挂着跑",
   "linux.do-最新:5cd3602f5587": "magpie不显示agy额度了，大家现在用的啥？",
   "linux.do-最新:5d5c93f79e6a": "🫪 所以 AMD token Factory 也会禁止用户使用吗",
@@ -5033,6 +5039,7 @@
   "linux.do-最新:b917f3507974": "muse疑似全面推送语音通话",
   "linux.do-最新:b918c3a902e5": "额度好迷啊codex",
   "linux.do-最新:b99262de2d6e": "免费的Gemini学生PRO成本最低升级成能用agy neon的途径是什么呢",
+  "linux.do-最新:b9af57e04e26": "【EasySpeak 2026 年度回顾】年度限定徽章 + 30 分钟 AI 对话 + 元旦 8 期打卡营免费领",
   "linux.do-最新:ba382cdeee57": "NBAPI公益站 调查调查 各位佬们 每天签到的额度够用吗？",
   "linux.do-最新:ba5907b8dc28": "gemini pro 有多少刀额度",
   "linux.do-最新:baa097064283": "Gemini Team怎么白嫖高级版",
@@ -5975,6 +5982,7 @@
   "小众软件论坛:b1e327c8ea74": "刚知道Gemini 订阅还会送colab的订阅，可以用A100 GPU",
   "小众软件论坛:b29a23f9eef2": "【开发者自荐】一个免费的 X / Twitter 在线工具箱，提供视频下载、推文导出、Thread 阅读与内容处理等 40+ 个实用工具",
   "小众软件论坛:b363f80f337e": "Epic 免费游戏 2026-9-25",
+  "小众软件论坛:b4532061e96c": "赛博领鸡蛋：GOG 限时免费领取《黑暗之眼：记忆》，手绘奇幻点击解谜游戏",
   "小众软件论坛:b55d21a49705": "扫描全能王、夸克扫描王的免费平替：文拍扫描打印",
   "小众软件论坛:b726e02150b6": "YzwPDFView大雁PDF查看小工具（小巧、简介、快速、免费）",
   "小众软件论坛:b7e0679f021d": "对号：免费编号核对工具，想请大家看看有没有前景",
