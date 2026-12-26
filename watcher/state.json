@@ -63,10 +63,40 @@
    "id": "linux.do-福利羊毛板块:d20f679d51f5",
    "link": "https://linux.do/t/topic/3433525",
    "title": "送一个chatGPT TEAM 一个月"
+  },
+  {
+   "_age": 0.008897310752314815,
+   "ai": {
+    "amount": "0.1x倍",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "富可敌国"
+   },
+   "date": "Sat, 26 Dec 2026 07:12:32 +0000",
+   "date_str": "12-26 15:12",
+   "id": "linux.do-最新:68100ef768ee",
+   "link": "https://linux.do/t/topic/3433610",
+   "title": "【富可敌国】崇澈 Api ｜100+ 模型 · 0.1x倍，L站新用户可领取体验额度【可对公，可开票】"
   }
  ],
  "digest_date": "2026-12-26",
  "feed": [
+  {
+   "ai": {
+    "amount": "0.1x倍",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "富可敌国"
+   },
+   "d": "12-26 15:12",
+   "link": "https://linux.do/t/topic/3433610",
+   "t": "2026-12-26 07:26:14",
+   "title": "【富可敌国】崇澈 Api ｜100+ 模型 · 0.1x倍，L站新用户可领取体验额度【可对公，可开票】"
+  },
   {
    "ai": {
     "amount": "ChatGPT TEAM一个月",
@@ -892,20 +922,6 @@
    "link": "https://linux.do/t/topic/3425446",
    "t": "2026-12-24 23:38:56",
    "title": "gemini额度重置了，但没有重置时间"
-  },
-  {
-   "ai": {
-    "amount": "额度重置",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 30,
-    "vendor": "Google"
-   },
-   "d": "12-25 07:08",
-   "link": "https://linux.do/t/topic/3425434",
-   "t": "2026-12-24 23:23:47",
-   "title": "gemini 重置了 ，重置了额度，没有重置下次自然重置的时间"
   }
  ],
  "links": {
@@ -2211,6 +2227,7 @@
   "https://linux.do/t/topic/3433525": "1",
   "https://linux.do/t/topic/3433563": "1",
   "https://linux.do/t/topic/3433564": "1",
+  "https://linux.do/t/topic/3433610": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
@@ -4786,6 +4803,7 @@
   "linux.do-最新:66bee824cc15": "阿斯加特内存能个人送保吗",
   "linux.do-最新:67a989146152": "薅gemini team羊毛的佬，有收到google payments邮件吗？【需要采取行动：请登录您的账号并采取行动】",
   "linux.do-最新:67ed15b20cff": "马斯克获股份禁售限制豁免，将送持有“特朗普账户”的符合条件儿童每人一股 SpaceX 股票",
+  "linux.do-最新:68100ef768ee": "【富可敌国】崇澈 Api ｜100+ 模型 · 0.1x倍，L站新用户可领取体验额度【可对公，可开票】",
   "linux.do-最新:688eb0859140": "用 AI 搓了个免费线上摸鱼小客厅，能一起看/听/玩",
   "linux.do-最新:68ba146ed415": "gpt pro100x送的100刀要不要领？会不会封号",
   "linux.do-最新:68e87d936629": "【纯水 娱乐】tibo合并额度的真相找到了！",

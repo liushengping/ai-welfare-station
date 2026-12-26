@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "0.1x倍",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "富可敌国"
+   },
+   "d": "12-26 15:12",
+   "link": "https://linux.do/t/topic/3433610",
+   "t": "2026-12-26 07:26:14",
+   "title": "【富可敌国】崇澈 Api ｜100+ 模型 · 0.1x倍，L站新用户可领取体验额度【可对公，可开票】"
+  },
+  {
+   "ai": {
     "amount": "ChatGPT TEAM一个月",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3425446",
    "t": "2026-12-24 23:38:56",
    "title": "gemini额度重置了，但没有重置时间"
-  },
-  {
-   "ai": {
-    "amount": "额度重置",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 30,
-    "vendor": "Google"
-   },
-   "d": "12-25 07:08",
-   "link": "https://linux.do/t/topic/3425434",
-   "t": "2026-12-24 23:23:47",
-   "title": "gemini 重置了 ，重置了额度，没有重置下次自然重置的时间"
   }
  ]
 }
