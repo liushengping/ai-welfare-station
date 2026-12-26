@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "周额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "claude pro"
+   },
+   "d": "12-26 22:06",
+   "link": "https://linux.do/t/topic/3435334",
+   "t": "2026-12-26 14:23:01",
+   "title": "claude pro周额度真多啊"
+  },
+  {
+   "ai": {
     "amount": "新羊毛",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3428532",
    "t": "2026-12-25 07:20:26",
    "title": "【提肛打卡站】今天圣诞大送 LDC 啦！今天前十打卡最低 9LDC（连续打卡按比例增多最高双倍哦～）"
-  },
-  {
-   "ai": {
-    "amount": "＄5额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Xoras"
-   },
-   "d": "12-25 14:48",
-   "link": "https://linux.do/t/topic/3428313",
-   "t": "2026-12-25 07:05:22",
-   "title": "【富可敌国】Xoras API：视频模型统一降价丨注册就送＄5额度丨Seedance2.6已上线：0.6元/秒、HaapyWan：0.2元/秒、Seedacne2.5:0.4元/秒"
   }
  ]
 }

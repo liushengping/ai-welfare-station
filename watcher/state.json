@@ -191,10 +191,40 @@
    "id": "linux.do-福利羊毛板块:0118dcfde8ce",
    "link": "https://linux.do/t/topic/3435191",
    "title": "送一个Google pro账号"
+  },
+  {
+   "_age": 0.01080151912037037,
+   "ai": {
+    "amount": "周额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "claude pro"
+   },
+   "date": "Sat, 26 Dec 2026 14:06:31 +0000",
+   "date_str": "12-26 22:06",
+   "id": "linux.do-最新:a387b8e7ee2d",
+   "link": "https://linux.do/t/topic/3435334",
+   "title": "claude pro周额度真多啊"
   }
  ],
  "digest_date": "2026-12-26",
  "feed": [
+  {
+   "ai": {
+    "amount": "周额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "claude pro"
+   },
+   "d": "12-26 22:06",
+   "link": "https://linux.do/t/topic/3435334",
+   "t": "2026-12-26 14:23:01",
+   "title": "claude pro周额度真多啊"
+  },
   {
    "ai": {
     "amount": "新羊毛",
@@ -1020,20 +1050,6 @@
    "link": "https://linux.do/t/topic/3428532",
    "t": "2026-12-25 07:20:26",
    "title": "【提肛打卡站】今天圣诞大送 LDC 啦！今天前十打卡最低 9LDC（连续打卡按比例增多最高双倍哦～）"
-  },
-  {
-   "ai": {
-    "amount": "＄5额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Xoras"
-   },
-   "d": "12-25 14:48",
-   "link": "https://linux.do/t/topic/3428313",
-   "t": "2026-12-25 07:05:22",
-   "title": "【富可敌国】Xoras API：视频模型统一降价丨注册就送＄5额度丨Seedance2.6已上线：0.6元/秒、HaapyWan：0.2元/秒、Seedacne2.5:0.4元/秒"
   }
  ],
  "links": {
@@ -2375,6 +2391,8 @@
   "https://linux.do/t/topic/3435241": "1",
   "https://linux.do/t/topic/3435297": "1",
   "https://linux.do/t/topic/3435313": "1",
+  "https://linux.do/t/topic/3435334": "1",
+  "https://linux.do/t/topic/3435340": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -4859,6 +4877,7 @@
   "linux.do-最新:3dec245d0215": "有人订阅ultra 20x但是反重力是free吗？",
   "linux.do-最新:3e278e868a7e": "google team 额度是单独的吗",
   "linux.do-最新:3e5f959a8e65": "11.11 刚入手了小米A75寸电视, 马上到货，佬们有没有推荐的应用可以免费用的，也可以帮我看下买贵了吗，带安装和挂件",
+  "linux.do-最新:3ece62ddf158": "新人不会逆向，token浪费一大堆",
   "linux.do-最新:3ed0238c0010": "token滞销，帮帮老农",
   "linux.do-最新:3ef877d4c0ba": "GPT plus 5小时额度用完不能发消息怎么搞？",
   "linux.do-最新:3f2bff9646d1": "【求助】老马送的 grok bot 网速很快，能用来给我当节点刷刷网页视频吗",
@@ -5124,6 +5143,7 @@
   "linux.do-最新:a2e28080223c": "感觉今天gpt额度暗削了？",
   "linux.do-最新:a3379b613134": "Modal 绑不了卡，顺便求推荐支持 SSH / CLI 的 24G 免费算力",
   "linux.do-最新:a3425558a51e": "如果大家有无限token(astra)会拿来做什么 想象力不足了。。",
+  "linux.do-最新:a387b8e7ee2d": "claude pro周额度真多啊",
   "linux.do-最新:a3e26276f32e": "12team暂时拉闸，hubspot新公告：部分通过“AI 增长套餐”促销活动注册的客户尚未收到 ChatGPT Business 的兑换邮件",
   "linux.do-最新:a4137050d6a6": "我的muse被封了有没有什么方法解封310亿额度的",
   "linux.do-最新:a42dcfac6be1": "O/网页版UI改了，是不是快要合并额度了",
