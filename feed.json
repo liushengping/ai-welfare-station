@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "新羊毛",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "GPT"
+   },
+   "d": "12-26 22:00",
+   "link": "https://linux.do/t/topic/3435313",
+   "t": "2026-12-26 14:08:01",
+   "title": "GPT新羊毛"
+  },
+  {
+   "ai": {
     "amount": "pro账号",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3428313",
    "t": "2026-12-25 07:05:22",
    "title": "【富可敌国】Xoras API：视频模型统一降价丨注册就送＄5额度丨Seedance2.6已上线：0.6元/秒、HaapyWan：0.2元/秒、Seedacne2.5:0.4元/秒"
-  },
-  {
-   "ai": {
-    "amount": "免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 75,
-    "vendor": "DeepSeek"
-   },
-   "d": "12-25 14:53",
-   "link": "https://linux.do/t/topic/3428340",
-   "t": "2026-12-25 07:05:22",
-   "title": "免费办公，还得是良民豆包，DeepSeek v4.1 Flash 1214一直免费用，已重度使用2周，还在用，付费的都停了，免费办公真不烧心。"
   }
  ]
 }
