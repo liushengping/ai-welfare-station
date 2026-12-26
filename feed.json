@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "学生订阅额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Mistral"
+   },
+   "d": "12-26 20:01",
+   "link": "https://linux.do/t/topic/3434752",
+   "t": "2026-12-26 12:09:58",
+   "title": "闲置的 mistral 学生订阅，还有点额度没用完，放 hub 了，0.15 倍率"
+  },
+  {
+   "ai": {
     "amount": "2周",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3427971",
    "t": "2026-12-25 06:19:31",
    "title": "GPT免费Team 绑卡经验"
-  },
-  {
-   "ai": {
-    "amount": "两周免费",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 70,
-    "vendor": "grok bot"
-   },
-   "d": "12-25 13:20",
-   "link": "https://linux.do/t/topic/3427680",
-   "t": "2026-12-25 05:49:36",
-   "title": "grok bot 两周免费邀请试用"
   }
  ]
 }

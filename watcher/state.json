@@ -127,10 +127,40 @@
    "id": "linux.do-福利羊毛板块:73bf8ea26e71",
    "link": "https://linux.do/t/topic/3434720",
    "title": "赠送2周grok bot，免费领"
+  },
+  {
+   "_age": 0.005263126875,
+   "ai": {
+    "amount": "学生订阅额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Mistral"
+   },
+   "date": "Sat, 26 Dec 2026 12:01:45 +0000",
+   "date_str": "12-26 20:01",
+   "id": "linux.do-福利羊毛板块:9f366bffed44",
+   "link": "https://linux.do/t/topic/3434752",
+   "title": "闲置的 mistral 学生订阅，还有点额度没用完，放 hub 了，0.15 倍率"
   }
  ],
  "digest_date": "2026-12-26",
  "feed": [
+  {
+   "ai": {
+    "amount": "学生订阅额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Mistral"
+   },
+   "d": "12-26 20:01",
+   "link": "https://linux.do/t/topic/3434752",
+   "t": "2026-12-26 12:09:58",
+   "title": "闲置的 mistral 学生订阅，还有点额度没用完，放 hub 了，0.15 倍率"
+  },
   {
    "ai": {
     "amount": "2周",
@@ -956,20 +986,6 @@
    "link": "https://linux.do/t/topic/3427971",
    "t": "2026-12-25 06:19:31",
    "title": "GPT免费Team 绑卡经验"
-  },
-  {
-   "ai": {
-    "amount": "两周免费",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 70,
-    "vendor": "grok bot"
-   },
-   "d": "12-25 13:20",
-   "link": "https://linux.do/t/topic/3427680",
-   "t": "2026-12-25 05:49:36",
-   "title": "grok bot 两周免费邀请试用"
   }
  ],
  "links": {
@@ -2299,6 +2315,7 @@
   "https://linux.do/t/topic/3434589": "1",
   "https://linux.do/t/topic/3434716": "1",
   "https://linux.do/t/topic/3434720": "1",
+  "https://linux.do/t/topic/3434752": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -2594,6 +2611,7 @@
   "https://t.me/+CIEfQOK_x_ZhNjc1": "1",
   "https://t.me/+PJ2kk5PsevUxMTc1": "1",
   "https://t.me/+PqtxS2kKSyRmMTc8": "1",
+  "https://t.me/+RH6Dovo1_2owNTY1": "1",
   "https://t.me/+UzXXtQQdCKc0ODM9": "1",
   "https://t.me/+WcZlJjL4O61lMTdk": "1",
   "https://t.me/+Yj41Jl-e1tkxZGZl": "1",
@@ -2602,6 +2620,7 @@
   "https://t.me/+hqfWob3W77U5OGQ0": "1",
   "https://t.me/+lwIrMc7eNwc3Y2M5": "1",
   "https://t.me/+rnR6IZ-XqLAxM2E1": "1",
+  "https://t.me/+steJQM50vTQyMTYx": "1",
   "https://t.me/+y7g2nDMvTXFiNTQ1": "1",
   "https://t.me/+zPJWfXueshljNTE1": "1",
   "https://t.me/df78/408": "1",
@@ -4582,6 +4601,8 @@
   "TG-白嫖分享社:74ea5a0d0597": "请通过 Botkeep 官方网站查看活动详情及领取入口。",
   "TG-白嫖分享社:7e8e13b60b7a": "不是白嫖，这叫借鉴（备用）",
   "TG-白嫖分享社:7f67c8d0942b": "不是白嫖，这叫借鉴（备用）",
+  "TG-白嫖分享社:80cb7d3439d3": "山茶花の机场频道｜免费机场推荐",
+  "TG-白嫖分享社:8c8847a9299a": "墨理破解软件免费翻墙节点分享社",
   "TG-白嫖分享社:978a805f497f": "严选君综合福利社",
   "TG-白嫖分享社:a96032a6a4bb": "山茶花の机场频道｜免费机场推荐",
   "TG-白嫖分享社:b604da8223b6": "白嫖分享社 | 综合类白嫖资源",
@@ -5681,6 +5702,7 @@
   "linux.do-福利羊毛板块:9e548abea3f4": "（已结束）蚂蚁数科邀人可以得额度",
   "linux.do-福利羊毛板块:9e80572e3b86": "书生的是不是白嫖不了了，需要补充手机号才能激活每月 token",
   "linux.do-福利羊毛板块:9ecda7f2a25d": "【富可敌国】daNew ai 上线daNew中转，gpt、claude、gemini一应俱全，评论区回复ID，即可送5$，gpt最低0.06",
+  "linux.do-福利羊毛板块:9f366bffed44": "闲置的 mistral 学生订阅，还有点额度没用完，放 hub 了，0.15 倍率",
   "linux.do-福利羊毛板块:9f6ece4e062c": "送两个之前注册成功的muse【已挂】",
   "linux.do-福利羊毛板块:9fb014d545b5": "【RelayRouter】claude-opus-5-6 / claude-sonnet-5-6 重磅上新，最高优惠 82%｜留 ID 送最高价值 50 元额度｜Seedance 2.6 同步上线",
   "linux.do-福利羊毛板块:a0336cd28783": "ChatGPT Business 12 months free 用Muse绑bybit秒过",
