@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "$100免费额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "OpenHands × micro1"
+   },
+   "d": "12-27 13:37",
+   "link": "https://linux.do/t/topic/3437602",
+   "t": "2026-12-27 05:53:00",
+   "title": "OpenHands × micro1 免费额度，实测到账 $100"
+  },
+  {
+   "ai": {
+    "amount": "无限token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "gpt"
+   },
+   "d": "12-27 13:48",
+   "link": "https://linux.do/t/topic/3437633",
+   "t": "2026-12-27 05:53:00",
+   "title": "这几天gpt无限token，大家都用6.3astra干了什么"
+  },
+  {
+   "ai": {
     "amount": "GPT Team额度",
     "deadline": "2027-01-01 00:00",
     "start": "2026-12-27 00:00",
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3429436",
    "t": "2026-12-25 09:35:48",
    "title": "年度 AI 搭子：纯本地生成你的 2026 AI 年度回忆（开源免费 / 零上传）"
-  },
-  {
-   "ai": {
-    "amount": "免费试用2周",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 25,
-    "vendor": "grok"
-   },
-   "d": "12-25 17:27",
-   "link": "https://linux.do/t/topic/3429422",
-   "t": "2026-12-25 09:35:48",
-   "title": "grok 免费试用两周"
-  },
-  {
-   "ai": {
-    "amount": "额度+桌宠",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 20,
-    "vendor": "magpie"
-   },
-   "d": "12-25 17:32",
-   "link": "https://linux.do/t/topic/3429449",
-   "t": "2026-12-25 09:35:48",
-   "title": "magpie 插件分享， 额度悬浮窗+桌宠"
   }
  ]
 }

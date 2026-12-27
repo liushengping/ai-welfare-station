@@ -15,10 +15,70 @@
    "id": "linux.do-最新:23d4c2ad2bd6",
    "link": "https://linux.do/t/topic/3437317",
    "title": "GPT Team额度已重置！"
+  },
+  {
+   "_age": 0.010103089085648147,
+   "ai": {
+    "amount": "$100免费额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "OpenHands × micro1"
+   },
+   "date": "Sun, 27 Dec 2026 05:37:27 +0000",
+   "date_str": "12-27 13:37",
+   "id": "linux.do-福利羊毛板块:7f196c33811f",
+   "link": "https://linux.do/t/topic/3437602",
+   "title": "OpenHands × micro1 免费额度，实测到账 $100"
+  },
+  {
+   "_age": 0.002488346111111111,
+   "ai": {
+    "amount": "无限token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "gpt"
+   },
+   "date": "Sun, 27 Dec 2026 05:48:25 +0000",
+   "date_str": "12-27 13:48",
+   "id": "linux.do-最新:1f0d06c5297d",
+   "link": "https://linux.do/t/topic/3437633",
+   "title": "这几天gpt无限token，大家都用6.3astra干了什么"
   }
  ],
  "digest_date": "2026-12-27",
  "feed": [
+  {
+   "ai": {
+    "amount": "$100免费额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "OpenHands × micro1"
+   },
+   "d": "12-27 13:37",
+   "link": "https://linux.do/t/topic/3437602",
+   "t": "2026-12-27 05:53:00",
+   "title": "OpenHands × micro1 免费额度，实测到账 $100"
+  },
+  {
+   "ai": {
+    "amount": "无限token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "gpt"
+   },
+   "d": "12-27 13:48",
+   "link": "https://linux.do/t/topic/3437633",
+   "t": "2026-12-27 05:53:00",
+   "title": "这几天gpt无限token，大家都用6.3astra干了什么"
+  },
   {
    "ai": {
     "amount": "GPT Team额度",
@@ -830,34 +890,6 @@
    "link": "https://linux.do/t/topic/3429436",
    "t": "2026-12-25 09:35:48",
    "title": "年度 AI 搭子：纯本地生成你的 2026 AI 年度回忆（开源免费 / 零上传）"
-  },
-  {
-   "ai": {
-    "amount": "免费试用2周",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 25,
-    "vendor": "grok"
-   },
-   "d": "12-25 17:27",
-   "link": "https://linux.do/t/topic/3429422",
-   "t": "2026-12-25 09:35:48",
-   "title": "grok 免费试用两周"
-  },
-  {
-   "ai": {
-    "amount": "额度+桌宠",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 20,
-    "vendor": "magpie"
-   },
-   "d": "12-25 17:32",
-   "link": "https://linux.do/t/topic/3429449",
-   "t": "2026-12-25 09:35:48",
-   "title": "magpie 插件分享， 额度悬浮窗+桌宠"
   }
  ],
  "links": {
@@ -2223,6 +2255,12 @@
   "https://linux.do/t/topic/3437317": "1",
   "https://linux.do/t/topic/3437335": "1",
   "https://linux.do/t/topic/3437439": "1",
+  "https://linux.do/t/topic/3437552": "1",
+  "https://linux.do/t/topic/3437572": "1",
+  "https://linux.do/t/topic/3437600": "1",
+  "https://linux.do/t/topic/3437602": "1",
+  "https://linux.do/t/topic/3437619": "1",
+  "https://linux.do/t/topic/3437633": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -4646,6 +4684,7 @@
   "linux.do-最新:1e7ca694cbc0": "免费使用知网的图书馆大全（可自由探索其他的电子资源哦~也可能对你有帮助",
   "linux.do-最新:1e7fdf7c3d41": "“我薅羊毛咋了，薅羊毛不能问？”",
   "linux.do-最新:1ee67b5463c2": "codex推送年终总结啦",
+  "linux.do-最新:1f0d06c5297d": "这几天gpt无限token，大家都用6.3astra干了什么",
   "linux.do-最新:1f5761ade365": "我想问一下我gpt plus 用着用着没思考完就没额度暂停了，那等到时间了还能把截断接上吗",
   "linux.do-最新:1f965bceabc0": "pi+agy+google ai pro，晚上11:30时每秒6个token。这个速度正常吗？",
   "linux.do-最新:1fa600f4a8bf": "cline-pass 一个月额度蹬完，汇报一下用量给大家参考",
@@ -4781,6 +4820,7 @@
   "linux.do-最新:512b504c5a45": "哈基米5x，使用carbon的token用量是多少",
   "linux.do-最新:513881e96f50": "为什么发个免费2周的grok bot也被人举报？",
   "linux.do-最新:51ac00d76340": "Gemini agent 推送情况",
+  "linux.do-最新:523d5b8f59d5": "Muse的周免费额度重置呢？",
   "linux.do-最新:5305cfbf88ae": "Gemini的额度是不是暗削了，以前hydrogen的额度都用不完，现在用hy模型周上限给我花完了",
   "linux.do-最新:532651c52c8b": "终于被“灰度”（全量推送）反重力官方中文了",
   "linux.do-最新:5336bed13eb7": "Gemini 额度重置了",
@@ -4946,6 +4986,7 @@
   "linux.do-最新:90477a0f81ef": "智谱送鸡蛋了",
   "linux.do-最新:90588eef08aa": "圣诞活动demo！",
   "linux.do-最新:90687cd630fb": "内塔尼亚胡下台后，号召民众反对新政府，反对游行演变为暴力活动",
+  "linux.do-最新:9099389267db": "Gemini额度也太耐用了",
   "linux.do-最新:90f72010c80e": "GPT的重置卡额度是有毒的吧",
   "linux.do-最新:919ce3f75369": "OpenAI Codex 负责人宣布将重置用量额度",
   "linux.do-最新:91c069516898": "好缺6.3astra额度用啊",
@@ -5572,6 +5613,7 @@
   "linux.do-福利羊毛板块:7e0979b2c6b0": "【亲测开通】ChatGPT Business 首月0美元：1个标准席位免费一个月，附完整步骤和避坑提醒",
   "linux.do-福利羊毛板块:7e45309730f7": "【Vomni】留 ID 领 3.3 元｜一只猫变 6 格连贯分镜，预设点选即可，不用手写提示词，抠图免费不限次",
   "linux.do-福利羊毛板块:7e67898c7cf3": "DediRock 服务商 支持已有订单申请带宽翻倍+免费ipv6",
+  "linux.do-福利羊毛板块:7f196c33811f": "OpenHands × micro1 免费额度，实测到账 $100",
   "linux.do-福利羊毛板块:7fcda0da6c77": "免费nat小鸡 速领",
   "linux.do-福利羊毛板块:8012c5aa1860": "cursor又送羊毛了？",
   "linux.do-福利羊毛板块:807d7bd67ef9": "【富可敌国】之前免费组放了 Luna，这次把 GPT 绘图也加进来了，常规组支持大量生图欢迎体验。Gemini 4 稳定。新注册用户评论再送 ¥3",
@@ -5581,6 +5623,7 @@
   "linux.do-福利羊毛板块:8105e1dfc16b": "workbuddyai免费调用kimi-3.2-flash",
   "linux.do-福利羊毛板块:8127fd38860f": "grok bot 两周免费邀请试用",
   "linux.do-福利羊毛板块:8175bf58dfeb": "URnetwork免费领每日30G家宽(貌似会跳？)，速度是真的顶啊",
+  "linux.do-福利羊毛板块:81fe857fed90": "【RelayFor】再发50个拼手气额度红包",
   "linux.do-福利羊毛板块:8252198ce764": "【富可敌国】PQH｜CCMAX 0注入现签 1.75x，可蒸馏、可溯源、能给管理｜支持 Fable 5.2｜新用户留 ID 送 $3",
   "linux.do-福利羊毛板块:826039819478": "豆包工作入职礼——1000额度（直接领）+瑞幸咖啡券（需拉新）",
   "linux.do-福利羊毛板块:8265ce1d757b": "grok bot 羊毛邀请",
@@ -5823,6 +5866,7 @@
   "linux.do-福利羊毛板块:f1c44ccc45c6": "ds羊毛，蹬不动，给能者尝试",
   "linux.do-福利羊毛板块:f216125a49ec": "免费获取一个US手机号一个月",
   "linux.do-福利羊毛板块:f2304df5a617": "【富可敌国】星驰公益每天放福利啦 送1000刀 送1000刀 无任何充值",
+  "linux.do-福利羊毛板块:f2767354e027": "E-Hentai年末福利2026",
   "linux.do-福利羊毛板块:f28dd88bdbc3": "送一个月印度的chatgpt plus",
   "linux.do-福利羊毛板块:f290484615af": "【富可敌国】Xoras API：视频模型统一降价丨注册就送＄5额度丨Seedance2.6已上线：0.6元/秒、HaapyWan：0.2元/秒、Seedacne2.5:0.4元/秒",
   "linux.do-福利羊毛板块:f3938f081ea2": "Magic NTFS for Mac Basic 终身授权激活码送出（没 Mac 用不上）",
