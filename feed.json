@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "终身免费使用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "比亚迪"
+   },
+   "d": "12-27 19:52",
+   "link": "https://www.ithome.com/1/048/226.htm",
+   "t": "2026-12-27 12:11:25",
+   "title": "比亚迪发布天神之眼 C 城市领航（视觉版）：即日起开启推送，300 万用户可终身免费使用"
+  },
+  {
+   "ai": {
+    "amount": "半个月会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Zlibrary"
+   },
+   "d": "12-27 19:56",
+   "link": "https://linux.do/t/topic/3439165",
+   "t": "2026-12-27 12:11:25",
+   "title": "Zlibrary可领取半个月会员"
+  },
+  {
+   "ai": {
     "amount": "26个key",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3430948",
    "t": "2026-12-25 15:08:23",
    "title": "【开源推广】30天烧了274亿token，被AI气到写了个专门教AI怎么干活的开源项目——偏好工程"
-  },
-  {
-   "ai": {
-    "amount": "1 亿 Token",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "智谱 ZCode"
-   },
-   "d": "12-25 22:03",
-   "link": "https://linux.do/t/topic/3430673",
-   "t": "2026-12-25 14:09:01",
-   "title": "智谱 ZCode 发放圣诞 GLM-5.4 大礼包：每账号 1 亿 Token，先到先得"
-  },
-  {
-   "ai": {
-    "amount": "免费2周",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "xAI"
-   },
-   "d": "12-25 21:53",
-   "link": "https://linux.do/t/topic/3430631",
-   "t": "2026-12-25 13:57:24",
-   "title": "为什么发个免费2周的grok bot也被人举报？"
   }
  ]
 }
