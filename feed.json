@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费muse生图、视频",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "xAI"
+   },
+   "d": "12-27 15:26",
+   "link": "https://linux.do/t/topic/3438032",
+   "t": "2026-12-27 07:37:43",
+   "title": "免费muse生图、视频【grok的调用方式】，"
+  },
+  {
+   "ai": {
     "amount": "$100免费额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3429404",
    "t": "2026-12-25 09:35:48",
    "title": "【RelayRouter】Seedance 2.6 flash、Kling 4.5 上架，兑换码免费领！留ID领最高价值人民币 50 元额度 | 支持开票对公"
-  },
-  {
-   "ai": {
-    "amount": "免费AI回忆",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 40,
-    "vendor": "年度AI搭子"
-   },
-   "d": "12-25 17:29",
-   "link": "https://linux.do/t/topic/3429436",
-   "t": "2026-12-25 09:35:48",
-   "title": "年度 AI 搭子：纯本地生成你的 2026 AI 年度回忆（开源免费 / 零上传）"
   }
  ]
 }

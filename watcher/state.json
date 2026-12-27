@@ -47,10 +47,40 @@
    "id": "linux.do-最新:1f0d06c5297d",
    "link": "https://linux.do/t/topic/3437633",
    "title": "这几天gpt无限token，大家都用6.3astra干了什么"
+  },
+  {
+   "_age": 0.006793341736111111,
+   "ai": {
+    "amount": "免费muse生图、视频",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "xAI"
+   },
+   "date": "Sun, 27 Dec 2026 07:26:39 +0000",
+   "date_str": "12-27 15:26",
+   "id": "linux.do-福利羊毛板块:e90e170acc3f",
+   "link": "https://linux.do/t/topic/3438032",
+   "title": "免费muse生图、视频【grok的调用方式】，"
   }
  ],
  "digest_date": "2026-12-27",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费muse生图、视频",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "xAI"
+   },
+   "d": "12-27 15:26",
+   "link": "https://linux.do/t/topic/3438032",
+   "t": "2026-12-27 07:37:43",
+   "title": "免费muse生图、视频【grok的调用方式】，"
+  },
   {
    "ai": {
     "amount": "$100免费额度",
@@ -876,20 +906,6 @@
    "link": "https://linux.do/t/topic/3429404",
    "t": "2026-12-25 09:35:48",
    "title": "【RelayRouter】Seedance 2.6 flash、Kling 4.5 上架，兑换码免费领！留ID领最高价值人民币 50 元额度 | 支持开票对公"
-  },
-  {
-   "ai": {
-    "amount": "免费AI回忆",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 40,
-    "vendor": "年度AI搭子"
-   },
-   "d": "12-25 17:29",
-   "link": "https://linux.do/t/topic/3429436",
-   "t": "2026-12-25 09:35:48",
-   "title": "年度 AI 搭子：纯本地生成你的 2026 AI 年度回忆（开源免费 / 零上传）"
   }
  ],
  "links": {
@@ -2266,6 +2282,9 @@
   "https://linux.do/t/topic/3437859": "1",
   "https://linux.do/t/topic/3437884": "1",
   "https://linux.do/t/topic/3437915": "1",
+  "https://linux.do/t/topic/3438032": "1",
+  "https://linux.do/t/topic/3438034": "1",
+  "https://linux.do/t/topic/3438040": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5223,6 +5242,7 @@
   "linux.do-最新:d78fb5927d06": "GPT 即时模式也消耗额度了吗？",
   "linux.do-最新:d7c4374dcf5b": "不是说反重力双倍额度么，我咋没感觉出来",
   "linux.do-最新:d86daeb03539": "巧了.刚蹬完俩号.谷歌突然把所有额度全重置了",
+  "linux.do-最新:d8cc749f8464": "【求助】URnetwork 免费版是不是无法使用托管代理了？",
   "linux.do-最新:d9d29f67265e": "【开源推广】Ramo（千枝）v0.16：纯 Rust 免费开源 Xmind 替代品，实测打开 .xmind 快 8 倍（0.31s vs 2.56s）",
   "linux.do-最新:da43cd61d09f": "claude 额度是不是大砍了",
   "linux.do-最新:dae9dfb26174": "谷歌反重力jio额度",
@@ -5758,6 +5778,7 @@
   "linux.do-福利羊毛板块:b86ccfe5dd8d": "cloudflare支持部署更大的 Worker——免费和付费方案均支持高达 64 MiB 的容量。",
   "linux.do-福利羊毛板块:b97260dff4b0": "千问办公的羊毛，送会员还能抽咖啡",
   "linux.do-福利羊毛板块:b998ffb121fc": "昨夜用了大佬的喵萌邮箱，有感而发，于是连夜搓了一个邮局，用自建邮箱搓了几个muse,抽五个送了，可以长久持有，非日抛号，咋没人评论呢",
+  "linux.do-福利羊毛板块:ba46a4d5389b": "给佬友谋福利",
   "linux.do-福利羊毛板块:bad7a92192b3": "跟风送几个muse号",
   "linux.do-福利羊毛板块:bdd2aa84a226": "请问现在还有免费薅gemini ultra的方法么",
   "linux.do-福利羊毛板块:be88b4ae56c0": "今天发现之前免费订阅的Google AI Pro 12/18个月都掉了",
@@ -5853,6 +5874,7 @@
   "linux.do-福利羊毛板块:e76869ca0c75": "Workbuddy AI国际版DeepSeek-V4.1-Flash 免费",
   "linux.do-福利羊毛板块:e7b6dfa4abbb": "X免费一个月的vps--散了散了，不如撬🐢壳",
   "linux.do-福利羊毛板块:e82cb0bdbaac": "链趣公益站注册送20积分 每天签到10积分 L站登录方式在修复",
+  "linux.do-福利羊毛板块:e90e170acc3f": "免费muse生图、视频【grok的调用方式】，",
   "linux.do-福利羊毛板块:e9320c492229": "Grok Premium疑似免费？",
   "linux.do-福利羊毛板块:e9602d05ebab": "夜猫子福利 国模 GPT 都有",
   "linux.do-福利羊毛板块:e9863607dd1c": "EPIC今日可免费领取游戏《速速上菜！》【仅24小时】【截止至12月20日0点】",
