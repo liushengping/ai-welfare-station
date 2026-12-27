@@ -111,10 +111,40 @@
    "id": "linux.do-最新:b670d6471097",
    "link": "https://linux.do/t/topic/3438106",
    "title": "成功订阅 ChatGPT PLUS 一个月免费试用"
+  },
+  {
+   "_age": 0.015215959722222222,
+   "ai": {
+    "amount": "5GB",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "腾讯"
+   },
+   "date": "Sun, 27 Dec 2026 08:13:58 GMT",
+   "date_str": "12-27 16:13",
+   "id": "IT之家:95c2e198483a",
+   "link": "https://www.ithome.com/1/048/181.htm",
+   "title": "腾讯网盘内测名额开始发放，免费用户提供 5GB 存储空间"
   }
  ],
  "digest_date": "2026-12-27",
  "feed": [
+  {
+   "ai": {
+    "amount": "5GB",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "腾讯"
+   },
+   "d": "12-27 16:13",
+   "link": "https://www.ithome.com/1/048/181.htm",
+   "t": "2026-12-27 08:37:28",
+   "title": "腾讯网盘内测名额开始发放，免费用户提供 5GB 存储空间"
+  },
   {
    "ai": {
     "amount": "100刀额度",
@@ -940,20 +970,6 @@
    "link": "https://linux.do/t/topic/3430199",
    "t": "2026-12-25 12:26:58",
    "title": "今天Claude 的token极其耐用"
-  },
-  {
-   "ai": {
-    "amount": "token福利",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "Emrank"
-   },
-   "d": "12-25 20:25",
-   "link": "https://linux.do/t/topic/3430212",
-   "t": "2026-12-25 12:26:58",
-   "title": "【Emrank 公益】圣诞小福利"
   }
  ],
  "links": {
@@ -3615,6 +3631,7 @@
   "https://www.ithome.com/1/048/018.htm": "1",
   "https://www.ithome.com/1/048/161.htm": "1",
   "https://www.ithome.com/1/048/177.htm": "1",
+  "https://www.ithome.com/1/048/181.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -4219,6 +4236,7 @@
   "IT之家:946c24604795": "淘宝 MNN 团队开源 0.3B 手机模型，苹果 iPhone 18 Pro 离线跑出 350 token/s",
   "IT之家:948842e4c088": "福特汽车：有不法分子向部分车主发送产品召回虚假短信，请广大车主提高警惕",
   "IT之家:95aad3a897f1": "2026 国庆中秋假期临近，10 月 1 日至 7 日七座及以下小客车出行可享高速免费通行政策",
+  "IT之家:95c2e198483a": "腾讯网盘内测名额开始发放，免费用户提供 5GB 存储空间",
   "IT之家:962e7f321a94": "2027 款极氪 7X 车型上市：全系 900V 高压架构，限时权益价 21.68 万元起",
   "IT之家:9732cbd344ae": "苹果首款 AI 智能安防摄像头曝光：金属圆柱造型，不录视频、仅推送文本提醒",
   "IT之家:9747ae547a07": "京东汽车与张雪机车达成战略合作：在京东下单送装一体，带一公升汽油上门",
