@@ -181,6 +181,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "$2000",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "linux.do"
+   },
+   "d": "12-27 19:38",
+   "link": "https://linux.do/t/topic/3439071",
+   "t": "2026-12-27 11:41:25",
+   "title": "放一个公共 Key 给大家免费体验，总额度 $2000，用完即止，欢迎正常使用和反馈体验。"
+  },
+  {
+   "ai": {
     "amount": "1个账号",
     "deadline": null,
     "start": null,
@@ -1004,20 +1018,6 @@
    "link": "https://linux.do/t/topic/3430551",
    "t": "2026-12-25 13:40:29",
    "title": "【圣诞节福利，100个注册码】Magius生图公益站注册码——领奖"
-  },
-  {
-   "ai": {
-    "amount": "Token Pass",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Vercel"
-   },
-   "d": "12-25 21:30",
-   "link": "https://linux.do/t/topic/3430506",
-   "t": "2026-12-25 13:34:43",
-   "title": "Vercel Token Pass DeepSeek 固定供应商"
   }
  ],
  "links": {
@@ -2415,6 +2415,7 @@
   "https://linux.do/t/topic/3438934": "1",
   "https://linux.do/t/topic/3438952": "1",
   "https://linux.do/t/topic/3438991": "1",
+  "https://linux.do/t/topic/3439071": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5727,6 +5728,7 @@
   "linux.do-福利羊毛板块:5f4be8ada31a": "gpt free账号 可用来反代生图 一共200个 不够再补",
   "linux.do-福利羊毛板块:5f6cac5d99ca": "免费一级域名一年",
   "linux.do-福利羊毛板块:606c35b33439": "晚睡福利 0.01倍率 deepseek 1214 和 opus-4-5",
+  "linux.do-福利羊毛板块:6164a26c1403": "放一个公共 Key 给大家免费体验，总额度 $2000，用完即止，欢迎正常使用和反馈体验。",
   "linux.do-福利羊毛板块:622bb00fc654": "【富可敌国】【流光AI】11/13｜Kling V4 Flash、Gemini 4 Carbon 等上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:62589afd374e": "Devin max 轮椅攻略，按顺序来就可以领取到1个月max会员",
   "linux.do-福利羊毛板块:63ab5f6dc34d": "deekseepv4fas 等模型免费蹬",
