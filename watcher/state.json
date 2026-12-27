@@ -127,10 +127,70 @@
    "id": "IT之家:95c2e198483a",
    "link": "https://www.ithome.com/1/048/181.htm",
    "title": "腾讯网盘内测名额开始发放，免费用户提供 5GB 存储空间"
+  },
+  {
+   "_age": 0.0036831403009259258,
+   "ai": {
+    "amount": "免费部署",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "kb-ask-widget"
+   },
+   "date": "Sun, 27 Dec 2026 09:01:31 +0000",
+   "date_str": "12-27 17:01",
+   "id": "linux.do-最新:739183d2a9ec",
+   "link": "https://linux.do/t/topic/3438408",
+   "title": "【开源】免费够用知识库客服-kb-ask-widget ：一行 script 0费用部署"
+  },
+  {
+   "_age": 0.009516474097222222,
+   "ai": {
+    "amount": "免费档入口",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Siteglade (NuboBot)"
+   },
+   "date": "Sun, 27 Dec 2026 08:53:07 +0000",
+   "date_str": "12-27 16:53",
+   "id": "linux.do-最新:9bebafa9cfd1",
+   "link": "https://linux.do/t/topic/3438364",
+   "title": "Siteglade (NuboBot) 官网和免费档入口"
   }
  ],
  "digest_date": "2026-12-27",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费部署",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "kb-ask-widget"
+   },
+   "d": "12-27 17:01",
+   "link": "https://linux.do/t/topic/3438408",
+   "t": "2026-12-27 09:08:26",
+   "title": "【开源】免费够用知识库客服-kb-ask-widget ：一行 script 0费用部署"
+  },
+  {
+   "ai": {
+    "amount": "免费档入口",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Siteglade (NuboBot)"
+   },
+   "d": "12-27 16:53",
+   "link": "https://linux.do/t/topic/3438364",
+   "t": "2026-12-27 09:08:26",
+   "title": "Siteglade (NuboBot) 官网和免费档入口"
+  },
   {
    "ai": {
     "amount": "5GB",
@@ -942,34 +1002,6 @@
    "link": "https://linux.do/t/topic/3430239",
    "t": "2026-12-25 12:38:45",
    "title": "腾讯活动参赛有机会领100亿token"
-  },
-  {
-   "ai": {
-    "amount": "一个月会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 85,
-    "vendor": "OpenAI"
-   },
-   "d": "12-25 20:32",
-   "link": "https://linux.do/t/topic/3430237",
-   "t": "2026-12-25 12:38:45",
-   "title": "GPT Business 白嫖一个月"
-  },
-  {
-   "ai": {
-    "amount": "token极其耐用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 20,
-    "vendor": "Claude"
-   },
-   "d": "12-25 20:21",
-   "link": "https://linux.do/t/topic/3430199",
-   "t": "2026-12-25 12:26:58",
-   "title": "今天Claude 的token极其耐用"
   }
  ],
  "links": {
@@ -2357,6 +2389,9 @@
   "https://linux.do/t/topic/3438200": "1",
   "https://linux.do/t/topic/3438286": "1",
   "https://linux.do/t/topic/3438340": "1",
+  "https://linux.do/t/topic/3438360": "1",
+  "https://linux.do/t/topic/3438364": "1",
+  "https://linux.do/t/topic/3438408": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5011,6 +5046,7 @@
   "linux.do-最新:730a24dbb84d": "免费GPU和服务器焚决，提示词直接给muse即可薅",
   "linux.do-最新:733c7fd05cdc": "google 抽风了？突然要送我一年学生 pro",
   "linux.do-最新:736cb860813c": "谷歌ultra 5X不耐用了，好怀念之前20X额度不动的的体验，还有什么其他选择吗？",
+  "linux.do-最新:739183d2a9ec": "【开源】免费够用知识库客服-kb-ask-widget ：一行 script 0费用部署",
   "linux.do-最新:739f5d4d538a": "深度使用 muse 几天，额度掉的飞快。",
   "linux.do-最新:73f01fdf121b": "Gemini任务模式额度更多？",
   "linux.do-最新:744c48f31f91": "超级大福利，Google 难道没有计费吗",
@@ -5111,6 +5147,7 @@
   "linux.do-最新:951dc6945abf": "免费帮佬们消耗GPT额度",
   "linux.do-最新:952f8b1ee9d2": "Codex 一天25亿Token ，感谢重置",
   "linux.do-最新:957016f35122": "NBAPI公益站：这就是佬们的实力 今天目前蹬了13B(130亿)token",
+  "linux.do-最新:95ca324cd540": "Tibo反复重置，Plus是不是额度变少了？",
   "linux.do-最新:95e52e14f363": "开源推广发帖模板-Codex Usage：纯本地、单文件的 Codex Token 用量与 API 等价成本分析仪表盘（支持 Win / Mac / Linux）",
   "linux.do-最新:961c3951cdbe": "请教各位佬，订阅周额度剩一点点都怎么处理的？",
   "linux.do-最新:9671d92499aa": "grokbot免费试用14天如何支付呀?",
@@ -5127,6 +5164,7 @@
   "linux.do-最新:9acc33b0d6be": "MUSE新号的周额度有没有变少？",
   "linux.do-最新:9ad4f13b30f5": "[开源自荐] 千亿Token在燃烧，全自动影视制作Film Director Skill开源，大家快来当导演",
   "linux.do-最新:9ba667108dd5": "devin送的200刀没用，别去了，不是token额度，是云电脑",
+  "linux.do-最新:9bebafa9cfd1": "Siteglade (NuboBot) 官网和免费档入口",
   "linux.do-最新:9d68629765d3": "亚马逊与 Zipline 达成首个无人机送货合作协议",
   "linux.do-最新:9ed717337a63": "Arena API 说送 25 刀额度，我账号余额还是 0，有佬友到账了吗",
   "linux.do-最新:9ed7663fe556": "奶蛙-浪费GPT的额度",
