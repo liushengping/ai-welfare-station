@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "GPT Team额度",
+    "deadline": "2027-01-01 00:00",
+    "start": "2026-12-27 00:00",
+    "urgent": false,
+    "value": 80,
+    "vendor": "OpenAI"
+   },
+   "d": "12-27 12:24",
+   "link": "https://linux.do/t/topic/3437317",
+   "t": "2026-12-27 04:25:22",
+   "title": "GPT Team额度已重置！"
+  },
+  {
+   "ai": {
     "amount": "$20 额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3429449",
    "t": "2026-12-25 09:35:48",
    "title": "magpie 插件分享， 额度悬浮窗+桌宠"
-  },
-  {
-   "ai": {
-    "amount": "未提及",
-    "deadline": null,
-    "start": "2026-12-25 00:00",
-    "urgent": false,
-    "value": 60,
-    "vendor": "十七公益"
-   },
-   "d": "12-25 17:10",
-   "link": "https://linux.do/t/topic/3429316",
-   "t": "2026-12-25 09:20:43",
-   "title": "【十七公益】Free生图GPT 2.6系列-12.25"
   }
  ]
 }

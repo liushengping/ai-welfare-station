@@ -1,7 +1,38 @@
 {
- "digest": [],
+ "digest": [
+  {
+   "_age": 0.0003736332638888889,
+   "ai": {
+    "amount": "GPT Team额度",
+    "deadline": "2027-01-01 00:00",
+    "start": "2026-12-27 00:00",
+    "urgent": false,
+    "value": 80,
+    "vendor": "OpenAI"
+   },
+   "date": "Sun, 27 Dec 2026 04:24:15 +0000",
+   "date_str": "12-27 12:24",
+   "id": "linux.do-最新:23d4c2ad2bd6",
+   "link": "https://linux.do/t/topic/3437317",
+   "title": "GPT Team额度已重置！"
+  }
+ ],
  "digest_date": "2026-12-27",
  "feed": [
+  {
+   "ai": {
+    "amount": "GPT Team额度",
+    "deadline": "2027-01-01 00:00",
+    "start": "2026-12-27 00:00",
+    "urgent": false,
+    "value": 80,
+    "vendor": "OpenAI"
+   },
+   "d": "12-27 12:24",
+   "link": "https://linux.do/t/topic/3437317",
+   "t": "2026-12-27 04:25:22",
+   "title": "GPT Team额度已重置！"
+  },
   {
    "ai": {
     "amount": "$20 额度",
@@ -827,20 +858,6 @@
    "link": "https://linux.do/t/topic/3429449",
    "t": "2026-12-25 09:35:48",
    "title": "magpie 插件分享， 额度悬浮窗+桌宠"
-  },
-  {
-   "ai": {
-    "amount": "未提及",
-    "deadline": null,
-    "start": "2026-12-25 00:00",
-    "urgent": false,
-    "value": 60,
-    "vendor": "十七公益"
-   },
-   "d": "12-25 17:10",
-   "link": "https://linux.do/t/topic/3429316",
-   "t": "2026-12-25 09:20:43",
-   "title": "【十七公益】Free生图GPT 2.6系列-12.25"
   }
  ],
  "links": {
@@ -2203,6 +2220,7 @@
   "https://linux.do/t/topic/3437067": "1",
   "https://linux.do/t/topic/3437103": "1",
   "https://linux.do/t/topic/3437206": "1",
+  "https://linux.do/t/topic/3437317": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -4635,6 +4653,7 @@
   "linux.do-最新:2297fe875517": "反重力额度问题，感觉最近变少了，正常20x周额度是多少刀啊",
   "linux.do-最新:22e960bd1462": "【开源推广】我把 Skydive 逆向了并开源了，直接使用 GPT 的订阅额度",
   "linux.do-最新:238a7c8e360a": "不怕聪明人绞尽脑汁，就怕蠢人灵机一动，Cursor 500次用户福利没了",
+  "linux.do-最新:23d4c2ad2bd6": "GPT Team额度已重置！",
   "linux.do-最新:24145691b6bc": "请求一下各位GEMINI指挥GPT的时候，GEMINI没额度了怎么办？",
   "linux.do-最新:244b2e3bc4eb": "韩国全国ai免费，大佬们有路子让我们变成韩国人吗？",
   "linux.do-最新:24e3514dd655": "福利来啦，鸭掌柜-订阅管理软件，限时免费",
