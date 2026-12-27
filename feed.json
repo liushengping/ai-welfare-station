@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "10000积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Kiro"
+   },
+   "d": "12-27 21:08",
+   "link": "https://linux.do/t/topic/3439432",
+   "t": "2026-12-27 13:24:34",
+   "title": "kiro10000活动积分"
+  },
+  {
+   "ai": {
     "amount": "永久免费.com域名+us虚拟号+域名邮箱",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3431095",
    "t": "2026-12-25 15:42:31",
    "title": "圣诞快乐 福利第二波 到12点拉闸 0.01倍率 deepseek 12.14 可破限"
-  },
-  {
-   "ai": {
-    "amount": "1000美元编程智能体额度",
-    "deadline": "2027-01-02",
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Perplexity"
-   },
-   "d": "12-25 22:46",
-   "link": "https://www.ithome.com/1/047/753.htm",
-   "t": "2026-12-25 15:08:23",
-   "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期"
   }
  ]
 }

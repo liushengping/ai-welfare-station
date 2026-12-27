@@ -223,10 +223,40 @@
    "id": "linux.do-福利羊毛板块:ff719100e47a",
    "link": "https://linux.do/t/topic/3439297",
    "title": "已薅8个，NortonWest理论永久免费.com域名+us虚拟号+域名邮箱"
+  },
+  {
+   "_age": 0.010860519085648147,
+   "ai": {
+    "amount": "10000积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Kiro"
+   },
+   "date": "Sun, 27 Dec 2026 13:08:25 +0000",
+   "date_str": "12-27 21:08",
+   "id": "linux.do-最新:30bb901d3b23",
+   "link": "https://linux.do/t/topic/3439432",
+   "title": "kiro10000活动积分"
   }
  ],
  "digest_date": "2026-12-27",
  "feed": [
+  {
+   "ai": {
+    "amount": "10000积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Kiro"
+   },
+   "d": "12-27 21:08",
+   "link": "https://linux.do/t/topic/3439432",
+   "t": "2026-12-27 13:24:34",
+   "title": "kiro10000活动积分"
+  },
   {
    "ai": {
     "amount": "永久免费.com域名+us虚拟号+域名邮箱",
@@ -1052,20 +1082,6 @@
    "link": "https://linux.do/t/topic/3431095",
    "t": "2026-12-25 15:42:31",
    "title": "圣诞快乐 福利第二波 到12点拉闸 0.01倍率 deepseek 12.14 可破限"
-  },
-  {
-   "ai": {
-    "amount": "1000美元编程智能体额度",
-    "deadline": "2027-01-02",
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Perplexity"
-   },
-   "d": "12-25 22:46",
-   "link": "https://www.ithome.com/1/047/753.htm",
-   "t": "2026-12-25 15:08:23",
-   "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期"
   }
  ],
  "links": {
@@ -2472,6 +2488,9 @@
   "https://linux.do/t/topic/3439294": "1",
   "https://linux.do/t/topic/3439297": "1",
   "https://linux.do/t/topic/3439332": "1",
+  "https://linux.do/t/topic/3439403": "1",
+  "https://linux.do/t/topic/3439432": "1",
+  "https://linux.do/t/topic/3439486": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -4948,6 +4967,7 @@
   "linux.do-最新:2fa0d13677e0": "Hubspot主动退款，相当于白嫖一年GPT team",
   "linux.do-最新:300663581b0f": "gemini 圣诞节会有活动吗",
   "linux.do-最新:30730922bfbd": "CHATGPT Work 和 Codex 额度还有没合并的嘛？",
+  "linux.do-最新:30bb901d3b23": "kiro10000活动积分",
   "linux.do-最新:30ceb5d694bb": "限时的小鸡都可以干嘛？",
   "linux.do-最新:30f9aa3a35d0": "Thinking Machines 开放免费预览 Inkling Interaction",
   "linux.do-最新:316109fa500b": "女朋友还有一周就生日了，我该送什么礼物呢？",
@@ -5643,6 +5663,7 @@
   "linux.do-福利羊毛板块:1e5b71b4cb0a": "50个 gpt free +了 50个 ，这种没有接码的，不过大伙可以去看看是不是有试用",
   "linux.do-福利羊毛板块:1e9ff5e545ec": "送一个geeksforgeeks渠道的GPT一个月plus链接",
   "linux.do-福利羊毛板块:1ea807a60de2": "圣诞快乐 福利第二波 到12点拉闸 0.01倍率 deepseek 12.14 可破限",
+  "linux.do-福利羊毛板块:1fa631c0f812": "免费3天豪华绿钻会员卡 7张",
   "linux.do-福利羊毛板块:1fa823d40373": "Grok 免费试用 14 天",
   "linux.do-福利羊毛板块:2057b25babe1": "免费向量化ai搜索每月10美金",
   "linux.do-福利羊毛板块:20b859d5724b": "200$ Devin 额度｜连 ChatGPT 就送，免绑卡，1月3日截止！",
@@ -6067,6 +6088,7 @@
   "linux.do-福利羊毛板块:dc181800891d": "EPIC喜+1 | 假日特卖第8款免费领取《算命商》【仅24小时】【截止至12月25日0点】",
   "linux.do-福利羊毛板块:dc6209ed1756": "GPT活动免费领Team：Business标准席位首月$0",
   "linux.do-福利羊毛板块:dc7ed49df091": "EPIC喜+1 | 假日特卖第10款免费领取《死亡循环》【仅24小时】【截止至12月27日0点】",
+  "linux.do-福利羊毛板块:dcf92468d9d6": "免费网易云会员",
   "linux.do-福利羊毛板块:dd313ee2f675": "Muse的竞争对手？免费用 Claude Opus 5.5",
   "linux.do-福利羊毛板块:ddad35d18ece": "限时免费获取 Epic 游戏 Together After Dark Win",
   "linux.do-福利羊毛板块:ddf14b766786": "第一次发福利羊毛，周六啦给佬友们准备了点token",
