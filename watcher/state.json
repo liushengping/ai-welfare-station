@@ -245,6 +245,34 @@
  "feed": [
   {
    "ai": {
+    "amount": "VPS",
+    "deadline": null,
+    "start": "2026-12-28 00:00",
+    "urgent": true,
+    "value": 20,
+    "vendor": "AWS"
+   },
+   "d": "12-28 00:09",
+   "link": "https://linux.do/t/topic/3440109",
+   "t": "2026-12-27 16:20:25",
+   "title": "AWS的VPS，免费得到，自建节点，今天发现IP是被墙？ 新人"
+  },
+  {
+   "ai": {
+    "amount": "《纪念碑谷3》",
+    "deadline": "2026-12-29 00:00",
+    "start": "2026-12-28 00:00",
+    "urgent": true,
+    "value": 10,
+    "vendor": "EPIC"
+   },
+   "d": "12-28 00:17",
+   "link": "https://linux.do/t/topic/3440132",
+   "t": "2026-12-27 16:20:25",
+   "title": "EPIC喜+1 | 假日特卖第12款免费领取《纪念碑谷3》【仅24小时】【截止至12月29日0点】"
+  },
+  {
+   "ai": {
     "amount": "74 亿 token",
     "deadline": null,
     "start": null,
@@ -1054,34 +1082,6 @@
    "link": "https://linux.do/t/topic/3431329",
    "t": "2026-12-25 17:03:09",
    "title": "Argonaut 免费 GPT-6.1 Sol、Qwen4 35B Abliterated 等模型，附送一台 1核0.5G 20G 硬盘云主机"
-  },
-  {
-   "ai": {
-    "amount": "订阅送积分",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Perplexity"
-   },
-   "d": "12-26 01:00",
-   "link": "https://linux.do/t/topic/3431360",
-   "t": "2026-12-25 17:03:09",
-   "title": "perplexity pro/max订阅送积分了"
-  },
-  {
-   "ai": {
-    "amount": "1000美元编程智能体额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Perplexity"
-   },
-   "d": "12-26 00:23",
-   "link": "https://linux.do/t/topic/3431257",
-   "t": "2026-12-25 16:33:38",
-   "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期"
   }
  ],
  "links": {
@@ -2500,6 +2500,10 @@
   "https://linux.do/t/topic/3439872": "1",
   "https://linux.do/t/topic/3439956": "1",
   "https://linux.do/t/topic/3439990": "1",
+  "https://linux.do/t/topic/3440050": "1",
+  "https://linux.do/t/topic/3440055": "1",
+  "https://linux.do/t/topic/3440109": "1",
+  "https://linux.do/t/topic/3440132": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -4963,6 +4967,7 @@
   "linux.do-最新:2b3ff216a974": "stepfun接入deepseek，可用deepseek额度是每月额度的10%",
   "linux.do-最新:2b55d17c789f": "收到谷歌赠送一年Gemini Pro的邮件",
   "linux.do-最新:2bd21a58d836": "小红书 300块 包3000万token",
+  "linux.do-最新:2bf6221ada88": "meta送中影响claude使用吗？",
   "linux.do-最新:2c5fd93fbdb6": "Claude applepay 成功续费 额度没变",
   "linux.do-最新:2cd66434b5f4": "感觉自己是薅不到google的羊毛了",
   "linux.do-最新:2cd99cb5216e": "gemini目前也没家庭组约束额度的方式 那拼车路线怎么考量的",
@@ -5017,6 +5022,7 @@
   "linux.do-最新:3ef877d4c0ba": "GPT plus 5小时额度用完不能发消息怎么搞？",
   "linux.do-最新:3f2bff9646d1": "【求助】老马送的 grok bot 网速很快，能用来给我当节点刷刷网页视频吗",
   "linux.do-最新:3fdaf394fb28": "等这个周限用完，就到下个月了，GPT TEAM就没有双倍用量的，那可怎么办哦，要陷入TOKENS危机了。",
+  "linux.do-最新:400433dadd6b": "AWS的VPS，免费得到，自建节点，今天发现IP是被墙？ 新人",
   "linux.do-最新:40585b60d550": "艾玛，A÷这回真大方，上新+送双倍+送重置",
   "linux.do-最新:40feaaa69b72": "claude送贴纸，和2倍用量重置",
   "linux.do-最新:41854aa7724c": "刚配置了两个账号到cpa,还没开始用，额度就没了。",
@@ -5186,6 +5192,7 @@
   "linux.do-最新:7a2c7f70302d": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期",
   "linux.do-最新:7a637fd1457c": "dot额度都用光了",
   "linux.do-最新:7b4608f7492c": "怎么还不重置啊？圣诞节一点表示没有么？额度告急啦～～～",
+  "linux.do-最新:7c24d5500bbb": "Antigravity 每次发送消息，很大概率会出现模型不可用，尝试之后就连上了，怎么解决？",
   "linux.do-最新:7c47c6488f5d": "antinuous 注册送一周免费Pro",
   "linux.do-最新:7cb20255e138": "避雷快跑AI（kuai pao AI）：低价引流严重降智、耗完额度零产出，反馈问题还纵容群员辱骂踢人",
   "linux.do-最新:7cec49307c06": "gemini额度实在用不完,真心话大冒险",
@@ -5749,6 +5756,7 @@
   "linux.do-福利羊毛板块:3c0d6b0f2888": "Epic2026 假日特卖连送第八款神秘游戏《Fortune Seller》",
   "linux.do-福利羊毛板块:3c624cfbde46": "neoheberg v6免费鸡",
   "linux.do-福利羊毛板块:3c8b5b70bca8": "OpenHands $100 免费额度",
+  "linux.do-福利羊毛板块:3d282afeb53e": "EPIC喜+1 | 假日特卖第12款免费领取《纪念碑谷3》【仅24小时】【截止至12月29日0点】",
   "linux.do-福利羊毛板块:3faf0920f8cf": "圣诞/元旦活动",
   "linux.do-福利羊毛板块:400b42377705": "发现一个新平台 Adaption Labs，提供 1000 免费额度，可白嫖 DeepSeek 和 Qwen",
   "linux.do-福利羊毛板块:4025f0a8fd32": "zcode周末福利来了",

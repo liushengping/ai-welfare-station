@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "VPS",
+    "deadline": null,
+    "start": "2026-12-28 00:00",
+    "urgent": true,
+    "value": 20,
+    "vendor": "AWS"
+   },
+   "d": "12-28 00:09",
+   "link": "https://linux.do/t/topic/3440109",
+   "t": "2026-12-27 16:20:25",
+   "title": "AWS的VPS，免费得到，自建节点，今天发现IP是被墙？ 新人"
+  },
+  {
+   "ai": {
+    "amount": "《纪念碑谷3》",
+    "deadline": "2026-12-29 00:00",
+    "start": "2026-12-28 00:00",
+    "urgent": true,
+    "value": 10,
+    "vendor": "EPIC"
+   },
+   "d": "12-28 00:17",
+   "link": "https://linux.do/t/topic/3440132",
+   "t": "2026-12-27 16:20:25",
+   "title": "EPIC喜+1 | 假日特卖第12款免费领取《纪念碑谷3》【仅24小时】【截止至12月29日0点】"
+  },
+  {
+   "ai": {
     "amount": "74 亿 token",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3431329",
    "t": "2026-12-25 17:03:09",
    "title": "Argonaut 免费 GPT-6.1 Sol、Qwen4 35B Abliterated 等模型，附送一台 1核0.5G 20G 硬盘云主机"
-  },
-  {
-   "ai": {
-    "amount": "订阅送积分",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Perplexity"
-   },
-   "d": "12-26 01:00",
-   "link": "https://linux.do/t/topic/3431360",
-   "t": "2026-12-25 17:03:09",
-   "title": "perplexity pro/max订阅送积分了"
-  },
-  {
-   "ai": {
-    "amount": "1000美元编程智能体额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Perplexity"
-   },
-   "d": "12-26 00:23",
-   "link": "https://linux.do/t/topic/3431257",
-   "t": "2026-12-25 16:33:38",
-   "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期"
   }
  ]
 }
