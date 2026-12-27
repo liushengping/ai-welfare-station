@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "26个key",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "muse"
+   },
+   "d": "12-27 19:51",
+   "link": "https://linux.do/t/topic/3439129",
+   "t": "2026-12-27 11:56:25",
+   "title": "有人要muse 词元的吗 买多了 剩下送26个key"
+  },
+  {
+   "ai": {
     "amount": "$2000",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3430631",
    "t": "2026-12-25 13:57:24",
    "title": "为什么发个免费2周的grok bot也被人举报？"
-  },
-  {
-   "ai": {
-    "amount": "100个注册码",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "Magius"
-   },
-   "d": "12-25 21:39",
-   "link": "https://linux.do/t/topic/3430551",
-   "t": "2026-12-25 13:40:29",
-   "title": "【圣诞节福利，100个注册码】Magius生图公益站注册码——领奖"
   }
  ]
 }

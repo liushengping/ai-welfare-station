@@ -181,6 +181,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "26个key",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "muse"
+   },
+   "d": "12-27 19:51",
+   "link": "https://linux.do/t/topic/3439129",
+   "t": "2026-12-27 11:56:25",
+   "title": "有人要muse 词元的吗 买多了 剩下送26个key"
+  },
+  {
+   "ai": {
     "amount": "$2000",
     "deadline": null,
     "start": null,
@@ -1004,20 +1018,6 @@
    "link": "https://linux.do/t/topic/3430631",
    "t": "2026-12-25 13:57:24",
    "title": "为什么发个免费2周的grok bot也被人举报？"
-  },
-  {
-   "ai": {
-    "amount": "100个注册码",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "Magius"
-   },
-   "d": "12-25 21:39",
-   "link": "https://linux.do/t/topic/3430551",
-   "t": "2026-12-25 13:40:29",
-   "title": "【圣诞节福利，100个注册码】Magius生图公益站注册码——领奖"
   }
  ],
  "links": {
@@ -2416,6 +2416,7 @@
   "https://linux.do/t/topic/3438952": "1",
   "https://linux.do/t/topic/3438991": "1",
   "https://linux.do/t/topic/3439071": "1",
+  "https://linux.do/t/topic/3439129": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5556,6 +5557,7 @@
   "linux.do-福利羊毛板块:1382a39f8b14": "赠送2周 Grok bot",
   "linux.do-福利羊毛板块:1437a737f48e": "一个chatgpt free号，感兴趣的拿",
   "linux.do-福利羊毛板块:14b716f4d9db": "免费麦当劳琵琶腿",
+  "linux.do-福利羊毛板块:14cb06a17998": "有人要muse 词元的吗 买多了 剩下送26个key",
   "linux.do-福利羊毛板块:14d7a1dbef44": "周日福利-gpt-image生图站发几个注册码",
   "linux.do-福利羊毛板块:14e292b3577d": "【FastAI】AI中转老品牌，B端企业客户长期信赖，合同开票清单支持，C端后台自助开票 | 做全网最稳Claude ccmax | L站注册自动送3$，评论再送3$ |国模Deepsekk/GLM/Kimi/Doubao/Qwen/Hy包满血低价 | 视频生图圈模型（第一主贴）",
   "linux.do-福利羊毛板块:1502b244e97d": "基元律动的羊毛到了",
