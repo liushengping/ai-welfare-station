@@ -63,10 +63,100 @@
    "id": "linux.do-福利羊毛板块:e90e170acc3f",
    "link": "https://linux.do/t/topic/3438032",
    "title": "免费muse生图、视频【grok的调用方式】，"
+  },
+  {
+   "_age": 0.001549056087962963,
+   "ai": {
+    "amount": "100刀额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "OpenHands"
+   },
+   "date": "Sun, 27 Dec 2026 07:49:32 +0000",
+   "date_str": "12-27 15:49",
+   "id": "linux.do-福利羊毛板块:53fdcfa15c5b",
+   "link": "https://linux.do/t/topic/3438115",
+   "title": "OpenHands送一百刀额度可用opus5.6"
+  },
+  {
+   "_age": 0.00762544505787037,
+   "ai": {
+    "amount": "2000万TOKEN",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "9key"
+   },
+   "date": "Sun, 27 Dec 2026 07:40:47 +0000",
+   "date_str": "12-27 15:40",
+   "id": "linux.do-福利羊毛板块:15c76d99b38a",
+   "link": "https://linux.do/t/topic/3438080",
+   "title": "9key 开业咯！多商家Token聚合交易市场！注册送 [2000 万 TOKEN] 体验额度！"
+  },
+  {
+   "_age": 0.0040963345486111115,
+   "ai": {
+    "amount": "ChatGPT PLUS 一个月免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "OpenAI"
+   },
+   "date": "Sun, 27 Dec 2026 07:45:52 +0000",
+   "date_str": "12-27 15:45",
+   "id": "linux.do-最新:b670d6471097",
+   "link": "https://linux.do/t/topic/3438106",
+   "title": "成功订阅 ChatGPT PLUS 一个月免费试用"
   }
  ],
  "digest_date": "2026-12-27",
  "feed": [
+  {
+   "ai": {
+    "amount": "100刀额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "OpenHands"
+   },
+   "d": "12-27 15:49",
+   "link": "https://linux.do/t/topic/3438115",
+   "t": "2026-12-27 07:52:48",
+   "title": "OpenHands送一百刀额度可用opus5.6"
+  },
+  {
+   "ai": {
+    "amount": "2000万TOKEN",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "9key"
+   },
+   "d": "12-27 15:40",
+   "link": "https://linux.do/t/topic/3438080",
+   "t": "2026-12-27 07:52:48",
+   "title": "9key 开业咯！多商家Token聚合交易市场！注册送 [2000 万 TOKEN] 体验额度！"
+  },
+  {
+   "ai": {
+    "amount": "ChatGPT PLUS 一个月免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "OpenAI"
+   },
+   "d": "12-27 15:45",
+   "link": "https://linux.do/t/topic/3438106",
+   "t": "2026-12-27 07:52:48",
+   "title": "成功订阅 ChatGPT PLUS 一个月免费试用"
+  },
   {
    "ai": {
     "amount": "免费muse生图、视频",
@@ -864,48 +954,6 @@
    "link": "https://linux.do/t/topic/3430212",
    "t": "2026-12-25 12:26:58",
    "title": "【Emrank 公益】圣诞小福利"
-  },
-  {
-   "ai": {
-    "amount": "1月免费试用",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "GPT"
-   },
-   "d": "12-25 20:17",
-   "link": "https://linux.do/t/topic/3430189",
-   "t": "2026-12-25 12:20:57",
-   "title": "GPTplus试用/免费一月支付成功"
-  },
-  {
-   "ai": {
-    "amount": "免费调用gpt-6.2-astra及gpt-6.2-sol",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Crab Ai"
-   },
-   "d": "12-25 19:28",
-   "link": "https://linux.do/t/topic/3430000",
-   "t": "2026-12-25 11:53:27",
-   "title": "【Crab Ai】暖冬福利，全站用户可免费调用gpt-6.2-astra及gpt-6.2-sol。每人每天限量使用"
-  },
-  {
-   "ai": {
-    "amount": "50元额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "RelayRouter"
-   },
-   "d": "12-25 17:24",
-   "link": "https://linux.do/t/topic/3429404",
-   "t": "2026-12-25 09:35:48",
-   "title": "【RelayRouter】Seedance 2.6 flash、Kling 4.5 上架，兑换码免费领！留ID领最高价值人民币 50 元额度 | 支持开票对公"
   }
  ],
  "links": {
@@ -2285,6 +2333,10 @@
   "https://linux.do/t/topic/3438032": "1",
   "https://linux.do/t/topic/3438034": "1",
   "https://linux.do/t/topic/3438040": "1",
+  "https://linux.do/t/topic/3438080": "1",
+  "https://linux.do/t/topic/3438106": "1",
+  "https://linux.do/t/topic/3438115": "1",
+  "https://linux.do/t/topic/3438121": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -3559,6 +3611,7 @@
   "https://www.ithome.com/1/047/988.htm": "1",
   "https://www.ithome.com/1/047/992.htm": "1",
   "https://www.ithome.com/1/048/018.htm": "1",
+  "https://www.ithome.com/1/048/161.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -4473,6 +4526,7 @@
   "IT之家:ecfe9661efc1": "《Fate/EXTRA Record》免费体验版上线，正式版 2027 年 1 月 28 日发行",
   "IT之家:ed025ac21107": "苹果 iOS / iPadOS 27.2 开发者预览版 Beta 4 发布，同步推送第 3 个公测版",
   "IT之家:ed0c5a549ca2": "全球首架空地互联版 C919 大飞机入列东航，万米高空免费上网",
+  "IT之家:ed26d7cb79b0": "特斯拉 FSD v15.2 北美推送，支持点选停车位及通过 Grok 语音启动辅助驾驶",
   "IT之家:ed84f8ff08fb": "微软发布 Win11 Beta / Experimental / RP 多版本预览版：含 28020.3532 等多版本推送",
   "IT之家:ee14cd0cdeca": "比亚迪第三代秦 PLUS DM-i 上市：综合续航 2290km，限时 7.69 万-9.79 万元",
   "IT之家:ee466b0618c2": "特斯拉确认正自研 AI 地图，将随 FSD v15 逐步推送",
@@ -5125,6 +5179,7 @@
   "linux.do-最新:b53e325d56e8": "谷歌team彻底结束了？有额度但显示达到上限",
   "linux.do-最新:b5711baa72a3": "claude setup-token登录也可以看到限额了",
   "linux.do-最新:b5b29b5141b9": "现在个人用的token订阅, api管理啥的, 是不是magpie最好了",
+  "linux.do-最新:b670d6471097": "成功订阅 ChatGPT PLUS 一个月免费试用",
   "linux.do-最新:b6b90d6f46ee": "不懂就问，sub2api,你们绑定pro100的额度是多少啊？",
   "linux.do-最新:b6bf415ac67e": "兄弟们Modal的羊毛86手机薅不到吗？",
   "linux.do-最新:b6bf5d6ad3d1": "哪位佬可以提供gpt订阅的credits来测试满血image模型",
@@ -5410,6 +5465,7 @@
   "linux.do-福利羊毛板块:14d7a1dbef44": "周日福利-gpt-image生图站发几个注册码",
   "linux.do-福利羊毛板块:14e292b3577d": "【FastAI】AI中转老品牌，B端企业客户长期信赖，合同开票清单支持，C端后台自助开票 | 做全网最稳Claude ccmax | L站注册自动送3$，评论再送3$ |国模Deepsekk/GLM/Kimi/Doubao/Qwen/Hy包满血低价 | 视频生图圈模型（第一主贴）",
   "linux.do-福利羊毛板块:1502b244e97d": "基元律动的羊毛到了",
+  "linux.do-福利羊毛板块:15c76d99b38a": "9key 开业咯！多商家Token聚合交易市场！注册送 [2000 万 TOKEN] 体验额度！",
   "linux.do-福利羊毛板块:162c55dfc5ae": "12.21周一福利GPT生图2.6-2W张",
   "linux.do-福利羊毛板块:16419c5e38be": "免费 2GB 全球 eSIM，邮箱就能领！ KnowRoaming 活动 https://www.knowroaming.com/zh/traveloffer",
   "linux.do-福利羊毛板块:167c125af200": "WorkBuddy国际版Kimi-K3.2-Flash三天免费",
@@ -5484,6 +5540,7 @@
   "linux.do-福利羊毛板块:373f730ba31d": "【RelayRouter】claude Opus 5.5 低至 1 折起、GPT-6 Astra 4 折｜ 旗舰模型价格表，新人留 ID 送 ¥3.5",
   "linux.do-福利羊毛板块:379b69d65e95": "关于我白嫖半个月 GPT 会员这件事",
   "linux.do-福利羊毛板块:37bd66bb1e64": "OpenOrange 免费送 $20 额度，能调 DeepSeek-V4.1-Flash-1214 最新版（7天有效需排队已领到）",
+  "linux.do-福利羊毛板块:38af675e006b": "GPT48Team买一送一那个席位的优惠码，现在还能申请下来吗？2026.12.27问",
   "linux.do-福利羊毛板块:38e48468da0c": "【YesCode】双11团队套餐永久降价，订阅套餐折上加折，PayGo 折扣包限时开售。",
   "linux.do-福利羊毛板块:3988a006ce31": "【富可敌国】Xoras AI聚合站：视频模型统一降价！注册就送＄5额度！Seedance2.5：0.4元/秒！HaapyWan：0.25元/秒！",
   "linux.do-福利羊毛板块:39e3b3df5929": "gpt plus免费试用1218依旧健在，高风险ip操作gpt免费试用",
@@ -5549,6 +5606,7 @@
   "linux.do-福利羊毛板块:53395fbd3b57": "【已领完】送大家几张 GLM Coding Plan 体验卡",
   "linux.do-福利羊毛板块:537382862c12": "白嫖咪咕会员1年方法",
   "linux.do-福利羊毛板块:53e78c48f437": "阿里云的11月定制杯垫还有库存可领取",
+  "linux.do-福利羊毛板块:53fdcfa15c5b": "OpenHands送一百刀额度可用opus5.6",
   "linux.do-福利羊毛板块:540194d29e1d": "[Arena API]赠送 25 刀～佬友查收邮箱～",
   "linux.do-福利羊毛板块:540c17821635": "送三张glm的 **GLM Coding Plan 体验卡**",
   "linux.do-福利羊毛板块:547bb60c9b91": "【Crab Ai】圣诞节代充福利ChatGPT Plus 低至108/月，gpt-6.3-astra 继续5折优惠大放送，6.3a最低可至0.09冰点倍率。Claude倍率低至1.35x",

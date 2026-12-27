@@ -2,6 +2,48 @@
  "items": [
   {
    "ai": {
+    "amount": "100刀额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "OpenHands"
+   },
+   "d": "12-27 15:49",
+   "link": "https://linux.do/t/topic/3438115",
+   "t": "2026-12-27 07:52:48",
+   "title": "OpenHands送一百刀额度可用opus5.6"
+  },
+  {
+   "ai": {
+    "amount": "2000万TOKEN",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "9key"
+   },
+   "d": "12-27 15:40",
+   "link": "https://linux.do/t/topic/3438080",
+   "t": "2026-12-27 07:52:48",
+   "title": "9key 开业咯！多商家Token聚合交易市场！注册送 [2000 万 TOKEN] 体验额度！"
+  },
+  {
+   "ai": {
+    "amount": "ChatGPT PLUS 一个月免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "OpenAI"
+   },
+   "d": "12-27 15:45",
+   "link": "https://linux.do/t/topic/3438106",
+   "t": "2026-12-27 07:52:48",
+   "title": "成功订阅 ChatGPT PLUS 一个月免费试用"
+  },
+  {
+   "ai": {
     "amount": "免费muse生图、视频",
     "deadline": null,
     "start": null,
@@ -797,48 +839,6 @@
    "link": "https://linux.do/t/topic/3430212",
    "t": "2026-12-25 12:26:58",
    "title": "【Emrank 公益】圣诞小福利"
-  },
-  {
-   "ai": {
-    "amount": "1月免费试用",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "GPT"
-   },
-   "d": "12-25 20:17",
-   "link": "https://linux.do/t/topic/3430189",
-   "t": "2026-12-25 12:20:57",
-   "title": "GPTplus试用/免费一月支付成功"
-  },
-  {
-   "ai": {
-    "amount": "免费调用gpt-6.2-astra及gpt-6.2-sol",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Crab Ai"
-   },
-   "d": "12-25 19:28",
-   "link": "https://linux.do/t/topic/3430000",
-   "t": "2026-12-25 11:53:27",
-   "title": "【Crab Ai】暖冬福利，全站用户可免费调用gpt-6.2-astra及gpt-6.2-sol。每人每天限量使用"
-  },
-  {
-   "ai": {
-    "amount": "50元额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "RelayRouter"
-   },
-   "d": "12-25 17:24",
-   "link": "https://linux.do/t/topic/3429404",
-   "t": "2026-12-25 09:35:48",
-   "title": "【RelayRouter】Seedance 2.6 flash、Kling 4.5 上架，兑换码免费领！留ID领最高价值人民币 50 元额度 | 支持开票对公"
   }
  ]
 }
