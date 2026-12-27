@@ -159,10 +159,54 @@
    "id": "linux.do-最新:9bebafa9cfd1",
    "link": "https://linux.do/t/topic/3438364",
    "title": "Siteglade (NuboBot) 官网和免费档入口"
+  },
+  {
+   "_age": 0.0076175293171296295,
+   "ai": {
+    "amount": "未提及",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Google"
+   },
+   "date": "Sun, 27 Dec 2026 10:59:30 +0000",
+   "date_str": "12-27 18:59",
+   "id": "linux.do-最新:4c9e73f7c04f",
+   "link": "https://linux.do/t/topic/3438934",
+   "title": "悲报，Google送中了"
   }
  ],
  "digest_date": "2026-12-27",
  "feed": [
+  {
+   "ai": {
+    "amount": "1个账号",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 95,
+    "vendor": "OpenAI"
+   },
+   "d": "12-27 19:06",
+   "link": "https://linux.do/t/topic/3438952",
+   "t": "2026-12-27 11:11:21",
+   "title": "一个chatgpt free号，感兴趣的拿"
+  },
+  {
+   "ai": {
+    "amount": "未提及",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Google"
+   },
+   "d": "12-27 18:59",
+   "link": "https://linux.do/t/topic/3438934",
+   "t": "2026-12-27 11:11:21",
+   "title": "悲报，Google送中了"
+  },
   {
    "ai": {
     "amount": "GPT Team 10x账号",
@@ -974,34 +1018,6 @@
    "link": "https://linux.do/t/topic/3430506",
    "t": "2026-12-25 13:34:43",
    "title": "Vercel Token Pass DeepSeek 固定供应商"
-  },
-  {
-   "ai": {
-    "amount": "1亿 Token",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "智谱 ZCode"
-   },
-   "d": "12-25 20:59",
-   "link": "https://www.ithome.com/1/047/736.htm",
-   "t": "2026-12-25 13:17:48",
-   "title": "智谱 ZCode 发放圣诞 GLM-5.4 大礼包：每账号 1 亿 Token，先到先得"
-  },
-  {
-   "ai": {
-    "amount": "1亿glm5.4",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "zcode"
-   },
-   "d": "12-25 21:01",
-   "link": "https://linux.do/t/topic/3430360",
-   "t": "2026-12-25 13:06:36",
-   "title": "zcode的weekend 福利 1亿glm5.4抓紧领"
   }
  ],
  "links": {
@@ -2396,6 +2412,8 @@
   "https://linux.do/t/topic/3438758": "1",
   "https://linux.do/t/topic/3438775": "1",
   "https://linux.do/t/topic/3438806": "1",
+  "https://linux.do/t/topic/3438934": "1",
+  "https://linux.do/t/topic/3438952": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -4943,6 +4961,7 @@
   "linux.do-最新:4be077c4a179": "🔥白嫖 InstaBox 免费云电脑，4核8G不绑卡，亲测能用",
   "linux.do-最新:4c37ebdaa149": "魔搭的服务器大家都领了吗？据说这个月底活动就结束了，没有领的快去领吧",
   "linux.do-最新:4c620f7196a2": "有额度没事干",
+  "linux.do-最新:4c9e73f7c04f": "悲报，Google送中了",
   "linux.do-最新:4d5a4d6eeecf": "【水】mistral刚才开了2席位的team，50刀，里面vibe额度是600刀，api额度60刀，应该是两人共有这么多，我的评价是不如两个pro 额度一样 还更便宜，只许30刀",
   "linux.do-最新:4d6a19c55172": "【消息推送 For 小米VoIP】有没有用小米的佬，来帮忙测试一下原生来电通知？",
   "linux.do-最新:4d95215aa581": "Gemini team标准版额度刷新到底是像个人订阅那样使用后开始倒计时七天还是用完冷却七天",
@@ -5532,6 +5551,7 @@
   "linux.do-福利羊毛板块:12d5a945089d": "EPIC假日特卖第4款免费领取《千年抵抗》【仅24小时】【截止至12月21日0点】",
   "linux.do-福利羊毛板块:134cafb0776d": "【结束等下次】刚才没加公益推广，重新发布一下，公益免费爽蹬GPT",
   "linux.do-福利羊毛板块:1382a39f8b14": "赠送2周 Grok bot",
+  "linux.do-福利羊毛板块:1437a737f48e": "一个chatgpt free号，感兴趣的拿",
   "linux.do-福利羊毛板块:14b716f4d9db": "免费麦当劳琵琶腿",
   "linux.do-福利羊毛板块:14d7a1dbef44": "周日福利-gpt-image生图站发几个注册码",
   "linux.do-福利羊毛板块:14e292b3577d": "【FastAI】AI中转老品牌，B端企业客户长期信赖，合同开票清单支持，C端后台自助开票 | 做全网最稳Claude ccmax | L站注册自动送3$，评论再送3$ |国模Deepsekk/GLM/Kimi/Doubao/Qwen/Hy包满血低价 | 视频生图圈模型（第一主贴）",
