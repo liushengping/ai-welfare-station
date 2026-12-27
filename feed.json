@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "永久免费.com域名+us虚拟号+域名邮箱",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "NortonWest"
+   },
+   "d": "12-27 20:29",
+   "link": "https://linux.do/t/topic/3439297",
+   "t": "2026-12-27 12:41:21",
+   "title": "已薅8个，NortonWest理论永久免费.com域名+us虚拟号+域名邮箱"
+  },
+  {
+   "ai": {
     "amount": "终身免费使用",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://www.ithome.com/1/047/753.htm",
    "t": "2026-12-25 15:08:23",
    "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期"
-  },
-  {
-   "ai": {
-    "amount": "30天274亿token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "偏好工程"
-   },
-   "d": "12-25 23:02",
-   "link": "https://linux.do/t/topic/3430948",
-   "t": "2026-12-25 15:08:23",
-   "title": "【开源推广】30天烧了274亿token，被AI气到写了个专门教AI怎么干活的开源项目——偏好工程"
   }
  ]
 }

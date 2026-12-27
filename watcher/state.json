@@ -207,10 +207,40 @@
    "id": "linux.do-福利羊毛板块:da35c2e9c046",
    "link": "https://linux.do/t/topic/3439165",
    "title": "Zlibrary可领取半个月会员"
+  },
+  {
+   "_age": 0.007747401134259259,
+   "ai": {
+    "amount": "永久免费.com域名+us虚拟号+域名邮箱",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "NortonWest"
+   },
+   "date": "Sun, 27 Dec 2026 12:29:17 +0000",
+   "date_str": "12-27 20:29",
+   "id": "linux.do-福利羊毛板块:ff719100e47a",
+   "link": "https://linux.do/t/topic/3439297",
+   "title": "已薅8个，NortonWest理论永久免费.com域名+us虚拟号+域名邮箱"
   }
  ],
  "digest_date": "2026-12-27",
  "feed": [
+  {
+   "ai": {
+    "amount": "永久免费.com域名+us虚拟号+域名邮箱",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "NortonWest"
+   },
+   "d": "12-27 20:29",
+   "link": "https://linux.do/t/topic/3439297",
+   "t": "2026-12-27 12:41:21",
+   "title": "已薅8个，NortonWest理论永久免费.com域名+us虚拟号+域名邮箱"
+  },
   {
    "ai": {
     "amount": "终身免费使用",
@@ -1036,20 +1066,6 @@
    "link": "https://www.ithome.com/1/047/753.htm",
    "t": "2026-12-25 15:08:23",
    "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期"
-  },
-  {
-   "ai": {
-    "amount": "30天274亿token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "偏好工程"
-   },
-   "d": "12-25 23:02",
-   "link": "https://linux.do/t/topic/3430948",
-   "t": "2026-12-25 15:08:23",
-   "title": "【开源推广】30天烧了274亿token，被AI气到写了个专门教AI怎么干活的开源项目——偏好工程"
   }
  ],
  "links": {
@@ -2453,6 +2469,9 @@
   "https://linux.do/t/topic/3439197": "1",
   "https://linux.do/t/topic/3439238": "1",
   "https://linux.do/t/topic/3439239": "1",
+  "https://linux.do/t/topic/3439294": "1",
+  "https://linux.do/t/topic/3439297": "1",
+  "https://linux.do/t/topic/3439332": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5185,6 +5204,7 @@
   "linux.do-最新:8bc5ed9b7893": "Neon额度消耗快的原因找到了",
   "linux.do-最新:8bcce7118143": "阿里云企业邮箱免费版无法购买",
   "linux.do-最新:8c6cc40fc6cf": "咕咕嘎嘎三方额度已经与Antigravity合并,望周知",
+  "linux.do-最新:8c7ea9ed114a": "如果codex里面也有free模型可以用的话",
   "linux.do-最新:8cf25233d4a6": "百度官方也弄中转站了（大模型交易平台词元所，日均调用Token超7000亿）",
   "linux.do-最新:8dc74ad9bb89": "gpt chat 和 work 合并的话 free 号额度会不会变高",
   "linux.do-最新:8e7347c5ecaa": "O/的羊毛没有那么好薅 日抛plus降智到5.6luna了",
@@ -5198,6 +5218,7 @@
   "linux.do-最新:90f72010c80e": "GPT的重置卡额度是有毒的吧",
   "linux.do-最新:919ce3f75369": "OpenAI Codex 负责人宣布将重置用量额度",
   "linux.do-最新:91c069516898": "好缺6.3astra额度用啊",
+  "linux.do-最新:92074fc1622e": "google之前刷到有免费用12个月找不到了",
   "linux.do-最新:92735762d3a7": "腾讯服务器拼团，我已开团拼团成功送3个月时长",
   "linux.do-最新:927d52f62c2e": "佬啊，我还能白嫖哈基米的学生Pro吗？",
   "linux.do-最新:92f718846a26": "羊毛没了吗～我的羊毛token啊～ 啊啊啊 求",
@@ -6134,6 +6155,7 @@
   "linux.do-福利羊毛板块:fe8d10b33bd4": "十七公益生图提醒+24号福利即将开始",
   "linux.do-福利羊毛板块:fef2d210f591": "100G 🍇羊毛",
   "linux.do-福利羊毛板块:ff4295f52b22": "ChatGPT Pro 用户别忘了领 API 额度，每月最高 $500，无需绑卡！！！",
+  "linux.do-福利羊毛板块:ff719100e47a": "已薅8个，NortonWest理论永久免费.com域名+us虚拟号+域名邮箱",
   "小众软件论坛:00228931c529": "因为陈述了123取消免费用户下载权限这件事，我们的B站视频被 123 投诉删掉了。",
   "小众软件论坛:0080ca9844b6": "赛博领鸡蛋：智谱 ZCode 1024 程序员节免费送 5 亿 Tokens｜现在领，周末用。",
   "小众软件论坛:0098bf0b84d6": "小绿豆 • Little Mungbean • 一个免费、开源、简单、轻量的 AI 网关管理器",
