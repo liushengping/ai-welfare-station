@@ -245,6 +245,34 @@
  "feed": [
   {
    "ai": {
+    "amount": "74 亿 token",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 20,
+    "vendor": "Tibo"
+   },
+   "d": "12-27 22:52",
+   "link": "https://linux.do/t/topic/3439824",
+   "t": "2026-12-27 15:06:32",
+   "title": "这两天蹬了 74 亿 token，Tibo 明早还要重置"
+  },
+  {
+   "ai": {
+    "amount": "0.01倍率",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 10,
+    "vendor": "速蹬"
+   },
+   "d": "12-27 22:53",
+   "link": "https://linux.do/t/topic/3439835",
+   "t": "2026-12-27 15:06:32",
+   "title": "晚间福利 0.01倍率 6.2 sol 速蹬"
+  },
+  {
+   "ai": {
     "amount": "10000积分",
     "deadline": null,
     "start": null,
@@ -1054,34 +1082,6 @@
    "link": "https://linux.do/t/topic/3431257",
    "t": "2026-12-25 16:33:38",
    "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期"
-  },
-  {
-   "ai": {
-    "amount": "0.01倍率",
-    "deadline": null,
-    "start": "2026-12-27 00:00",
-    "urgent": true,
-    "value": 10,
-    "vendor": "astra"
-   },
-   "d": "12-26 00:12",
-   "link": "https://linux.do/t/topic/3431236",
-   "t": "2026-12-25 16:19:08",
-   "title": "圣诞节后福利第一波（第三波吧） 0.01倍率的6.3 astra ，开了fast看看快不快些"
-  },
-  {
-   "ai": {
-    "amount": "0.01倍率",
-    "deadline": "2026-12-25 12:00",
-    "start": "2026-12-25 00:00",
-    "urgent": true,
-    "value": 10,
-    "vendor": "deepseek"
-   },
-   "d": "12-25 23:36",
-   "link": "https://linux.do/t/topic/3431095",
-   "t": "2026-12-25 15:42:31",
-   "title": "圣诞快乐 福利第二波 到12点拉闸 0.01倍率 deepseek 12.14 可破限"
   }
  ],
  "links": {
@@ -2495,6 +2495,8 @@
   "https://linux.do/t/topic/3439770": "1",
   "https://linux.do/t/topic/3439785": "1",
   "https://linux.do/t/topic/3439815": "1",
+  "https://linux.do/t/topic/3439824": "1",
+  "https://linux.do/t/topic/3439835": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5058,6 +5060,7 @@
   "linux.do-最新:4e3b11a94b5a": "gpt plus额度问题",
   "linux.do-最新:4e3d9b39411a": "给 Coding Agent 摘掉眼罩：一个 250 token 的 SessionStart Hook，把本机 rg 使用率从 0 拉到 100%",
   "linux.do-最新:4e5075596b9f": "长期使用GPT，培养了及时复盘和测试的习惯，我称之为GPT降智送给我的礼物",
+  "linux.do-最新:4e77fcc1b52a": "这两天蹬了 74 亿 token，Tibo 明早还要重置",
   "linux.do-最新:4ee0d1e2eb64": "分享一个每月 10 万次免费的搜索 API：Keenable，免绑卡，实测能通！",
   "linux.do-最新:4f0e7d08cdf7": "佬们有没有薅国内羊毛的途径？",
   "linux.do-最新:4f116fe96102": "gemini studio 额度问题",
@@ -5860,6 +5863,7 @@
   "linux.do-福利羊毛板块:71384bfe4eba": "中啦！招行卡年底活动底价抢拍成功~",
   "linux.do-福利羊毛板块:71b8a508f47f": "送两条 ISP，美国的，需要的私聊我就行～",
   "linux.do-福利羊毛板块:71e0a639f712": "支付宝领取邮储信用卡6（3元✖️2）元碰一碰红包",
+  "linux.do-福利羊毛板块:739c7636fcb6": "晚间福利 0.01倍率 6.2 sol 速蹬",
   "linux.do-福利羊毛板块:73bf8ea26e71": "赠送2周grok bot，免费领",
   "linux.do-福利羊毛板块:73d21fb8d63c": "【已无】送个腾讯视频体验 vip",
   "linux.do-福利羊毛板块:74ce61143893": "支付宝羊毛18元消费红包，已亲测，已消费，需要的自行薅",
