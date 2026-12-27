@@ -2,6 +2,48 @@
  "items": [
   {
    "ai": {
+    "amount": "$20 额度",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 20,
+    "vendor": "OpenOrange"
+   },
+   "d": "12-27 11:30",
+   "link": "https://linux.do/t/topic/3437103",
+   "t": "2026-12-27 04:10:44",
+   "title": "OpenOrange 免费送 $20 额度，能调 DeepSeek-V4.1-Flash-1214 最新版（7天有效需排队已领到）"
+  },
+  {
+   "ai": {
+    "amount": "免费API",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "未知"
+   },
+   "d": "12-27 10:03",
+   "link": "https://linux.do/t/topic/3436809",
+   "t": "2026-12-27 04:10:44",
+   "title": "给佬友们分享两个免费API"
+  },
+  {
+   "ai": {
+    "amount": "免费容器",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "未知"
+   },
+   "d": "12-27 09:58",
+   "link": "https://linux.do/t/topic/3436791",
+   "t": "2026-12-27 04:10:44",
+   "title": "免费新加坡容器"
+  },
+  {
+   "ai": {
     "amount": "5小时额度",
     "deadline": null,
     "start": null,
@@ -797,48 +839,6 @@
    "link": "https://linux.do/t/topic/3429316",
    "t": "2026-12-25 09:20:43",
    "title": "【十七公益】Free生图GPT 2.6系列-12.25"
-  },
-  {
-   "ai": {
-    "amount": "百炼套餐额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 15,
-    "vendor": "阿里云"
-   },
-   "d": "12-25 16:35",
-   "link": "https://linux.do/t/topic/3429073",
-   "t": "2026-12-25 08:49:39",
-   "title": "阿里百炼套餐额度，现在这么慷慨了？"
-  },
-  {
-   "ai": {
-    "amount": "圣诞/元旦活动",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "Linux Do"
-   },
-   "d": "12-25 16:46",
-   "link": "https://linux.do/t/topic/3429152",
-   "t": "2026-12-25 08:49:39",
-   "title": "圣诞/元旦活动"
-  },
-  {
-   "ai": {
-    "amount": "100%免费pro一个月",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 90,
-    "vendor": "gemini pro"
-   },
-   "d": "12-25 16:23",
-   "link": "https://linux.do/t/topic/3428992",
-   "t": "2026-12-25 08:34:38",
-   "title": "gemini pro 特殊IOS渠道100%开出免费pro一个月"
   }
  ]
 }
