@@ -165,6 +165,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "GPT Team 10x账号",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "OpenAI"
+   },
+   "d": "12-27 17:55",
+   "link": "https://linux.do/t/topic/3438670",
+   "t": "2026-12-27 10:56:25",
+   "title": "送一个 gpt team 10x 降智号"
+  },
+  {
+   "ai": {
     "amount": "免费部署",
     "deadline": null,
     "start": null,
@@ -988,20 +1002,6 @@
    "link": "https://linux.do/t/topic/3430360",
    "t": "2026-12-25 13:06:36",
    "title": "zcode的weekend 福利 1亿glm5.4抓紧领"
-  },
-  {
-   "ai": {
-    "amount": "100亿token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 95,
-    "vendor": "腾讯"
-   },
-   "d": "12-25 20:32",
-   "link": "https://linux.do/t/topic/3430239",
-   "t": "2026-12-25 12:38:45",
-   "title": "腾讯活动参赛有机会领100亿token"
   }
  ],
  "links": {
@@ -2392,6 +2392,10 @@
   "https://linux.do/t/topic/3438360": "1",
   "https://linux.do/t/topic/3438364": "1",
   "https://linux.do/t/topic/3438408": "1",
+  "https://linux.do/t/topic/3438670": "1",
+  "https://linux.do/t/topic/3438758": "1",
+  "https://linux.do/t/topic/3438775": "1",
+  "https://linux.do/t/topic/3438806": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5142,6 +5146,7 @@
   "linux.do-最新:93d8a26a97fe": "AI额度不知道干嘛",
   "linux.do-最新:940ca70faef3": "Kimi 取消老套餐周额度限制，同步为全体订阅用户重置一周额度",
   "linux.do-最新:94628e16b4ab": "关于Google Pro额度",
+  "linux.do-最新:94a00cad1d4b": "GPT 额度用不完了，有没有有意思的提示词？",
   "linux.do-最新:94d651b074a9": "freeteam跑6.3astra persistent这么快正常吗？",
   "linux.do-最新:950836688c30": "gpt明天重置了，怎么一晚上花完pro20x 88%周额度",
   "linux.do-最新:951dc6945abf": "免费帮佬们消耗GPT额度",
@@ -5503,6 +5508,7 @@
   "linux.do-福利羊毛板块:07e8053a6661": "免费抽一个印度chatgpt plus免费试用，需要自备咖喱节点和银行卡",
   "linux.do-福利羊毛板块:07f46b0a6985": "nubobot免费用云电脑",
   "linux.do-福利羊毛板块:0813d45a257f": "EPIC喜+1 | 假日特卖第11款免费领取《UNBEATABLE》【仅24小时】【截止至12月28日0点】",
+  "linux.do-福利羊毛板块:08ac220d7b07": "送一个 gpt team 10x 降智号",
   "linux.do-福利羊毛板块:08c4715a44f1": "grok新人免费一个月活动（存疑）",
   "linux.do-福利羊毛板块:09754691fc8c": "commandcode go不用了免费分享了要的自取",
   "linux.do-福利羊毛板块:0977cd77c18f": "找到一个AI薅羊毛的站点，每天更新",
@@ -5608,6 +5614,7 @@
   "linux.do-福利羊毛板块:37bd66bb1e64": "OpenOrange 免费送 $20 额度，能调 DeepSeek-V4.1-Flash-1214 最新版（7天有效需排队已领到）",
   "linux.do-福利羊毛板块:38af675e006b": "GPT48Team买一送一那个席位的优惠码，现在还能申请下来吗？2026.12.27问",
   "linux.do-福利羊毛板块:38e48468da0c": "【YesCode】双11团队套餐永久降价，订阅套餐折上加折，PayGo 折扣包限时开售。",
+  "linux.do-福利羊毛板块:38f5637da2a8": "限时免费获取 Epic 游戏 UNBEATABLE[Windows][¥98→0]",
   "linux.do-福利羊毛板块:3988a006ce31": "【富可敌国】Xoras AI聚合站：视频模型统一降价！注册就送＄5额度！Seedance2.5：0.4元/秒！HaapyWan：0.25元/秒！",
   "linux.do-福利羊毛板块:39e3b3df5929": "gpt plus免费试用1218依旧健在，高风险ip操作gpt免费试用",
   "linux.do-福利羊毛板块:39f610c62424": "vercel提供免费deepseek search与fetch",
@@ -5972,6 +5979,7 @@
   "linux.do-福利羊毛板块:dc6209ed1756": "GPT活动免费领Team：Business标准席位首月$0",
   "linux.do-福利羊毛板块:dc7ed49df091": "EPIC喜+1 | 假日特卖第10款免费领取《死亡循环》【仅24小时】【截止至12月27日0点】",
   "linux.do-福利羊毛板块:dd313ee2f675": "Muse的竞争对手？免费用 Claude Opus 5.5",
+  "linux.do-福利羊毛板块:ddad35d18ece": "限时免费获取 Epic 游戏 Together After Dark Win",
   "linux.do-福利羊毛板块:ddf14b766786": "第一次发福利羊毛，周六啦给佬友们准备了点token",
   "linux.do-福利羊毛板块:dea2fe1b042f": "【Moonup 双11】今日充值最高加赠 18.2%｜GPT 0.06 倍率｜抽 11 位各送 $50",
   "linux.do-福利羊毛板块:debd0491dfc4": "ZCodex 3亿token 23：00后可用",

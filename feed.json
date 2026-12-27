@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "GPT Team 10x账号",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "OpenAI"
+   },
+   "d": "12-27 17:55",
+   "link": "https://linux.do/t/topic/3438670",
+   "t": "2026-12-27 10:56:25",
+   "title": "送一个 gpt team 10x 降智号"
+  },
+  {
+   "ai": {
     "amount": "免费部署",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3430360",
    "t": "2026-12-25 13:06:36",
    "title": "zcode的weekend 福利 1亿glm5.4抓紧领"
-  },
-  {
-   "ai": {
-    "amount": "100亿token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 95,
-    "vendor": "腾讯"
-   },
-   "d": "12-25 20:32",
-   "link": "https://linux.do/t/topic/3430239",
-   "t": "2026-12-25 12:38:45",
-   "title": "腾讯活动参赛有机会领100亿token"
   }
  ]
 }
