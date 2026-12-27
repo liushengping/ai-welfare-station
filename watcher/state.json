@@ -245,6 +245,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "连续三天免费验证",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 10,
+    "vendor": "Claude"
+   },
+   "d": "12-28 00:38",
+   "link": "https://linux.do/t/topic/3440185",
+   "t": "2026-12-27 17:16:23",
+   "title": "Claude订阅Kyc、门户验证、连续三天免费帮过验证！随机抽取！"
+  },
+  {
+   "ai": {
     "amount": "VPS",
     "deadline": null,
     "start": "2026-12-28 00:00",
@@ -1068,20 +1082,6 @@
    "link": "https://linux.do/t/topic/3431581",
    "t": "2026-12-25 19:55:16",
    "title": "今天北京时间凌晨5点，Codex将重置额度"
-  },
-  {
-   "ai": {
-    "amount": "免费模型+云主机",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 85,
-    "vendor": "Argonaut"
-   },
-   "d": "12-26 00:48",
-   "link": "https://linux.do/t/topic/3431329",
-   "t": "2026-12-25 17:03:09",
-   "title": "Argonaut 免费 GPT-6.1 Sol、Qwen4 35B Abliterated 等模型，附送一台 1核0.5G 20G 硬盘云主机"
   }
  ],
  "links": {
@@ -2504,6 +2504,8 @@
   "https://linux.do/t/topic/3440055": "1",
   "https://linux.do/t/topic/3440109": "1",
   "https://linux.do/t/topic/3440132": "1",
+  "https://linux.do/t/topic/3440171": "1",
+  "https://linux.do/t/topic/3440185": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -3782,6 +3784,7 @@
   "https://www.ithome.com/1/048/177.htm": "1",
   "https://www.ithome.com/1/048/181.htm": "1",
   "https://www.ithome.com/1/048/226.htm": "1",
+  "https://www.ithome.com/1/048/266.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -4511,6 +4514,7 @@
   "IT之家:b51dccbbded7": "时创意送样 QLC UFS 2.2 嵌入式闪存，容量覆盖 128GB / 256GB / 512GB",
   "IT之家:b56971d57eec": "小米 REDMI K100 手机首销：骁龙 8 至尊版、10000mAh 电池，限时特惠价 2999 元起",
   "IT之家:b56a8f1562df": "2G 网络关停影响老车，蔚来宣布免费 OTA 恢复救援呼叫完整功能",
+  "IT之家:b5efbb077b7f": "Epic 喜加一：《纪念碑谷 3》游戏免费领取",
   "IT之家:b62f8b6e7998": "OpenCode 宣布 DeepSeek V4.1 Flash 免费提供，但仅支持 200K 上下文",
   "IT之家:b65ce3abe370": "10:00~10:15 速抢限时不限量红包：京东红包今日全员再加码",
   "IT之家:b756f0fcb704": "比亚迪发布天神之眼 C 城市领航（视觉版）：即日起开启推送，300 万用户可终身免费使用",
@@ -5035,6 +5039,7 @@
   "linux.do-最新:4283fd33ab64": "薅Hubsopt羊毛,差点反被薅。",
   "linux.do-最新:42a6c832a087": "请教下各位佬反重力额度，我这个号太少了",
   "linux.do-最新:4309c73f10dd": "OpenHands中opus5.6是满智商吗？送100刀",
+  "linux.do-最新:43b6e487dbf0": "OpenAI Pro 100周额度为1370$，正常不？",
   "linux.do-最新:442265a1ddc2": "ChatGPT Web Chat 额度居然还没有被合并",
   "linux.do-最新:44fd65d5d036": "这对吗？GPT五小时额度一直是这样吗？",
   "linux.do-最新:450e171a22a3": "MiniMax今天额度重置+额外赠送了一次重置吗",
@@ -6030,6 +6035,7 @@
   "linux.do-福利羊毛板块:b292a63802b9": "隐藏福利？Claude 送 Holiday Sticker (只要订阅用户都有，包括试用）",
   "linux.do-福利羊毛板块:b31a0e65d2d0": "0$ 白嫖美国 ACC 终身会员",
   "linux.do-福利羊毛板块:b459c3ea1b0a": "chatgpt安装插件获得credit",
+  "linux.do-福利羊毛板块:b486595d5565": "Claude订阅Kyc、门户验证、连续三天免费帮过验证！随机抽取！",
   "linux.do-福利羊毛板块:b5de7ffca769": "14号Free生图GPT （剩余1.5w+额度）",
   "linux.do-福利羊毛板块:b663eeaf7867": "中国移动羊毛",
   "linux.do-福利羊毛板块:b66e20304278": "【富可敌国】工单挂了，我还以为天下无 Bug……继续补偿！每 5 楼抽 1 台 4 核 4G 服务器，回主帖送 30 刀试用！42元可得最高187.5刀+2核4G服务器！最低0.05倍率！",

@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "连续三天免费验证",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 10,
+    "vendor": "Claude"
+   },
+   "d": "12-28 00:38",
+   "link": "https://linux.do/t/topic/3440185",
+   "t": "2026-12-27 17:16:23",
+   "title": "Claude订阅Kyc、门户验证、连续三天免费帮过验证！随机抽取！"
+  },
+  {
+   "ai": {
     "amount": "VPS",
     "deadline": null,
     "start": "2026-12-28 00:00",
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3431581",
    "t": "2026-12-25 19:55:16",
    "title": "今天北京时间凌晨5点，Codex将重置额度"
-  },
-  {
-   "ai": {
-    "amount": "免费模型+云主机",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 85,
-    "vendor": "Argonaut"
-   },
-   "d": "12-26 00:48",
-   "link": "https://linux.do/t/topic/3431329",
-   "t": "2026-12-25 17:03:09",
-   "title": "Argonaut 免费 GPT-6.1 Sol、Qwen4 35B Abliterated 等模型，附送一台 1核0.5G 20G 硬盘云主机"
   }
  ]
 }
