@@ -127,10 +127,40 @@
    "id": "linux.do-福利羊毛板块:74585144c382",
    "link": "https://linux.do/t/topic/3444040",
    "title": "MoMa免费薅2500万Token"
+  },
+  {
+   "_age": 0.007332557349537037,
+   "ai": {
+    "amount": "提示词",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "6.3"
+   },
+   "date": "Mon, 28 Dec 2026 09:35:48 +0000",
+   "date_str": "12-28 17:35",
+   "id": "linux.do-最新:52d5db0f2101",
+   "link": "https://linux.do/t/topic/3444241",
+   "title": "给plus 用户的一个提示词,让 6.3 来审查指定规则, dots来执行, 省点token"
   }
  ],
  "digest_date": "2026-12-28",
  "feed": [
+  {
+   "ai": {
+    "amount": "提示词",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "6.3"
+   },
+   "d": "12-28 17:35",
+   "link": "https://linux.do/t/topic/3444241",
+   "t": "2026-12-28 09:47:54",
+   "title": "给plus 用户的一个提示词,让 6.3 来审查指定规则, dots来执行, 省点token"
+  },
   {
    "ai": {
     "amount": "2500万Token",
@@ -956,20 +986,6 @@
    "link": "https://linux.do/t/topic/3434144",
    "t": "2026-12-26 09:24:36",
    "title": "nubobot免费用云电脑"
-  },
-  {
-   "ai": {
-    "amount": "5个token",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "muse"
-   },
-   "d": "12-26 15:40",
-   "link": "https://linux.do/t/topic/3433743",
-   "t": "2026-12-26 07:56:22",
-   "title": "muse弹人脸了来私，免费送五个帮过服务"
   }
  ],
  "links": {
@@ -2462,6 +2478,8 @@
   "https://linux.do/t/topic/3443963": "1",
   "https://linux.do/t/topic/3444040": "1",
   "https://linux.do/t/topic/3444136": "1",
+  "https://linux.do/t/topic/3444230": "1",
+  "https://linux.do/t/topic/3444241": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5060,6 +5078,7 @@
   "linux.do-最新:51ac00d76340": "Gemini agent 推送情况",
   "linux.do-最新:523d5b8f59d5": "Muse的周免费额度重置呢？",
   "linux.do-最新:524750a3f1d8": "【开源推广】NoteMark：给macOS原生备忘录加上Markdown、AI助手、分栏预览与快捷搜索（免费ProNotes平替）",
+  "linux.do-最新:52d5db0f2101": "给plus 用户的一个提示词,让 6.3 来审查指定规则, dots来执行, 省点token",
   "linux.do-最新:5305cfbf88ae": "Gemini的额度是不是暗削了，以前hydrogen的额度都用不完，现在用hy模型周上限给我花完了",
   "linux.do-最新:532651c52c8b": "终于被“灰度”（全量推送）反重力官方中文了",
   "linux.do-最新:5336bed13eb7": "Gemini 额度重置了",
@@ -6102,6 +6121,7 @@
   "linux.do-福利羊毛板块:caaf379498d5": "【富可敌国 | 抽奖】 Adal AI 试运营，纯血官渠，注册就送 $2，福利抽奖，1 * $200，2 * $100，3 * $20",
   "linux.do-福利羊毛板块:cab9ecf385a1": "NBAPI公益站正式接入LinuxDO登录 新用户送10$(很抗用) 不定时发放兑换码福利(不开放充值！纯福利！)",
   "linux.do-福利羊毛板块:cb7cd5d40e15": "【富可敌国】【TPSRouter】庆祝 6.3astra 上线！「Astra专享」分组仅 0.1x！｜白嫖 6 刀 API 额度｜抽 3 台 4 核 8G 独立 KVM",
+  "linux.do-福利羊毛板块:cbb24f067907": "[6张]美团免费升杯劵18张",
   "linux.do-福利羊毛板块:cc009f3b7243": "【富可敌国】Gemini 4 Argon / Carbon / Hydrogen / Neon 稳定调用，GPT / Claude / Grok 等也能用，支持企业开票，新用户评论送 ¥3",
   "linux.do-福利羊毛板块:cc42b3ce12e9": "Epic 免费游戏《碧海黑帆》豪华版",
   "linux.do-福利羊毛板块:cc662e8eae9d": "【FastAI·双旦年末福利】$5,000 豪华奖池来袭！最高 $100 额度大奖，次次有奖，首次十连再享 8 折！",

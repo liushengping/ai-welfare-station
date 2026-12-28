@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "提示词",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "6.3"
+   },
+   "d": "12-28 17:35",
+   "link": "https://linux.do/t/topic/3444241",
+   "t": "2026-12-28 09:47:54",
+   "title": "给plus 用户的一个提示词,让 6.3 来审查指定规则, dots来执行, 省点token"
+  },
+  {
+   "ai": {
     "amount": "2500万Token",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3434144",
    "t": "2026-12-26 09:24:36",
    "title": "nubobot免费用云电脑"
-  },
-  {
-   "ai": {
-    "amount": "5个token",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "muse"
-   },
-   "d": "12-26 15:40",
-   "link": "https://linux.do/t/topic/3433743",
-   "t": "2026-12-26 07:56:22",
-   "title": "muse弹人脸了来私，免费送五个帮过服务"
   }
  ]
 }
