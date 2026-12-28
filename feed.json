@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "1个月",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "GPT business"
+   },
+   "d": "12-28 21:50",
+   "link": "https://linux.do/t/topic/3445412",
+   "t": "2026-12-28 14:04:28",
+   "title": "GPT business 白嫖一个月的"
+  },
+  {
+   "ai": {
+    "amount": "3.5元",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "OpenLux"
+   },
+   "d": "12-28 21:51",
+   "link": "https://linux.do/t/topic/3445419",
+   "t": "2026-12-28 14:04:28",
+   "title": "【富可敌国】【OpenLux】12/28｜claude-opus-5-6、claude-sonnet-5-6 等上新，留 ID 送 3.5 元"
+  },
+  {
+   "ai": {
     "amount": "5000万 token",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3435191",
    "t": "2026-12-26 13:38:13",
    "title": "送一个Google pro账号"
-  },
-  {
-   "ai": {
-    "amount": "4G/1.25核/15G NVMe",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Altare"
-   },
-   "d": "12-26 20:23",
-   "link": "https://linux.do/t/topic/3434837",
-   "t": "2026-12-26 12:24:59",
-   "title": "佬速！Altare 直接送免费服务器，全程免绑卡Always Free 1台 4G/1.25核/15G NVMe，"
-  },
-  {
-   "ai": {
-    "amount": "10790 credit",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Kiro"
-   },
-   "d": "12-26 20:11",
-   "link": "https://linux.do/t/topic/3434795",
-   "t": "2026-12-26 12:24:59",
-   "title": "Kiro 10790 credit 新用户 0$ 升 PRO 拿，国卡+国址+直连拿下，快去冲！！"
   }
  ]
 }

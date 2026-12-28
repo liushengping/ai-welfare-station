@@ -223,10 +223,70 @@
    "id": "小众软件论坛:268ff96ca6b9",
    "link": "https://meta.appinn.net/t/topic/100326",
    "title": "【开发者自荐】Reklamushkin — 免费在线音频处理工具箱，无需注册，无需上传文件"
+  },
+  {
+   "_age": 0.009031014641203703,
+   "ai": {
+    "amount": "1个月",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "GPT business"
+   },
+   "date": "Mon, 28 Dec 2026 13:50:23 +0000",
+   "date_str": "12-28 21:50",
+   "id": "linux.do-福利羊毛板块:b59e659b6ee7",
+   "link": "https://linux.do/t/topic/3445412",
+   "title": "GPT business 白嫖一个月的"
+  },
+  {
+   "_age": 0.008151384652777777,
+   "ai": {
+    "amount": "3.5元",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "OpenLux"
+   },
+   "date": "Mon, 28 Dec 2026 13:51:39 +0000",
+   "date_str": "12-28 21:51",
+   "id": "linux.do-福利羊毛板块:8a703fbe5154",
+   "link": "https://linux.do/t/topic/3445419",
+   "title": "【富可敌国】【OpenLux】12/28｜claude-opus-5-6、claude-sonnet-5-6 等上新，留 ID 送 3.5 元"
   }
  ],
  "digest_date": "2026-12-28",
  "feed": [
+  {
+   "ai": {
+    "amount": "1个月",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "GPT business"
+   },
+   "d": "12-28 21:50",
+   "link": "https://linux.do/t/topic/3445412",
+   "t": "2026-12-28 14:04:28",
+   "title": "GPT business 白嫖一个月的"
+  },
+  {
+   "ai": {
+    "amount": "3.5元",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "OpenLux"
+   },
+   "d": "12-28 21:51",
+   "link": "https://linux.do/t/topic/3445419",
+   "t": "2026-12-28 14:04:28",
+   "title": "【富可敌国】【OpenLux】12/28｜claude-opus-5-6、claude-sonnet-5-6 等上新，留 ID 送 3.5 元"
+  },
   {
    "ai": {
     "amount": "5000万 token",
@@ -1038,34 +1098,6 @@
    "link": "https://linux.do/t/topic/3435191",
    "t": "2026-12-26 13:38:13",
    "title": "送一个Google pro账号"
-  },
-  {
-   "ai": {
-    "amount": "4G/1.25核/15G NVMe",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Altare"
-   },
-   "d": "12-26 20:23",
-   "link": "https://linux.do/t/topic/3434837",
-   "t": "2026-12-26 12:24:59",
-   "title": "佬速！Altare 直接送免费服务器，全程免绑卡Always Free 1台 4G/1.25核/15G NVMe，"
-  },
-  {
-   "ai": {
-    "amount": "10790 credit",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Kiro"
-   },
-   "d": "12-26 20:11",
-   "link": "https://linux.do/t/topic/3434795",
-   "t": "2026-12-26 12:24:59",
-   "title": "Kiro 10790 credit 新用户 0$ 升 PRO 拿，国卡+国址+直连拿下，快去冲！！"
   }
  ],
  "links": {
@@ -2573,6 +2605,9 @@
   "https://linux.do/t/topic/3445215": "1",
   "https://linux.do/t/topic/3445340": "1",
   "https://linux.do/t/topic/3445384": "1",
+  "https://linux.do/t/topic/3445409": "1",
+  "https://linux.do/t/topic/3445412": "1",
+  "https://linux.do/t/topic/3445419": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5526,6 +5561,7 @@
   "linux.do-最新:c00961abd188": "chatgpt的额度怎么兑换到codex的池子中",
   "linux.do-最新:c0362e0bfb38": "whatsapp 登录无法发送短信求解",
   "linux.do-最新:c09e43eeb98a": "grok 14天免费，如何支付有佬知道么？",
+  "linux.do-最新:c0a0e07d465e": "额度用不完怎么办",
   "linux.do-最新:c0a62d3d29f5": "关于免费pro hydrogen 额度消耗",
   "linux.do-最新:c0e0d44b9d6c": "hy4.1FLASH免费了，开始薅！！！",
   "linux.do-最新:c1249259bdd7": "谷歌承认因为需求过大，在黑五之前结束了黑五活动",
@@ -6087,6 +6123,7 @@
   "linux.do-福利羊毛板块:89b57dd7fc94": "【LV中转】双十一到了，GPT（不降智）0.08，10 元免费额度继续领！",
   "linux.do-福利羊毛板块:89e6e8a0f937": "分享一个自己做的 AI 额度共享站 Kill AI，站长免费模型自带破甲",
   "linux.do-福利羊毛板块:8a33b7ef1c2a": "之前0刀薅的chatgpt team要到期了 不知道以后还有没有类似的羊毛",
+  "linux.do-福利羊毛板块:8a703fbe5154": "【富可敌国】【OpenLux】12/28｜claude-opus-5-6、claude-sonnet-5-6 等上新，留 ID 送 3.5 元",
   "linux.do-福利羊毛板块:8addbdc3ae51": "【富可敌国】【TeamoRouter】Claude Opus 5.6 & Sonnet 5.6 已上线丨纯血无降智，仅售 2.9 折丨 SLA≥99.8%，可用于生产环境丨评论即送 $1 体验金",
   "linux.do-福利羊毛板块:8aec55a50b2b": "【赶快来蹬】大肥鱼1214和glm5.3/超高速200t/s 额度200我起床后会关闭。",
   "linux.do-福利羊毛板块:8afa592fbe8e": "【富可敌国】【OpenLux】11/12｜Kling V4 Flash 等模型上新，留 ID 送 3.5 元",
@@ -6184,6 +6221,7 @@
   "linux.do-福利羊毛板块:b31a0e65d2d0": "0$ 白嫖美国 ACC 终身会员",
   "linux.do-福利羊毛板块:b459c3ea1b0a": "chatgpt安装插件获得credit",
   "linux.do-福利羊毛板块:b486595d5565": "Claude订阅Kyc、门户验证、连续三天免费帮过验证！随机抽取！",
+  "linux.do-福利羊毛板块:b59e659b6ee7": "GPT business 白嫖一个月的",
   "linux.do-福利羊毛板块:b5de7ffca769": "14号Free生图GPT （剩余1.5w+额度）",
   "linux.do-福利羊毛板块:b663eeaf7867": "中国移动羊毛",
   "linux.do-福利羊毛板块:b66e20304278": "【富可敌国】工单挂了，我还以为天下无 Bug……继续补偿！每 5 楼抽 1 台 4 核 4G 服务器，回主帖送 30 刀试用！42元可得最高187.5刀+2核4G服务器！最低0.05倍率！",
