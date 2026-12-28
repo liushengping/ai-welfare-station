@@ -53,6 +53,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "终身版",
+    "deadline": "2026-12-31 23:59",
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "Orion"
+   },
+   "d": "12-28 14:33",
+   "link": "https://linux.do/t/topic/3442865",
+   "t": "2026-12-28 06:36:10",
+   "title": "Orion 本地 AI 终身版免费领，31 号截止"
+  },
+  {
+   "ai": {
     "amount": "50个月卡码",
     "deadline": null,
     "start": null,
@@ -876,20 +890,6 @@
    "link": "https://linux.do/t/topic/3433328",
    "t": "2026-12-26 06:11:45",
    "title": "grok bot 羊毛邀请"
-  },
-  {
-   "ai": {
-    "amount": "14天免费试用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Grok"
-   },
-   "d": "12-26 14:00",
-   "link": "https://linux.do/t/topic/3433292",
-   "t": "2026-12-26 06:11:45",
-   "title": "Grok 免费试用 14 天"
   }
  ],
  "links": {
@@ -2349,6 +2349,9 @@
   "https://linux.do/t/topic/3442629": "1",
   "https://linux.do/t/topic/3442727": "1",
   "https://linux.do/t/topic/3442790": "1",
+  "https://linux.do/t/topic/3442801": "1",
+  "https://linux.do/t/topic/3442849": "1",
+  "https://linux.do/t/topic/3442865": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -4980,6 +4983,7 @@
   "linux.do-最新:60de5b35ff5c": "悲，workbuddy的hy3&4结束免费了",
   "linux.do-最新:60e78c4f9758": "圣诞小网页活动游戏初版可以联机了，还在加内容，各位来玩",
   "linux.do-最新:60ec44fbc57d": "求助，机场节点好多都被谷歌送中了，机场可以自定义配置socket5,怎么办",
+  "linux.do-最新:612daf84db86": "有佬说说推荐买claude pro还是谷歌年费pro捏？A畜搞过活动吗？",
   "linux.do-最新:61aafdd86c42": "手上持有bybit卡想0元低风险白嫖chatgpt高级版的看过来了",
   "linux.do-最新:6225231ab139": "免费试用一年的Google 学生 Pro 稳吗？",
   "linux.do-最新:62b5b682d354": "谷歌免费学生pro与付费pro的额度差距有多大？",
@@ -5484,6 +5488,7 @@
   "linux.do-福利羊毛板块:00feef8d439d": "GPT免费Team 绑卡经验",
   "linux.do-福利羊毛板块:0118dcfde8ce": "送一个Google pro账号",
   "linux.do-福利羊毛板块:01308f520012": "9个Muse 10亿号送给大家了",
+  "linux.do-福利羊毛板块:01c543be2792": "Orion 本地 AI 终身版免费领，31 号截止",
   "linux.do-福利羊毛板块:028b4c9fcb89": "【富可敌国】【流光AI】11/17｜混元 Hy4 Flash 上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:03341bf11f0b": "免费用 Opus5.5（大概）",
   "linux.do-福利羊毛板块:049d92d19037": "武汉茶颜悦色买一送一",
@@ -5522,6 +5527,7 @@
   "linux.do-福利羊毛板块:11a4aa80f3cb": "抓包了下gemini team标准版和高级版的额度和共享信息",
   "linux.do-福利羊毛板块:11a7b9998695": "鸟人站上了1214，额度不多，轻点蹬",
   "linux.do-福利羊毛板块:11b0f27026b6": "首字全绿 不要命了啊？注册送2 评论id送5 进群再送2！",
+  "linux.do-福利羊毛板块:12cadde93cfb": "网易云签到红包活动和黑胶自取",
   "linux.do-福利羊毛板块:12d5a945089d": "EPIC假日特卖第4款免费领取《千年抵抗》【仅24小时】【截止至12月21日0点】",
   "linux.do-福利羊毛板块:12df4568f27f": "【富可敌国】Xoras AI聚合丨注册就送＄5丨GPT6.3：0.16x丨Seedance2.6系列现已上线：0.6元/秒丨HappyWan：0.2元/秒",
   "linux.do-福利羊毛板块:134cafb0776d": "【结束等下次】刚才没加公益推广，重新发布一下，公益免费爽蹬GPT",

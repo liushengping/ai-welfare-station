@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "终身版",
+    "deadline": "2026-12-31 23:59",
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "Orion"
+   },
+   "d": "12-28 14:33",
+   "link": "https://linux.do/t/topic/3442865",
+   "t": "2026-12-28 06:36:10",
+   "title": "Orion 本地 AI 终身版免费领，31 号截止"
+  },
+  {
+   "ai": {
     "amount": "50个月卡码",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3433328",
    "t": "2026-12-26 06:11:45",
    "title": "grok bot 羊毛邀请"
-  },
-  {
-   "ai": {
-    "amount": "14天免费试用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Grok"
-   },
-   "d": "12-26 14:00",
-   "link": "https://linux.do/t/topic/3433292",
-   "t": "2026-12-26 06:11:45",
-   "title": "Grok 免费试用 14 天"
   }
  ]
 }
