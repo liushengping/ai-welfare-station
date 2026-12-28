@@ -2,6 +2,62 @@
  "items": [
   {
    "ai": {
+    "amount": "额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "ChatGPT"
+   },
+   "d": "12-29 07:33",
+   "link": "https://linux.do/t/topic/3446351",
+   "t": "2026-12-28 23:37:25",
+   "title": "chatgpt已重置额度"
+  },
+  {
+   "ai": {
+    "amount": "额度",
+    "deadline": null,
+    "start": "2026-12-29 00:00",
+    "urgent": false,
+    "value": 60,
+    "vendor": "Gemini"
+   },
+   "d": "12-29 06:28",
+   "link": "https://linux.do/t/topic/3446309",
+   "t": "2026-12-28 23:37:25",
+   "title": "12.29 哈基米 gemini 又重置了？？只重置了额度，不重置时间！"
+  },
+  {
+   "ai": {
+    "amount": "账号",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Muse"
+   },
+   "d": "12-29 04:38",
+   "link": "https://linux.do/t/topic/3446266",
+   "t": "2026-12-28 23:37:25",
+   "title": "【已送完】之前手搓的几个muse账号，现在用不到了想送给各位佬，想请教一下各位佬，怎么搞抽奖呀"
+  },
+  {
+   "ai": {
+    "amount": "额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "反重力"
+   },
+   "d": "12-29 05:34",
+   "link": "https://linux.do/t/topic/3446283",
+   "t": "2026-12-28 23:37:25",
+   "title": "反重力重置了 不过额度并没有刷新？"
+  },
+  {
+   "ai": {
     "amount": "免费KYC验证/订阅",
     "deadline": null,
     "start": null,
@@ -783,62 +839,6 @@
    "link": "https://linux.do/t/topic/3437317",
    "t": "2026-12-27 04:25:22",
    "title": "GPT Team额度已重置！"
-  },
-  {
-   "ai": {
-    "amount": "$20 额度",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 20,
-    "vendor": "OpenOrange"
-   },
-   "d": "12-27 11:30",
-   "link": "https://linux.do/t/topic/3437103",
-   "t": "2026-12-27 04:10:44",
-   "title": "OpenOrange 免费送 $20 额度，能调 DeepSeek-V4.1-Flash-1214 最新版（7天有效需排队已领到）"
-  },
-  {
-   "ai": {
-    "amount": "免费API",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "未知"
-   },
-   "d": "12-27 10:03",
-   "link": "https://linux.do/t/topic/3436809",
-   "t": "2026-12-27 04:10:44",
-   "title": "给佬友们分享两个免费API"
-  },
-  {
-   "ai": {
-    "amount": "免费容器",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "未知"
-   },
-   "d": "12-27 09:58",
-   "link": "https://linux.do/t/topic/3436791",
-   "t": "2026-12-27 04:10:44",
-   "title": "免费新加坡容器"
-  },
-  {
-   "ai": {
-    "amount": "5小时额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "OpenAI"
-   },
-   "d": "12-27 04:37",
-   "link": "https://linux.do/t/topic/3436243",
-   "t": "2026-12-26 20:46:52",
-   "title": "ChatGPT Plus 留着无味弃之可惜，5 小时额度到底能干什么？"
   }
  ]
 }

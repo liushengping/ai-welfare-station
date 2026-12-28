@@ -287,10 +287,130 @@
    "id": "linux.do-福利羊毛板块:b528377ee8cf",
    "link": "https://linux.do/t/topic/3446148",
    "title": "德国沃达丰手机号领取2个月Google AI Pro + YouTube Premium"
+  },
+  {
+   "_age": 0.0020650542824074076,
+   "ai": {
+    "amount": "额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "ChatGPT"
+   },
+   "date": "Mon, 28 Dec 2026 23:33:45 +0000",
+   "date_str": "12-29 07:33",
+   "id": "linux.do-最新:bff03fff43ef",
+   "link": "https://linux.do/t/topic/3446351",
+   "title": "chatgpt已重置额度"
+  },
+  {
+   "_age": 0.047111351828703706,
+   "ai": {
+    "amount": "额度",
+    "deadline": null,
+    "start": "2026-12-29 00:00",
+    "urgent": false,
+    "value": 60,
+    "vendor": "Gemini"
+   },
+   "date": "Mon, 28 Dec 2026 22:28:53 +0000",
+   "date_str": "12-29 06:28",
+   "id": "linux.do-最新:d9eec23866dd",
+   "link": "https://linux.do/t/topic/3446309",
+   "title": "12.29 哈基米 gemini 又重置了？？只重置了额度，不重置时间！"
+  },
+  {
+   "_age": 0.12375342502314814,
+   "ai": {
+    "amount": "账号",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Muse"
+   },
+   "date": "Mon, 28 Dec 2026 20:38:31 +0000",
+   "date_str": "12-29 04:38",
+   "id": "linux.do-福利羊毛板块:8e178b1d0694",
+   "link": "https://linux.do/t/topic/3446266",
+   "title": "【已送完】之前手搓的几个muse账号，现在用不到了想送给各位佬，想请教一下各位佬，怎么搞抽奖呀"
+  },
+  {
+   "_age": 0.0847849635300926,
+   "ai": {
+    "amount": "额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "反重力"
+   },
+   "date": "Mon, 28 Dec 2026 21:34:38 +0000",
+   "date_str": "12-29 05:34",
+   "id": "linux.do-最新:843b8057c657",
+   "link": "https://linux.do/t/topic/3446283",
+   "title": "反重力重置了 不过额度并没有刷新？"
   }
  ],
  "digest_date": "2026-12-28",
  "feed": [
+  {
+   "ai": {
+    "amount": "额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "ChatGPT"
+   },
+   "d": "12-29 07:33",
+   "link": "https://linux.do/t/topic/3446351",
+   "t": "2026-12-28 23:37:25",
+   "title": "chatgpt已重置额度"
+  },
+  {
+   "ai": {
+    "amount": "额度",
+    "deadline": null,
+    "start": "2026-12-29 00:00",
+    "urgent": false,
+    "value": 60,
+    "vendor": "Gemini"
+   },
+   "d": "12-29 06:28",
+   "link": "https://linux.do/t/topic/3446309",
+   "t": "2026-12-28 23:37:25",
+   "title": "12.29 哈基米 gemini 又重置了？？只重置了额度，不重置时间！"
+  },
+  {
+   "ai": {
+    "amount": "账号",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Muse"
+   },
+   "d": "12-29 04:38",
+   "link": "https://linux.do/t/topic/3446266",
+   "t": "2026-12-28 23:37:25",
+   "title": "【已送完】之前手搓的几个muse账号，现在用不到了想送给各位佬，想请教一下各位佬，怎么搞抽奖呀"
+  },
+  {
+   "ai": {
+    "amount": "额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "反重力"
+   },
+   "d": "12-29 05:34",
+   "link": "https://linux.do/t/topic/3446283",
+   "t": "2026-12-28 23:37:25",
+   "title": "反重力重置了 不过额度并没有刷新？"
+  },
   {
    "ai": {
     "amount": "免费KYC验证/订阅",
@@ -1074,62 +1194,6 @@
    "link": "https://linux.do/t/topic/3437317",
    "t": "2026-12-27 04:25:22",
    "title": "GPT Team额度已重置！"
-  },
-  {
-   "ai": {
-    "amount": "$20 额度",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 20,
-    "vendor": "OpenOrange"
-   },
-   "d": "12-27 11:30",
-   "link": "https://linux.do/t/topic/3437103",
-   "t": "2026-12-27 04:10:44",
-   "title": "OpenOrange 免费送 $20 额度，能调 DeepSeek-V4.1-Flash-1214 最新版（7天有效需排队已领到）"
-  },
-  {
-   "ai": {
-    "amount": "免费API",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "未知"
-   },
-   "d": "12-27 10:03",
-   "link": "https://linux.do/t/topic/3436809",
-   "t": "2026-12-27 04:10:44",
-   "title": "给佬友们分享两个免费API"
-  },
-  {
-   "ai": {
-    "amount": "免费容器",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "未知"
-   },
-   "d": "12-27 09:58",
-   "link": "https://linux.do/t/topic/3436791",
-   "t": "2026-12-27 04:10:44",
-   "title": "免费新加坡容器"
-  },
-  {
-   "ai": {
-    "amount": "5小时额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "OpenAI"
-   },
-   "d": "12-27 04:37",
-   "link": "https://linux.do/t/topic/3436243",
-   "t": "2026-12-26 20:46:52",
-   "title": "ChatGPT Plus 留着无味弃之可惜，5 小时额度到底能干什么？"
   }
  ],
  "links": {
@@ -2650,6 +2714,13 @@
   "https://linux.do/t/topic/3446077": "1",
   "https://linux.do/t/topic/3446148": "1",
   "https://linux.do/t/topic/3446212": "1",
+  "https://linux.do/t/topic/3446266": "1",
+  "https://linux.do/t/topic/3446273": "1",
+  "https://linux.do/t/topic/3446282": "1",
+  "https://linux.do/t/topic/3446283": "1",
+  "https://linux.do/t/topic/3446300": "1",
+  "https://linux.do/t/topic/3446309": "1",
+  "https://linux.do/t/topic/3446351": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5069,6 +5140,7 @@
   "linux.do-最新:1605c36ac914": "【提肛打卡站】今天圣诞大送 LDC 啦！今天前十打卡最低 9LDC（连续打卡按比例增多最高双倍哦～）",
   "linux.do-最新:161bb9025016": "向日葵当前免费通道繁忙",
   "linux.do-最新:16589b2dce68": "智谱 ZCode 发放圣诞 GLM-5.4 大礼包：每账号 1 亿 Token，先到先得",
+  "linux.do-最新:168123812bb2": "谷歌额度重置了！哈基米你这家伙真好🥹",
   "linux.do-最新:16b1ef101f68": "原来压缩一次是消耗额度的吗，压缩一次要老鼻子命了",
   "linux.do-最新:179c1f4a8cb4": "这就是O/的圣诞礼物嘛？给我送别人礼品卡的权利？？？",
   "linux.do-最新:17e588429d12": "Cursor送的这个云电脑，有任何用嘛",
@@ -5144,6 +5216,7 @@
   "linux.do-最新:2dcb86b36ee5": "各位佬们有 tg 链接吗 签到领 muse token",
   "linux.do-最新:2e415bb34c73": "学校送了DuMate企业版订阅，请教佬们Kimi-K3.2 Flash和MiniMax-M4可用性如何？",
   "linux.do-最新:2e4fc200bc4f": "论ai送福利还得是gpt",
+  "linux.do-最新:2e5a2763ca30": "gemini又重置额度了",
   "linux.do-最新:2e7bad26f6c1": "体感 google 绝对降额度了",
   "linux.do-最新:2eac5d08dff6": "白嫖的azure这个每日花费正常吗",
   "linux.do-最新:2ecc50cad3da": "佬们你们最近哈吉米的额度消耗是不是感觉明显增加了",
@@ -5410,6 +5483,7 @@
   "linux.do-最新:8340a4c5905c": "dot额度光速归零",
   "linux.do-最新:8340c822a136": "合并后的ChatGPT网页端似乎还有无限额度",
   "linux.do-最新:834e3397768a": "华为云没有羊毛了，哪还能搞这么好这么低价的云服务器",
+  "linux.do-最新:843b8057c657": "反重力重置了 不过额度并没有刷新？",
   "linux.do-最新:849703434228": "反重力切换账户后另一个号的项目还在，只是额度变了，这正常吗？",
   "linux.do-最新:84c73773f092": "今天6.3的额度是不是大削了？",
   "linux.do-最新:84c92f92508a": "GPT team5X premium的额度翻倍了么",
@@ -5606,6 +5680,7 @@
   "linux.do-最新:be45eec9afca": "佬友有没有没事蹬两下trae免费额度的? 启动trae的10s内能打开工作区吗?",
   "linux.do-最新:bee74593f3c5": "关于Trial Pro目前无法使用Gemini-4-Hydrogen，反重力员工做出了后续逐步推送的承诺",
   "linux.do-最新:bee8bf43e73e": "pikpak怎么白嫖这25会员，没邮箱了",
+  "linux.do-最新:bff03fff43ef": "chatgpt已重置额度",
   "linux.do-最新:c00961abd188": "chatgpt的额度怎么兑换到codex的池子中",
   "linux.do-最新:c0362e0bfb38": "whatsapp 登录无法发送短信求解",
   "linux.do-最新:c09e43eeb98a": "grok 14天免费，如何支付有佬知道么？",
@@ -5667,6 +5742,7 @@
   "linux.do-最新:d1204ad1b3ae": "阿里魔搭永久免费8核32G使用的问题",
   "linux.do-最新:d132d5810e7b": "【RelayFor】为纪元公益站的佬提供了注册资格，并开放限时解密2rd",
   "linux.do-最新:d1637376ec3c": "悲 疑似agy ip被送中了",
+  "linux.do-最新:d1c3da6cf05c": "已经发生了部分账号反重力额度刷新",
   "linux.do-最新:d20d21756b39": "送自己的圣诞节礼物喵",
   "linux.do-最新:d24fdb4b0c7e": "双倍额度的opus5.6真是蹬爽了、、",
   "linux.do-最新:d27388c96c8a": "Gemini Ultra 的第三方额度是不是刷新了？",
@@ -5696,6 +5772,7 @@
   "linux.do-最新:d86daeb03539": "巧了.刚蹬完俩号.谷歌突然把所有额度全重置了",
   "linux.do-最新:d8cc749f8464": "【求助】URnetwork 免费版是不是无法使用托管代理了？",
   "linux.do-最新:d9d29f67265e": "【开源推广】Ramo（千枝）v0.16：纯 Rust 免费开源 Xmind 替代品，实测打开 .xmind 快 8 倍（0.31s vs 2.56s）",
+  "linux.do-最新:d9eec23866dd": "12.29 哈基米 gemini 又重置了？？只重置了额度，不重置时间！",
   "linux.do-最新:da43cd61d09f": "claude 额度是不是大砍了",
   "linux.do-最新:dae9dfb26174": "谷歌反重力jio额度",
   "linux.do-最新:db005d80c06b": "受够给Agent当搬运工了，2000亿token开源Cyberslots，多agent同台竞技 & claude规划codex执行antigravity审核！躺着就把工作做完了！",
@@ -6189,6 +6266,7 @@
   "linux.do-福利羊毛板块:8ce991f68dff": "ChatGPT 订阅用户均可免费使用 Devin 30 天。",
   "linux.do-福利羊毛板块:8d17afff1584": "【RelayRouter】Seedance 2.6 flash、Kling 4.5 上架，兑换码免费领！留ID领最高价值人民币 50 元额度 | 支持开票对公",
   "linux.do-福利羊毛板块:8db36adb111d": "【富可敌国】中转站VelaMost双十一钜惠！佬友注册即送$2 评论ID再送$5 加群再送$2！充50送50，充100送100！支持对公",
+  "linux.do-福利羊毛板块:8e178b1d0694": "【已送完】之前手搓的几个muse账号，现在用不到了想送给各位佬，想请教一下各位佬，怎么搞抽奖呀",
   "linux.do-福利羊毛板块:8fa9f1639b9d": "咨询：轻量邮件客户端，本地按月单文件存储 + AI 搜索/发送",
   "linux.do-福利羊毛板块:8fb06ea3d79b": "德国 Vodafone 免费领取两个月 Google AI Pro（5TB），可开通即退订，附赠 YouTube Premium 羊毛",
   "linux.do-福利羊毛板块:9053cf8779a0": "OpenHands免费Teams",
