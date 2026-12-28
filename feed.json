@@ -2,6 +2,118 @@
  "items": [
   {
    "ai": {
+    "amount": "5000万 token",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 90,
+    "vendor": "鱼鱼 API 模型市场"
+   },
+   "d": "12-28 18:26",
+   "link": "https://linux.do/t/topic/3444569",
+   "t": "2026-12-28 13:33:48",
+   "title": "鱼鱼 API 模型市场｜万家渠道比价｜新注册领 2000 万 token，回帖再领 3000 万"
+  },
+  {
+   "ai": {
+    "amount": "250credit",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "GPT Plus&Pro"
+   },
+   "d": "12-28 21:00",
+   "link": "https://linux.do/t/topic/3445213",
+   "t": "2026-12-28 13:33:48",
+   "title": "GPT Plus&Pro 白送250credit"
+  },
+  {
+   "ai": {
+    "amount": "16倍羊毛",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 75,
+    "vendor": "kimi"
+   },
+   "d": "12-28 19:14",
+   "link": "https://linux.do/t/topic/3444765",
+   "t": "2026-12-28 13:33:48",
+   "title": "kimi羊毛，付1到账16"
+  },
+  {
+   "ai": {
+    "amount": "免费API",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "英伟达"
+   },
+   "d": "12-28 20:38",
+   "link": "https://linux.do/t/topic/3445129",
+   "t": "2026-12-28 13:33:48",
+   "title": "英伟达免费 API，邮箱注册就能领"
+  },
+  {
+   "ai": {
+    "amount": "1个月免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 65,
+    "vendor": "存储空间"
+   },
+   "d": "12-28 18:18",
+   "link": "https://linux.do/t/topic/3444529",
+   "t": "2026-12-28 13:33:48",
+   "title": "1个月免费、无限制存储空间"
+  },
+  {
+   "ai": {
+    "amount": "1API",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 60,
+    "vendor": "云 Magpie 或 CPA"
+   },
+   "d": "12-28 19:40",
+   "link": "https://linux.do/t/topic/3444891",
+   "t": "2026-12-28 13:33:48",
+   "title": "【1API 工艺站】领取一个自己的 云 Magpie 或 CPA，数量有限先到先得。"
+  },
+  {
+   "ai": {
+    "amount": "14天免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 55,
+    "vendor": "grok"
+   },
+   "d": "12-28 21:00",
+   "link": "https://linux.do/t/topic/3445215",
+   "t": "2026-12-28 13:33:48",
+   "title": "grok 14天免费，如何支付有佬知道么？"
+  },
+  {
+   "ai": {
+    "amount": "免费音频工具箱",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "Reklamushkin"
+   },
+   "d": "12-28 18:24",
+   "link": "https://meta.appinn.net/t/topic/100326",
+   "t": "2026-12-28 13:33:48",
+   "title": "【开发者自荐】Reklamushkin — 免费在线音频处理工具箱，无需注册，无需上传文件"
+  },
+  {
+   "ai": {
     "amount": "提示词",
     "deadline": null,
     "start": null,
@@ -727,118 +839,6 @@
    "link": "https://linux.do/t/topic/3434795",
    "t": "2026-12-26 12:24:59",
    "title": "Kiro 10790 credit 新用户 0$ 升 PRO 拿，国卡+国址+直连拿下，快去冲！！"
-  },
-  {
-   "ai": {
-    "amount": "学生订阅额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "Mistral"
-   },
-   "d": "12-26 20:01",
-   "link": "https://linux.do/t/topic/3434752",
-   "t": "2026-12-26 12:09:58",
-   "title": "闲置的 mistral 学生订阅，还有点额度没用完，放 hub 了，0.15 倍率"
-  },
-  {
-   "ai": {
-    "amount": "2周",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "xAI"
-   },
-   "d": "12-26 19:51",
-   "link": "https://linux.do/t/topic/3434720",
-   "t": "2026-12-26 11:55:16",
-   "title": "赠送2周grok bot，免费领"
-  },
-  {
-   "ai": {
-    "amount": "1个月免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "ChatGPT Business"
-   },
-   "d": "12-26 18:51",
-   "link": "https://linux.do/t/topic/3434530",
-   "t": "2026-12-26 11:12:16",
-   "title": "【亲测开通】ChatGPT Business 首月0美元：1个标准席位免费一个月，附完整步骤和避坑提醒"
-  },
-  {
-   "ai": {
-    "amount": "200个token",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "gpt"
-   },
-   "d": "12-26 19:09",
-   "link": "https://linux.do/t/topic/3434589",
-   "t": "2026-12-26 11:12:16",
-   "title": "gpt free账号 可用来反代生图 一共200个 不够再补"
-  },
-  {
-   "ai": {
-    "amount": "3元",
-    "deadline": "2026-12-26 23:59",
-    "start": "2026-12-26 00:00",
-    "urgent": true,
-    "value": 50,
-    "vendor": "LLMlux"
-   },
-   "d": "12-26 17:55",
-   "link": "https://linux.do/t/topic/3434347",
-   "t": "2026-12-26 11:12:16",
-   "title": "【富可敌国】【LLMlux】12/26｜claude-opus-5-6、claude-sonnet-5-6 等上新，留 ID 送 3 元"
-  },
-  {
-   "ai": {
-    "amount": "14天",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "Grok"
-   },
-   "d": "12-26 17:30",
-   "link": "https://linux.do/t/topic/3434226",
-   "t": "2026-12-26 09:39:41",
-   "title": "Grok新加坡免费14天"
-  },
-  {
-   "ai": {
-    "amount": "2周",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "Grok"
-   },
-   "d": "12-26 17:32",
-   "link": "https://linux.do/t/topic/3434241",
-   "t": "2026-12-26 09:39:41",
-   "title": "grokbot2周免费试用，链接放下面"
-  },
-  {
-   "ai": {
-    "amount": "null",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "nubobot"
-   },
-   "d": "12-26 17:10",
-   "link": "https://linux.do/t/topic/3434144",
-   "t": "2026-12-26 09:24:36",
-   "title": "nubobot免费用云电脑"
   }
  ]
 }
