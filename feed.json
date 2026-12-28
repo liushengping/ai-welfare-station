@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "咕鸽额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "linux.do"
+   },
+   "d": "12-29 07:45",
+   "link": "https://linux.do/t/topic/3446367",
+   "t": "2026-12-28 23:52:23",
+   "title": "哎……一觉醒来，咕鸽额度又满了"
+  },
+  {
+   "ai": {
+    "amount": "咕鸽额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "linux.do"
+   },
+   "d": "12-29 07:39",
+   "link": "https://linux.do/t/topic/3446353",
+   "t": "2026-12-28 23:52:23",
+   "title": "前一秒还在因为觉得自己在做垃圾浪费额度而懊悔。重置之后，只觉得用的还不够多。"
+  },
+  {
+   "ai": {
     "amount": "额度",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3437602",
    "t": "2026-12-27 05:53:00",
    "title": "OpenHands × micro1 免费额度，实测到账 $100"
-  },
-  {
-   "ai": {
-    "amount": "无限token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "gpt"
-   },
-   "d": "12-27 13:48",
-   "link": "https://linux.do/t/topic/3437633",
-   "t": "2026-12-27 05:53:00",
-   "title": "这几天gpt无限token，大家都用6.3astra干了什么"
-  },
-  {
-   "ai": {
-    "amount": "GPT Team额度",
-    "deadline": "2027-01-01 00:00",
-    "start": "2026-12-27 00:00",
-    "urgent": false,
-    "value": 80,
-    "vendor": "OpenAI"
-   },
-   "d": "12-27 12:24",
-   "link": "https://linux.do/t/topic/3437317",
-   "t": "2026-12-27 04:25:22",
-   "title": "GPT Team额度已重置！"
   }
  ]
 }

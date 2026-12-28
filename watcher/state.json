@@ -351,10 +351,70 @@
    "id": "linux.do-最新:843b8057c657",
    "link": "https://linux.do/t/topic/3446283",
    "title": "反重力重置了 不过额度并没有刷新？"
+  },
+  {
+   "_age": 0.004367886145833333,
+   "ai": {
+    "amount": "咕鸽额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "linux.do"
+   },
+   "date": "Mon, 28 Dec 2026 23:45:12 +0000",
+   "date_str": "12-29 07:45",
+   "id": "linux.do-最新:750839f9e45a",
+   "link": "https://linux.do/t/topic/3446367",
+   "title": "哎……一觉醒来，咕鸽额度又满了"
+  },
+  {
+   "_age": 0.00856927525462963,
+   "ai": {
+    "amount": "咕鸽额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "linux.do"
+   },
+   "date": "Mon, 28 Dec 2026 23:39:09 +0000",
+   "date_str": "12-29 07:39",
+   "id": "linux.do-最新:7ebcf6c726fc",
+   "link": "https://linux.do/t/topic/3446353",
+   "title": "前一秒还在因为觉得自己在做垃圾浪费额度而懊悔。重置之后，只觉得用的还不够多。"
   }
  ],
  "digest_date": "2026-12-28",
  "feed": [
+  {
+   "ai": {
+    "amount": "咕鸽额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "linux.do"
+   },
+   "d": "12-29 07:45",
+   "link": "https://linux.do/t/topic/3446367",
+   "t": "2026-12-28 23:52:23",
+   "title": "哎……一觉醒来，咕鸽额度又满了"
+  },
+  {
+   "ai": {
+    "amount": "咕鸽额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "linux.do"
+   },
+   "d": "12-29 07:39",
+   "link": "https://linux.do/t/topic/3446353",
+   "t": "2026-12-28 23:52:23",
+   "title": "前一秒还在因为觉得自己在做垃圾浪费额度而懊悔。重置之后，只觉得用的还不够多。"
+  },
   {
    "ai": {
     "amount": "额度",
@@ -1166,34 +1226,6 @@
    "link": "https://linux.do/t/topic/3437602",
    "t": "2026-12-27 05:53:00",
    "title": "OpenHands × micro1 免费额度，实测到账 $100"
-  },
-  {
-   "ai": {
-    "amount": "无限token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "gpt"
-   },
-   "d": "12-27 13:48",
-   "link": "https://linux.do/t/topic/3437633",
-   "t": "2026-12-27 05:53:00",
-   "title": "这几天gpt无限token，大家都用6.3astra干了什么"
-  },
-  {
-   "ai": {
-    "amount": "GPT Team额度",
-    "deadline": "2027-01-01 00:00",
-    "start": "2026-12-27 00:00",
-    "urgent": false,
-    "value": 80,
-    "vendor": "OpenAI"
-   },
-   "d": "12-27 12:24",
-   "link": "https://linux.do/t/topic/3437317",
-   "t": "2026-12-27 04:25:22",
-   "title": "GPT Team额度已重置！"
   }
  ],
  "links": {
@@ -2721,6 +2753,8 @@
   "https://linux.do/t/topic/3446300": "1",
   "https://linux.do/t/topic/3446309": "1",
   "https://linux.do/t/topic/3446351": "1",
+  "https://linux.do/t/topic/3446353": "1",
+  "https://linux.do/t/topic/3446367": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5432,6 +5466,7 @@
   "linux.do-最新:739f5d4d538a": "深度使用 muse 几天，额度掉的飞快。",
   "linux.do-最新:73f01fdf121b": "Gemini任务模式额度更多？",
   "linux.do-最新:744c48f31f91": "超级大福利，Google 难道没有计费吗",
+  "linux.do-最新:750839f9e45a": "哎……一觉醒来，咕鸽额度又满了",
   "linux.do-最新:7511842ee678": "Openai正在向部分plus和所有team用户推送Dots",
   "linux.do-最新:7580add036b9": "token消耗大比拼，佬们让我见识一下你们谁的消耗总token最多",
   "linux.do-最新:759f50946091": "AGY 额度持续下降，怎么回事？",
@@ -5465,6 +5500,7 @@
   "linux.do-最新:7e12e2f29a61": "grok bot线下活动是真活动还是一种“猎奇”的盛会？",
   "linux.do-最新:7e95718e1dc9": "昨天A/刚送完2倍和重置，今天就被封了，啥情况啊",
   "linux.do-最新:7e9c9e63a765": "Plus白嫖到了，Team没嫖到",
+  "linux.do-最新:7ebcf6c726fc": "前一秒还在因为觉得自己在做垃圾浪费额度而懊悔。重置之后，只觉得用的还不够多。",
   "linux.do-最新:7edac234ea12": "注册了个gemini企业版发现能白嫖",
   "linux.do-最新:7ee4a75a06c3": "tibo 发文了，明天重置 Codex 额度（北京时间周日早上 8 点前）",
   "linux.do-最新:7ef9c5b313de": "gpt6.3a纯代码写一张动图就花费了我11.5M token,太离谱了，这正常吗？",
