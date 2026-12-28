@@ -63,10 +63,100 @@
    "id": "linux.do-最新:cdf90b7f9f37",
    "link": "https://linux.do/t/topic/3442877",
    "title": "20俩席位的Team，13美金的玻利维亚，12个月免费的Team，卖的话有人要吗？"
+  },
+  {
+   "_age": 0.000617629849537037,
+   "ai": {
+    "amount": "Google AI Pro（5TB）2个月",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Vodafone"
+   },
+   "date": "Mon, 28 Dec 2026 08:46:02 +0000",
+   "date_str": "12-28 16:46",
+   "id": "linux.do-福利羊毛板块:8fb06ea3d79b",
+   "link": "https://linux.do/t/topic/3443892",
+   "title": "德国 Vodafone 免费领取两个月 Google AI Pro（5TB），可开通即退订，附赠 YouTube Premium 羊毛"
+  },
+  {
+   "_age": 0.001497259872685185,
+   "ai": {
+    "amount": "5元",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "佬友"
+   },
+   "date": "Mon, 28 Dec 2026 08:44:46 +0000",
+   "date_str": "12-28 16:44",
+   "id": "linux.do-福利羊毛板块:9bda3bd4849a",
+   "link": "https://linux.do/t/topic/3443879",
+   "title": "佬友上架 稳定国模破甲 deepseek-v4.1-flash-abliterated 1倍率 欢迎老板体验 回复主贴送5元"
+  },
+  {
+   "_age": 0.0021005303240740738,
+   "ai": {
+    "amount": "免费ProNotes平替",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "NoteMark"
+   },
+   "date": "Mon, 28 Dec 2026 08:43:54 +0000",
+   "date_str": "12-28 16:43",
+   "id": "linux.do-最新:524750a3f1d8",
+   "link": "https://linux.do/t/topic/3443871",
+   "title": "【开源推广】NoteMark：给macOS原生备忘录加上Markdown、AI助手、分栏预览与快捷搜索（免费ProNotes平替）"
   }
  ],
  "digest_date": "2026-12-28",
  "feed": [
+  {
+   "ai": {
+    "amount": "Google AI Pro（5TB）2个月",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Vodafone"
+   },
+   "d": "12-28 16:46",
+   "link": "https://linux.do/t/topic/3443892",
+   "t": "2026-12-28 08:47:57",
+   "title": "德国 Vodafone 免费领取两个月 Google AI Pro（5TB），可开通即退订，附赠 YouTube Premium 羊毛"
+  },
+  {
+   "ai": {
+    "amount": "5元",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "佬友"
+   },
+   "d": "12-28 16:44",
+   "link": "https://linux.do/t/topic/3443879",
+   "t": "2026-12-28 08:47:57",
+   "title": "佬友上架 稳定国模破甲 deepseek-v4.1-flash-abliterated 1倍率 欢迎老板体验 回复主贴送5元"
+  },
+  {
+   "ai": {
+    "amount": "免费ProNotes平替",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "NoteMark"
+   },
+   "d": "12-28 16:43",
+   "link": "https://linux.do/t/topic/3443871",
+   "t": "2026-12-28 08:47:57",
+   "title": "【开源推广】NoteMark：给macOS原生备忘录加上Markdown、AI助手、分栏预览与快捷搜索（免费ProNotes平替）"
+  },
   {
    "ai": {
     "amount": "1.5倍数",
@@ -864,48 +954,6 @@
    "link": "https://linux.do/t/topic/3433723",
    "t": "2026-12-26 07:41:23",
    "title": "【EasySpeak 2026 年度回顾】年度限定徽章 + 30 分钟 AI 对话 + 元旦 8 期打卡营免费领"
-  },
-  {
-   "ai": {
-    "amount": "Codex额度",
-    "deadline": "2026-12-29 23:59",
-    "start": "2026-12-26 00:00",
-    "urgent": true,
-    "value": 70,
-    "vendor": "OpenAI"
-   },
-   "d": "12-26 15:29",
-   "link": "https://linux.do/t/topic/3433700",
-   "t": "2026-12-26 07:41:23",
-   "title": "圣诞快乐：OpenAI 的 Tibo 称未来几天将每天重置 Codex 额度"
-  },
-  {
-   "ai": {
-    "amount": "0.1x倍",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "富可敌国"
-   },
-   "d": "12-26 15:12",
-   "link": "https://linux.do/t/topic/3433610",
-   "t": "2026-12-26 07:26:14",
-   "title": "【富可敌国】崇澈 Api ｜100+ 模型 · 0.1x倍，L站新用户可领取体验额度【可对公，可开票】"
-  },
-  {
-   "ai": {
-    "amount": "ChatGPT TEAM一个月",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "OpenAI"
-   },
-   "d": "12-26 14:56",
-   "link": "https://linux.do/t/topic/3433525",
-   "t": "2026-12-26 07:11:16",
-   "title": "送一个chatGPT TEAM 一个月"
   }
  ],
  "links": {
@@ -2383,6 +2431,14 @@
   "https://linux.do/t/topic/3443661": "1",
   "https://linux.do/t/topic/3443706": "1",
   "https://linux.do/t/topic/3443761": "1",
+  "https://linux.do/t/topic/3443784": "1",
+  "https://linux.do/t/topic/3443811": "1",
+  "https://linux.do/t/topic/3443843": "1",
+  "https://linux.do/t/topic/3443859": "1",
+  "https://linux.do/t/topic/3443871": "1",
+  "https://linux.do/t/topic/3443879": "1",
+  "https://linux.do/t/topic/3443885": "1",
+  "https://linux.do/t/topic/3443892": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -4979,6 +5035,7 @@
   "linux.do-最新:513881e96f50": "为什么发个免费2周的grok bot也被人举报？",
   "linux.do-最新:51ac00d76340": "Gemini agent 推送情况",
   "linux.do-最新:523d5b8f59d5": "Muse的周免费额度重置呢？",
+  "linux.do-最新:524750a3f1d8": "【开源推广】NoteMark：给macOS原生备忘录加上Markdown、AI助手、分栏预览与快捷搜索（免费ProNotes平替）",
   "linux.do-最新:5305cfbf88ae": "Gemini的额度是不是暗削了，以前hydrogen的额度都用不完，现在用hy模型周上限给我花完了",
   "linux.do-最新:532651c52c8b": "终于被“灰度”（全量推送）反重力官方中文了",
   "linux.do-最新:5336bed13eb7": "Gemini 额度重置了",
@@ -5017,6 +5074,7 @@
   "linux.do-最新:5f11ddac8d42": "gemini的team额度有点离谱了，太恐怖了",
   "linux.do-最新:5f46af444a06": "聊一聊自己对l站羊毛之风的一点感受",
   "linux.do-最新:5f90a3e97b40": "为什么我的Codex有2000多美刀的额度？",
+  "linux.do-最新:5f96156dccb6": "甲骨文免费套餐第四次过了 ABC，学校邮箱 + 学校地址 + 中行星座 Visa，还愿记录",
   "linux.do-最新:5f9c48c67db9": "tps 和 每百万token价格不是衡量模型速度或 价格的好指标",
   "linux.do-最新:60448349b843": "od完反重力team额度后",
   "linux.do-最新:60de5b35ff5c": "悲，workbuddy的hy3&4结束免费了",
@@ -5052,6 +5110,7 @@
   "linux.do-最新:6b1e01b5f085": "还有佬友在用波尔之前的免费机器吗，有没有人遇到重启就收费呢，具体是什么情况呢？",
   "linux.do-最新:6b4916d4ae5a": "甲骨文免费账户抢半个月抢不到实例，升级账户5分钟就抢到了",
   "linux.do-最新:6b9c93cfe713": "deepseek貌似对企业账号推送了网络安全模型申请",
+  "linux.do-最新:6c1079b2ee80": "英伟达羊毛？",
   "linux.do-最新:6cf4f97da6a0": "Claude Code 开启 Code Mode 一周实测：Token、速度、压缩与体感变化整理",
   "linux.do-最新:6db3da98459d": "白嫖一年 第一次用上满血6.3a真的好强啊",
   "linux.do-最新:6dc0f2e3208a": "gpt plus好像把聊天合并额度了",
@@ -5094,6 +5153,7 @@
   "linux.do-最新:7a2c7f70302d": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期",
   "linux.do-最新:7a637fd1457c": "dot额度都用光了",
   "linux.do-最新:7b4608f7492c": "怎么还不重置啊？圣诞节一点表示没有么？额度告急啦～～～",
+  "linux.do-最新:7b59feebfec2": "Token plan 的API，能当普通的API用嘛？",
   "linux.do-最新:7c24d5500bbb": "Antigravity 每次发送消息，很大概率会出现模型不可用，尝试之后就连上了，怎么解决？",
   "linux.do-最新:7c47c6488f5d": "antinuous 注册送一周免费Pro",
   "linux.do-最新:7cb20255e138": "避雷快跑AI（kuai pao AI）：低价引流严重降智、耗完额度零产出，反馈问题还纵容群员辱骂踢人",
@@ -5280,6 +5340,7 @@
   "linux.do-最新:b402283833ac": "【开源推广】Pymss Studio：免费开源、跨平台的本地 AI 音乐分轨与混音工具",
   "linux.do-最新:b46ecf542d77": "GPT圣诞活动 Team 席位买1送1 真的划算吗？",
   "linux.do-最新:b4b767796b39": "GPT合并额度生图是不是出bug了",
+  "linux.do-最新:b4cc797eb06d": "甲骨文免费 ARM 4C24G 抢机记录",
   "linux.do-最新:b53e325d56e8": "谷歌team彻底结束了？有额度但显示达到上限",
   "linux.do-最新:b5711baa72a3": "claude setup-token登录也可以看到限额了",
   "linux.do-最新:b5b29b5141b9": "现在个人用的token订阅, api管理啥的, 是不是magpie最好了",
@@ -5881,10 +5942,12 @@
   "linux.do-福利羊毛板块:8c1c962a7593": "我也分享几个免费订阅链接",
   "linux.do-福利羊毛板块:8c1ed427b3bf": "（十七公益）17号free生图GPT 2w+",
   "linux.do-福利羊毛板块:8c5e7cb4d567": "【富可敌国】【抽奖中！】【TPSRouter】佬友们太热情了，API 额度再抽一轮！｜6.3 Astra 仅 0.1x｜隔壁还有独立 KVM 抽奖！",
+  "linux.do-福利羊毛板块:8cd584c64063": "广电免费领12个月50gb流量",
   "linux.do-福利羊毛板块:8ce991f68dff": "ChatGPT 订阅用户均可免费使用 Devin 30 天。",
   "linux.do-福利羊毛板块:8d17afff1584": "【RelayRouter】Seedance 2.6 flash、Kling 4.5 上架，兑换码免费领！留ID领最高价值人民币 50 元额度 | 支持开票对公",
   "linux.do-福利羊毛板块:8db36adb111d": "【富可敌国】中转站VelaMost双十一钜惠！佬友注册即送$2 评论ID再送$5 加群再送$2！充50送50，充100送100！支持对公",
   "linux.do-福利羊毛板块:8fa9f1639b9d": "咨询：轻量邮件客户端，本地按月单文件存储 + AI 搜索/发送",
+  "linux.do-福利羊毛板块:8fb06ea3d79b": "德国 Vodafone 免费领取两个月 Google AI Pro（5TB），可开通即退订，附赠 YouTube Premium 羊毛",
   "linux.do-福利羊毛板块:9053cf8779a0": "OpenHands免费Teams",
   "linux.do-福利羊毛板块:90b0ddf568fd": "海南的发票抽奖活动又开始了",
   "linux.do-福利羊毛板块:91235903a197": "【富可敌国】【抽奖中！】【TPSRouter】爽蹬一整天！6.3astra 上线 × Astra专享 0.1x｜回帖抽 10 刀 API 额度",
@@ -5915,6 +5978,7 @@
   "linux.do-福利羊毛板块:9a99b2e8f8fb": "送25个谷歌号 两个月前买的",
   "linux.do-福利羊毛板块:9ab9a277376c": "GPT Team的一个月免费5席位的活动还在继续吗？",
   "linux.do-福利羊毛板块:9b4a622ff708": "【已失效】50x ai 注册有 100 美金的羊毛",
+  "linux.do-福利羊毛板块:9bda3bd4849a": "佬友上架 稳定国模破甲 deepseek-v4.1-flash-abliterated 1倍率 欢迎老板体验 回复主贴送5元",
   "linux.do-福利羊毛板块:9c5ab48b3b4e": "杀疯了！满血GPT低至0.06倍率，缓存90%+，ClaudeCode / Codex稳定通道，新人送6刀额度！",
   "linux.do-福利羊毛板块:9c5eb3458ca5": "蚂蚁数科 DTMaaS 免费领 AI Credits，主流模型可用，标准 API 调用",
   "linux.do-福利羊毛板块:9c6f118467f5": "支付宝免费送三日5GB流量，可在78个国家使用",
