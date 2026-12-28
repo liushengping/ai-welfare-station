@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "＄5",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Xoras AI"
+   },
+   "d": "12-28 13:12",
+   "link": "https://linux.do/t/topic/3442420",
+   "t": "2026-12-28 05:22:34",
+   "title": "【富可敌国】Xoras AI聚合丨注册就送＄5丨GPT6.3：0.16x丨Seedance2.6系列现已上线：0.6元/秒丨HappyWan：0.2元/秒"
+  },
+  {
+   "ai": {
     "amount": "GPT-6 Luna、GPT-4o、deepseek-v4.1-flash、gemini-3.5-flash-lite",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://www.ithome.com/1/047/771.htm",
    "t": "2026-12-26 04:15:18",
    "title": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地"
-  },
-  {
-   "ai": {
-    "amount": "1B token",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 8,
-    "vendor": "Spark"
-   },
-   "d": "12-26 12:02",
-   "link": "https://linux.do/t/topic/3432845",
-   "t": "2026-12-26 04:15:18",
-   "title": "【圣诞体验福】Spark-X2.6 1B 体验token分享"
   }
  ]
 }
