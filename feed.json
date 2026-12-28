@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "1.5倍数",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "GPT"
+   },
+   "d": "12-28 14:39",
+   "link": "https://linux.do/t/topic/3442904",
+   "t": "2026-12-28 06:50:32",
+   "title": "才发现GPT1.5倍数限时免费了，速登"
+  },
+  {
+   "ai": {
+    "amount": "12个月免费Team",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "玻利维亚"
+   },
+   "d": "12-28 14:35",
+   "link": "https://linux.do/t/topic/3442877",
+   "t": "2026-12-28 06:50:32",
+   "title": "20俩席位的Team，13美金的玻利维亚，12个月免费的Team，卖的话有人要吗？"
+  },
+  {
+   "ai": {
     "amount": "终身版",
     "deadline": "2026-12-31 23:59",
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3433525",
    "t": "2026-12-26 07:11:16",
    "title": "送一个chatGPT TEAM 一个月"
-  },
-  {
-   "ai": {
-    "amount": "100美刀api额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "linux.do"
-   },
-   "d": "12-26 14:16",
-   "link": "https://linux.do/t/topic/3433362",
-   "t": "2026-12-26 06:27:23",
-   "title": "免费领100美刀api额度，opus5.6和astra6.3可用"
-  },
-  {
-   "ai": {
-    "amount": "羊毛邀请",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Grok"
-   },
-   "d": "12-26 14:10",
-   "link": "https://linux.do/t/topic/3433328",
-   "t": "2026-12-26 06:11:45",
-   "title": "grok bot 羊毛邀请"
   }
  ]
 }

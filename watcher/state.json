@@ -47,10 +47,54 @@
    "id": "linux.do-最新:98c8e4a6cce5",
    "link": "https://linux.do/t/topic/3442790",
    "title": "给 X 重度用户做的归档与出图插件 Infold，刚上架 Chrome 商店（评论里面送 50 个月卡码）"
+  },
+  {
+   "_age": 0.010301226631944445,
+   "ai": {
+    "amount": "12个月免费Team",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "玻利维亚"
+   },
+   "date": "Mon, 28 Dec 2026 06:35:23 +0000",
+   "date_str": "12-28 14:35",
+   "id": "linux.do-最新:cdf90b7f9f37",
+   "link": "https://linux.do/t/topic/3442877",
+   "title": "20俩席位的Team，13美金的玻利维亚，12个月免费的Team，卖的话有人要吗？"
   }
  ],
  "digest_date": "2026-12-28",
  "feed": [
+  {
+   "ai": {
+    "amount": "1.5倍数",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "GPT"
+   },
+   "d": "12-28 14:39",
+   "link": "https://linux.do/t/topic/3442904",
+   "t": "2026-12-28 06:50:32",
+   "title": "才发现GPT1.5倍数限时免费了，速登"
+  },
+  {
+   "ai": {
+    "amount": "12个月免费Team",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "玻利维亚"
+   },
+   "d": "12-28 14:35",
+   "link": "https://linux.do/t/topic/3442877",
+   "t": "2026-12-28 06:50:32",
+   "title": "20俩席位的Team，13美金的玻利维亚，12个月免费的Team，卖的话有人要吗？"
+  },
   {
    "ai": {
     "amount": "终身版",
@@ -862,34 +906,6 @@
    "link": "https://linux.do/t/topic/3433525",
    "t": "2026-12-26 07:11:16",
    "title": "送一个chatGPT TEAM 一个月"
-  },
-  {
-   "ai": {
-    "amount": "100美刀api额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "linux.do"
-   },
-   "d": "12-26 14:16",
-   "link": "https://linux.do/t/topic/3433362",
-   "t": "2026-12-26 06:27:23",
-   "title": "免费领100美刀api额度，opus5.6和astra6.3可用"
-  },
-  {
-   "ai": {
-    "amount": "羊毛邀请",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Grok"
-   },
-   "d": "12-26 14:10",
-   "link": "https://linux.do/t/topic/3433328",
-   "t": "2026-12-26 06:11:45",
-   "title": "grok bot 羊毛邀请"
   }
  ],
  "links": {
@@ -2352,6 +2368,8 @@
   "https://linux.do/t/topic/3442801": "1",
   "https://linux.do/t/topic/3442849": "1",
   "https://linux.do/t/topic/3442865": "1",
+  "https://linux.do/t/topic/3442877": "1",
+  "https://linux.do/t/topic/3442904": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -4751,6 +4769,7 @@
   "linux.do-最新:146c9da0b1bc": "Gemini Pro反重力的额度一周大约为120刀，但消耗飞快，检出20号开始有长上下文频繁掉缓存的问题，有佬友遇见过类似情况吗？",
   "linux.do-最新:148b44cd1a83": "ollma 59刀额度 15刀",
   "linux.do-最新:14f043e4c737": "我部署了magpie 有哪些稳定薅羊毛的渠道吗",
+  "linux.do-最新:150a6feb6319": "才发现GPT1.5倍数限时免费了，速登",
   "linux.do-最新:155870625fcc": "佬 ，白嫖 Google Ultra 1个月 需要用什么卡呢？",
   "linux.do-最新:159e287ae640": "佬们有没有感觉gemini反重力额度变多了",
   "linux.do-最新:15bafa9132bc": "创新的软件许可：禁止Claude使用免费获取代码",
@@ -5321,6 +5340,7 @@
   "linux.do-最新:cd3cda3c83e0": "deepseek-flash在dsh和codex里面哪个更省token？",
   "linux.do-最新:cddcf2cc652c": "各位佬们，有什么工具可以监视Claude，Gemini,chatgpt 的剩余额度",
   "linux.do-最新:cdef7d69ae98": "夜，越熬越晚，TOKEN是毒啊",
+  "linux.do-最新:cdf90b7f9f37": "20俩席位的Team，13美金的玻利维亚，12个月免费的Team，卖的话有人要吗？",
   "linux.do-最新:ce4f87b720e9": "Opus5.6 +Sonnet5.6 上线 A÷送双倍额度+重置【附常用清理提示词】",
   "linux.do-最新:ce5202b6d52b": "做了个免费AI模型雷达：每天自动扫 OpenRouter + OpenCode，哪些免费、哪些刚下架、哪些真的能调",
   "linux.do-最新:cecaa0b9dbbd": "codex有没有什么省额度的妙招？",
