@@ -31,10 +31,40 @@
    "id": "linux.do-最新:85bd73764923",
    "link": "https://linux.do/t/topic/3442515",
    "title": "muse 生视频额度，不同账号还不一样吗？"
+  },
+  {
+   "_age": 0.0008304674537037036,
+   "ai": {
+    "amount": "50个月卡码",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Infold"
+   },
+   "date": "Mon, 28 Dec 2026 06:18:58 +0000",
+   "date_str": "12-28 14:18",
+   "id": "linux.do-最新:98c8e4a6cce5",
+   "link": "https://linux.do/t/topic/3442790",
+   "title": "给 X 重度用户做的归档与出图插件 Infold，刚上架 Chrome 商店（评论里面送 50 个月卡码）"
   }
  ],
  "digest_date": "2026-12-28",
  "feed": [
+  {
+   "ai": {
+    "amount": "50个月卡码",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Infold"
+   },
+   "d": "12-28 14:18",
+   "link": "https://linux.do/t/topic/3442790",
+   "t": "2026-12-28 06:21:04",
+   "title": "给 X 重度用户做的归档与出图插件 Infold，刚上架 Chrome 商店（评论里面送 50 个月卡码）"
+  },
   {
    "ai": {
     "amount": "视频额度",
@@ -860,20 +890,6 @@
    "link": "https://linux.do/t/topic/3433292",
    "t": "2026-12-26 06:11:45",
    "title": "Grok 免费试用 14 天"
-  },
-  {
-   "ai": {
-    "amount": "学生Pro",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "哈基米"
-   },
-   "d": "12-26 13:14",
-   "link": "https://linux.do/t/topic/3433109",
-   "t": "2026-12-26 05:27:40",
-   "title": "佬啊，我还能白嫖哈基米的学生Pro吗？"
   }
  ],
  "links": {
@@ -2331,6 +2347,8 @@
   "https://linux.do/t/topic/3442452": "1",
   "https://linux.do/t/topic/3442515": "1",
   "https://linux.do/t/topic/3442629": "1",
+  "https://linux.do/t/topic/3442727": "1",
+  "https://linux.do/t/topic/3442790": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5126,6 +5144,7 @@
   "linux.do-最新:9711924e6c0f": "Command Code，Go套餐额度 ds用量统计（今天到期）",
   "linux.do-最新:971d9cab0ccb": "credit登录提示服务器错误，为哈啊",
   "linux.do-最新:978e6fd802fc": "急，很急，免费 GPT Pro 就差一步",
+  "linux.do-最新:98c8e4a6cce5": "给 X 重度用户做的归档与出图插件 Infold，刚上架 Chrome 商店（评论里面送 50 个月卡码）",
   "linux.do-最新:98e1b602261d": "Claude 合作超半年送两次fable重置",
   "linux.do-最新:98ead4f7b4b2": "GPT 免费账号的修图效果也还行",
   "linux.do-最新:9976191d3180": "gemini team额度查询",
@@ -5741,6 +5760,7 @@
   "linux.do-福利羊毛板块:75f878905a64": "【富可敌国】PQH｜CCMAX 0注入现签 1.75x，可蒸馏、可溯源、能给管理｜Gemini 4 Hydrogen、Neon 上新｜新用户留 ID 送 $3",
   "linux.do-福利羊毛板块:762928512c48": "2G 内存免费容器 Uppcoder，不绑卡，常驻不休眠",
   "linux.do-福利羊毛板块:77bbbc53c25a": "支付宝AI福利社领各种AI积分和会员了",
+  "linux.do-福利羊毛板块:77ef1e9220f5": "美团会员送您饮品升杯劵 * 18 ,互相领取",
   "linux.do-福利羊毛板块:7844b65de825": "【富可敌国】【LLMlux】12/14｜GPT-6.3 Astra、MAGI-2 上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:7868924c5513": "【Vomni】分享免费抠图，无水印不限次｜上新Claude Fable 5.2、Gemini 4 Carbon｜留 ID 送人民币3.5元额度",
   "linux.do-福利羊毛板块:78a7fec258e5": "zcode周末撒福利了",
