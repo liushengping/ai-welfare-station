@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "GPT-6 Luna、GPT-4o、deepseek-v4.1-flash、gemini-3.5-flash-lite",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 50,
+    "vendor": "RelayRouter"
+   },
+   "d": "12-28 12:49",
+   "link": "https://linux.do/t/topic/3442295",
+   "t": "2026-12-28 04:53:28",
+   "title": "【RelayRouter】福利来袭 | 限时免费用 GPT-6 Luna、GPT-4o、deepseek-v4.1-flash、gemini-3.5-flash-lite！Agent 客户端装上直接用，兑换码白送，留ID送最高价值人民币 50 元"
+  },
+  {
+   "ai": {
     "amount": "5+10额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3432845",
    "t": "2026-12-26 04:15:18",
    "title": "【圣诞体验福】Spark-X2.6 1B 体验token分享"
-  },
-  {
-   "ai": {
-    "amount": "免费额度",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 7,
-    "vendor": "ChatGPT Business"
-   },
-   "d": "12-26 10:45",
-   "link": "https://linux.do/t/topic/3432529",
-   "t": "2026-12-26 04:15:18",
-   "title": "免费一个月ChatGPT Business"
   }
  ]
 }

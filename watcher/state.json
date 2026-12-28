@@ -4,6 +4,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "GPT-6 Luna、GPT-4o、deepseek-v4.1-flash、gemini-3.5-flash-lite",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 50,
+    "vendor": "RelayRouter"
+   },
+   "d": "12-28 12:49",
+   "link": "https://linux.do/t/topic/3442295",
+   "t": "2026-12-28 04:53:28",
+   "title": "【RelayRouter】福利来袭 | 限时免费用 GPT-6 Luna、GPT-4o、deepseek-v4.1-flash、gemini-3.5-flash-lite！Agent 客户端装上直接用，兑换码白送，留ID送最高价值人民币 50 元"
+  },
+  {
+   "ai": {
     "amount": "5+10额度",
     "deadline": null,
     "start": null,
@@ -827,20 +841,6 @@
    "link": "https://linux.do/t/topic/3432845",
    "t": "2026-12-26 04:15:18",
    "title": "【圣诞体验福】Spark-X2.6 1B 体验token分享"
-  },
-  {
-   "ai": {
-    "amount": "免费额度",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 7,
-    "vendor": "ChatGPT Business"
-   },
-   "d": "12-26 10:45",
-   "link": "https://linux.do/t/topic/3432529",
-   "t": "2026-12-26 04:15:18",
-   "title": "免费一个月ChatGPT Business"
   }
  ],
  "links": {
@@ -2288,6 +2288,11 @@
   "https://linux.do/t/topic/3442116": "1",
   "https://linux.do/t/topic/3442134": "1",
   "https://linux.do/t/topic/3442198": "1",
+  "https://linux.do/t/topic/3442261": "1",
+  "https://linux.do/t/topic/3442265": "1",
+  "https://linux.do/t/topic/3442277": "1",
+  "https://linux.do/t/topic/3442285": "1",
+  "https://linux.do/t/topic/3442295": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5444,6 +5449,7 @@
   "linux.do-福利羊毛板块:0a41761bc04d": "#【富可敌国 | orcai中转站】 重磅回归｜CCKiro & GPT 全线 0.5 倍率｜进群即送 $7",
   "linux.do-福利羊毛板块:0b2d18cd381f": "【富可敌国】Claude 认证号池正式入驻飓星API，假一赔十！请各位佬免费验货，留ID送5刀鸡蛋，新用户进群再领5刀！",
   "linux.do-福利羊毛板块:0cdd0d4678e5": "支付宝财富黑卡福利",
+  "linux.do-福利羊毛板块:0d94f1f5622e": "【RelayRouter】福利来袭 | 限时免费用 GPT-6 Luna、GPT-4o、deepseek-v4.1-flash、gemini-3.5-flash-lite！Agent 客户端装上直接用，兑换码白送，留ID送最高价值人民币 50 元",
   "linux.do-福利羊毛板块:0e8588e17101": "AI福利，GPT  6.3，速来使用",
   "linux.do-福利羊毛板块:0e9177c81249": "【福利】送五个500M动态IP测试，先到先得",
   "linux.do-福利羊毛板块:0ebf92a65770": "NBAPI公益站 注册送10$ 不定时发兑换码 上一个贴子被抬走了 再发一个",
@@ -5676,6 +5682,7 @@
   "linux.do-福利羊毛板块:6d4d4addfef0": "免费deepseek 邮箱随便注册每天1亿额度",
   "linux.do-福利羊毛板块:6d9194fa10f1": "【快跑AI】 Qwen Audio 系列多款音频模型 72 折 已上线 注册送10$",
   "linux.do-福利羊毛板块:6f622b635276": "【已无】某付费站前两天送的10.88亿dsh，还一个小时过期了",
+  "linux.do-福利羊毛板块:6fda3c933ad2": "【富可敌国】嘀嘀嘀 AI ｜Gemini Helium 和 Gemini 4 支持稳定大量调用，评论送 ¥3",
   "linux.do-福利羊毛板块:70172dfd0ad8": "【富可敌国】回帖送 1,000 万 Token（晒实测图再送 5,000 万）：国产大厂直供 128K+ 实测前缀保留 99.98%，防吞缓存",
   "linux.do-福利羊毛板块:70d1dd57da55": "【快跑 AI】Claude 5.6 系列模型 上线啦！！！注册送10$",
   "linux.do-福利羊毛板块:7120260fb7be": "免费的grok bot",
@@ -5909,6 +5916,7 @@
   "linux.do-福利羊毛板块:d75ff3f0d740": "【富可敌国 】ChongChe Api ｜ DS,CC,GPT 0.1x起 L站用户注册留言送5$ 每天前100多2$ 【可对公，可开票】",
   "linux.do-福利羊毛板块:d7b7f57e1bca": "【富可敌国】万川 API 回归 L 站｜新老用户回帖进群领 5 刀｜充值 9 折至元旦｜GPT 福利版 ×0.08、国模特惠版 ×0.1、Claude Kiro ×0.4、Claude CC Max 正价版 ×1.3｜可对公、可开票",
   "linux.do-福利羊毛板块:d7dc9b11623f": "【富可敌国】GPT 承压期间的备用方案 | ZeroCat 国模限时直降 0.15x 起 | 评论国模免费用",
+  "linux.do-福利羊毛板块:d8a7e0445530": "【富可敌国】SoleAPI｜Wan3.0-Video / Wan3.0-Video-Prime 无限制视频模型上线：1080P 低至 0.816 Credits/秒，最高省 32% | 新人注册送 $5，回帖加群再送 $5",
   "linux.do-福利羊毛板块:d8aad624dfa1": "腾讯突然上线智囊团，认证就送100块！",
   "linux.do-福利羊毛板块:d8e5ab69f36e": "【羊毛】ChatGPT Business 用户有机会领取 $50 Codex 额度！",
   "linux.do-福利羊毛板块:d915a73b3f4b": "【10:30 抢】继续送 gpt-astra",
@@ -5930,6 +5938,7 @@
   "linux.do-福利羊毛板块:ddf14b766786": "第一次发福利羊毛，周六啦给佬友们准备了点token",
   "linux.do-福利羊毛板块:dea2fe1b042f": "【Moonup 双11】今日充值最高加赠 18.2%｜GPT 0.06 倍率｜抽 11 位各送 $50",
   "linux.do-福利羊毛板块:debd0491dfc4": "ZCodex 3亿token 23：00后可用",
+  "linux.do-福利羊毛板块:dec5eeb76b5c": "【富可敌国】ZeroCat 2026 年度报告正式上线 | 晒报告留 ID 前百名送 ¥5，后续每 10 楼抽 ¥10 | 元旦充值最高 95 折",
   "linux.do-福利羊毛板块:dec6840c819b": "送个闲置机场订阅",
   "linux.do-福利羊毛板块:deff6910db06": "【圣诞节福利，100个注册码】Magius生图公益站注册码——领奖",
   "linux.do-福利羊毛板块:dfdca9e369df": "【富可敌国 】CUN.AI 算力补贴上线！每人每周最高 $18 补贴，让 Coding 多一份底气！L站账号注册就送3.8刀！",
@@ -6015,6 +6024,7 @@
   "linux.do-福利羊毛板块:fe31c0bef072": "6Luna免费Key",
   "linux.do-福利羊毛板块:fe8d10b33bd4": "十七公益生图提醒+24号福利即将开始",
   "linux.do-福利羊毛板块:fef2d210f591": "100G 🍇羊毛",
+  "linux.do-福利羊毛板块:ff3e1af98b7e": "【富可敌国】SAIL API｜L站登录送$3，评论再送$3｜GPT / Codex 0.05× 起，分组状态和测智可查",
   "linux.do-福利羊毛板块:ff4295f52b22": "ChatGPT Pro 用户别忘了领 API 额度，每月最高 $500，无需绑卡！！！",
   "linux.do-福利羊毛板块:ff719100e47a": "已薅8个，NortonWest理论永久免费.com域名+us虚拟号+域名邮箱",
   "小众软件论坛:00228931c529": "因为陈述了123取消免费用户下载权限这件事，我们的B站视频被 123 投诉删掉了。",
