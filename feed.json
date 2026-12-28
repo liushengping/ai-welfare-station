@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "2个月Google AI Pro",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Google"
+   },
+   "d": "12-29 01:55",
+   "link": "https://linux.do/t/topic/3446148",
+   "t": "2026-12-28 17:57:21",
+   "title": "德国沃达丰手机号领取2个月Google AI Pro + YouTube Premium"
+  },
+  {
+   "ai": {
     "amount": "《异形：隔离》",
     "deadline": "2026-12-30 00:00",
     "start": "2026-12-29 00:00",
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3436121",
    "t": "2026-12-26 18:23:42",
    "title": "astra6.3免费key，开发者计划"
-  },
-  {
-   "ai": {
-    "amount": "10刀",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 95,
-    "vendor": "OpenAI"
-   },
-   "d": "12-27 02:21",
-   "link": "https://linux.do/t/topic/3436120",
-   "t": "2026-12-26 18:23:42",
-   "title": "10刀openai官方api额度"
   }
  ]
 }

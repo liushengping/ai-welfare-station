@@ -271,10 +271,40 @@
    "id": "linux.do-最新:4e8ac72a547d",
    "link": "https://linux.do/t/topic/3445868",
    "title": "10x，Pro100额度"
+  },
+  {
+   "_age": 0.0009373518634259259,
+   "ai": {
+    "amount": "2个月Google AI Pro",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Google"
+   },
+   "date": "Mon, 28 Dec 2026 17:55:36 +0000",
+   "date_str": "12-29 01:55",
+   "id": "linux.do-福利羊毛板块:b528377ee8cf",
+   "link": "https://linux.do/t/topic/3446148",
+   "title": "德国沃达丰手机号领取2个月Google AI Pro + YouTube Premium"
   }
  ],
  "digest_date": "2026-12-28",
  "feed": [
+  {
+   "ai": {
+    "amount": "2个月Google AI Pro",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Google"
+   },
+   "d": "12-29 01:55",
+   "link": "https://linux.do/t/topic/3446148",
+   "t": "2026-12-28 17:57:21",
+   "title": "德国沃达丰手机号领取2个月Google AI Pro + YouTube Premium"
+  },
   {
    "ai": {
     "amount": "《异形：隔离》",
@@ -1100,20 +1130,6 @@
    "link": "https://linux.do/t/topic/3436121",
    "t": "2026-12-26 18:23:42",
    "title": "astra6.3免费key，开发者计划"
-  },
-  {
-   "ai": {
-    "amount": "10刀",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 95,
-    "vendor": "OpenAI"
-   },
-   "d": "12-27 02:21",
-   "link": "https://linux.do/t/topic/3436120",
-   "t": "2026-12-26 18:23:42",
-   "title": "10刀openai官方api额度"
   }
  ],
  "links": {
@@ -2632,6 +2648,7 @@
   "https://linux.do/t/topic/3445938": "1",
   "https://linux.do/t/topic/3445972": "1",
   "https://linux.do/t/topic/3446077": "1",
+  "https://linux.do/t/topic/3446148": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -6253,6 +6270,7 @@
   "linux.do-福利羊毛板块:b31a0e65d2d0": "0$ 白嫖美国 ACC 终身会员",
   "linux.do-福利羊毛板块:b459c3ea1b0a": "chatgpt安装插件获得credit",
   "linux.do-福利羊毛板块:b486595d5565": "Claude订阅Kyc、门户验证、连续三天免费帮过验证！随机抽取！",
+  "linux.do-福利羊毛板块:b528377ee8cf": "德国沃达丰手机号领取2个月Google AI Pro + YouTube Premium",
   "linux.do-福利羊毛板块:b59e659b6ee7": "GPT business 白嫖一个月的",
   "linux.do-福利羊毛板块:b5de7ffca769": "14号Free生图GPT （剩余1.5w+额度）",
   "linux.do-福利羊毛板块:b663eeaf7867": "中国移动羊毛",
