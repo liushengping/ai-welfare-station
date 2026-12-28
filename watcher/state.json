@@ -111,10 +111,40 @@
    "id": "linux.do-最新:524750a3f1d8",
    "link": "https://linux.do/t/topic/3443871",
    "title": "【开源推广】NoteMark：给macOS原生备忘录加上Markdown、AI助手、分栏预览与快捷搜索（免费ProNotes平替）"
+  },
+  {
+   "_age": 0.007624122916666666,
+   "ai": {
+    "amount": "2500万Token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "MoMa"
+   },
+   "date": "Mon, 28 Dec 2026 09:06:09 +0000",
+   "date_str": "12-28 17:06",
+   "id": "linux.do-福利羊毛板块:74585144c382",
+   "link": "https://linux.do/t/topic/3444040",
+   "title": "MoMa免费薅2500万Token"
   }
  ],
  "digest_date": "2026-12-28",
  "feed": [
+  {
+   "ai": {
+    "amount": "2500万Token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "MoMa"
+   },
+   "d": "12-28 17:06",
+   "link": "https://linux.do/t/topic/3444040",
+   "t": "2026-12-28 09:17:33",
+   "title": "MoMa免费薅2500万Token"
+  },
   {
    "ai": {
     "amount": "Google AI Pro（5TB）2个月",
@@ -940,20 +970,6 @@
    "link": "https://linux.do/t/topic/3433743",
    "t": "2026-12-26 07:56:22",
    "title": "muse弹人脸了来私，免费送五个帮过服务"
-  },
-  {
-   "ai": {
-    "amount": "30分钟AI对话",
-    "deadline": "2027-01-01 23:59",
-    "start": "2026-12-25 00:00",
-    "urgent": true,
-    "value": 80,
-    "vendor": "EasySpeak"
-   },
-   "d": "12-26 15:35",
-   "link": "https://linux.do/t/topic/3433723",
-   "t": "2026-12-26 07:41:23",
-   "title": "【EasySpeak 2026 年度回顾】年度限定徽章 + 30 分钟 AI 对话 + 元旦 8 期打卡营免费领"
   }
  ],
  "links": {
@@ -2444,6 +2460,7 @@
   "https://linux.do/t/topic/3443931": "1",
   "https://linux.do/t/topic/3443937": "1",
   "https://linux.do/t/topic/3443963": "1",
+  "https://linux.do/t/topic/3444040": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5877,6 +5894,7 @@
   "linux.do-福利羊毛板块:73bbaff6771a": "美团会员送您饮品升杯券",
   "linux.do-福利羊毛板块:73bf8ea26e71": "赠送2周grok bot，免费领",
   "linux.do-福利羊毛板块:73d21fb8d63c": "【已无】送个腾讯视频体验 vip",
+  "linux.do-福利羊毛板块:74585144c382": "MoMa免费薅2500万Token",
   "linux.do-福利羊毛板块:74ce61143893": "支付宝羊毛18元消费红包，已亲测，已消费，需要的自行薅",
   "linux.do-福利羊毛板块:751c8ed17cc8": "Northwest 免费域名注册攻略（实测版）",
   "linux.do-福利羊毛板块:75291aaa239f": "君の星辰 双十一特价活动，gpt特惠降至0.05兑换一刀，持续到12日中午",

@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "2500万Token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "MoMa"
+   },
+   "d": "12-28 17:06",
+   "link": "https://linux.do/t/topic/3444040",
+   "t": "2026-12-28 09:17:33",
+   "title": "MoMa免费薅2500万Token"
+  },
+  {
+   "ai": {
     "amount": "Google AI Pro（5TB）2个月",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3433743",
    "t": "2026-12-26 07:56:22",
    "title": "muse弹人脸了来私，免费送五个帮过服务"
-  },
-  {
-   "ai": {
-    "amount": "30分钟AI对话",
-    "deadline": "2027-01-01 23:59",
-    "start": "2026-12-25 00:00",
-    "urgent": true,
-    "value": 80,
-    "vendor": "EasySpeak"
-   },
-   "d": "12-26 15:35",
-   "link": "https://linux.do/t/topic/3433723",
-   "t": "2026-12-26 07:41:23",
-   "title": "【EasySpeak 2026 年度回顾】年度限定徽章 + 30 分钟 AI 对话 + 元旦 8 期打卡营免费领"
   }
  ]
 }
