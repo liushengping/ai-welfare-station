@@ -293,6 +293,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "免费KYC验证/订阅",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 60,
+    "vendor": "Claude"
+   },
+   "d": "12-29 02:46",
+   "link": "https://linux.do/t/topic/3446212",
+   "t": "2026-12-28 18:54:29",
+   "title": "【Claude Kyc 验证】继续给佬友上福利、免费验证Kcy、订阅Kyc、门户验证、继续免费Kyc，随机抽取！"
+  },
+  {
+   "ai": {
     "amount": "2个月Google AI Pro",
     "deadline": null,
     "start": null,
@@ -1116,20 +1130,6 @@
    "link": "https://linux.do/t/topic/3436243",
    "t": "2026-12-26 20:46:52",
    "title": "ChatGPT Plus 留着无味弃之可惜，5 小时额度到底能干什么？"
-  },
-  {
-   "ai": {
-    "amount": "免费key",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 95,
-    "vendor": "Astra"
-   },
-   "d": "12-27 02:21",
-   "link": "https://linux.do/t/topic/3436121",
-   "t": "2026-12-26 18:23:42",
-   "title": "astra6.3免费key，开发者计划"
   }
  ],
  "links": {
@@ -2649,6 +2649,7 @@
   "https://linux.do/t/topic/3445972": "1",
   "https://linux.do/t/topic/3446077": "1",
   "https://linux.do/t/topic/3446148": "1",
+  "https://linux.do/t/topic/3446212": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -6017,6 +6018,7 @@
   "linux.do-福利羊毛板块:4dabe92b014a": "Kiro圣诞福利",
   "linux.do-福利羊毛板块:4de09c8ac145": "送100个谷歌账号",
   "linux.do-福利羊毛板块:4de7157305a7": "国区 App Store 充值优惠又来了，赠送 10%，约 91 折。",
+  "linux.do-福利羊毛板块:4e3246a63c8b": "【Claude Kyc 验证】继续给佬友上福利、免费验证Kcy、订阅Kyc、门户验证、继续免费Kyc，随机抽取！",
   "linux.do-福利羊毛板块:4e469fc36820": "美团免费升杯劵18张",
   "linux.do-福利羊毛板块:4ed774462473": "GPT Business 白嫖一个月",
   "linux.do-福利羊毛板块:4ed923a1b164": "豆包除了教师还有医护活动",

@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费KYC验证/订阅",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 60,
+    "vendor": "Claude"
+   },
+   "d": "12-29 02:46",
+   "link": "https://linux.do/t/topic/3446212",
+   "t": "2026-12-28 18:54:29",
+   "title": "【Claude Kyc 验证】继续给佬友上福利、免费验证Kcy、订阅Kyc、门户验证、继续免费Kyc，随机抽取！"
+  },
+  {
+   "ai": {
     "amount": "2个月Google AI Pro",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3436243",
    "t": "2026-12-26 20:46:52",
    "title": "ChatGPT Plus 留着无味弃之可惜，5 小时额度到底能干什么？"
-  },
-  {
-   "ai": {
-    "amount": "免费key",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 95,
-    "vendor": "Astra"
-   },
-   "d": "12-27 02:21",
-   "link": "https://linux.do/t/topic/3436121",
-   "t": "2026-12-26 18:23:42",
-   "title": "astra6.3免费key，开发者计划"
   }
  ]
 }
