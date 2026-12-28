@@ -277,6 +277,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "《异形：隔离》",
+    "deadline": "2026-12-30 00:00",
+    "start": "2026-12-29 00:00",
+    "urgent": true,
+    "value": 10,
+    "vendor": "EPIC"
+   },
+   "d": "12-29 00:59",
+   "link": "https://linux.do/t/topic/3446077",
+   "t": "2026-12-28 17:14:29",
+   "title": "EPIC喜+1 | 假日特卖第13款免费领取《异形：隔离》【仅24小时】【截止至12月30日0点】"
+  },
+  {
+   "ai": {
     "amount": "60亿Token",
     "deadline": "2026-12-28 23:59",
     "start": "2026-12-28 00:00",
@@ -1100,20 +1114,6 @@
    "link": "https://linux.do/t/topic/3436120",
    "t": "2026-12-26 18:23:42",
    "title": "10刀openai官方api额度"
-  },
-  {
-   "ai": {
-    "amount": "免费AI Agent",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Oak Video Editor"
-   },
-   "d": "12-27 00:09",
-   "link": "https://meta.appinn.net/t/topic/100108",
-   "t": "2026-12-26 16:19:08",
-   "title": "【开发者自荐】Oak Video Editor：一款免费开源的跨平台视频剪辑软件，内置可直接操作时间线的 AI Agent，支持多机位剪辑、专业色彩管理、OpenFX 插件、本地语音转写及多人协作。"
   }
  ],
  "links": {
@@ -2631,6 +2631,7 @@
   "https://linux.do/t/topic/3445907": "1",
   "https://linux.do/t/topic/3445938": "1",
   "https://linux.do/t/topic/3445972": "1",
+  "https://linux.do/t/topic/3446077": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -6083,6 +6084,7 @@
   "linux.do-福利羊毛板块:71384bfe4eba": "中啦！招行卡年底活动底价抢拍成功~",
   "linux.do-福利羊毛板块:71b8a508f47f": "送两条 ISP，美国的，需要的私聊我就行～",
   "linux.do-福利羊毛板块:71e0a639f712": "支付宝领取邮储信用卡6（3元✖️2）元碰一碰红包",
+  "linux.do-福利羊毛板块:71fa845a6fce": "EPIC喜+1 | 假日特卖第13款免费领取《异形：隔离》【仅24小时】【截止至12月30日0点】",
   "linux.do-福利羊毛板块:739c7636fcb6": "晚间福利 0.01倍率 6.2 sol 速蹬",
   "linux.do-福利羊毛板块:73bbaff6771a": "美团会员送您饮品升杯券",
   "linux.do-福利羊毛板块:73bf8ea26e71": "赠送2周grok bot，免费领",
