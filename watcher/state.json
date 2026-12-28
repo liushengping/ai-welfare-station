@@ -277,6 +277,34 @@
  "feed": [
   {
    "ai": {
+    "amount": "60亿Token",
+    "deadline": "2026-12-28 23:59",
+    "start": "2026-12-28 00:00",
+    "urgent": true,
+    "value": 20,
+    "vendor": "linux.do"
+   },
+   "d": "12-28 23:50",
+   "link": "https://linux.do/t/topic/3445907",
+   "t": "2026-12-28 16:00:14",
+   "title": "一天蹬了六十亿Token哈哈"
+  },
+  {
+   "ai": {
+    "amount": "5小时额度",
+    "deadline": "2026-12-28 00:05",
+    "start": "2026-12-28 00:00",
+    "urgent": true,
+    "value": 10,
+    "vendor": "linux.do"
+   },
+   "d": "12-28 23:57",
+   "link": "https://linux.do/t/topic/3445938",
+   "t": "2026-12-28 16:00:14",
+   "title": "3分钟用完Plus 5小时额度"
+  },
+  {
+   "ai": {
     "amount": "10x Pro100额度",
     "deadline": null,
     "start": null,
@@ -1086,34 +1114,6 @@
    "link": "https://meta.appinn.net/t/topic/100108",
    "t": "2026-12-26 16:19:08",
    "title": "【开发者自荐】Oak Video Editor：一款免费开源的跨平台视频剪辑软件，内置可直接操作时间线的 AI Agent，支持多机位剪辑、专业色彩管理、OpenFX 插件、本地语音转写及多人协作。"
-  },
-  {
-   "ai": {
-    "amount": "周额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "claude pro"
-   },
-   "d": "12-26 22:06",
-   "link": "https://linux.do/t/topic/3435334",
-   "t": "2026-12-26 14:23:01",
-   "title": "claude pro周额度真多啊"
-  },
-  {
-   "ai": {
-    "amount": "新羊毛",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "GPT"
-   },
-   "d": "12-26 22:00",
-   "link": "https://linux.do/t/topic/3435313",
-   "t": "2026-12-26 14:08:01",
-   "title": "GPT新羊毛"
   }
  ],
  "links": {
@@ -2628,6 +2628,8 @@
   "https://linux.do/t/topic/3445736": "1",
   "https://linux.do/t/topic/3445868": "1",
   "https://linux.do/t/topic/3445882": "1",
+  "https://linux.do/t/topic/3445907": "1",
+  "https://linux.do/t/topic/3445938": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5456,6 +5458,7 @@
   "linux.do-最新:98ead4f7b4b2": "GPT 免费账号的修图效果也还行",
   "linux.do-最新:9976191d3180": "gemini team额度查询",
   "linux.do-最新:9984ef163ad4": "GPT的额度突然就被砍了百分之30",
+  "linux.do-最新:998bef108897": "3分钟用完Plus 5小时额度",
   "linux.do-最新:99bb69159493": "问个问题，gpt pro100 的额度大于10个plus吗",
   "linux.do-最新:9a471fbe8034": "各位佬，今天用了2.45亿gemini模型的token还是没有产出，是我用错了吗？",
   "linux.do-最新:9acc33b0d6be": "MUSE新号的周额度有没有变少？",
@@ -5695,6 +5698,7 @@
   "linux.do-最新:e0124891dc68": "听说Devin里面的Claude额度是除了Claude官方以外最多的？",
   "linux.do-最新:e03bed018e21": "codex 之前送的 62500 Credits 年底好像要过期了",
   "linux.do-最新:e06650586460": "google ai pro 5G额度太少了，还有什么渠道搞多点吗？",
+  "linux.do-最新:e06a34372902": "一天蹬了六十亿Token哈哈",
   "linux.do-最新:e1388ebd6e4c": "A/送双倍+重置卡了",
   "linux.do-最新:e1f97075eeb5": "女友贷款24期送了我最新款iPhone",
   "linux.do-最新:e21730461f12": "成功退了Google AI Studio预付款，但被降级为免费层了",

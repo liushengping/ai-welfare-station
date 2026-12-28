@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "60亿Token",
+    "deadline": "2026-12-28 23:59",
+    "start": "2026-12-28 00:00",
+    "urgent": true,
+    "value": 20,
+    "vendor": "linux.do"
+   },
+   "d": "12-28 23:50",
+   "link": "https://linux.do/t/topic/3445907",
+   "t": "2026-12-28 16:00:14",
+   "title": "一天蹬了六十亿Token哈哈"
+  },
+  {
+   "ai": {
+    "amount": "5小时额度",
+    "deadline": "2026-12-28 00:05",
+    "start": "2026-12-28 00:00",
+    "urgent": true,
+    "value": 10,
+    "vendor": "linux.do"
+   },
+   "d": "12-28 23:57",
+   "link": "https://linux.do/t/topic/3445938",
+   "t": "2026-12-28 16:00:14",
+   "title": "3分钟用完Plus 5小时额度"
+  },
+  {
+   "ai": {
     "amount": "10x Pro100额度",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://meta.appinn.net/t/topic/100108",
    "t": "2026-12-26 16:19:08",
    "title": "【开发者自荐】Oak Video Editor：一款免费开源的跨平台视频剪辑软件，内置可直接操作时间线的 AI Agent，支持多机位剪辑、专业色彩管理、OpenFX 插件、本地语音转写及多人协作。"
-  },
-  {
-   "ai": {
-    "amount": "周额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "claude pro"
-   },
-   "d": "12-26 22:06",
-   "link": "https://linux.do/t/topic/3435334",
-   "t": "2026-12-26 14:23:01",
-   "title": "claude pro周额度真多啊"
-  },
-  {
-   "ai": {
-    "amount": "新羊毛",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "GPT"
-   },
-   "d": "12-26 22:00",
-   "link": "https://linux.do/t/topic/3435313",
-   "t": "2026-12-26 14:08:01",
-   "title": "GPT新羊毛"
   }
  ]
 }
