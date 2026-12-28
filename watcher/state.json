@@ -15,10 +15,40 @@
    "id": "linux.do-福利羊毛板块:12df4568f27f",
    "link": "https://linux.do/t/topic/3442420",
    "title": "【富可敌国】Xoras AI聚合丨注册就送＄5丨GPT6.3：0.16x丨Seedance2.6系列现已上线：0.6元/秒丨HappyWan：0.2元/秒"
+  },
+  {
+   "_age": 0.003989351180555555,
+   "ai": {
+    "amount": "视频额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "muse"
+   },
+   "date": "Mon, 28 Dec 2026 05:30:53 +0000",
+   "date_str": "12-28 13:30",
+   "id": "linux.do-最新:85bd73764923",
+   "link": "https://linux.do/t/topic/3442515",
+   "title": "muse 生视频额度，不同账号还不一样吗？"
   }
  ],
  "digest_date": "2026-12-28",
  "feed": [
+  {
+   "ai": {
+    "amount": "视频额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "muse"
+   },
+   "d": "12-28 13:30",
+   "link": "https://linux.do/t/topic/3442515",
+   "t": "2026-12-28 05:37:23",
+   "title": "muse 生视频额度，不同账号还不一样吗？"
+  },
   {
    "ai": {
     "amount": "＄5",
@@ -844,20 +874,6 @@
    "link": "https://linux.do/t/topic/3433109",
    "t": "2026-12-26 05:27:40",
    "title": "佬啊，我还能白嫖哈基米的学生Pro吗？"
-  },
-  {
-   "ai": {
-    "amount": "AI额度",
-    "deadline": "2026-12-27 08:00",
-    "start": null,
-    "urgent": true,
-    "value": 10,
-    "vendor": "OpenAI"
-   },
-   "d": "12-26 07:24",
-   "link": "https://www.ithome.com/1/047/771.htm",
-   "t": "2026-12-26 04:15:18",
-   "title": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地"
   }
  ],
  "links": {
@@ -2312,6 +2328,8 @@
   "https://linux.do/t/topic/3442295": "1",
   "https://linux.do/t/topic/3442381": "1",
   "https://linux.do/t/topic/3442420": "1",
+  "https://linux.do/t/topic/3442452": "1",
+  "https://linux.do/t/topic/3442515": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5049,6 +5067,7 @@
   "linux.do-最新:84c92f92508a": "GPT team5X premium的额度翻倍了么",
   "linux.do-最新:84e90bbb3abe": "建议之后发福利的佬友们提防一下机器人",
   "linux.do-最新:8569f3a08bde": "实测Claude Code接第三方模型多费40%-100%额度还菜",
+  "linux.do-最新:85bd73764923": "muse 生视频额度，不同账号还不一样吗？",
   "linux.do-最新:8610695f578c": "cursor 30美金的套餐 一个月大概有多少token",
   "linux.do-最新:867c0dd8b3e9": "claude提示OAuth token revoked · Please run /login",
   "linux.do-最新:86afd0141ec3": "有没有大佬能共享下 colab 的额度？",
@@ -5767,6 +5786,7 @@
   "linux.do-福利羊毛板块:86a4039773ef": "numes.ai多个模型限时免费（超级慢，分享给有能者用）",
   "linux.do-福利羊毛板块:8711be6d3f71": "keyruo公益站 AI API 中转：Linux.do 登录送 100 额度，可用 GPT-6.3 Astra /6.1sol，再抽 20 位送 300 额度",
   "linux.do-福利羊毛板块:873953508b40": "Epic圣诞免费领",
+  "linux.do-福利羊毛板块:87631b611a18": "给佬友们送美团会员送您饮品升杯劵 * 18",
   "linux.do-福利羊毛板块:88471d57ed72": "numes.ai多个模型限时免费（很慢很慢经常503）",
   "linux.do-福利羊毛板块:888d5ba5916a": "【富可敌国】【OpenLux】11/15｜Gemini 4 Hydrogen 上新，留 ID 送 3.5 元",
   "linux.do-福利羊毛板块:894be45ef13e": "有点小激动，白嫖Plus试用竟然付款成功了，哈哈哈！",

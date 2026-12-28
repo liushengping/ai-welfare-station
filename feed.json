@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "视频额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "muse"
+   },
+   "d": "12-28 13:30",
+   "link": "https://linux.do/t/topic/3442515",
+   "t": "2026-12-28 05:37:23",
+   "title": "muse 生视频额度，不同账号还不一样吗？"
+  },
+  {
+   "ai": {
     "amount": "＄5",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3433109",
    "t": "2026-12-26 05:27:40",
    "title": "佬啊，我还能白嫖哈基米的学生Pro吗？"
-  },
-  {
-   "ai": {
-    "amount": "AI额度",
-    "deadline": "2026-12-27 08:00",
-    "start": null,
-    "urgent": true,
-    "value": 10,
-    "vendor": "OpenAI"
-   },
-   "d": "12-26 07:24",
-   "link": "https://www.ithome.com/1/047/771.htm",
-   "t": "2026-12-26 04:15:18",
-   "title": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地"
   }
  ]
 }
