@@ -255,10 +255,40 @@
    "id": "linux.do-福利羊毛板块:8a703fbe5154",
    "link": "https://linux.do/t/topic/3445419",
    "title": "【富可敌国】【OpenLux】12/28｜claude-opus-5-6、claude-sonnet-5-6 等上新，留 ID 送 3.5 元"
+  },
+  {
+   "_age": 0.0033993208680555558,
+   "ai": {
+    "amount": "10x Pro100额度",
+    "deadline": null,
+    "start": null,
+    "urgent": null,
+    "value": null,
+    "vendor": "linux.do"
+   },
+   "date": "Mon, 28 Dec 2026 15:39:55 +0000",
+   "date_str": "12-28 23:39",
+   "id": "linux.do-最新:4e8ac72a547d",
+   "link": "https://linux.do/t/topic/3445868",
+   "title": "10x，Pro100额度"
   }
  ],
  "digest_date": "2026-12-28",
  "feed": [
+  {
+   "ai": {
+    "amount": "10x Pro100额度",
+    "deadline": null,
+    "start": null,
+    "urgent": null,
+    "value": null,
+    "vendor": "linux.do"
+   },
+   "d": "12-28 23:39",
+   "link": "https://linux.do/t/topic/3445868",
+   "t": "2026-12-28 15:45:07",
+   "title": "10x，Pro100额度"
+  },
   {
    "ai": {
     "amount": "1个月",
@@ -1084,20 +1114,6 @@
    "link": "https://linux.do/t/topic/3435313",
    "t": "2026-12-26 14:08:01",
    "title": "GPT新羊毛"
-  },
-  {
-   "ai": {
-    "amount": "pro账号",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Google"
-   },
-   "d": "12-26 21:31",
-   "link": "https://linux.do/t/topic/3435191",
-   "t": "2026-12-26 13:38:13",
-   "title": "送一个Google pro账号"
   }
  ],
  "links": {
@@ -2610,6 +2626,8 @@
   "https://linux.do/t/topic/3445412": "1",
   "https://linux.do/t/topic/3445419": "1",
   "https://linux.do/t/topic/3445736": "1",
+  "https://linux.do/t/topic/3445868": "1",
+  "https://linux.do/t/topic/3445882": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5200,6 +5218,7 @@
   "linux.do-最新:4e3d9b39411a": "给 Coding Agent 摘掉眼罩：一个 250 token 的 SessionStart Hook，把本机 rg 使用率从 0 拉到 100%",
   "linux.do-最新:4e5075596b9f": "长期使用GPT，培养了及时复盘和测试的习惯，我称之为GPT降智送给我的礼物",
   "linux.do-最新:4e77fcc1b52a": "这两天蹬了 74 亿 token，Tibo 明早还要重置",
+  "linux.do-最新:4e8ac72a547d": "10x，Pro100额度",
   "linux.do-最新:4ee0d1e2eb64": "分享一个每月 10 万次免费的搜索 API：Keenable，免绑卡，实测能通！",
   "linux.do-最新:4f0e7d08cdf7": "佬们有没有薅国内羊毛的途径？",
   "linux.do-最新:4f116fe96102": "gemini studio 额度问题",
@@ -5272,6 +5291,7 @@
   "linux.do-最新:64d14d9ff8a1": "Gemini 圣诞还会有优惠活动吗?",
   "linux.do-最新:65356cf4fd50": "最近用gpt做了个微信小程序，额度完全不够用啊！",
   "linux.do-最新:66bee824cc15": "阿斯加特内存能个人送保吗",
+  "linux.do-最新:66cc8d250376": "真正的羊毛或许并不会在公共视线分享",
   "linux.do-最新:679198d8a025": "Gemini Ultra的生图额度大概在多少",
   "linux.do-最新:67a989146152": "薅gemini team羊毛的佬，有收到google payments邮件吗？【需要采取行动：请登录您的账号并采取行动】",
   "linux.do-最新:67ed15b20cff": "马斯克获股份禁售限制豁免，将送持有“特朗普账户”的符合条件儿童每人一股 SpaceX 股票",
