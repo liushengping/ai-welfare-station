@@ -383,10 +383,40 @@
    "id": "linux.do-最新:7ebcf6c726fc",
    "link": "https://linux.do/t/topic/3446353",
    "title": "前一秒还在因为觉得自己在做垃圾浪费额度而懊悔。重置之后，只觉得用的还不够多。"
+  },
+  {
+   "_age": 0.004046460127314815,
+   "ai": {
+    "amount": "DeepSeek和GLM使用额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "DeepSeek, GLM"
+   },
+   "date": "Tue, 29 Dec 2026 00:43:20 +0000",
+   "date_str": "12-29 08:43",
+   "id": "linux.do-最新:1f37a7eb84ef",
+   "link": "https://linux.do/t/topic/3446482",
+   "title": "AMD yes免费领取deepseek glm使用额度 ，还有google 的免费域名"
   }
  ],
  "digest_date": "2026-12-28",
  "feed": [
+  {
+   "ai": {
+    "amount": "DeepSeek和GLM使用额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "DeepSeek, GLM"
+   },
+   "d": "12-29 08:43",
+   "link": "https://linux.do/t/topic/3446482",
+   "t": "2026-12-29 00:49:44",
+   "title": "AMD yes免费领取deepseek glm使用额度 ，还有google 的免费域名"
+  },
   {
    "ai": {
     "amount": "咕鸽额度",
@@ -1212,20 +1242,6 @@
    "link": "https://linux.do/t/topic/3438032",
    "t": "2026-12-27 07:37:43",
    "title": "免费muse生图、视频【grok的调用方式】，"
-  },
-  {
-   "ai": {
-    "amount": "$100免费额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "OpenHands × micro1"
-   },
-   "d": "12-27 13:37",
-   "link": "https://linux.do/t/topic/3437602",
-   "t": "2026-12-27 05:53:00",
-   "title": "OpenHands × micro1 免费额度，实测到账 $100"
   }
  ],
  "links": {
@@ -2755,6 +2771,9 @@
   "https://linux.do/t/topic/3446351": "1",
   "https://linux.do/t/topic/3446353": "1",
   "https://linux.do/t/topic/3446367": "1",
+  "https://linux.do/t/topic/3446476": "1",
+  "https://linux.do/t/topic/3446482": "1",
+  "https://linux.do/t/topic/3446494": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -4041,6 +4060,7 @@
   "https://www.ithome.com/1/048/713.htm": "1",
   "https://www.ithome.com/1/048/720.htm": "1",
   "https://www.ithome.com/1/048/811.htm": "1",
+  "https://www.ithome.com/1/048/831.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -4326,6 +4346,7 @@
   "IT之家:3fed8467753e": "Adobe 向初创企业抛出橄榄枝：免费使用 Firefly 和 Acrobat 等软件，最长 1 年",
   "IT之家:40253ef68d54": "贾跃亭透露汽车业务及资产出售进展良好，宣布 FFR 将参展 CES 发布教育大脑、ProToken 等",
   "IT之家:403bd02817fa": "阿维塔 06 车型焕新上市：半隐藏门把手、安全舒适配置升级，限时权益价 20.59 万起",
+  "IT之家:4041aae465fd": "华为何刚预热 FreeClip 2 耳夹耳机匠心系列：充电盒变身“玲珑宝匣”，用上细木镶嵌手艺",
   "IT之家:40c60df6070a": "Linux 内核新补丁进入审核：为 T2 芯片的 Intel Mac 电脑提供隔空投送支持",
   "IT之家:415e9ca93370": "我国自研大型运投无人机“长鹰-8”完成运输投送试验，能装 3.5 吨货的“空中重卡”",
   "IT之家:41709f5292e4": "重点整治短视频摆拍带娃送外卖、冒充医生律师、包装富二代名媛等，中央网信办部署开展专项行动",
@@ -5210,6 +5231,7 @@
   "linux.do-最新:1e7fdf7c3d41": "“我薅羊毛咋了，薅羊毛不能问？”",
   "linux.do-最新:1ee67b5463c2": "codex推送年终总结啦",
   "linux.do-最新:1f0d06c5297d": "这几天gpt无限token，大家都用6.3astra干了什么",
+  "linux.do-最新:1f37a7eb84ef": "AMD yes免费领取deepseek glm使用额度 ，还有google 的免费域名",
   "linux.do-最新:1f5761ade365": "我想问一下我gpt plus 用着用着没思考完就没额度暂停了，那等到时间了还能把截断接上吗",
   "linux.do-最新:1f965bceabc0": "pi+agy+google ai pro，晚上11:30时每秒6个token。这个速度正常吗？",
   "linux.do-最新:1fa600f4a8bf": "cline-pass 一个月额度蹬完，汇报一下用量给大家参考",
@@ -5458,6 +5480,7 @@
   "linux.do-最新:71f63bd00515": "佬友们， gpt business 免费一个月提示 支付方式不通过，用的google pay 国内招行信用卡，怎么搞",
   "linux.do-最新:72107551e930": "果真是没有白薅的羊毛，这次还是轮到了",
   "linux.do-最新:723a188668bf": "发现Grok Bot 通过邀请链接有14天免费试用",
+  "linux.do-最新:724e73733609": "【求助】Outlook登录验证提示无法发送验证码",
   "linux.do-最新:72c5d7401497": "马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI",
   "linux.do-最新:730a24dbb84d": "免费GPU和服务器焚决，提示词直接给muse即可薅",
   "linux.do-最新:733c7fd05cdc": "google 抽风了？突然要送我一年学生 pro",
@@ -6058,6 +6081,7 @@
   "linux.do-福利羊毛板块:3063d135a610": "浙江联通 每月一次的抽羊毛，大部分都是1块话费",
   "linux.do-福利羊毛板块:3096a0074620": "【MoonUp API】 AZ GPT 分组 6.2 模型已同步上线, 倍率0.8x。进群回帖送 5 刀，反馈再送 3 刀",
   "linux.do-福利羊毛板块:313419c66641": "EPIC喜+1 | 假日特卖第6款免费领取《我在地府打麻将》【仅24小时】【截止至12月23日0点】",
+  "linux.do-福利羊毛板块:3167be809264": "咕噜咕噜Verizon前六月免费有佬搞过吗",
   "linux.do-福利羊毛板块:320c2124ca39": "【高级推广】Alpha Code第二期｜GPT全系0.55倍率，Claude Opus 1.2倍率，注册留言送5额度，连续使用再送10额度，早鸟充值最高送20%",
   "linux.do-福利羊毛板块:325c6fdf2183": "华硕咕咕嘎嘎领取成功",
   "linux.do-福利羊毛板块:329ff831f2ab": "（已失效）送一个月x premium",

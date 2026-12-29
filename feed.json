@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "DeepSeek和GLM使用额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "DeepSeek, GLM"
+   },
+   "d": "12-29 08:43",
+   "link": "https://linux.do/t/topic/3446482",
+   "t": "2026-12-29 00:49:44",
+   "title": "AMD yes免费领取deepseek glm使用额度 ，还有google 的免费域名"
+  },
+  {
+   "ai": {
     "amount": "咕鸽额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3438032",
    "t": "2026-12-27 07:37:43",
    "title": "免费muse生图、视频【grok的调用方式】，"
-  },
-  {
-   "ai": {
-    "amount": "$100免费额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "OpenHands × micro1"
-   },
-   "d": "12-27 13:37",
-   "link": "https://linux.do/t/topic/3437602",
-   "t": "2026-12-27 05:53:00",
-   "title": "OpenHands × micro1 免费额度，实测到账 $100"
   }
  ]
 }
