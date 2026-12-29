@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "4B模型/额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "muse"
+   },
+   "d": "12-29 11:59",
+   "link": "https://linux.do/t/topic/3448142",
+   "t": "2026-12-29 04:03:57",
+   "title": "muse新号两个免费送，最高4B"
+  },
+  {
+   "ai": {
     "amount": "6k张",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3439129",
    "t": "2026-12-27 11:56:25",
    "title": "有人要muse 词元的吗 买多了 剩下送26个key"
-  },
-  {
-   "ai": {
-    "amount": "$2000",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "linux.do"
-   },
-   "d": "12-27 19:38",
-   "link": "https://linux.do/t/topic/3439071",
-   "t": "2026-12-27 11:41:25",
-   "title": "放一个公共 Key 给大家免费体验，总额度 $2000，用完即止，欢迎正常使用和反馈体验。"
   }
  ]
 }

@@ -95,10 +95,40 @@
    "id": "linux.do-福利羊毛板块:66ae943bdecf",
    "link": "https://linux.do/t/topic/3448036",
    "title": "🦘免费升杯券18张"
+  },
+  {
+   "_age": 0.002857597465277778,
+   "ai": {
+    "amount": "4B模型/额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "muse"
+   },
+   "date": "Tue, 29 Dec 2026 03:59:05 +0000",
+   "date_str": "12-29 11:59",
+   "id": "linux.do-福利羊毛板块:dbadf395ba57",
+   "link": "https://linux.do/t/topic/3448142",
+   "title": "muse新号两个免费送，最高4B"
   }
  ],
  "digest_date": "2026-12-29",
  "feed": [
+  {
+   "ai": {
+    "amount": "4B模型/额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "muse"
+   },
+   "d": "12-29 11:59",
+   "link": "https://linux.do/t/topic/3448142",
+   "t": "2026-12-29 04:03:57",
+   "title": "muse新号两个免费送，最高4B"
+  },
   {
    "ai": {
     "amount": "6k张",
@@ -924,20 +954,6 @@
    "link": "https://linux.do/t/topic/3439129",
    "t": "2026-12-27 11:56:25",
    "title": "有人要muse 词元的吗 买多了 剩下送26个key"
-  },
-  {
-   "ai": {
-    "amount": "$2000",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "linux.do"
-   },
-   "d": "12-27 19:38",
-   "link": "https://linux.do/t/topic/3439071",
-   "t": "2026-12-27 11:41:25",
-   "title": "放一个公共 Key 给大家免费体验，总额度 $2000，用完即止，欢迎正常使用和反馈体验。"
   }
  ],
  "links": {
@@ -2506,6 +2522,7 @@
   "https://linux.do/t/topic/3447990": "1",
   "https://linux.do/t/topic/3447999": "1",
   "https://linux.do/t/topic/3448036": "1",
+  "https://linux.do/t/topic/3448142": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -6268,6 +6285,7 @@
   "linux.do-福利羊毛板块:dac3d61fd682": "阿里云ECS免费试用个人300元可用3个月",
   "linux.do-福利羊毛板块:db472408bc68": "法国VPS无限流量订阅送给有缘人",
   "linux.do-福利羊毛板块:db5262fad598": "薅羊毛，十天WPS大会员 (看到大佬发，我也发一个)",
+  "linux.do-福利羊毛板块:dbadf395ba57": "muse新号两个免费送，最高4B",
   "linux.do-福利羊毛板块:dc0f7b5535b6": "Keenable 直接送 $400 搜索额度，免绑卡，刚用 Muse 实测全通",
   "linux.do-福利羊毛板块:dc181800891d": "EPIC喜+1 | 假日特卖第8款免费领取《算命商》【仅24小时】【截止至12月25日0点】",
   "linux.do-福利羊毛板块:dc6209ed1756": "GPT活动免费领Team：Business标准席位首月$0",
