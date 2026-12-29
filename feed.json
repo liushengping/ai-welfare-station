@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "3000万token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "国家超算中心"
+   },
+   "d": "12-29 22:34",
+   "link": "https://linux.do/t/topic/3451530",
+   "t": "2026-12-29 15:10:49",
+   "title": "国家超算中心每天领取3000万token"
+  },
+  {
+   "ai": {
     "amount": "2000万 token",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3442877",
    "t": "2026-12-28 06:50:32",
    "title": "20俩席位的Team，13美金的玻利维亚，12个月免费的Team，卖的话有人要吗？"
-  },
-  {
-   "ai": {
-    "amount": "终身版",
-    "deadline": "2026-12-31 23:59",
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "Orion"
-   },
-   "d": "12-28 14:33",
-   "link": "https://linux.do/t/topic/3442865",
-   "t": "2026-12-28 06:36:10",
-   "title": "Orion 本地 AI 终身版免费领，31 号截止"
   }
  ]
 }

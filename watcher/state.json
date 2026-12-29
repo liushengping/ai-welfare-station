@@ -335,10 +335,40 @@
    "id": "linux.do-最新:fa51707f76cc",
    "link": "https://linux.do/t/topic/3450378",
    "title": "muse引入定时任务轮次限额，free账号定时任务每日限额200轮次"
+  },
+  {
+   "_age": 0.024489380208333335,
+   "ai": {
+    "amount": "3000万token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "国家超算中心"
+   },
+   "date": "Tue, 29 Dec 2026 14:34:22 +0000",
+   "date_str": "12-29 22:34",
+   "id": "linux.do-福利羊毛板块:184c6a79ff60",
+   "link": "https://linux.do/t/topic/3451530",
+   "title": "国家超算中心每天领取3000万token"
   }
  ],
  "digest_date": "2026-12-29",
  "feed": [
+  {
+   "ai": {
+    "amount": "3000万token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "国家超算中心"
+   },
+   "d": "12-29 22:34",
+   "link": "https://linux.do/t/topic/3451530",
+   "t": "2026-12-29 15:10:49",
+   "title": "国家超算中心每天领取3000万token"
+  },
   {
    "ai": {
     "amount": "2000万 token",
@@ -1164,20 +1194,6 @@
    "link": "https://linux.do/t/topic/3442877",
    "t": "2026-12-28 06:50:32",
    "title": "20俩席位的Team，13美金的玻利维亚，12个月免费的Team，卖的话有人要吗？"
-  },
-  {
-   "ai": {
-    "amount": "终身版",
-    "deadline": "2026-12-31 23:59",
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "Orion"
-   },
-   "d": "12-28 14:33",
-   "link": "https://linux.do/t/topic/3442865",
-   "t": "2026-12-28 06:36:10",
-   "title": "Orion 本地 AI 终身版免费领，31 号截止"
   }
  ],
  "links": {
@@ -2802,6 +2818,9 @@
   "https://linux.do/t/topic/3451371": "1",
   "https://linux.do/t/topic/3451393": "1",
   "https://linux.do/t/topic/3451400": "1",
+  "https://linux.do/t/topic/3451530": "1",
+  "https://linux.do/t/topic/3451599": "1",
+  "https://linux.do/t/topic/3451663": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -4096,6 +4115,9 @@
   "https://www.ithome.com/1/049/100.htm": "1",
   "https://www.ithome.com/1/049/408.htm": "1",
   "https://www.ithome.com/1/049/418.htm": "1",
+  "https://www.ithome.com/1/049/420.htm": "1",
+  "https://www.ithome.com/1/049/422.htm": "1",
+  "https://www.ithome.com/1/049/427.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -4286,6 +4308,7 @@
   "IT之家:267c02c2de1c": "vivo OriginOS 7 正式开启首批升级，按尝鲜申请顺序分批推送",
   "IT之家:26ebbf0069b9": "京东快递轻松游服务宣布已覆盖北京市区超 2000 家酒店，可实现大兴机场行李直送",
   "IT之家:2703a2e6c3a6": "阿里云：AgentLoop 记忆库、经验库及优化任务功能 12 月 7 日起收费，按 AI Credits 实际消耗量计费",
+  "IT之家:2769293c51ea": "Steam 喜加一：多人派对游戏《果冻碰碰乐》下架前免费领",
   "IT之家:2778071b05eb": "全新一汽红旗 H7 上市：限时 16.88 万-20.88 万元，2916.171 公里续航刷新吉尼斯纪录",
   "IT之家:278cfcf173e3": "广汽丰田铂智 3X 第 15 万台暨星云限量版交付，限时权益价 11.78 万元起",
   "IT之家:27e25871987c": "2026 国庆假期第三天，全国铁路预计发送旅客 1890 万人次、加开列车 910 列",
@@ -4614,6 +4637,7 @@
   "IT之家:7e5580009c26": "腾讯 WorkBuddy 日活跃用户数超 1000 万，成为中国大语言模型日均 Token 用量最高 AI 产品",
   "IT之家:7e6325663b12": "谷歌推送安卓 17 QPR2 Beta 6 更新：重点修复 Pixel 9 Pro Fold 手机异常重启问题",
   "IT之家:7edaeb8a119e": "Anthropic 向 Claude 用户免费发放毛绒玩具与贴纸，每人限领一份",
+  "IT之家:7f20878fdf9e": "韩国警方破获利用 AI 参与美国大学入学考试作弊案，30 人被移送检方",
   "IT之家:7f2b492787c0": "免费犯罪沙盒游戏《ROB RUN》Steam 在线峰值破 41 万，玩家评价褒贬不一",
   "IT之家:7f3888b43f05": "雷军：崂山白花蛇草水挺好喝的，11 月 22 日前来青岛小米汽车门店可免费领取",
   "IT之家:7f3d4618b341": "苹果首款折叠屏手机 iPhone Duo 中国官网送货上门时间更新，从明年 1 月提前至 12 月交付",
@@ -4971,6 +4995,7 @@
   "IT之家:dda10e9bf755": "Uber 联合 Momenta 在德国慕尼黑启动 Robotaxi 试运营，向乘客免费开放",
   "IT之家:ddf357018e5b": "2027 款比亚迪元 UP 飞驰版上市：501km 长续航，限时 6.98~9.98 万元",
   "IT之家:de0296767a9c": "2027 款长安启源 Q07 天枢领航版上市，限时权益价 12.98 万元起",
+  "IT之家:de173ec7bac0": "Epic 喜加一：休闲动作游戏《Two Skateboards Driving Simulator》免费领",
   "IT之家:de2ede5458e6": "Epic 喜加一：原价 198 元《异形：隔离》游戏免费领取",
   "IT之家:de38974cac65": "网易 UU 远程悄悄更新免费版权益，新增支持不限分辨率、防窥模式功能",
   "IT之家:dedfbcac1674": "不法分子冒名推送虚假召回信息，斯巴鲁中国发布声明提醒车主提高警惕",
@@ -5198,6 +5223,7 @@
   "linux.do-最新:0a89f40fe88f": "使用bybit支付成功白嫖了一个月的chatgpt team",
   "linux.do-最新:0abbbbe8b7a8": "刚注册的google账号就被送中了，给大家整个活，告诉google我是中国人，会让我改地址吗",
   "linux.do-最新:0bcf28501324": "免费Pro也能用Helium，它的定位是高于还是低于Hydrogen？",
+  "linux.do-最新:0c7c11559f37": "Agy 重置完，感觉额度掉得比以前快了很多",
   "linux.do-最新:0d737c728d9a": "有什么好用的免费的本地部署的配音模型吗",
   "linux.do-最新:0d970fdddfba": "怎么让Muse自己上NRnetwork拿免费的家宽ip？",
   "linux.do-最新:0e493a5f34ab": "Orca怎么感觉在偷用户的额度？？？？",
@@ -5274,6 +5300,7 @@
   "linux.do-最新:1e2c086d973a": "GPT 合并后，plus额度太不经用了",
   "linux.do-最新:1e7ca694cbc0": "免费使用知网的图书馆大全（可自由探索其他的电子资源哦~也可能对你有帮助",
   "linux.do-最新:1e7fdf7c3d41": "“我薅羊毛咋了，薅羊毛不能问？”",
+  "linux.do-最新:1e9e089ab06e": "额度用不完了，又没啥idea想搞，来做赛博大善人吧",
   "linux.do-最新:1ee67b5463c2": "codex推送年终总结啦",
   "linux.do-最新:1f0d06c5297d": "这几天gpt无限token，大家都用6.3astra干了什么",
   "linux.do-最新:1f37a7eb84ef": "AMD yes免费领取deepseek glm使用额度 ，还有google 的免费域名",
@@ -6121,6 +6148,7 @@
   "linux.do-福利羊毛板块:169c9d298d11": "【富可敌国】【崇澈ChongChe Api 】｜100+ 模型 · 倍率 0.1x起 L站佬们最高获$10额度 【可对公，可开票】",
   "linux.do-福利羊毛板块:16f641eca4ad": "OpenCode又能免费玩长猫2.5了!",
   "linux.do-福利羊毛板块:1720a57d1629": "【PM公益站】抽10个10＄额度兑换码",
+  "linux.do-福利羊毛板块:184c6a79ff60": "国家超算中心每天领取3000万token",
   "linux.do-福利羊毛板块:1867e3846307": "送几个muse账号（好像要过人脸了）",
   "linux.do-福利羊毛板块:188ca2ce929f": "【富可敌国】白嫖 $1.5 先测！spiderai Claude 全部分组 24h 可用率 100%，首字 1.5 秒起｜Gemini新货 已上架",
   "linux.do-福利羊毛板块:18ea7ab6e34c": "GPT又有新羊毛？研究人员计划有免费使用权限",
