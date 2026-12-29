@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "¥5",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Infistar"
+   },
+   "d": "12-29 14:22",
+   "link": "https://linux.do/t/topic/3448913",
+   "t": "2026-12-29 06:52:52",
+   "title": "【富可敌国】无限星河AI（Infistar）｜低至官方 0.1 折｜注册送 ¥5，回帖留 ID 再送 ¥5，签到月领 ¥12｜真高缓可验真·渠道全透明·无门槛开票·随时退"
+  },
+  {
+   "ai": {
     "amount": "免费多轨编辑器",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3439835",
    "t": "2026-12-27 15:06:32",
    "title": "晚间福利 0.01倍率 6.2 sol 速蹬"
-  },
-  {
-   "ai": {
-    "amount": "10000积分",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Kiro"
-   },
-   "d": "12-27 21:08",
-   "link": "https://linux.do/t/topic/3439432",
-   "t": "2026-12-27 13:24:34",
-   "title": "kiro10000活动积分"
   }
  ]
 }

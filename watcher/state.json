@@ -159,10 +159,40 @@
    "id": "小众软件论坛:9b10a698c941",
    "link": "https://meta.appinn.net/t/topic/100432",
    "title": "〖开发者自荐〗Kino，能让 Codex 直接动手剪的免费 Mac 多轨编辑器"
+  },
+  {
+   "_age": 0.020210279525462962,
+   "ai": {
+    "amount": "¥5",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Infistar"
+   },
+   "date": "Tue, 29 Dec 2026 06:22:50 +0000",
+   "date_str": "12-29 14:22",
+   "id": "linux.do-福利羊毛板块:7071789478d1",
+   "link": "https://linux.do/t/topic/3448913",
+   "title": "【富可敌国】无限星河AI（Infistar）｜低至官方 0.1 折｜注册送 ¥5，回帖留 ID 再送 ¥5，签到月领 ¥12｜真高缓可验真·渠道全透明·无门槛开票·随时退"
   }
  ],
  "digest_date": "2026-12-29",
  "feed": [
+  {
+   "ai": {
+    "amount": "¥5",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "Infistar"
+   },
+   "d": "12-29 14:22",
+   "link": "https://linux.do/t/topic/3448913",
+   "t": "2026-12-29 06:52:52",
+   "title": "【富可敌国】无限星河AI（Infistar）｜低至官方 0.1 折｜注册送 ¥5，回帖留 ID 再送 ¥5，签到月领 ¥12｜真高缓可验真·渠道全透明·无门槛开票·随时退"
+  },
   {
    "ai": {
     "amount": "免费多轨编辑器",
@@ -988,20 +1018,6 @@
    "link": "https://linux.do/t/topic/3439835",
    "t": "2026-12-27 15:06:32",
    "title": "晚间福利 0.01倍率 6.2 sol 速蹬"
-  },
-  {
-   "ai": {
-    "amount": "10000积分",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Kiro"
-   },
-   "d": "12-27 21:08",
-   "link": "https://linux.do/t/topic/3439432",
-   "t": "2026-12-27 13:24:34",
-   "title": "kiro10000活动积分"
   }
  ],
  "links": {
@@ -2583,6 +2599,8 @@
   "https://linux.do/t/topic/3448677": "1",
   "https://linux.do/t/topic/3448714": "1",
   "https://linux.do/t/topic/3448807": "1",
+  "https://linux.do/t/topic/3448913": "1",
+  "https://linux.do/t/topic/3448940": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -4978,6 +4996,7 @@
   "linux.do-最新:0efef1f8b2ef": "看见羊毛，我要忍住",
   "linux.do-最新:0f6420b53be2": "又有免费服务器了",
   "linux.do-最新:0f6ba47bbd47": "【开源分享】给佬推荐我平时在mac上用的全免费4MB多的typeless ai语音输入法工具-Tarobird Voice-清语。",
+  "linux.do-最新:1026159b5f82": "SanJose的免费机这么难开吗",
   "linux.do-最新:108cca6669f3": "佬们，咨询一下有没有免费的Windows和macOS应用发布签名的渠道？",
   "linux.do-最新:10bced823d50": "claude这额度翻倍也太爽了吧，反观gpt的pro200两天就用完了",
   "linux.do-最新:10e72a773fec": "codex这额度怎么看的，一分钟不到干了一半额度",
@@ -6083,6 +6102,7 @@
   "linux.do-福利羊毛板块:6fda3c933ad2": "【富可敌国】嘀嘀嘀 AI ｜Gemini Helium 和 Gemini 4 支持稳定大量调用，评论送 ¥3",
   "linux.do-福利羊毛板块:70172dfd0ad8": "【富可敌国】回帖送 1,000 万 Token（晒实测图再送 5,000 万）：国产大厂直供 128K+ 实测前缀保留 99.98%，防吞缓存",
   "linux.do-福利羊毛板块:703429f64c07": "Solare 免费机——好消息抢到了，坏消息被墙了",
+  "linux.do-福利羊毛板块:7071789478d1": "【富可敌国】无限星河AI（Infistar）｜低至官方 0.1 折｜注册送 ¥5，回帖留 ID 再送 ¥5，签到月领 ¥12｜真高缓可验真·渠道全透明·无门槛开票·随时退",
   "linux.do-福利羊毛板块:70d1dd57da55": "【快跑 AI】Claude 5.6 系列模型 上线啦！！！注册送10$",
   "linux.do-福利羊毛板块:7120260fb7be": "免费的grok bot",
   "linux.do-福利羊毛板块:71384bfe4eba": "中啦！招行卡年底活动底价抢拍成功~",
