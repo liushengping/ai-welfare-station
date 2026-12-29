@@ -143,10 +143,40 @@
    "id": "linux.do-福利羊毛板块:8031e8d2036d",
    "link": "https://linux.do/t/topic/3448459",
    "title": "送一个muse账号，bot签到换的，需要自己换邮箱"
+  },
+  {
+   "_age": 0.006039697893518518,
+   "ai": {
+    "amount": "免费多轨编辑器",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Kino"
+   },
+   "date": "Tue, 29 Dec 2026 05:44:12 +0000",
+   "date_str": "12-29 13:44",
+   "id": "小众软件论坛:9b10a698c941",
+   "link": "https://meta.appinn.net/t/topic/100432",
+   "title": "〖开发者自荐〗Kino，能让 Codex 直接动手剪的免费 Mac 多轨编辑器"
   }
  ],
  "digest_date": "2026-12-29",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费多轨编辑器",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "Kino"
+   },
+   "d": "12-29 13:44",
+   "link": "https://meta.appinn.net/t/topic/100432",
+   "t": "2026-12-29 05:54:27",
+   "title": "〖开发者自荐〗Kino，能让 Codex 直接动手剪的免费 Mac 多轨编辑器"
+  },
   {
    "ai": {
     "amount": "6元站内额度",
@@ -972,20 +1002,6 @@
    "link": "https://linux.do/t/topic/3439432",
    "t": "2026-12-27 13:24:34",
    "title": "kiro10000活动积分"
-  },
-  {
-   "ai": {
-    "amount": "永久免费.com域名+us虚拟号+域名邮箱",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "NortonWest"
-   },
-   "d": "12-27 20:29",
-   "link": "https://linux.do/t/topic/3439297",
-   "t": "2026-12-27 12:41:21",
-   "title": "已薅8个，NortonWest理论永久免费.com域名+us虚拟号+域名邮箱"
   }
  ],
  "links": {
@@ -2564,6 +2580,8 @@
   "https://linux.do/t/topic/3448608": "1",
   "https://linux.do/t/topic/3448614": "1",
   "https://linux.do/t/topic/3448624": "1",
+  "https://linux.do/t/topic/3448677": "1",
+  "https://linux.do/t/topic/3448714": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -2571,6 +2589,7 @@
   "https://meta.appinn.net/t/topic/100110": "1",
   "https://meta.appinn.net/t/topic/100117": "1",
   "https://meta.appinn.net/t/topic/100326": "1",
+  "https://meta.appinn.net/t/topic/100432": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
   "https://meta.appinn.net/t/topic/91304": "1",
@@ -5428,6 +5447,7 @@
   "linux.do-最新:9ad4f13b30f5": "[开源自荐] 千亿Token在燃烧，全自动影视制作Film Director Skill开源，大家快来当导演",
   "linux.do-最新:9ba667108dd5": "devin送的200刀没用，别去了，不是token额度，是云电脑",
   "linux.do-最新:9bebafa9cfd1": "Siteglade (NuboBot) 官网和免费档入口",
+  "linux.do-最新:9c3cfb7b7009": "gpt plus现在是没有5h和7d了吗,下午看变成每月额度了",
   "linux.do-最新:9d68629765d3": "亚马逊与 Zipline 达成首个无人机送货合作协议",
   "linux.do-最新:9ed717337a63": "Arena API 说送 25 刀额度，我账号余额还是 0，有佬友到账了吗",
   "linux.do-最新:9ed7663fe556": "奶蛙-浪费GPT的额度",
@@ -5530,6 +5550,7 @@
   "linux.do-最新:b899bfdeef9f": "Claude 额度又暗砍了么",
   "linux.do-最新:b8b285355a19": "免费Token，无上限",
   "linux.do-最新:b8f2fa3a7773": "grok bot免费14天兑换不了是为啥",
+  "linux.do-最新:b8fc23fe7e16": "不懂就问大家是如何把muse邀请额度做到320亿的",
   "linux.do-最新:b8fd7340533e": "有木有白嫖小浣熊ds1214的佬友呀 降智严重呀",
   "linux.do-最新:b917f3507974": "muse疑似全面推送语音通话",
   "linux.do-最新:b918c3a902e5": "额度好迷啊codex",
@@ -6605,6 +6626,7 @@
   "小众软件论坛:98d680619953": "AudioLens：在 VS Code 里听音频、看波形和频谱（免费开源）",
   "小众软件论坛:997ce1a8ceee": "想问一下有没有免费的没有水印HTML半动态托管",
   "小众软件论坛:9ab17fbcd3dc": "注册域名有啥优惠活动渠道吗",
+  "小众软件论坛:9b10a698c941": "〖开发者自荐〗Kino，能让 Codex 直接动手剪的免费 Mac 多轨编辑器",
   "小众软件论坛:9b83b252a235": "开源免费UI美观单文件,支持渲染Mermaid 和 LaTex 的 MarkDown 本地阅读编辑器",
   "小众软件论坛:9bbc3a745aef": "【开源自荐】FastDelete：专治 Windows 删大文件夹卡半天的免费小工具",
   "小众软件论坛:9ce3ac38f957": "【开发者自荐】YouTube 缩略图内持续预览 Shorts，调节音量与进度（Chrome / Edge 免费扩展）",
