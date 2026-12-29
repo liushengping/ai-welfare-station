@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费模型",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "免费本地部署配音模型"
+   },
+   "d": "12-29 16:13",
+   "link": "https://linux.do/t/topic/3449725",
+   "t": "2026-12-29 08:21:05",
+   "title": "有什么好用的免费的本地部署的配音模型吗"
+  },
+  {
+   "ai": {
     "amount": "5.6额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3440185",
    "t": "2026-12-27 17:16:23",
    "title": "Claude订阅Kyc、门户验证、连续三天免费帮过验证！随机抽取！"
-  },
-  {
-   "ai": {
-    "amount": "VPS",
-    "deadline": null,
-    "start": "2026-12-28 00:00",
-    "urgent": true,
-    "value": 20,
-    "vendor": "AWS"
-   },
-   "d": "12-28 00:09",
-   "link": "https://linux.do/t/topic/3440109",
-   "t": "2026-12-27 16:20:25",
-   "title": "AWS的VPS，免费得到，自建节点，今天发现IP是被墙？ 新人"
   }
  ]
 }

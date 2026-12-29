@@ -223,10 +223,40 @@
    "id": "linux.do-最新:ba95029321db",
    "link": "https://linux.do/t/topic/3449371",
    "title": "RoxyBrowser v4.1.6 更新：新增云手机，可免费体验30分钟！"
+  },
+  {
+   "_age": 0.004886753692129629,
+   "ai": {
+    "amount": "免费模型",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "免费本地部署配音模型"
+   },
+   "date": "Tue, 29 Dec 2026 08:13:01 +0000",
+   "date_str": "12-29 16:13",
+   "id": "linux.do-最新:0d737c728d9a",
+   "link": "https://linux.do/t/topic/3449725",
+   "title": "有什么好用的免费的本地部署的配音模型吗"
   }
  ],
  "digest_date": "2026-12-29",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费模型",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "免费本地部署配音模型"
+   },
+   "d": "12-29 16:13",
+   "link": "https://linux.do/t/topic/3449725",
+   "t": "2026-12-29 08:21:05",
+   "title": "有什么好用的免费的本地部署的配音模型吗"
+  },
   {
    "ai": {
     "amount": "5.6额度",
@@ -1052,20 +1082,6 @@
    "link": "https://linux.do/t/topic/3440185",
    "t": "2026-12-27 17:16:23",
    "title": "Claude订阅Kyc、门户验证、连续三天免费帮过验证！随机抽取！"
-  },
-  {
-   "ai": {
-    "amount": "VPS",
-    "deadline": null,
-    "start": "2026-12-28 00:00",
-    "urgent": true,
-    "value": 20,
-    "vendor": "AWS"
-   },
-   "d": "12-28 00:09",
-   "link": "https://linux.do/t/topic/3440109",
-   "t": "2026-12-27 16:20:25",
-   "title": "AWS的VPS，免费得到，自建节点，今天发现IP是被墙？ 新人"
   }
  ],
  "links": {
@@ -2657,6 +2673,11 @@
   "https://linux.do/t/topic/3449415": "1",
   "https://linux.do/t/topic/3449429": "1",
   "https://linux.do/t/topic/3449450": "1",
+  "https://linux.do/t/topic/3449668": "1",
+  "https://linux.do/t/topic/3449719": "1",
+  "https://linux.do/t/topic/3449725": "1",
+  "https://linux.do/t/topic/3449757": "1",
+  "https://linux.do/t/topic/3449767": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5048,6 +5069,7 @@
   "linux.do-最新:0a89f40fe88f": "使用bybit支付成功白嫖了一个月的chatgpt team",
   "linux.do-最新:0abbbbe8b7a8": "刚注册的google账号就被送中了，给大家整个活，告诉google我是中国人，会让我改地址吗",
   "linux.do-最新:0bcf28501324": "免费Pro也能用Helium，它的定位是高于还是低于Hydrogen？",
+  "linux.do-最新:0d737c728d9a": "有什么好用的免费的本地部署的配音模型吗",
   "linux.do-最新:0d970fdddfba": "怎么让Muse自己上NRnetwork拿免费的家宽ip？",
   "linux.do-最新:0e493a5f34ab": "Orca怎么感觉在偷用户的额度？？？？",
   "linux.do-最新:0e4967d35bd8": "Antigravity上下文过长会token爆炸？",
@@ -5378,6 +5400,7 @@
   "linux.do-最新:6fa713a48954": "token用不完又马上要到期你们会怎么办",
   "linux.do-最新:707c5d97dc64": "gemini 重置了 ，重置了额度，没有重置下次自然重置的时间",
   "linux.do-最新:70b6930b0bc6": "Token Harbor试试水",
+  "linux.do-最新:70d3d3447e9b": "不懂就问，话说GPT的菲律宾20x和同等价格的中转站哪个额度更多啊",
   "linux.do-最新:70e71dbc0d0b": "现在ChatGPT Web额度合并了，是不是折腾指纹浏览器和家宽意义不大了？",
   "linux.do-最新:71094289a7ea": "多余的GPT额度蹬不完定价多少ldc合适",
   "linux.do-最新:718de967b3c4": "Tibo所谓的额度重置可能只是重置额度的百分比，而不是重置额度的上限",
@@ -5617,6 +5640,7 @@
   "linux.do-最新:b53e325d56e8": "谷歌team彻底结束了？有额度但显示达到上限",
   "linux.do-最新:b5711baa72a3": "claude setup-token登录也可以看到限额了",
   "linux.do-最新:b5b29b5141b9": "现在个人用的token订阅, api管理啥的, 是不是magpie最好了",
+  "linux.do-最新:b5eec058a648": "如何发送邀请码给朋友 让朋友加入LinuxDo呢 求问",
   "linux.do-最新:b670d6471097": "成功订阅 ChatGPT PLUS 一个月免费试用",
   "linux.do-最新:b6b90d6f46ee": "不懂就问，sub2api,你们绑定pro100的额度是多少啊？",
   "linux.do-最新:b6bf415ac67e": "兄弟们Modal的羊毛86手机薅不到吗？",
@@ -5689,6 +5713,7 @@
   "linux.do-最新:c7ff2e3d95c9": "今年下半年的羊毛有点多啊",
   "linux.do-最新:c888109d5863": "请问gpt是不是今天额度又大削了？",
   "linux.do-最新:c93d87b0fcb8": "【开源推广】 榨干网页版 Gemini 额度！一器两用！把网页端变成原生本地 MCP + 多 Agent 蜂群工作台（支持 Git Worktree 隔离改码、终端 PTY、防 429 自动接续、Win 单文件 EXE）",
+  "linux.do-最新:c95eb528de0d": "【Lindo 直连 L 站多端客户端】鸿蒙 Next 更新已推送，老友们久等了，请查收。",
   "linux.do-最新:c99aa7371c2a": "薅羊毛把卡薅废了",
   "linux.do-最新:c9e3d129e1ca": "域名邮箱批量注册GPT Free账号会有什么风险",
   "linux.do-最新:c9fdec0c0ae6": "讲讲0 成本开通 Infini 虚拟卡，丝滑拿下 ChatGPT Team 首月免费",
@@ -5806,6 +5831,7 @@
   "linux.do-最新:e89d4d8035b5": "google AI ultra 20x的colab额度突然少了1000",
   "linux.do-最新:e908ea3e42c7": "王者荣耀谁有王者段位的号，免费帮上分，求扫个码",
   "linux.do-最新:e9277db812ae": "想接入使用Gemini赠送的10美元赠金，为什么会显示为5000日元？",
+  "linux.do-最新:e9550a1888b0": "Gemini重置额度了，但是世间最伤心的事情莫过于此，尤其是在我本来还有40%额度的情况下他给我刷新的，结果重置之后我只能用52%我真服了。好难过啊。",
   "linux.do-最新:e95566c41af1": "用Gemini 4 Hydrogen周额度消耗好快啊",
   "linux.do-最新:e9c143c229df": "最近感觉gpt6.3有点厉害，搞了个team席位，想问下team有3倍额度吗？",
   "linux.do-最新:e9c3019c95e5": "啊啊啊啊啊啊啊，额度蹬不完了啊，怎么办怎么办",
