@@ -127,10 +127,40 @@
    "id": "linux.do-最新:ea1159b83037",
    "link": "https://linux.do/t/topic/3448361",
    "title": "送gpt6.3astra，每日预算2000刀"
+  },
+  {
+   "_age": 0.0007630091550925926,
+   "ai": {
+    "amount": "muse账号",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "linux.do"
+   },
+   "date": "Tue, 29 Dec 2026 04:59:52 +0000",
+   "date_str": "12-29 12:59",
+   "id": "linux.do-福利羊毛板块:8031e8d2036d",
+   "link": "https://linux.do/t/topic/3448459",
+   "title": "送一个muse账号，bot签到换的，需要自己换邮箱"
   }
  ],
  "digest_date": "2026-12-29",
  "feed": [
+  {
+   "ai": {
+    "amount": "muse账号",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "linux.do"
+   },
+   "d": "12-29 12:59",
+   "link": "https://linux.do/t/topic/3448459",
+   "t": "2026-12-29 05:01:51",
+   "title": "送一个muse账号，bot签到换的，需要自己换邮箱"
+  },
   {
    "ai": {
     "amount": "每日2000刀",
@@ -956,20 +986,6 @@
    "link": "https://www.ithome.com/1/048/226.htm",
    "t": "2026-12-27 12:11:25",
    "title": "比亚迪发布天神之眼 C 城市领航（视觉版）：即日起开启推送，300 万用户可终身免费使用"
-  },
-  {
-   "ai": {
-    "amount": "半个月会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Zlibrary"
-   },
-   "d": "12-27 19:56",
-   "link": "https://linux.do/t/topic/3439165",
-   "t": "2026-12-27 12:11:25",
-   "title": "Zlibrary可领取半个月会员"
   }
  ],
  "links": {
@@ -2540,6 +2556,7 @@
   "https://linux.do/t/topic/3448036": "1",
   "https://linux.do/t/topic/3448142": "1",
   "https://linux.do/t/topic/3448361": "1",
+  "https://linux.do/t/topic/3448459": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -6077,6 +6094,7 @@
   "linux.do-福利羊毛板块:7f196c33811f": "OpenHands × micro1 免费额度，实测到账 $100",
   "linux.do-福利羊毛板块:7fcda0da6c77": "免费nat小鸡 速领",
   "linux.do-福利羊毛板块:8012c5aa1860": "cursor又送羊毛了？",
+  "linux.do-福利羊毛板块:8031e8d2036d": "送一个muse账号，bot签到换的，需要自己换邮箱",
   "linux.do-福利羊毛板块:807d7bd67ef9": "【富可敌国】之前免费组放了 Luna，这次把 GPT 绘图也加进来了，常规组支持大量生图欢迎体验。Gemini 4 稳定。新注册用户评论再送 ¥3",
   "linux.do-福利羊毛板块:809fead26512": "【富可敌国】daNew ai，祝贺各位佬友圣诞快乐，上线充值抽奖活动！！！",
   "linux.do-福利羊毛板块:80cdd35bfb73": "快讯，智谱又发3亿token",

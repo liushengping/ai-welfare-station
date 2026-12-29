@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "muse账号",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "linux.do"
+   },
+   "d": "12-29 12:59",
+   "link": "https://linux.do/t/topic/3448459",
+   "t": "2026-12-29 05:01:51",
+   "title": "送一个muse账号，bot签到换的，需要自己换邮箱"
+  },
+  {
+   "ai": {
     "amount": "每日2000刀",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://www.ithome.com/1/048/226.htm",
    "t": "2026-12-27 12:11:25",
    "title": "比亚迪发布天神之眼 C 城市领航（视觉版）：即日起开启推送，300 万用户可终身免费使用"
-  },
-  {
-   "ai": {
-    "amount": "半个月会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Zlibrary"
-   },
-   "d": "12-27 19:56",
-   "link": "https://linux.do/t/topic/3439165",
-   "t": "2026-12-27 12:11:25",
-   "title": "Zlibrary可领取半个月会员"
   }
  ]
 }
