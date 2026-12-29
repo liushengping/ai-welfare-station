@@ -149,6 +149,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "6元站内额度",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "SAIL API"
+   },
+   "d": "12-29 13:19",
+   "link": "https://linux.do/t/topic/3448556",
+   "t": "2026-12-29 05:38:49",
+   "title": "【富可敌国】SAIL API｜L 站注册送 3 元，回帖再送 3 元，合计 6 元站内额度｜元旦充值送 5%｜GPT-6.3 Astra 三档实测免登录可查"
+  },
+  {
+   "ai": {
     "amount": "muse账号",
     "deadline": null,
     "start": null,
@@ -972,20 +986,6 @@
    "link": "https://linux.do/t/topic/3439297",
    "t": "2026-12-27 12:41:21",
    "title": "已薅8个，NortonWest理论永久免费.com域名+us虚拟号+域名邮箱"
-  },
-  {
-   "ai": {
-    "amount": "终身免费使用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "比亚迪"
-   },
-   "d": "12-27 19:52",
-   "link": "https://www.ithome.com/1/048/226.htm",
-   "t": "2026-12-27 12:11:25",
-   "title": "比亚迪发布天神之眼 C 城市领航（视觉版）：即日起开启推送，300 万用户可终身免费使用"
   }
  ],
  "links": {
@@ -2557,6 +2557,13 @@
   "https://linux.do/t/topic/3448142": "1",
   "https://linux.do/t/topic/3448361": "1",
   "https://linux.do/t/topic/3448459": "1",
+  "https://linux.do/t/topic/3448506": "1",
+  "https://linux.do/t/topic/3448554": "1",
+  "https://linux.do/t/topic/3448556": "1",
+  "https://linux.do/t/topic/3448579": "1",
+  "https://linux.do/t/topic/3448608": "1",
+  "https://linux.do/t/topic/3448614": "1",
+  "https://linux.do/t/topic/3448624": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -4949,6 +4956,7 @@
   "linux.do-最新:0e493a5f34ab": "Orca怎么感觉在偷用户的额度？？？？",
   "linux.do-最新:0e4967d35bd8": "Antigravity上下文过长会token爆炸？",
   "linux.do-最新:0efef1f8b2ef": "看见羊毛，我要忍住",
+  "linux.do-最新:0f6420b53be2": "又有免费服务器了",
   "linux.do-最新:0f6ba47bbd47": "【开源分享】给佬推荐我平时在mac上用的全免费4MB多的typeless ai语音输入法工具-Tarobird Voice-清语。",
   "linux.do-最新:108cca6669f3": "佬们，咨询一下有没有免费的Windows和macOS应用发布签名的渠道？",
   "linux.do-最新:10bced823d50": "claude这额度翻倍也太爽了吧，反观gpt的pro200两天就用完了",
@@ -5021,6 +5029,7 @@
   "linux.do-最新:1ee67b5463c2": "codex推送年终总结啦",
   "linux.do-最新:1f0d06c5297d": "这几天gpt无限token，大家都用6.3astra干了什么",
   "linux.do-最新:1f37a7eb84ef": "AMD yes免费领取deepseek glm使用额度 ，还有google 的免费域名",
+  "linux.do-最新:1f4ced3c558d": "安利一个免费的小插件SingleFile,存网页再也不担心原帖没了",
   "linux.do-最新:1f5761ade365": "我想问一下我gpt plus 用着用着没思考完就没额度暂停了，那等到时间了还能把截断接上吗",
   "linux.do-最新:1f965bceabc0": "pi+agy+google ai pro，晚上11:30时每秒6个token。这个速度正常吗？",
   "linux.do-最新:1fa600f4a8bf": "cline-pass 一个月额度蹬完，汇报一下用量给大家参考",
@@ -5039,6 +5048,7 @@
   "linux.do-最新:25e00da15c7b": "cursor 送三方额度了，1月1日到期，有开grok会员的抓紧蹬opus5.6",
   "linux.do-最新:261c429677f7": "有没有感觉gpt合并额度只会更加不耐用了",
   "linux.do-最新:264629616688": "感觉gemini的pro额度比gpt plus要少好多啊",
+  "linux.do-最新:267563420d15": "想问一下Gemini cli走的是哪个的额度",
   "linux.do-最新:26eb554539a2": "meta送中后，2天拉回了",
   "linux.do-最新:270bc5f51f28": "gpt发放100刀的api额度",
   "linux.do-最新:2736d711a871": "【开源推广】讨论一下，把手里的 Muse过剩的额度变成「AI 燃料」",
@@ -5402,6 +5412,7 @@
   "linux.do-最新:9671d92499aa": "grokbot免费试用14天如何支付呀?",
   "linux.do-最新:967bfdf7719c": "Perplexity送我1000刀？",
   "linux.do-最新:96d52138f1e1": "原来agy这次圣诞活动是无限爽用？",
+  "linux.do-最新:96f728b63acb": "gpt 额度点数到期时间疑问",
   "linux.do-最新:9711924e6c0f": "Command Code，Go套餐额度 ds用量统计（今天到期）",
   "linux.do-最新:971d9cab0ccb": "credit登录提示服务器错误，为哈啊",
   "linux.do-最新:978e6fd802fc": "急，很急，免费 GPT Pro 就差一步",
@@ -5492,6 +5503,7 @@
   "linux.do-最新:b297aacd6760": "求 K12 用户分享一下目前的实际使用体验和额度",
   "linux.do-最新:b2a0f3142ed2": "10刀openai官方api额度",
   "linux.do-最新:b2d16b41f102": "话说抽奖贴或者福利帖怎么发的",
+  "linux.do-最新:b30ce0c8fd5f": "求助：有谁知道 美区 PayPal 关联 ChatGPT Plus 半价返现活动",
   "linux.do-最新:b326798c86c0": "谷歌账号异常活动需要恢复",
   "linux.do-最新:b342b9d3c98a": "freefall就是个垃圾，不接受反驳。",
   "linux.do-最新:b362af3f36cc": "怎么确定自己claude是否会封 一个免费的用到现在还正常 是不是冲pro就很大概率被封？（普通梯子环境）",
@@ -6121,6 +6133,7 @@
   "linux.do-福利羊毛板块:873953508b40": "Epic圣诞免费领",
   "linux.do-福利羊毛板块:87631b611a18": "给佬友们送美团会员送您饮品升杯劵 * 18",
   "linux.do-福利羊毛板块:88471d57ed72": "numes.ai多个模型限时免费（很慢很慢经常503）",
+  "linux.do-福利羊毛板块:886eff8868d7": "【富可敌国】SAIL API｜L 站注册送 3 元，回帖再送 3 元，合计 6 元站内额度｜元旦充值送 5%｜GPT-6.3 Astra 三档实测免登录可查",
   "linux.do-福利羊毛板块:888d5ba5916a": "【富可敌国】【OpenLux】11/15｜Gemini 4 Hydrogen 上新，留 ID 送 3.5 元",
   "linux.do-福利羊毛板块:894be45ef13e": "有点小激动，白嫖Plus试用竟然付款成功了，哈哈哈！",
   "linux.do-福利羊毛板块:897534453bf9": "[富可敌国] fun123.ai：Claude Opus 5.5 最低 1.4 折、Codex 最低 0.7 折，注册送 $1、进群再送 $1、首充满 ¥30 再送 $1",
@@ -6235,6 +6248,7 @@
   "linux.do-福利羊毛板块:b5de7ffca769": "14号Free生图GPT （剩余1.5w+额度）",
   "linux.do-福利羊毛板块:b663eeaf7867": "中国移动羊毛",
   "linux.do-福利羊毛板块:b66e20304278": "【富可敌国】工单挂了，我还以为天下无 Bug……继续补偿！每 5 楼抽 1 台 4 核 4G 服务器，回主帖送 30 刀试用！42元可得最高187.5刀+2核4G服务器！最低0.05倍率！",
+  "linux.do-福利羊毛板块:b6ac26c7ec82": "免费美国短信号码7个月",
   "linux.do-福利羊毛板块:b6bcfcc93832": "中国移动羊毛,年度通信人设福利,至少5张流量或者话费卷,什么卷都有,看运气了",
   "linux.do-福利羊毛板块:b6c50f9029fb": "亲测到手：参加一场直播，白嫖 1 个月 ChatGPT Plus（GeeksforGeeks × OpenAI）",
   "linux.do-福利羊毛板块:b6f944227bc7": "Epic2026 假日特卖连送第七款神秘游戏《抓抓地牢》",

@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "6元站内额度",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "SAIL API"
+   },
+   "d": "12-29 13:19",
+   "link": "https://linux.do/t/topic/3448556",
+   "t": "2026-12-29 05:38:49",
+   "title": "【富可敌国】SAIL API｜L 站注册送 3 元，回帖再送 3 元，合计 6 元站内额度｜元旦充值送 5%｜GPT-6.3 Astra 三档实测免登录可查"
+  },
+  {
+   "ai": {
     "amount": "muse账号",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3439297",
    "t": "2026-12-27 12:41:21",
    "title": "已薅8个，NortonWest理论永久免费.com域名+us虚拟号+域名邮箱"
-  },
-  {
-   "ai": {
-    "amount": "终身免费使用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "比亚迪"
-   },
-   "d": "12-27 19:52",
-   "link": "https://www.ithome.com/1/048/226.htm",
-   "t": "2026-12-27 12:11:25",
-   "title": "比亚迪发布天神之眼 C 城市领航（视觉版）：即日起开启推送，300 万用户可终身免费使用"
   }
  ]
 }
