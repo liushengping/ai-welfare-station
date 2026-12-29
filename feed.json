@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "重置额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Google Gemini"
+   },
+   "d": "12-29 09:13",
+   "link": "https://linux.do/t/topic/3446734",
+   "t": "2026-12-29 01:19:11",
+   "title": "我去，gemini不声不响的给重置额度了？"
+  },
+  {
+   "ai": {
     "amount": "新加坡免费服务器",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3438080",
    "t": "2026-12-27 07:52:48",
    "title": "9key 开业咯！多商家Token聚合交易市场！注册送 [2000 万 TOKEN] 体验额度！"
-  },
-  {
-   "ai": {
-    "amount": "ChatGPT PLUS 一个月免费试用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "OpenAI"
-   },
-   "d": "12-27 15:45",
-   "link": "https://linux.do/t/topic/3438106",
-   "t": "2026-12-27 07:52:48",
-   "title": "成功订阅 ChatGPT PLUS 一个月免费试用"
   }
  ]
 }

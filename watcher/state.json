@@ -1,7 +1,38 @@
 {
- "digest": [],
+ "digest": [
+  {
+   "_age": 0.004009888923611111,
+   "ai": {
+    "amount": "重置额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Google Gemini"
+   },
+   "date": "Tue, 29 Dec 2026 01:13:00 +0000",
+   "date_str": "12-29 09:13",
+   "id": "linux.do-最新:83d0eb11f6fa",
+   "link": "https://linux.do/t/topic/3446734",
+   "title": "我去，gemini不声不响的给重置额度了？"
+  }
+ ],
  "digest_date": "2026-12-29",
  "feed": [
+  {
+   "ai": {
+    "amount": "重置额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Google Gemini"
+   },
+   "d": "12-29 09:13",
+   "link": "https://linux.do/t/topic/3446734",
+   "t": "2026-12-29 01:19:11",
+   "title": "我去，gemini不声不响的给重置额度了？"
+  },
   {
    "ai": {
     "amount": "新加坡免费服务器",
@@ -827,20 +858,6 @@
    "link": "https://linux.do/t/topic/3438080",
    "t": "2026-12-27 07:52:48",
    "title": "9key 开业咯！多商家Token聚合交易市场！注册送 [2000 万 TOKEN] 体验额度！"
-  },
-  {
-   "ai": {
-    "amount": "ChatGPT PLUS 一个月免费试用",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "OpenAI"
-   },
-   "d": "12-27 15:45",
-   "link": "https://linux.do/t/topic/3438106",
-   "t": "2026-12-27 07:52:48",
-   "title": "成功订阅 ChatGPT PLUS 一个月免费试用"
   }
  ],
  "links": {
@@ -2374,6 +2391,7 @@
   "https://linux.do/t/topic/3446482": "1",
   "https://linux.do/t/topic/3446494": "1",
   "https://linux.do/t/topic/3446634": "1",
+  "https://linux.do/t/topic/3446734": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5142,6 +5160,7 @@
   "linux.do-最新:8340a4c5905c": "dot额度光速归零",
   "linux.do-最新:8340c822a136": "合并后的ChatGPT网页端似乎还有无限额度",
   "linux.do-最新:834e3397768a": "华为云没有羊毛了，哪还能搞这么好这么低价的云服务器",
+  "linux.do-最新:83d0eb11f6fa": "我去，gemini不声不响的给重置额度了？",
   "linux.do-最新:843b8057c657": "反重力重置了 不过额度并没有刷新？",
   "linux.do-最新:849703434228": "反重力切换账户后另一个号的项目还在，只是额度变了，这正常吗？",
   "linux.do-最新:84c73773f092": "今天6.3的额度是不是大削了？",
