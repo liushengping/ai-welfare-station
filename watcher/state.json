@@ -341,6 +341,34 @@
  "feed": [
   {
    "ai": {
+    "amount": "2000万 token",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 95,
+    "vendor": "A6API"
+   },
+   "d": "12-29 22:08",
+   "link": "https://linux.do/t/topic/3451400",
+   "t": "2026-12-29 14:25:53",
+   "title": "【富可敌国】跨年加码！A6API 全网最低价源头，不限并发、破甲无审核｜老佬留言再领 500 万，新注册+留言最高拿 2000 万 token"
+  },
+  {
+   "ai": {
+    "amount": "+5次下载",
+    "deadline": "2027-01-05 23:59",
+    "start": null,
+    "urgent": true,
+    "value": 70,
+    "vendor": "Zlibrary"
+   },
+   "d": "12-29 21:30",
+   "link": "https://linux.do/t/topic/3451246",
+   "t": "2026-12-29 14:25:53",
+   "title": "Zlibrary新年福利，+5次下载，持续2周"
+  },
+  {
+   "ai": {
     "amount": "科雷点数",
     "deadline": null,
     "start": null,
@@ -1150,34 +1178,6 @@
    "link": "https://linux.do/t/topic/3442865",
    "t": "2026-12-28 06:36:10",
    "title": "Orion 本地 AI 终身版免费领，31 号截止"
-  },
-  {
-   "ai": {
-    "amount": "50个月卡码",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Infold"
-   },
-   "d": "12-28 14:18",
-   "link": "https://linux.do/t/topic/3442790",
-   "t": "2026-12-28 06:21:04",
-   "title": "给 X 重度用户做的归档与出图插件 Infold，刚上架 Chrome 商店（评论里面送 50 个月卡码）"
-  },
-  {
-   "ai": {
-    "amount": "视频额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "muse"
-   },
-   "d": "12-28 13:30",
-   "link": "https://linux.do/t/topic/3442515",
-   "t": "2026-12-28 05:37:23",
-   "title": "muse 生视频额度，不同账号还不一样吗？"
   }
  ],
  "links": {
@@ -2796,6 +2796,12 @@
   "https://linux.do/t/topic/3450514": "1",
   "https://linux.do/t/topic/3450566": "1",
   "https://linux.do/t/topic/3450658": "1",
+  "https://linux.do/t/topic/3450980": "1",
+  "https://linux.do/t/topic/3451246": "1",
+  "https://linux.do/t/topic/3451269": "1",
+  "https://linux.do/t/topic/3451371": "1",
+  "https://linux.do/t/topic/3451393": "1",
+  "https://linux.do/t/topic/3451400": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -2804,6 +2810,7 @@
   "https://meta.appinn.net/t/topic/100117": "1",
   "https://meta.appinn.net/t/topic/100326": "1",
   "https://meta.appinn.net/t/topic/100432": "1",
+  "https://meta.appinn.net/t/topic/100495": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
   "https://meta.appinn.net/t/topic/91304": "1",
@@ -4087,6 +4094,8 @@
   "https://www.ithome.com/1/048/864.htm": "1",
   "https://www.ithome.com/1/048/941.htm": "1",
   "https://www.ithome.com/1/049/100.htm": "1",
+  "https://www.ithome.com/1/049/408.htm": "1",
+  "https://www.ithome.com/1/049/418.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -4394,6 +4403,7 @@
   "IT之家:440bb32d46af": "创历史同期新高！今年 1 至 11 月全国铁路发送旅客 45 亿人次，同比增长 5.1%",
   "IT之家:4485532d84ea": "苹果首度为 Mac 引入灵动岛：支持显示音乐播放、实时活动等，Siri AI 多了个入口",
   "IT之家:449ab701a079": "Epic 喜加一：《Fortune Seller》游戏免费领取",
+  "IT之家:44f93bb1159a": "Epic 喜加一：原价 9 元恐怖游戏《Together After Dark》再度免费领",
   "IT之家:453c93b930bd": "上海警方：两人使用“外挂”软件代拍演出活动门票非法牟利，被依法刑拘",
   "IT之家:45d10b8b8bb2": "广汽埃安 N60 新增车型 510 Pro 上市，限时焕新价 9.98 万元",
   "IT之家:46d13b089afd": "央视披露非正规火车票抢票工具四大套路：“极速加速”不提速、“余票监控”不靠谱、“免费候补”收费卖",
@@ -4802,6 +4812,7 @@
   "IT之家:b0e6f5317147": "苹果官宣北京时间 10 月 29 日举行特别活动，有望推出 OLED MacBook Pro / iPad mini 8 等机型",
   "IT之家:b0e930031098": "香港特区明年将推 AI 技能提升计划：为期 18 个月，提供免费网课",
   "IT之家:b145040ca93b": "Epic 喜加一：第一人称心理恐怖游戏《The Seven Enchantments》免费领",
+  "IT之家:b16df4c19c95": "Valve 公布 2027 年上半年 Steam 活动安排：6 月新品节回归，春促 3 月 18 日开幕",
   "IT之家:b1b95705c0e9": "Epic 游戏商城 2026 圣诞 15 连送第二弹：《沙石镇时光》24 小时内免费领，Steam 国区 98 元",
   "IT之家:b1baf758f2f3": "雷鸟创新发布 GT Max bilibili 限定版 AR 眼镜，同步开启“BLG 不夺冠 · 全退款”活动",
   "IT之家:b1cf16a88aeb": "雷鸟创新：很高兴看到英雄联盟 BLG 战队夺冠，感谢大家对“不夺冠全退款”活动的支持",
@@ -5602,6 +5613,7 @@
   "linux.do-最新:84c92f92508a": "GPT team5X premium的额度翻倍了么",
   "linux.do-最新:84e90bbb3abe": "建议之后发福利的佬友们提防一下机器人",
   "linux.do-最新:8569f3a08bde": "实测Claude Code接第三方模型多费40%-100%额度还菜",
+  "linux.do-最新:8598fb162b1b": "gptplus、Geminipro额度不够用？解锁Antigravity，将gpt、ds等第三方模型接入agy编排！",
   "linux.do-最新:85a171ded3e7": "送点 Opus 5.6 额度做测试",
   "linux.do-最新:85bd73764923": "muse 生视频额度，不同账号还不一样吗？",
   "linux.do-最新:8610695f578c": "cursor 30美金的套餐 一个月大概有多少token",
@@ -5627,6 +5639,7 @@
   "linux.do-最新:8e7347c5ecaa": "O/的羊毛没有那么好薅 日抛plus降智到5.6luna了",
   "linux.do-最新:8ee0547cf606": "温度降得好快，我的输出速度也降到了0.5token/s了",
   "linux.do-最新:8f03f1d1271d": "gpt plus skydive 额度池重置了吗",
+  "linux.do-最新:8fdb430bc897": "佬们，aws的200刀额度可以用来干什么",
   "linux.do-最新:90030b969104": "【开源推广】WebsiteGPS：给 AI 浏览器 Agent 装上确定性导航与 0-Token 自愈雷达（DOM Token 直降 93%+，零依赖）",
   "linux.do-最新:90477a0f81ef": "智谱送鸡蛋了",
   "linux.do-最新:90588eef08aa": "圣诞活动demo！",
@@ -6059,6 +6072,7 @@
   "linux.do-福利羊毛板块:0696ed3eb72a": "发现一个可以领6个月的免费vpn",
   "linux.do-福利羊毛板块:07459ce1b11f": "广电免费领12个月50G流量",
   "linux.do-福利羊毛板块:078d7ed8cd46": "【Crab AI 福利第6弹】再送 10,000+ 刀 OpenAI 官渠- standard渠道额度｜🥚鸡蛋不烧心｜回帖留 UID 领 5 刀，新用户入群至高 10 刀｜Plus 代充低至 115 元/月｜全渠道稳定运营",
+  "linux.do-福利羊毛板块:07c949a0f141": "Zlibrary新年福利，+5次下载，持续2周",
   "linux.do-福利羊毛板块:07d64c5bde57": "telnyx注册送25刀 白嫖美国手机号接码 还有K3 GLM5.3",
   "linux.do-福利羊毛板块:07e8053a6661": "免费抽一个印度chatgpt plus免费试用，需要自备咖喱节点和银行卡",
   "linux.do-福利羊毛板块:07f46b0a6985": "nubobot免费用云电脑",
@@ -6096,6 +6110,7 @@
   "linux.do-福利羊毛板块:14b716f4d9db": "免费麦当劳琵琶腿",
   "linux.do-福利羊毛板块:14cb06a17998": "有人要muse 词元的吗 买多了 剩下送26个key",
   "linux.do-福利羊毛板块:14d7a1dbef44": "周日福利-gpt-image生图站发几个注册码",
+  "linux.do-福利羊毛板块:14ddf5474060": "[未验证]一些GPT Business(Team) 用户可领的Credit",
   "linux.do-福利羊毛板块:14e292b3577d": "【FastAI】AI中转老品牌，B端企业客户长期信赖，合同开票清单支持，C端后台自助开票 | 做全网最稳Claude ccmax | L站注册自动送3$，评论再送3$ |国模Deepsekk/GLM/Kimi/Doubao/Qwen/Hy包满血低价 | 视频生图圈模型（第一主贴）",
   "linux.do-福利羊毛板块:1502b244e97d": "基元律动的羊毛到了",
   "linux.do-福利羊毛板块:15689c792b52": "美团升杯券，送给需要的佬友",
@@ -6403,6 +6418,7 @@
   "linux.do-福利羊毛板块:8711be6d3f71": "keyruo公益站 AI API 中转：Linux.do 登录送 100 额度，可用 GPT-6.3 Astra /6.1sol，再抽 20 位送 300 额度",
   "linux.do-福利羊毛板块:873953508b40": "Epic圣诞免费领",
   "linux.do-福利羊毛板块:87631b611a18": "给佬友们送美团会员送您饮品升杯劵 * 18",
+  "linux.do-福利羊毛板块:88171141cb9a": "学大佬回馈社区，送Echobox苹果音乐播放器wwplayer视频播放器月卡，苹果商店兑换",
   "linux.do-福利羊毛板块:88471d57ed72": "numes.ai多个模型限时免费（很慢很慢经常503）",
   "linux.do-福利羊毛板块:886eff8868d7": "【富可敌国】SAIL API｜L 站注册送 3 元，回帖再送 3 元，合计 6 元站内额度｜元旦充值送 5%｜GPT-6.3 Astra 三档实测免登录可查",
   "linux.do-福利羊毛板块:888d5ba5916a": "【富可敌国】【OpenLux】11/15｜Gemini 4 Hydrogen 上新，留 ID 送 3.5 元",
@@ -6669,6 +6685,7 @@
   "linux.do-福利羊毛板块:eeab13a6977a": "大家都是怎么薅workbuddy的羊毛的",
   "linux.do-福利羊毛板块:ef0fde005c6f": "【富可敌国】PQH中转站｜GPT Pro 0.15x、CCMax 0.8x起，新用户可领$5体验额度｜支持Claude Code、Codex及多种模型统一接入，团队采购以及定制化服务可以进一步沟通。",
   "linux.do-福利羊毛板块:ef94890e087b": "华为云的积分羊毛维护了，不能兑换了",
+  "linux.do-福利羊毛板块:efa95a4c3049": "【富可敌国】跨年加码！A6API 全网最低价源头，不限并发、破甲无审核｜老佬留言再领 500 万，新注册+留言最高拿 2000 万 token",
   "linux.do-福利羊毛板块:efe9cc4801ea": "免费 .com 白嫖成功",
   "linux.do-福利羊毛板块:f105e90ac753": "（免费薅美国手机号）Visible官方免费试用注册（15天，无需信用卡，无需自动续订）",
   "linux.do-福利羊毛板块:f14f3978c3f3": "免费领100美刀api额度，opus5.6和astra6.3可用",
@@ -6734,6 +6751,7 @@
   "小众软件论坛:136310284535": "苹果隔空投送 AirDrop 已被逆向成功，正在被搬到普通电脑上｜omdrop-owl",
   "小众软件论坛:13aab27ee66f": "圣诞限免：免费获得 DearMob iPhone Manager，一键解决 iPhone 手机存储空间不足问题【Windows/Mac】",
   "小众软件论坛:157271a9eda3": "Mousetroke：适用于 Windows 的免费开源鼠标手势",
+  "小众软件论坛:15eee907fb0a": "【开发者自荐】FreeSeek 畅聊：DeepSeek 旧对话接着聊，小说变成有声剧",
   "小众软件论坛:15f1e526eee0": "【效率工具】Kurenai：带粘贴队列的 Mac 剪贴板工具，免费开源",
   "小众软件论坛:176f1f0eef88": "【开发者自荐】PurrSeasons 猫见四季：桌面有四季，湖边有只猫，Windows 四季动态壁纸，免费。",
   "小众软件论坛:18847ed226f1": "【效率工具】FreeKitHub：浏览器本地图片压到目标 KB、PDF 合并，文件不上传",
