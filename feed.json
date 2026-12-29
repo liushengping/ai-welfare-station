@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "科研平台 Plus 年卡",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 90,
+    "vendor": "AI4S"
+   },
+   "d": "12-29 17:41",
+   "link": "https://linux.do/t/topic/3450311",
+   "t": "2026-12-29 09:50:51",
+   "title": "【AI4S】快来摇一摇！圣诞活动即将结束，科研平台 Plus 年卡等你来薅！"
+  },
+  {
+   "ai": {
+    "amount": "5000积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Anthropic"
+   },
+   "d": "12-29 17:29",
+   "link": "https://linux.do/t/topic/3450249",
+   "t": "2026-12-29 09:50:51",
+   "title": "用推荐码免费领取claude5000积分，实测可以多账号领取（无aff）"
+  },
+  {
+   "ai": {
     "amount": "顶级美西家宽",
     "deadline": "2027-01-01 23:59",
     "start": "2027-01-01 00:00",
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3441509",
    "t": "2026-12-28 04:37:38",
    "title": "【高级推广】Alpha Code第二期｜GPT全系0.55倍率，Claude Opus 1.2倍率，注册留言送5额度，连续使用再送10额度，早鸟充值最高送20%"
-  },
-  {
-   "ai": {
-    "amount": "3 Bot",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 85,
-    "vendor": "Muse"
-   },
-   "d": "12-28 12:31",
-   "link": "https://linux.do/t/topic/3442198",
-   "t": "2026-12-28 04:37:38",
-   "title": "给你的 Muse 加三个 Bot 帮手，免费不绑卡！"
-  },
-  {
-   "ai": {
-    "amount": "5席位",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "GPT business"
-   },
-   "d": "12-28 11:58",
-   "link": "https://linux.do/t/topic/3442077",
-   "t": "2026-12-28 04:37:38",
-   "title": "GPT business 首月免费五席位的活动是不是又回来了？"
   }
  ]
 }
