@@ -239,10 +239,70 @@
    "id": "linux.do-最新:0d737c728d9a",
    "link": "https://linux.do/t/topic/3449725",
    "title": "有什么好用的免费的本地部署的配音模型吗"
+  },
+  {
+   "_age": 0.005977861689814815,
+   "ai": {
+    "amount": "顶级美西家宽",
+    "deadline": "2027-01-01 23:59",
+    "start": "2027-01-01 00:00",
+    "urgent": false,
+    "value": 20,
+    "vendor": "Vircs（NodeMach）"
+   },
+   "date": "Tue, 29 Dec 2026 08:56:17 +0000",
+   "date_str": "12-29 16:56",
+   "id": "linux.do-最新:dd1634a67cfa",
+   "link": "https://linux.do/t/topic/3450043",
+   "title": "Vircs（NodeMach）顶级美西家宽 元旦活动"
+  },
+  {
+   "_age": 0.002863001087962963,
+   "ai": {
+    "amount": "20元话费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "中国电信"
+   },
+   "date": "Tue, 29 Dec 2026 09:00:46 +0000",
+   "date_str": "12-29 17:00",
+   "id": "linux.do-福利羊毛板块:77fdae1c8915",
+   "link": "https://linux.do/t/topic/3450063",
+   "title": "中国电信-积分清零抽话费活动（中了20元话费）"
   }
  ],
  "digest_date": "2026-12-29",
  "feed": [
+  {
+   "ai": {
+    "amount": "顶级美西家宽",
+    "deadline": "2027-01-01 23:59",
+    "start": "2027-01-01 00:00",
+    "urgent": false,
+    "value": 20,
+    "vendor": "Vircs（NodeMach）"
+   },
+   "d": "12-29 16:56",
+   "link": "https://linux.do/t/topic/3450043",
+   "t": "2026-12-29 09:05:52",
+   "title": "Vircs（NodeMach）顶级美西家宽 元旦活动"
+  },
+  {
+   "ai": {
+    "amount": "20元话费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "中国电信"
+   },
+   "d": "12-29 17:00",
+   "link": "https://linux.do/t/topic/3450063",
+   "t": "2026-12-29 09:05:52",
+   "title": "中国电信-积分清零抽话费活动（中了20元话费）"
+  },
   {
    "ai": {
     "amount": "免费模型",
@@ -1054,34 +1114,6 @@
    "link": "https://linux.do/t/topic/3442077",
    "t": "2026-12-28 04:37:38",
    "title": "GPT business 首月免费五席位的活动是不是又回来了？"
-  },
-  {
-   "ai": {
-    "amount": "1个月",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "GPT"
-   },
-   "d": "12-28 12:09",
-   "link": "https://linux.do/t/topic/3442108",
-   "t": "2026-12-28 04:37:38",
-   "title": "GPT免费订阅一个月"
-  },
-  {
-   "ai": {
-    "amount": "连续三天免费验证",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 10,
-    "vendor": "Claude"
-   },
-   "d": "12-28 00:38",
-   "link": "https://linux.do/t/topic/3440185",
-   "t": "2026-12-27 17:16:23",
-   "title": "Claude订阅Kyc、门户验证、连续三天免费帮过验证！随机抽取！"
   }
  ],
  "links": {
@@ -2684,6 +2716,9 @@
   "https://linux.do/t/topic/3449900": "1",
   "https://linux.do/t/topic/3449901": "1",
   "https://linux.do/t/topic/3449998": "1",
+  "https://linux.do/t/topic/3450043": "1",
+  "https://linux.do/t/topic/3450063": "1",
+  "https://linux.do/t/topic/3450086": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5797,6 +5832,7 @@
   "linux.do-最新:dc2d9652444f": "火影忍者福利站签到",
   "linux.do-最新:dce394ac368d": "gpt额度焦虑",
   "linux.do-最新:dcfb3d6c537b": "GPTplus会员额度不够怎么办",
+  "linux.do-最新:dd1634a67cfa": "Vircs（NodeMach）顶级美西家宽 元旦活动",
   "linux.do-最新:ddd2bf705cdb": "Claude Desktop MCP占用token巨大？",
   "linux.do-最新:de08d4b7daf8": "美区账户冲了100刀，结果风控72小时，黑五活动都过了，还能买啥",
   "linux.do-最新:de306f33cdc2": "请教一下LINUX DO Credit要什么条件才可以进入？",
@@ -5856,6 +5892,7 @@
   "linux.do-最新:eb8b58689bf2": "熬夜使劲蹬额度，额度不用完就重置会感觉亏麻了",
   "linux.do-最新:eb914c2a87ef": "好了，这个星期的额度用完了，可以开开心心休息了。祝大家周末愉快！！！！！！",
   "linux.do-最新:ec3174e0f287": "奇怪，为什么ds1214这次提升这么大，发布好几个小时了，还没有看到各大自媒体的测评推送",
+  "linux.do-最新:ec68aaddc0ea": "反重力重置周额度怎么只有90%我靠",
   "linux.do-最新:eca62b9e9ee9": "Claude发免费贴纸包了",
   "linux.do-最新:ecf52addfe22": "谷歌圣诞or元旦会有半价活动吗",
   "linux.do-最新:ed45efb65044": "家庭组账号无法登录 antigravity 怎么办，free 账号可以登录",
@@ -6226,6 +6263,7 @@
   "linux.do-福利羊毛板块:76cf4c50023a": "免费薯条，麦当劳满15随单送",
   "linux.do-福利羊毛板块:77bbbc53c25a": "支付宝AI福利社领各种AI积分和会员了",
   "linux.do-福利羊毛板块:77ef1e9220f5": "美团会员送您饮品升杯劵 * 18 ,互相领取",
+  "linux.do-福利羊毛板块:77fdae1c8915": "中国电信-积分清零抽话费活动（中了20元话费）",
   "linux.do-福利羊毛板块:7844b65de825": "【富可敌国】【LLMlux】12/14｜GPT-6.3 Astra、MAGI-2 上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:7868924c5513": "【Vomni】分享免费抠图，无水印不限次｜上新Claude Fable 5.2、Gemini 4 Carbon｜留 ID 送人民币3.5元额度",
   "linux.do-福利羊毛板块:78a7fec258e5": "zcode周末撒福利了",

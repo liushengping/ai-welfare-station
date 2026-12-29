@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "顶级美西家宽",
+    "deadline": "2027-01-01 23:59",
+    "start": "2027-01-01 00:00",
+    "urgent": false,
+    "value": 20,
+    "vendor": "Vircs（NodeMach）"
+   },
+   "d": "12-29 16:56",
+   "link": "https://linux.do/t/topic/3450043",
+   "t": "2026-12-29 09:05:52",
+   "title": "Vircs（NodeMach）顶级美西家宽 元旦活动"
+  },
+  {
+   "ai": {
+    "amount": "20元话费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "中国电信"
+   },
+   "d": "12-29 17:00",
+   "link": "https://linux.do/t/topic/3450063",
+   "t": "2026-12-29 09:05:52",
+   "title": "中国电信-积分清零抽话费活动（中了20元话费）"
+  },
+  {
+   "ai": {
     "amount": "免费模型",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3442077",
    "t": "2026-12-28 04:37:38",
    "title": "GPT business 首月免费五席位的活动是不是又回来了？"
-  },
-  {
-   "ai": {
-    "amount": "1个月",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "GPT"
-   },
-   "d": "12-28 12:09",
-   "link": "https://linux.do/t/topic/3442108",
-   "t": "2026-12-28 04:37:38",
-   "title": "GPT免费订阅一个月"
-  },
-  {
-   "ai": {
-    "amount": "连续三天免费验证",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 10,
-    "vendor": "Claude"
-   },
-   "d": "12-28 00:38",
-   "link": "https://linux.do/t/topic/3440185",
-   "t": "2026-12-27 17:16:23",
-   "title": "Claude订阅Kyc、门户验证、连续三天免费帮过验证！随机抽取！"
   }
  ]
 }
