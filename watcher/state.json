@@ -47,10 +47,40 @@
    "id": "linux.do-最新:524d933bbaa5",
    "link": "https://linux.do/t/topic/3447466",
    "title": "闲置的 mistral 学生订阅，还有点额度没用完，放 hub 了，0.05 倍率"
+  },
+  {
+   "_age": 0.0015690502662037038,
+   "ai": {
+    "amount": "0 Token 税",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "DeepSeek Harness"
+   },
+   "date": "Tue, 29 Dec 2026 03:30:51 +0000",
+   "date_str": "12-29 11:30",
+   "id": "linux.do-最新:6c0d39b9adf1",
+   "link": "https://linux.do/t/topic/3447931",
+   "title": "给 DeepSeek Harness 做了个零依赖「插件体检医生」+ 离线 git bisect 排障工具（已开源 / 0 Token 税）"
   }
  ],
  "digest_date": "2026-12-29",
  "feed": [
+  {
+   "ai": {
+    "amount": "0 Token 税",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "DeepSeek Harness"
+   },
+   "d": "12-29 11:30",
+   "link": "https://linux.do/t/topic/3447931",
+   "t": "2026-12-29 03:34:05",
+   "title": "给 DeepSeek Harness 做了个零依赖「插件体检医生」+ 离线 git bisect 排障工具（已开源 / 0 Token 税）"
+  },
   {
    "ai": {
     "amount": "免费云服务器",
@@ -876,20 +906,6 @@
    "link": "https://linux.do/t/topic/3438670",
    "t": "2026-12-27 10:56:25",
    "title": "送一个 gpt team 10x 降智号"
-  },
-  {
-   "ai": {
-    "amount": "免费部署",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "kb-ask-widget"
-   },
-   "d": "12-27 17:01",
-   "link": "https://linux.do/t/topic/3438408",
-   "t": "2026-12-27 09:08:26",
-   "title": "【开源】免费够用知识库客服-kb-ask-widget ：一行 script 0费用部署"
   }
  ],
  "links": {
@@ -2447,6 +2463,12 @@
   "https://linux.do/t/topic/3447799": "1",
   "https://linux.do/t/topic/3447820": "1",
   "https://linux.do/t/topic/3447821": "1",
+  "https://linux.do/t/topic/3447887": "1",
+  "https://linux.do/t/topic/3447888": "1",
+  "https://linux.do/t/topic/3447899": "1",
+  "https://linux.do/t/topic/3447902": "1",
+  "https://linux.do/t/topic/3447930": "1",
+  "https://linux.do/t/topic/3447931": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5143,6 +5165,7 @@
   "linux.do-最新:6b1e01b5f085": "还有佬友在用波尔之前的免费机器吗，有没有人遇到重启就收费呢，具体是什么情况呢？",
   "linux.do-最新:6b4916d4ae5a": "甲骨文免费账户抢半个月抢不到实例，升级账户5分钟就抢到了",
   "linux.do-最新:6b9c93cfe713": "deepseek貌似对企业账号推送了网络安全模型申请",
+  "linux.do-最新:6c0d39b9adf1": "给 DeepSeek Harness 做了个零依赖「插件体检医生」+ 离线 git bisect 排障工具（已开源 / 0 Token 税）",
   "linux.do-最新:6c1079b2ee80": "英伟达羊毛？",
   "linux.do-最新:6cf4f97da6a0": "Claude Code 开启 Code Mode 一周实测：Token、速度、压缩与体感变化整理",
   "linux.do-最新:6db3da98459d": "白嫖一年 第一次用上满血6.3a真的好强啊",
@@ -5437,6 +5460,7 @@
   "linux.do-最新:c1b81d7fc47f": "【旧闻但是】关于astra/neon订阅额度速度小时消耗的今日本地答案",
   "linux.do-最新:c28c756d64d3": "Antigravity 重置了Gemini的额度",
   "linux.do-最新:c28feda8a433": "[Mistarl实测] mistrarl pro额度、速率、首字各方面实测",
+  "linux.do-最新:c2d147e7e6b9": "800LDC求注册一个northwest的免费com域名",
   "linux.do-最新:c2efa51d58f4": "Northwest免费域名绑卡咨询",
   "linux.do-最新:c30fd53cb666": "Claude账号没有躲过圣诞活动",
   "linux.do-最新:c32c15631515": "Dario 大善人了？Fable重置 居然也会重置周额度 出 bug 了！",
@@ -5480,6 +5504,7 @@
   "linux.do-最新:cdf90b7f9f37": "20俩席位的Team，13美金的玻利维亚，12个月免费的Team，卖的话有人要吗？",
   "linux.do-最新:ce4f87b720e9": "Opus5.6 +Sonnet5.6 上线 A÷送双倍额度+重置【附常用清理提示词】",
   "linux.do-最新:ce5202b6d52b": "做了个免费AI模型雷达：每天自动扫 OpenRouter + OpenCode，哪些免费、哪些刚下架、哪些真的能调",
+  "linux.do-最新:ce9fb77d42e9": "想问下大家多出来套餐额度怎么花的",
   "linux.do-最新:cecaa0b9dbbd": "codex有没有什么省额度的妙招？",
   "linux.do-最新:cf5aa5dc009b": "【开源推广】账号7d额度是多少？号池里谁降智了？额度被用在哪里了？好看又好用的CPA二开： Hachimi Gateway",
   "linux.do-最新:cfebbb0a11b6": "免费办公，还得是良民豆包，DeepSeek v4.1 Flash 1214一直免费用，已重度使用2周，还在用，付费的都停了，免费办公真不烧心。",
@@ -5829,6 +5854,7 @@
   "linux.do-福利羊毛板块:462c12af6edc": "免费发放100000张！苏州NFC交通卡可领5折叠加券",
   "linux.do-福利羊毛板块:4660312e2e7d": "entrim 绑卡送10刀",
   "linux.do-福利羊毛板块:471ca3630fbd": "亚美尼亚 税号 非居民 可邮件 免费申请",
+  "linux.do-福利羊毛板块:47b6566c19d8": "华为云突然毫无征兆地送了一张200元代金券",
   "linux.do-福利羊毛板块:47c2aa54c8a8": "豆包教师免费套餐可薅",
   "linux.do-福利羊毛板块:47ddbcae4354": "【14:00 抢】送 gpt-astra 额度",
   "linux.do-福利羊毛板块:48ad8b6af9d1": "11月12日免费薅羊毛合集",
@@ -5928,6 +5954,7 @@
   "linux.do-福利羊毛板块:6f622b635276": "【已无】某付费站前两天送的10.88亿dsh，还一个小时过期了",
   "linux.do-福利羊毛板块:6fda3c933ad2": "【富可敌国】嘀嘀嘀 AI ｜Gemini Helium 和 Gemini 4 支持稳定大量调用，评论送 ¥3",
   "linux.do-福利羊毛板块:70172dfd0ad8": "【富可敌国】回帖送 1,000 万 Token（晒实测图再送 5,000 万）：国产大厂直供 128K+ 实测前缀保留 99.98%，防吞缓存",
+  "linux.do-福利羊毛板块:703429f64c07": "Solare 免费机——好消息抢到了，坏消息被墙了",
   "linux.do-福利羊毛板块:70d1dd57da55": "【快跑 AI】Claude 5.6 系列模型 上线啦！！！注册送10$",
   "linux.do-福利羊毛板块:7120260fb7be": "免费的grok bot",
   "linux.do-福利羊毛板块:71384bfe4eba": "中啦！招行卡年底活动底价抢拍成功~",
@@ -6081,6 +6108,7 @@
   "linux.do-福利羊毛板块:a72fc53b2606": "GPT Dot免费无限Astra子代理",
   "linux.do-福利羊毛板块:a78547e58cf0": "【散了散了】切换代理地址可以刷出gpt的免费plus试用",
   "linux.do-福利羊毛板块:a7c2e3199125": "Devin 送羊毛了 200🔪gpt 额度，只需要订阅 chatgpt 的账号即可",
+  "linux.do-福利羊毛板块:a82d43364f08": "免费薅云主机",
   "linux.do-福利羊毛板块:a97f7466b03b": "Northwest 免费域名注册攻略",
   "linux.do-福利羊毛板块:a9d9406c4301": "【哔哩公益站】快来挖哔哩的矿，100M永久额度",
   "linux.do-福利羊毛板块:aa6b1310a404": "zcode刚刚突然推送周末3亿token，大家收到的可以领一波",

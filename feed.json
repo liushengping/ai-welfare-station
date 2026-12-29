@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "0 Token 税",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "DeepSeek Harness"
+   },
+   "d": "12-29 11:30",
+   "link": "https://linux.do/t/topic/3447931",
+   "t": "2026-12-29 03:34:05",
+   "title": "给 DeepSeek Harness 做了个零依赖「插件体检医生」+ 离线 git bisect 排障工具（已开源 / 0 Token 税）"
+  },
+  {
+   "ai": {
     "amount": "免费云服务器",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3438670",
    "t": "2026-12-27 10:56:25",
    "title": "送一个 gpt team 10x 降智号"
-  },
-  {
-   "ai": {
-    "amount": "免费部署",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "kb-ask-widget"
-   },
-   "d": "12-27 17:01",
-   "link": "https://linux.do/t/topic/3438408",
-   "t": "2026-12-27 09:08:26",
-   "title": "【开源】免费够用知识库客服-kb-ask-widget ：一行 script 0费用部署"
   }
  ]
 }
