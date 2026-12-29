@@ -63,10 +63,84 @@
    "id": "linux.do-最新:6c0d39b9adf1",
    "link": "https://linux.do/t/topic/3447931",
    "title": "给 DeepSeek Harness 做了个零依赖「插件体检医生」+ 离线 git bisect 排障工具（已开源 / 0 Token 税）"
+  },
+  {
+   "_age": 0.009029311064814815,
+   "ai": {
+    "amount": "1000见面礼",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "Sol"
+   },
+   "date": "Tue, 29 Dec 2026 03:35:09 +0000",
+   "date_str": "12-29 11:35",
+   "id": "linux.do-福利羊毛板块:e6b74eb9302f",
+   "link": "https://linux.do/t/topic/3447971",
+   "title": "【公益福利加码】6.1 Sol 模型上线！技术交流群正式开放，进群再送1000见面礼！"
+  },
+  {
+   "_age": 0.0037168105555555556,
+   "ai": {
+    "amount": "18张",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "linux.do"
+   },
+   "date": "Tue, 29 Dec 2026 03:42:48 +0000",
+   "date_str": "12-29 11:42",
+   "id": "linux.do-福利羊毛板块:66ae943bdecf",
+   "link": "https://linux.do/t/topic/3448036",
+   "title": "🦘免费升杯券18张"
   }
  ],
  "digest_date": "2026-12-29",
  "feed": [
+  {
+   "ai": {
+    "amount": "6k张",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 30,
+    "vendor": "GPT2.6"
+   },
+   "d": "12-29 11:33",
+   "link": "https://linux.do/t/topic/3447954",
+   "t": "2026-12-29 03:49:08",
+   "title": "GPT2.6生图free测高负载(6k张)"
+  },
+  {
+   "ai": {
+    "amount": "1000见面礼",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "Sol"
+   },
+   "d": "12-29 11:35",
+   "link": "https://linux.do/t/topic/3447971",
+   "t": "2026-12-29 03:49:08",
+   "title": "【公益福利加码】6.1 Sol 模型上线！技术交流群正式开放，进群再送1000见面礼！"
+  },
+  {
+   "ai": {
+    "amount": "18张",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "linux.do"
+   },
+   "d": "12-29 11:42",
+   "link": "https://linux.do/t/topic/3448036",
+   "t": "2026-12-29 03:49:08",
+   "title": "🦘免费升杯券18张"
+  },
   {
    "ai": {
     "amount": "0 Token 税",
@@ -864,48 +938,6 @@
    "link": "https://linux.do/t/topic/3439071",
    "t": "2026-12-27 11:41:25",
    "title": "放一个公共 Key 给大家免费体验，总额度 $2000，用完即止，欢迎正常使用和反馈体验。"
-  },
-  {
-   "ai": {
-    "amount": "1个账号",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 95,
-    "vendor": "OpenAI"
-   },
-   "d": "12-27 19:06",
-   "link": "https://linux.do/t/topic/3438952",
-   "t": "2026-12-27 11:11:21",
-   "title": "一个chatgpt free号，感兴趣的拿"
-  },
-  {
-   "ai": {
-    "amount": "未提及",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Google"
-   },
-   "d": "12-27 18:59",
-   "link": "https://linux.do/t/topic/3438934",
-   "t": "2026-12-27 11:11:21",
-   "title": "悲报，Google送中了"
-  },
-  {
-   "ai": {
-    "amount": "GPT Team 10x账号",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "OpenAI"
-   },
-   "d": "12-27 17:55",
-   "link": "https://linux.do/t/topic/3438670",
-   "t": "2026-12-27 10:56:25",
-   "title": "送一个 gpt team 10x 降智号"
   }
  ],
  "links": {
@@ -2469,6 +2501,11 @@
   "https://linux.do/t/topic/3447902": "1",
   "https://linux.do/t/topic/3447930": "1",
   "https://linux.do/t/topic/3447931": "1",
+  "https://linux.do/t/topic/3447954": "1",
+  "https://linux.do/t/topic/3447971": "1",
+  "https://linux.do/t/topic/3447990": "1",
+  "https://linux.do/t/topic/3447999": "1",
+  "https://linux.do/t/topic/3448036": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -3757,6 +3794,7 @@
   "https://www.ithome.com/1/048/811.htm": "1",
   "https://www.ithome.com/1/048/831.htm": "1",
   "https://www.ithome.com/1/048/864.htm": "1",
+  "https://www.ithome.com/1/048/941.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -4029,6 +4067,7 @@
   "IT之家:3cdd2865d10f": "IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元...",
   "IT之家:3cea4cd138d3": "Steam 喜加一：第一人称生存恐怖射击游戏《Radiant Exodus》免费领",
   "IT之家:3d24f30b4728": "NASA 旅行者 1 号恢复向地球发送工程数据，已持续运行 49 年",
+  "IT之家:3d6b821b90d5": "摩尔线程新品两连发：“发烧级 PC”MTT Gaming Monster、超级智能工作站 MTT Token Studio",
   "IT之家:3db2990fd101": "腾讯 WorkBuddy 接入混元 Hy4.1 flash 模型，限时免费",
   "IT之家:3e080ac26a50": "美团“红灯停表”近期将在杭州落地，骑手配送计时可跟着红灯暂停",
   "IT之家:3e79e22353bd": "苹果 Apple TV 为美国用户免费直播 2026 F1 巴林大奖赛：无需订阅即可观看，维斯塔潘、汉密尔顿排位前二",
@@ -4995,6 +5034,7 @@
   "linux.do-最新:357e9af637a8": "佬哥们你们国内安卓机在Google play上下载的APP信息推送实时精准吗？",
   "linux.do-最新:359f3616b6f6": "这个额度感觉我这24X才刚好够用",
   "linux.do-最新:35c5b7c4b925": "【开源】用 Orca / T3 Code 实测节省 token 50% 以上：开源切窗接力小工具 context-baton",
+  "linux.do-最新:361995cd270e": "team 首月免费 5席位 的活动还有吗？",
   "linux.do-最新:367455d7f44c": "求助！甲骨文升级额度",
   "linux.do-最新:3692320a5a69": "workbuddy、小浣熊都g，便宜量大的打杂 token 没了，佬们有什么替代品吗？",
   "linux.do-最新:36a401da96cf": "aistudio 可以免费使用 Gemini 4 Hydrogen 了",
@@ -5853,6 +5893,7 @@
   "linux.do-福利羊毛板块:4602aa7ea2dd": "印度的chatgpt 活动领取攻略",
   "linux.do-福利羊毛板块:462c12af6edc": "免费发放100000张！苏州NFC交通卡可领5折叠加券",
   "linux.do-福利羊毛板块:4660312e2e7d": "entrim 绑卡送10刀",
+  "linux.do-福利羊毛板块:46a84e54f5c3": "GPT2.6生图free测高负载(6k张)",
   "linux.do-福利羊毛板块:471ca3630fbd": "亚美尼亚 税号 非居民 可邮件 免费申请",
   "linux.do-福利羊毛板块:47b6566c19d8": "华为云突然毫无征兆地送了一张200元代金券",
   "linux.do-福利羊毛板块:47c2aa54c8a8": "豆包教师免费套餐可薅",
@@ -5929,6 +5970,7 @@
   "linux.do-福利羊毛板块:662061bf9fad": "River AI 推出的开源多智能体编程工具 River Pilot 可以免费使用Kimi 3.1 Pro",
   "linux.do-福利羊毛板块:666038955dc7": "免费节点分享,不会发ldc免费送了（名额有限，送满50为止）",
   "linux.do-福利羊毛板块:667f0cfbd86e": "薅羊毛，旺仔牛奶30周年活动送100w份牛奶",
+  "linux.do-福利羊毛板块:66ae943bdecf": "🦘免费升杯券18张",
   "linux.do-福利羊毛板块:66c9535e3db2": "【富可敌国】【OxWork】抽200 份 49 元标准版 Plus 会员。双十一特惠！注册送等值5元积分。限量 2000 份 99 元套餐额外赠送 500 积分， H3 低至0.03 元/秒起，DeepSeek 高速API 低至五折。",
   "linux.do-福利羊毛板块:66eaeed15fe6": "深夜给大家发福利，白嫖的大模型节点,API KEY直接接入",
   "linux.do-福利羊毛板块:6702d2484500": "想问下最近有什么不封号不掉订阅的Gemini羊毛吗",
@@ -6041,6 +6083,7 @@
   "linux.do-福利羊毛板块:8b947dd28ee2": "移动周四送话费啦！人均0.5-9元！",
   "linux.do-福利羊毛板块:8c1c962a7593": "我也分享几个免费订阅链接",
   "linux.do-福利羊毛板块:8c1ed427b3bf": "（十七公益）17号free生图GPT 2w+",
+  "linux.do-福利羊毛板块:8c3db4ebab7b": "免费升杯券 18张",
   "linux.do-福利羊毛板块:8c5e7cb4d567": "【富可敌国】【抽奖中！】【TPSRouter】佬友们太热情了，API 额度再抽一轮！｜6.3 Astra 仅 0.1x｜隔壁还有独立 KVM 抽奖！",
   "linux.do-福利羊毛板块:8c88fb6815ca": "广东电信充100送100，改规则可抵扣月租了",
   "linux.do-福利羊毛板块:8cd584c64063": "广电免费领12个月50gb流量",
@@ -6260,6 +6303,7 @@
   "linux.do-福利羊毛板块:e3c3f35b3c72": "建行特邀活动（自测）30立减金",
   "linux.do-福利羊毛板块:e57deb6e3492": "gemini pro 特殊IOS渠道100%开出免费pro一个月",
   "linux.do-福利羊毛板块:e69f975135b7": "Muse 15个需要过人机验证的，送15个",
+  "linux.do-福利羊毛板块:e6b74eb9302f": "【公益福利加码】6.1 Sol 模型上线！技术交流群正式开放，进群再送1000见面礼！",
   "linux.do-福利羊毛板块:e76869ca0c75": "Workbuddy AI国际版DeepSeek-V4.1-Flash 免费",
   "linux.do-福利羊毛板块:e7b6dfa4abbb": "X免费一个月的vps--散了散了，不如撬🐢壳",
   "linux.do-福利羊毛板块:e82cb0bdbaac": "链趣公益站注册送20积分 每天签到10积分 L站登录方式在修复",
