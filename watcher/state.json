@@ -287,10 +287,100 @@
    "id": "linux.do-福利羊毛板块:8070f9c61e41",
    "link": "https://linux.do/t/topic/3450249",
    "title": "用推荐码免费领取claude5000积分，实测可以多账号领取（无aff）"
+  },
+  {
+   "_age": 0.008658961944444444,
+   "ai": {
+    "amount": "科雷点数",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "饥荒"
+   },
+   "date": "Tue, 29 Dec 2026 09:52:26 +0000",
+   "date_str": "12-29 17:52",
+   "id": "linux.do-福利羊毛板块:abfe8544a83a",
+   "link": "https://linux.do/t/topic/3450375",
+   "title": "饥荒送科雷点数"
+  },
+  {
+   "_age": 0.0022716836921296297,
+   "ai": {
+    "amount": "token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 30,
+    "vendor": "Gemini"
+   },
+   "date": "Tue, 29 Dec 2026 10:01:38 +0000",
+   "date_str": "12-29 18:01",
+   "id": "linux.do-最新:915a12a0a7e7",
+   "link": "https://linux.do/t/topic/3450420",
+   "title": "最近 token 太多了，整点活"
+  },
+  {
+   "_age": 0.008348073425925926,
+   "ai": {
+    "amount": "200轮次",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "muse"
+   },
+   "date": "Tue, 29 Dec 2026 09:52:53 +0000",
+   "date_str": "12-29 17:52",
+   "id": "linux.do-最新:fa51707f76cc",
+   "link": "https://linux.do/t/topic/3450378",
+   "title": "muse引入定时任务轮次限额，free账号定时任务每日限额200轮次"
   }
  ],
  "digest_date": "2026-12-29",
  "feed": [
+  {
+   "ai": {
+    "amount": "科雷点数",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "饥荒"
+   },
+   "d": "12-29 17:52",
+   "link": "https://linux.do/t/topic/3450375",
+   "t": "2026-12-29 10:05:51",
+   "title": "饥荒送科雷点数"
+  },
+  {
+   "ai": {
+    "amount": "token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 30,
+    "vendor": "Gemini"
+   },
+   "d": "12-29 18:01",
+   "link": "https://linux.do/t/topic/3450420",
+   "t": "2026-12-29 10:05:51",
+   "title": "最近 token 太多了，整点活"
+  },
+  {
+   "ai": {
+    "amount": "200轮次",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "muse"
+   },
+   "d": "12-29 17:52",
+   "link": "https://linux.do/t/topic/3450378",
+   "t": "2026-12-29 10:05:51",
+   "title": "muse引入定时任务轮次限额，free账号定时任务每日限额200轮次"
+  },
   {
    "ai": {
     "amount": "科研平台 Plus 年卡",
@@ -1088,48 +1178,6 @@
    "link": "https://linux.do/t/topic/3442515",
    "t": "2026-12-28 05:37:23",
    "title": "muse 生视频额度，不同账号还不一样吗？"
-  },
-  {
-   "ai": {
-    "amount": "＄5",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Xoras AI"
-   },
-   "d": "12-28 13:12",
-   "link": "https://linux.do/t/topic/3442420",
-   "t": "2026-12-28 05:22:34",
-   "title": "【富可敌国】Xoras AI聚合丨注册就送＄5丨GPT6.3：0.16x丨Seedance2.6系列现已上线：0.6元/秒丨HappyWan：0.2元/秒"
-  },
-  {
-   "ai": {
-    "amount": "GPT-6 Luna、GPT-4o、deepseek-v4.1-flash、gemini-3.5-flash-lite",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 50,
-    "vendor": "RelayRouter"
-   },
-   "d": "12-28 12:49",
-   "link": "https://linux.do/t/topic/3442295",
-   "t": "2026-12-28 04:53:28",
-   "title": "【RelayRouter】福利来袭 | 限时免费用 GPT-6 Luna、GPT-4o、deepseek-v4.1-flash、gemini-3.5-flash-lite！Agent 客户端装上直接用，兑换码白送，留ID送最高价值人民币 50 元"
-  },
-  {
-   "ai": {
-    "amount": "5+10额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "Alpha Code"
-   },
-   "d": "12-28 10:41",
-   "link": "https://linux.do/t/topic/3441509",
-   "t": "2026-12-28 04:37:38",
-   "title": "【高级推广】Alpha Code第二期｜GPT全系0.55倍率，Claude Opus 1.2倍率，注册留言送5额度，连续使用再送10额度，早鸟充值最高送20%"
   }
  ],
  "links": {
@@ -2739,6 +2787,10 @@
   "https://linux.do/t/topic/3450249": "1",
   "https://linux.do/t/topic/3450311": "1",
   "https://linux.do/t/topic/3450363": "1",
+  "https://linux.do/t/topic/3450375": "1",
+  "https://linux.do/t/topic/3450378": "1",
+  "https://linux.do/t/topic/3450391": "1",
+  "https://linux.do/t/topic/3450420": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5573,6 +5625,7 @@
   "linux.do-最新:90687cd630fb": "内塔尼亚胡下台后，号召民众反对新政府，反对游行演变为暴力活动",
   "linux.do-最新:9099389267db": "Gemini额度也太耐用了",
   "linux.do-最新:90f72010c80e": "GPT的重置卡额度是有毒的吧",
+  "linux.do-最新:915a12a0a7e7": "最近 token 太多了，整点活",
   "linux.do-最新:919ce3f75369": "OpenAI Codex 负责人宣布将重置用量额度",
   "linux.do-最新:91c069516898": "好缺6.3astra额度用啊",
   "linux.do-最新:91c6939e5cf3": "今天重置后我的pro200额度只有2000不到了",
@@ -5659,6 +5712,7 @@
   "linux.do-最新:a8647559e1e2": "收到了oai的调查问卷，狠狠批判额度合并",
   "linux.do-最新:a8e5a9ea8ba4": "TEAM Premium 到底有多少额度？",
   "linux.do-最新:a9274fbbe334": "gpt老模型真费token啊",
+  "linux.do-最新:a9d418fc761d": "Gemini忘记续费白嫖半个月被终止了，之后充值会降智吗",
   "linux.do-最新:aa204b3ec19f": "给claude送钱，和玩游戏喜欢开挂，是不是一个心理？",
   "linux.do-最新:aa40684a0e87": "Orca的token问题",
   "linux.do-最新:aa75c01eb337": "claude送的圣诞福利其实是一波绞杀",
@@ -5955,6 +6009,7 @@
   "linux.do-最新:f9256c1621dc": "之前咕咕嘎嘎土区20x的号陨落了，同一个号开正价，flow额度还会恢复吗",
   "linux.do-最新:f93193fc47a9": "WorkBuddy 美团优惠券是不是额度变低了",
   "linux.do-最新:f9b0b2d7c22c": "土区 Gemini Team Premium 5 席位：$50 起付线扣款被拒，当天订阅被暂停，Antigravity 掉回免费版",
+  "linux.do-最新:fa51707f76cc": "muse引入定时任务轮次限额，free账号定时任务每日限额200轮次",
   "linux.do-最新:fa66bb758712": "提问，银行、支付宝、信用卡等出的免息活动真香么？",
   "linux.do-最新:fafde372b160": "gpt team的额度翻倍了吗？感觉很耐用",
   "linux.do-最新:fb1c1e85c841": "ChatGPT额度合并网页端和手机端是分开的吗🤔",
@@ -6432,6 +6487,7 @@
   "linux.do-福利羊毛板块:ab73f35175f2": "Claude年终福利，2倍用量到1月4号+重置卡一张+实体贴纸",
   "linux.do-福利羊毛板块:aba115bf13e6": "GLM编程计划似乎可以免费调用付费服务了？",
   "linux.do-福利羊毛板块:abc61e46e39d": "发现一个Google Pro的低价羊毛",
+  "linux.do-福利羊毛板块:abfe8544a83a": "饥荒送科雷点数",
   "linux.do-福利羊毛板块:ac05c4182847": "【富可敌国】【OpenLux】11/22｜Qwen4-Max、Seedance 2.5 Flash等上新，留 ID 送 3.5 元",
   "linux.do-福利羊毛板块:ac7b0612a161": "薅到HubSpot羊毛的，你们的ChatGPT订阅还在吗？",
   "linux.do-福利羊毛板块:acd282739bf0": "tibo免费送pro了",

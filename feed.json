@@ -2,6 +2,48 @@
  "items": [
   {
    "ai": {
+    "amount": "科雷点数",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "饥荒"
+   },
+   "d": "12-29 17:52",
+   "link": "https://linux.do/t/topic/3450375",
+   "t": "2026-12-29 10:05:51",
+   "title": "饥荒送科雷点数"
+  },
+  {
+   "ai": {
+    "amount": "token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 30,
+    "vendor": "Gemini"
+   },
+   "d": "12-29 18:01",
+   "link": "https://linux.do/t/topic/3450420",
+   "t": "2026-12-29 10:05:51",
+   "title": "最近 token 太多了，整点活"
+  },
+  {
+   "ai": {
+    "amount": "200轮次",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "muse"
+   },
+   "d": "12-29 17:52",
+   "link": "https://linux.do/t/topic/3450378",
+   "t": "2026-12-29 10:05:51",
+   "title": "muse引入定时任务轮次限额，free账号定时任务每日限额200轮次"
+  },
+  {
+   "ai": {
     "amount": "科研平台 Plus 年卡",
     "deadline": null,
     "start": null,
@@ -797,48 +839,6 @@
    "link": "https://linux.do/t/topic/3442515",
    "t": "2026-12-28 05:37:23",
    "title": "muse 生视频额度，不同账号还不一样吗？"
-  },
-  {
-   "ai": {
-    "amount": "＄5",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Xoras AI"
-   },
-   "d": "12-28 13:12",
-   "link": "https://linux.do/t/topic/3442420",
-   "t": "2026-12-28 05:22:34",
-   "title": "【富可敌国】Xoras AI聚合丨注册就送＄5丨GPT6.3：0.16x丨Seedance2.6系列现已上线：0.6元/秒丨HappyWan：0.2元/秒"
-  },
-  {
-   "ai": {
-    "amount": "GPT-6 Luna、GPT-4o、deepseek-v4.1-flash、gemini-3.5-flash-lite",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 50,
-    "vendor": "RelayRouter"
-   },
-   "d": "12-28 12:49",
-   "link": "https://linux.do/t/topic/3442295",
-   "t": "2026-12-28 04:53:28",
-   "title": "【RelayRouter】福利来袭 | 限时免费用 GPT-6 Luna、GPT-4o、deepseek-v4.1-flash、gemini-3.5-flash-lite！Agent 客户端装上直接用，兑换码白送，留ID送最高价值人民币 50 元"
-  },
-  {
-   "ai": {
-    "amount": "5+10额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "Alpha Code"
-   },
-   "d": "12-28 10:41",
-   "link": "https://linux.do/t/topic/3441509",
-   "t": "2026-12-28 04:37:38",
-   "title": "【高级推广】Alpha Code第二期｜GPT全系0.55倍率，Claude Opus 1.2倍率，注册留言送5额度，连续使用再送10额度，早鸟充值最高送20%"
   }
  ]
 }
