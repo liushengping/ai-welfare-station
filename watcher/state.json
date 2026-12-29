@@ -357,6 +357,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "30次Muse 0token",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 10,
+    "vendor": "Muse"
+   },
+   "d": "12-29 23:57",
+   "link": "https://linux.do/t/topic/3451928",
+   "t": "2026-12-29 16:10:46",
+   "title": "抽一个Muse 0token的30次老号"
+  },
+  {
+   "ai": {
     "amount": "3000万token",
     "deadline": null,
     "start": null,
@@ -1180,20 +1194,6 @@
    "link": "https://linux.do/t/topic/3442904",
    "t": "2026-12-28 06:50:32",
    "title": "才发现GPT1.5倍数限时免费了，速登"
-  },
-  {
-   "ai": {
-    "amount": "12个月免费Team",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "玻利维亚"
-   },
-   "d": "12-28 14:35",
-   "link": "https://linux.do/t/topic/3442877",
-   "t": "2026-12-28 06:50:32",
-   "title": "20俩席位的Team，13美金的玻利维亚，12个月免费的Team，卖的话有人要吗？"
   }
  ],
  "links": {
@@ -2823,6 +2823,7 @@
   "https://linux.do/t/topic/3451663": "1",
   "https://linux.do/t/topic/3451886": "1",
   "https://linux.do/t/topic/3451907": "1",
+  "https://linux.do/t/topic/3451928": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -6648,6 +6649,7 @@
   "linux.do-福利羊毛板块:d75ff3f0d740": "【富可敌国 】ChongChe Api ｜ DS,CC,GPT 0.1x起 L站用户注册留言送5$ 每天前100多2$ 【可对公，可开票】",
   "linux.do-福利羊毛板块:d7b7f57e1bca": "【富可敌国】万川 API 回归 L 站｜新老用户回帖进群领 5 刀｜充值 9 折至元旦｜GPT 福利版 ×0.08、国模特惠版 ×0.1、Claude Kiro ×0.4、Claude CC Max 正价版 ×1.3｜可对公、可开票",
   "linux.do-福利羊毛板块:d7dc9b11623f": "【富可敌国】GPT 承压期间的备用方案 | ZeroCat 国模限时直降 0.15x 起 | 评论国模免费用",
+  "linux.do-福利羊毛板块:d82b64feef61": "抽一个Muse 0token的30次老号",
   "linux.do-福利羊毛板块:d8a7e0445530": "【富可敌国】SoleAPI｜Wan3.0-Video / Wan3.0-Video-Prime 无限制视频模型上线：1080P 低至 0.816 Credits/秒，最高省 32% | 新人注册送 $5，回帖加群再送 $5",
   "linux.do-福利羊毛板块:d8aad624dfa1": "腾讯突然上线智囊团，认证就送100块！",
   "linux.do-福利羊毛板块:d8e5ab69f36e": "【羊毛】ChatGPT Business 用户有机会领取 $50 Codex 额度！",
