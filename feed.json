@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费一个月",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "ChatGPT"
+   },
+   "d": "12-30 03:36",
+   "link": "https://linux.do/t/topic/3452284",
+   "t": "2026-12-29 19:45:29",
+   "title": "chatgpt 日本地区免费一个月，国内招商万事达卡 不能付款，咋搞啊！"
+  },
+  {
+   "ai": {
     "amount": "30次Muse 0token",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3443871",
    "t": "2026-12-28 08:47:57",
    "title": "【开源推广】NoteMark：给macOS原生备忘录加上Markdown、AI助手、分栏预览与快捷搜索（免费ProNotes平替）"
-  },
-  {
-   "ai": {
-    "amount": "1.5倍数",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "GPT"
-   },
-   "d": "12-28 14:39",
-   "link": "https://linux.do/t/topic/3442904",
-   "t": "2026-12-28 06:50:32",
-   "title": "才发现GPT1.5倍数限时免费了，速登"
   }
  ]
 }

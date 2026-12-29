@@ -351,10 +351,40 @@
    "id": "linux.do-福利羊毛板块:184c6a79ff60",
    "link": "https://linux.do/t/topic/3451530",
    "title": "国家超算中心每天领取3000万token"
+  },
+  {
+   "_age": 0.005866219293981481,
+   "ai": {
+    "amount": "免费一个月",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "ChatGPT"
+   },
+   "date": "Tue, 29 Dec 2026 19:36:40 +0000",
+   "date_str": "12-30 03:36",
+   "id": "linux.do-福利羊毛板块:ac2abd62a965",
+   "link": "https://linux.do/t/topic/3452284",
+   "title": "chatgpt 日本地区免费一个月，国内招商万事达卡 不能付款，咋搞啊！"
   }
  ],
  "digest_date": "2026-12-29",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费一个月",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "ChatGPT"
+   },
+   "d": "12-30 03:36",
+   "link": "https://linux.do/t/topic/3452284",
+   "t": "2026-12-29 19:45:29",
+   "title": "chatgpt 日本地区免费一个月，国内招商万事达卡 不能付款，咋搞啊！"
+  },
   {
    "ai": {
     "amount": "30次Muse 0token",
@@ -1180,20 +1210,6 @@
    "link": "https://linux.do/t/topic/3443871",
    "t": "2026-12-28 08:47:57",
    "title": "【开源推广】NoteMark：给macOS原生备忘录加上Markdown、AI助手、分栏预览与快捷搜索（免费ProNotes平替）"
-  },
-  {
-   "ai": {
-    "amount": "1.5倍数",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "GPT"
-   },
-   "d": "12-28 14:39",
-   "link": "https://linux.do/t/topic/3442904",
-   "t": "2026-12-28 06:50:32",
-   "title": "才发现GPT1.5倍数限时免费了，速登"
   }
  ],
  "links": {
@@ -2827,6 +2843,7 @@
   "https://linux.do/t/topic/3452113": "1",
   "https://linux.do/t/topic/3452117": "1",
   "https://linux.do/t/topic/3452131": "1",
+  "https://linux.do/t/topic/3452284": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -6558,6 +6575,7 @@
   "linux.do-福利羊毛板块:abc61e46e39d": "发现一个Google Pro的低价羊毛",
   "linux.do-福利羊毛板块:abfe8544a83a": "饥荒送科雷点数",
   "linux.do-福利羊毛板块:ac05c4182847": "【富可敌国】【OpenLux】11/22｜Qwen4-Max、Seedance 2.5 Flash等上新，留 ID 送 3.5 元",
+  "linux.do-福利羊毛板块:ac2abd62a965": "chatgpt 日本地区免费一个月，国内招商万事达卡 不能付款，咋搞啊！",
   "linux.do-福利羊毛板块:ac7b0612a161": "薅到HubSpot羊毛的，你们的ChatGPT订阅还在吗？",
   "linux.do-福利羊毛板块:acd282739bf0": "tibo免费送pro了",
   "linux.do-福利羊毛板块:ad433d3d2fa8": "【无过期，先领了备用】免费领 esim 500mb流量，告诉 ai 目的地可以再领 1g 流量",
