@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "0元go，满额度70对半50",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Mistral Pro"
+   },
+   "d": "12-29 15:06",
+   "link": "https://linux.do/t/topic/3449214",
+   "t": "2026-12-29 07:22:17",
+   "title": "收几个0元go的Mistral Pro，满额度70对半50"
+  },
+  {
+   "ai": {
     "amount": "¥5",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3439824",
    "t": "2026-12-27 15:06:32",
    "title": "这两天蹬了 74 亿 token，Tibo 明早还要重置"
-  },
-  {
-   "ai": {
-    "amount": "0.01倍率",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 10,
-    "vendor": "速蹬"
-   },
-   "d": "12-27 22:53",
-   "link": "https://linux.do/t/topic/3439835",
-   "t": "2026-12-27 15:06:32",
-   "title": "晚间福利 0.01倍率 6.2 sol 速蹬"
   }
  ]
 }

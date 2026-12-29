@@ -175,10 +175,40 @@
    "id": "linux.do-福利羊毛板块:7071789478d1",
    "link": "https://linux.do/t/topic/3448913",
    "title": "【富可敌国】无限星河AI（Infistar）｜低至官方 0.1 折｜注册送 ¥5，回帖留 ID 再送 ¥5，签到月领 ¥12｜真高缓可验真·渠道全透明·无门槛开票·随时退"
+  },
+  {
+   "_age": 0.010177850243055555,
+   "ai": {
+    "amount": "0元go，满额度70对半50",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Mistral Pro"
+   },
+   "date": "Tue, 29 Dec 2026 07:06:40 +0000",
+   "date_str": "12-29 15:06",
+   "id": "linux.do-最新:d8909d486d3e",
+   "link": "https://linux.do/t/topic/3449214",
+   "title": "收几个0元go的Mistral Pro，满额度70对半50"
   }
  ],
  "digest_date": "2026-12-29",
  "feed": [
+  {
+   "ai": {
+    "amount": "0元go，满额度70对半50",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "Mistral Pro"
+   },
+   "d": "12-29 15:06",
+   "link": "https://linux.do/t/topic/3449214",
+   "t": "2026-12-29 07:22:17",
+   "title": "收几个0元go的Mistral Pro，满额度70对半50"
+  },
   {
    "ai": {
     "amount": "¥5",
@@ -1004,20 +1034,6 @@
    "link": "https://linux.do/t/topic/3439824",
    "t": "2026-12-27 15:06:32",
    "title": "这两天蹬了 74 亿 token，Tibo 明早还要重置"
-  },
-  {
-   "ai": {
-    "amount": "0.01倍率",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 10,
-    "vendor": "速蹬"
-   },
-   "d": "12-27 22:53",
-   "link": "https://linux.do/t/topic/3439835",
-   "t": "2026-12-27 15:06:32",
-   "title": "晚间福利 0.01倍率 6.2 sol 速蹬"
   }
  ],
  "links": {
@@ -2601,6 +2617,9 @@
   "https://linux.do/t/topic/3448807": "1",
   "https://linux.do/t/topic/3448913": "1",
   "https://linux.do/t/topic/3448940": "1",
+  "https://linux.do/t/topic/3449214": "1",
+  "https://linux.do/t/topic/3449247": "1",
+  "https://linux.do/t/topic/3449338": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5251,6 +5270,7 @@
   "linux.do-最新:5942e8d8c6ca": "谷歌5x和20x的差距好大啊 5x的额度消耗非常快 20x的用不完",
   "linux.do-最新:59a412c14a07": "问问佬，哪个agent工具接deepseek模型好使啊？从工作交付能力和节省token两方面评价",
   "linux.do-最新:5a17ecc3e52a": "Claude圣诞福利",
+  "linux.do-最新:5a67c1085925": "Gemini agent 它这个智能体用的什么额度啊",
   "linux.do-最新:5ae1e59baa7e": "gpt的credit怎么消耗的，是5小时用完了自动用credit吗？",
   "linux.do-最新:5b0d1317ad58": "Google Team 凭证现在已经返回官方 5 小时额度和周额度",
   "linux.do-最新:5b65ae5e936c": "还有福利站可以去吗",
@@ -5688,6 +5708,7 @@
   "linux.do-最新:d78fb5927d06": "GPT 即时模式也消耗额度了吗？",
   "linux.do-最新:d7c4374dcf5b": "不是说反重力双倍额度么，我咋没感觉出来",
   "linux.do-最新:d86daeb03539": "巧了.刚蹬完俩号.谷歌突然把所有额度全重置了",
+  "linux.do-最新:d8909d486d3e": "收几个0元go的Mistral Pro，满额度70对半50",
   "linux.do-最新:d8cc749f8464": "【求助】URnetwork 免费版是不是无法使用托管代理了？",
   "linux.do-最新:d9d29f67265e": "【开源推广】Ramo（千枝）v0.16：纯 Rust 免费开源 Xmind 替代品，实测打开 .xmind 快 8 倍（0.31s vs 2.56s）",
   "linux.do-最新:d9eec23866dd": "12.29 哈基米 gemini 又重置了？？只重置了额度，不重置时间！",
@@ -5957,6 +5978,7 @@
   "linux.do-福利羊毛板块:34d962c311c8": "免费送一个云悠洛杉矶4837ISP-TCVM - Mini NTT伪家宽",
   "linux.do-福利羊毛板块:352ca9e28b30": "deepseek api176元额度发不出来(已结束)",
   "linux.do-福利羊毛板块:356404c98ef5": "已经薅了4个了 实测白嫖 Northwest 首年免费 .com 域名 + 美区虚拟号（Muse & 手搓双方案避坑）",
+  "linux.do-福利羊毛板块:35a94fad4a79": "【已结束】赠送一个价值$200的Pascal max兑换码，16:00前过期",
   "linux.do-福利羊毛板块:35c5d97c75c0": "假如blg夺冠，b站138送一年大会员年卡",
   "linux.do-福利羊毛板块:36d7b5c3e8a9": "开源项目可以白嫖GPT-6.3 Astra 6 个月?",
   "linux.do-福利羊毛板块:373f730ba31d": "【RelayRouter】claude Opus 5.5 低至 1 折起、GPT-6 Astra 4 折｜ 旗舰模型价格表，新人留 ID 送 ¥3.5",
