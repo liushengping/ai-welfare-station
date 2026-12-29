@@ -31,10 +31,54 @@
    "id": "linux.do-最新:a047cb69dbe0",
    "link": "https://linux.do/t/topic/3446784",
    "title": "[慢讯]GPT team使用fast模式免费（费率与标准模式相同），持续本全年剩余时间"
+  },
+  {
+   "_age": 0.007881124201388888,
+   "ai": {
+    "amount": "学生订阅额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "mistral"
+   },
+   "date": "Tue, 29 Dec 2026 02:36:49 +0000",
+   "date_str": "12-29 10:36",
+   "id": "linux.do-最新:524d933bbaa5",
+   "link": "https://linux.do/t/topic/3447466",
+   "title": "闲置的 mistral 学生订阅，还有点额度没用完，放 hub 了，0.05 倍率"
   }
  ],
  "digest_date": "2026-12-29",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费云服务器",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 50,
+    "vendor": "solare"
+   },
+   "d": "12-29 10:39",
+   "link": "https://linux.do/t/topic/3447483",
+   "t": "2026-12-29 02:49:09",
+   "title": "solare免费云服务器有新的余量，新加坡的刚开的，可以抢了"
+  },
+  {
+   "ai": {
+    "amount": "学生订阅额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "mistral"
+   },
+   "d": "12-29 10:36",
+   "link": "https://linux.do/t/topic/3447466",
+   "t": "2026-12-29 02:49:09",
+   "title": "闲置的 mistral 学生订阅，还有点额度没用完，放 hub 了，0.05 倍率"
+  },
   {
    "ai": {
     "amount": "18个模型白嫖调",
@@ -846,34 +890,6 @@
    "link": "https://linux.do/t/topic/3438408",
    "t": "2026-12-27 09:08:26",
    "title": "【开源】免费够用知识库客服-kb-ask-widget ：一行 script 0费用部署"
-  },
-  {
-   "ai": {
-    "amount": "免费档入口",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Siteglade (NuboBot)"
-   },
-   "d": "12-27 16:53",
-   "link": "https://linux.do/t/topic/3438364",
-   "t": "2026-12-27 09:08:26",
-   "title": "Siteglade (NuboBot) 官网和免费档入口"
-  },
-  {
-   "ai": {
-    "amount": "5GB",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "腾讯"
-   },
-   "d": "12-27 16:13",
-   "link": "https://www.ithome.com/1/048/181.htm",
-   "t": "2026-12-27 08:37:28",
-   "title": "腾讯网盘内测名额开始发放，免费用户提供 5GB 存储空间"
   }
  ],
  "links": {
@@ -2420,6 +2436,9 @@
   "https://linux.do/t/topic/3447267": "1",
   "https://linux.do/t/topic/3447278": "1",
   "https://linux.do/t/topic/3447369": "1",
+  "https://linux.do/t/topic/3447466": "1",
+  "https://linux.do/t/topic/3447483": "1",
+  "https://linux.do/t/topic/3447542": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -4904,6 +4923,7 @@
   "linux.do-最新:2736d711a871": "【开源推广】讨论一下，把手里的 Muse过剩的额度变成「AI 燃料」",
   "linux.do-最新:27d1027b4015": "反重力额度怎么越来越水",
   "linux.do-最新:2836b765c799": "当大家在讨论 AI 是否会使人放弃思考时，有着无限额度的 XQC：",
+  "linux.do-最新:29682c93df4a": "大家收到ChatGPT年度信的推送了吗, 老泪纵横了 T_T",
   "linux.do-最新:29bb7f45d4e4": "无限 token 用 orca 是什么感受？1天30e token 够不够？",
   "linux.do-最新:29ca6f2e972a": "ChatGPT免费0刀单席位Team/Business卡网还没出来吗",
   "linux.do-最新:2a4521a258bc": "Claude发双倍额度+免费重置卡了",
@@ -5036,6 +5056,7 @@
   "linux.do-最新:51ac00d76340": "Gemini agent 推送情况",
   "linux.do-最新:523d5b8f59d5": "Muse的周免费额度重置呢？",
   "linux.do-最新:524750a3f1d8": "【开源推广】NoteMark：给macOS原生备忘录加上Markdown、AI助手、分栏预览与快捷搜索（免费ProNotes平替）",
+  "linux.do-最新:524d933bbaa5": "闲置的 mistral 学生订阅，还有点额度没用完，放 hub 了，0.05 倍率",
   "linux.do-最新:52d5db0f2101": "给plus 用户的一个提示词,让 6.3 来审查指定规则, dots来执行, 省点token",
   "linux.do-最新:5305cfbf88ae": "Gemini的额度是不是暗削了，以前hydrogen的额度都用不完，现在用hy模型周上限给我花完了",
   "linux.do-最新:532651c52c8b": "终于被“灰度”（全量推送）反重力官方中文了",
@@ -5952,6 +5973,7 @@
   "linux.do-福利羊毛板块:82cf160c7843": "联通云 免费云桌面4C8G（1个月）、ECS 2C4G 50G 3M ¥11.11 6个月",
   "linux.do-福利羊毛板块:839c91f98b48": "【公益API】MengMa AI：注册送 100 余额，每天随机加赠保底 30",
   "linux.do-福利羊毛板块:83e8c71ebbe0": "【两元羊毛】支付宝点击就送",
+  "linux.do-福利羊毛板块:84567bd765c7": "solare免费云服务器有新的余量，新加坡的刚开的，可以抢了",
   "linux.do-福利羊毛板块:84d5453a64fe": "Team这个免费一个月活动能持续多久",
   "linux.do-福利羊毛板块:8566911b7d5d": "【公益推广】免费！免费！还是XX的免费！",
   "linux.do-福利羊毛板块:856eced77070": "【Emrank 公益】圣诞小福利",

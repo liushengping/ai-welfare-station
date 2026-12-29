@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "免费云服务器",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 50,
+    "vendor": "solare"
+   },
+   "d": "12-29 10:39",
+   "link": "https://linux.do/t/topic/3447483",
+   "t": "2026-12-29 02:49:09",
+   "title": "solare免费云服务器有新的余量，新加坡的刚开的，可以抢了"
+  },
+  {
+   "ai": {
+    "amount": "学生订阅额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "mistral"
+   },
+   "d": "12-29 10:36",
+   "link": "https://linux.do/t/topic/3447466",
+   "t": "2026-12-29 02:49:09",
+   "title": "闲置的 mistral 学生订阅，还有点额度没用完，放 hub 了，0.05 倍率"
+  },
+  {
+   "ai": {
     "amount": "18个模型白嫖调",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3438408",
    "t": "2026-12-27 09:08:26",
    "title": "【开源】免费够用知识库客服-kb-ask-widget ：一行 script 0费用部署"
-  },
-  {
-   "ai": {
-    "amount": "免费档入口",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Siteglade (NuboBot)"
-   },
-   "d": "12-27 16:53",
-   "link": "https://linux.do/t/topic/3438364",
-   "t": "2026-12-27 09:08:26",
-   "title": "Siteglade (NuboBot) 官网和免费档入口"
-  },
-  {
-   "ai": {
-    "amount": "5GB",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "腾讯"
-   },
-   "d": "12-27 16:13",
-   "link": "https://www.ithome.com/1/048/181.htm",
-   "t": "2026-12-27 08:37:28",
-   "title": "腾讯网盘内测名额开始发放，免费用户提供 5GB 存储空间"
   }
  ]
 }
