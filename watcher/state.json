@@ -191,10 +191,70 @@
    "id": "linux.do-最新:d8909d486d3e",
    "link": "https://linux.do/t/topic/3449214",
    "title": "收几个0元go的Mistral Pro，满额度70对半50"
+  },
+  {
+   "_age": 0.00024157466435185184,
+   "ai": {
+    "amount": "5.6额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Opus"
+   },
+   "date": "Tue, 29 Dec 2026 07:35:59 +0000",
+   "date_str": "12-29 15:35",
+   "id": "linux.do-最新:85a171ded3e7",
+   "link": "https://linux.do/t/topic/3449429",
+   "title": "送点 Opus 5.6 额度做测试"
+  },
+  {
+   "_age": 0.007730001574074073,
+   "ai": {
+    "amount": "30分钟",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "RoxyBrowser"
+   },
+   "date": "Tue, 29 Dec 2026 07:25:12 +0000",
+   "date_str": "12-29 15:25",
+   "id": "linux.do-最新:ba95029321db",
+   "link": "https://linux.do/t/topic/3449371",
+   "title": "RoxyBrowser v4.1.6 更新：新增云手机，可免费体验30分钟！"
   }
  ],
  "digest_date": "2026-12-29",
  "feed": [
+  {
+   "ai": {
+    "amount": "5.6额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Opus"
+   },
+   "d": "12-29 15:35",
+   "link": "https://linux.do/t/topic/3449429",
+   "t": "2026-12-29 07:37:17",
+   "title": "送点 Opus 5.6 额度做测试"
+  },
+  {
+   "ai": {
+    "amount": "30分钟",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "RoxyBrowser"
+   },
+   "d": "12-29 15:25",
+   "link": "https://linux.do/t/topic/3449371",
+   "t": "2026-12-29 07:37:17",
+   "title": "RoxyBrowser v4.1.6 更新：新增云手机，可免费体验30分钟！"
+  },
   {
    "ai": {
     "amount": "0元go，满额度70对半50",
@@ -1006,34 +1066,6 @@
    "link": "https://linux.do/t/topic/3440109",
    "t": "2026-12-27 16:20:25",
    "title": "AWS的VPS，免费得到，自建节点，今天发现IP是被墙？ 新人"
-  },
-  {
-   "ai": {
-    "amount": "《纪念碑谷3》",
-    "deadline": "2026-12-29 00:00",
-    "start": "2026-12-28 00:00",
-    "urgent": true,
-    "value": 10,
-    "vendor": "EPIC"
-   },
-   "d": "12-28 00:17",
-   "link": "https://linux.do/t/topic/3440132",
-   "t": "2026-12-27 16:20:25",
-   "title": "EPIC喜+1 | 假日特卖第12款免费领取《纪念碑谷3》【仅24小时】【截止至12月29日0点】"
-  },
-  {
-   "ai": {
-    "amount": "74 亿 token",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 20,
-    "vendor": "Tibo"
-   },
-   "d": "12-27 22:52",
-   "link": "https://linux.do/t/topic/3439824",
-   "t": "2026-12-27 15:06:32",
-   "title": "这两天蹬了 74 亿 token，Tibo 明早还要重置"
   }
  ],
  "links": {
@@ -2620,6 +2652,10 @@
   "https://linux.do/t/topic/3449214": "1",
   "https://linux.do/t/topic/3449247": "1",
   "https://linux.do/t/topic/3449338": "1",
+  "https://linux.do/t/topic/3449371": "1",
+  "https://linux.do/t/topic/3449389": "1",
+  "https://linux.do/t/topic/3449415": "1",
+  "https://linux.do/t/topic/3449429": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5265,6 +5301,7 @@
   "linux.do-最新:564a2873c081": "gemini team 羊毛被封号",
   "linux.do-最新:56669d21e421": "猜测一下最近的GPT额度异常问题来源",
   "linux.do-最新:56f32769d083": "来猜猜今年Tibo准备什么圣诞活动",
+  "linux.do-最新:573c975f7f11": "高价回收Claude过解封号，申诉成功的解封号，已经是Free或是订阅中的都可以",
   "linux.do-最新:5758aea3bdbe": "谷谷歌歌取消了Team订阅的免费1月试用",
   "linux.do-最新:57828d25654b": "给你的 Muse 加三个 Bot 帮手，免费不绑卡！",
   "linux.do-最新:5942e8d8c6ca": "谷歌5x和20x的差距好大啊 5x的额度消耗非常快 20x的用不完",
@@ -5416,6 +5453,7 @@
   "linux.do-最新:84c92f92508a": "GPT team5X premium的额度翻倍了么",
   "linux.do-最新:84e90bbb3abe": "建议之后发福利的佬友们提防一下机器人",
   "linux.do-最新:8569f3a08bde": "实测Claude Code接第三方模型多费40%-100%额度还菜",
+  "linux.do-最新:85a171ded3e7": "送点 Opus 5.6 额度做测试",
   "linux.do-最新:85bd73764923": "muse 生视频额度，不同账号还不一样吗？",
   "linux.do-最新:8610695f578c": "cursor 30美金的套餐 一个月大概有多少token",
   "linux.do-最新:867c0dd8b3e9": "claude提示OAuth token revoked · Please run /login",
@@ -5600,6 +5638,7 @@
   "linux.do-最新:b9af57e04e26": "【EasySpeak 2026 年度回顾】年度限定徽章 + 30 分钟 AI 对话 + 元旦 8 期打卡营免费领",
   "linux.do-最新:ba382cdeee57": "NBAPI公益站 调查调查 各位佬们 每天签到的额度够用吗？",
   "linux.do-最新:ba5907b8dc28": "gemini pro 有多少刀额度",
+  "linux.do-最新:ba95029321db": "RoxyBrowser v4.1.6 更新：新增云手机，可免费体验30分钟！",
   "linux.do-最新:baa097064283": "Gemini Team怎么白嫖高级版",
   "linux.do-最新:bb3c653a20df": "史上最幽默的重置，提前45分钟刷新额度的反重力",
   "linux.do-最新:bb734aaece1e": "感谢微软送来的macmini！",
@@ -6303,6 +6342,7 @@
   "linux.do-福利羊毛板块:ae94c67be360": "已失效 免费1个月vps",
   "linux.do-福利羊毛板块:aef92c8a3ec5": "七牛 云Conatus每天1亿token可以使用deepseek以及glm模型",
   "linux.do-福利羊毛板块:af854df84f52": "【RelayFor】6Luna不限量，不降汁免费压测",
+  "linux.do-福利羊毛板块:af91990245c9": "四川电信APP年末限时福利送话费",
   "linux.do-福利羊毛板块:b02bf935dcd2": "【RelayFor】我免费辣",
   "linux.do-福利羊毛板块:b0a488b4030f": "GeeksforGeeks 印度活动一个月gpt plus，有能力的佬来领吧！",
   "linux.do-福利羊毛板块:b24d0e5fc144": "做了一个归档管理X/推特的插件，送会员码",

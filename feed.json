@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "5.6额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "Opus"
+   },
+   "d": "12-29 15:35",
+   "link": "https://linux.do/t/topic/3449429",
+   "t": "2026-12-29 07:37:17",
+   "title": "送点 Opus 5.6 额度做测试"
+  },
+  {
+   "ai": {
+    "amount": "30分钟",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "RoxyBrowser"
+   },
+   "d": "12-29 15:25",
+   "link": "https://linux.do/t/topic/3449371",
+   "t": "2026-12-29 07:37:17",
+   "title": "RoxyBrowser v4.1.6 更新：新增云手机，可免费体验30分钟！"
+  },
+  {
+   "ai": {
     "amount": "0元go，满额度70对半50",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3440109",
    "t": "2026-12-27 16:20:25",
    "title": "AWS的VPS，免费得到，自建节点，今天发现IP是被墙？ 新人"
-  },
-  {
-   "ai": {
-    "amount": "《纪念碑谷3》",
-    "deadline": "2026-12-29 00:00",
-    "start": "2026-12-28 00:00",
-    "urgent": true,
-    "value": 10,
-    "vendor": "EPIC"
-   },
-   "d": "12-28 00:17",
-   "link": "https://linux.do/t/topic/3440132",
-   "t": "2026-12-27 16:20:25",
-   "title": "EPIC喜+1 | 假日特卖第12款免费领取《纪念碑谷3》【仅24小时】【截止至12月29日0点】"
-  },
-  {
-   "ai": {
-    "amount": "74 亿 token",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 20,
-    "vendor": "Tibo"
-   },
-   "d": "12-27 22:52",
-   "link": "https://linux.do/t/topic/3439824",
-   "t": "2026-12-27 15:06:32",
-   "title": "这两天蹬了 74 亿 token，Tibo 明早还要重置"
   }
  ]
 }
