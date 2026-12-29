@@ -15,10 +15,54 @@
    "id": "linux.do-最新:83d0eb11f6fa",
    "link": "https://linux.do/t/topic/3446734",
    "title": "我去，gemini不声不响的给重置额度了？"
+  },
+  {
+   "_age": 0.00773754693287037,
+   "ai": {
+    "amount": "fast模式免费",
+    "deadline": "2027-01-01 23:59",
+    "start": "2026-12-29 00:00",
+    "urgent": false,
+    "value": 70,
+    "vendor": "GPT team"
+   },
+   "date": "Tue, 29 Dec 2026 01:22:06 +0000",
+   "date_str": "12-29 09:22",
+   "id": "linux.do-最新:a047cb69dbe0",
+   "link": "https://linux.do/t/topic/3446784",
+   "title": "[慢讯]GPT team使用fast模式免费（费率与标准模式相同），持续本全年剩余时间"
   }
  ],
  "digest_date": "2026-12-29",
  "feed": [
+  {
+   "ai": {
+    "amount": "18个模型白嫖调",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "AMD"
+   },
+   "d": "12-29 09:24",
+   "link": "https://linux.do/t/topic/3446879",
+   "t": "2026-12-29 01:34:56",
+   "title": "免费DeepSeek+GLM+Qwen！AMD每日重置额度，18个模型白嫖调"
+  },
+  {
+   "ai": {
+    "amount": "fast模式免费",
+    "deadline": "2027-01-01 23:59",
+    "start": "2026-12-29 00:00",
+    "urgent": false,
+    "value": 70,
+    "vendor": "GPT team"
+   },
+   "d": "12-29 09:22",
+   "link": "https://linux.do/t/topic/3446784",
+   "t": "2026-12-29 01:34:56",
+   "title": "[慢讯]GPT team使用fast模式免费（费率与标准模式相同），持续本全年剩余时间"
+  },
   {
    "ai": {
     "amount": "重置额度",
@@ -830,34 +874,6 @@
    "link": "https://www.ithome.com/1/048/181.htm",
    "t": "2026-12-27 08:37:28",
    "title": "腾讯网盘内测名额开始发放，免费用户提供 5GB 存储空间"
-  },
-  {
-   "ai": {
-    "amount": "100刀额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "OpenHands"
-   },
-   "d": "12-27 15:49",
-   "link": "https://linux.do/t/topic/3438115",
-   "t": "2026-12-27 07:52:48",
-   "title": "OpenHands送一百刀额度可用opus5.6"
-  },
-  {
-   "ai": {
-    "amount": "2000万TOKEN",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "9key"
-   },
-   "d": "12-27 15:40",
-   "link": "https://linux.do/t/topic/3438080",
-   "t": "2026-12-27 07:52:48",
-   "title": "9key 开业咯！多商家Token聚合交易市场！注册送 [2000 万 TOKEN] 体验额度！"
   }
  ],
  "links": {
@@ -2392,6 +2408,10 @@
   "https://linux.do/t/topic/3446494": "1",
   "https://linux.do/t/topic/3446634": "1",
   "https://linux.do/t/topic/3446734": "1",
+  "https://linux.do/t/topic/3446782": "1",
+  "https://linux.do/t/topic/3446784": "1",
+  "https://linux.do/t/topic/3446879": "1",
+  "https://linux.do/t/topic/3447025": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5246,6 +5266,7 @@
   "linux.do-最新:9f53cb3ab48c": "合并后第二周，两个号不到3天周额度又归0了",
   "linux.do-最新:9facdf61da7d": "gpt送的api额度你们一般用来干嘛",
   "linux.do-最新:9fe5067b9995": "收到邮件 Google AI Pro再免费一年",
+  "linux.do-最新:a047cb69dbe0": "[慢讯]GPT team使用fast模式免费（费率与标准模式相同），持续本全年剩余时间",
   "linux.do-最新:a04c6ac2f990": "有没有佬测试过哈基米Ultra 的三方额度大概是多少",
   "linux.do-最新:a0a6151b1e7a": "服务器快到期了，哪有可以薅的羊毛吗",
   "linux.do-最新:a19f987910a1": "【Openrouter】用token回顾你的一年",
@@ -5501,6 +5522,7 @@
   "linux.do-最新:e7903023f292": "claude duet500刀每周额度是否可被重置卡重置",
   "linux.do-最新:e836ac2ab37b": "666 opencode的deepseek额度涨上去了",
   "linux.do-最新:e83a745880ab": "gpt额度耗尽后甚至不能继续之前的instant会话",
+  "linux.do-最新:e8926931b63a": "gpt free帐号不能用gpt5.6-terra了吗？",
   "linux.do-最新:e89d4d8035b5": "google AI ultra 20x的colab额度突然少了1000",
   "linux.do-最新:e908ea3e42c7": "王者荣耀谁有王者段位的号，免费帮上分，求扫个码",
   "linux.do-最新:e9277db812ae": "想接入使用Gemini赠送的10美元赠金，为什么会显示为5000日元？",
@@ -5530,6 +5552,7 @@
   "linux.do-最新:f027f204d3e5": "原来我一个月也用百亿token!",
   "linux.do-最新:f044a85dee82": "google是不是大赦天下了，额度重置了",
   "linux.do-最新:f080fdbcc7b7": "o/真的/完了，这就是pro200的6.3三倍额度吗",
+  "linux.do-最新:f089226ba4e3": "频繁重置，额度怎么高效使用？",
   "linux.do-最新:f0990e959445": "【顶级阳谋】谷歌Ultra免费试用之后留下了什么？",
   "linux.do-最新:f138af8967e3": "Claude 给$500 额度的 Duet credit",
   "linux.do-最新:f1788d1ec90a": "这几天谷歌羊毛一个没上车成功",
@@ -6074,6 +6097,7 @@
   "linux.do-福利羊毛板块:c80cef728ee5": "GPT 深度思考，站长深度检讨：17号服务中断的补偿已发，再补偿100台香港4核4G云服务器，0.05 倍率套餐继续开，回帖送 30 刀试用卡！",
   "linux.do-福利羊毛板块:c83229ba068d": "今天Claude 的token极其耐用",
   "linux.do-福利羊毛板块:c960d143e0a6": "bing rewards 有抽奖活动,大家可以试一试",
+  "linux.do-福利羊毛板块:caa5e055e8d6": "免费DeepSeek+GLM+Qwen！AMD每日重置额度，18个模型白嫖调",
   "linux.do-福利羊毛板块:caaf379498d5": "【富可敌国 | 抽奖】 Adal AI 试运营，纯血官渠，注册就送 $2，福利抽奖，1 * $200，2 * $100，3 * $20",
   "linux.do-福利羊毛板块:cab9ecf385a1": "NBAPI公益站正式接入LinuxDO登录 新用户送10$(很抗用) 不定时发放兑换码福利(不开放充值！纯福利！)",
   "linux.do-福利羊毛板块:cb7cd5d40e15": "【富可敌国】【TPSRouter】庆祝 6.3astra 上线！「Astra专享」分组仅 0.1x！｜白嫖 6 刀 API 额度｜抽 3 台 4 核 8G 独立 KVM",
