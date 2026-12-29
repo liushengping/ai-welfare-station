@@ -111,10 +111,40 @@
    "id": "linux.do-福利羊毛板块:dbadf395ba57",
    "link": "https://linux.do/t/topic/3448142",
    "title": "muse新号两个免费送，最高4B"
+  },
+  {
+   "_age": 0.0014496879166666667,
+   "ai": {
+    "amount": "每日2000刀",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 85,
+    "vendor": "未知"
+   },
+   "date": "Tue, 29 Dec 2026 04:44:23 +0000",
+   "date_str": "12-29 12:44",
+   "id": "linux.do-最新:ea1159b83037",
+   "link": "https://linux.do/t/topic/3448361",
+   "title": "送gpt6.3astra，每日预算2000刀"
   }
  ],
  "digest_date": "2026-12-29",
  "feed": [
+  {
+   "ai": {
+    "amount": "每日2000刀",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 85,
+    "vendor": "未知"
+   },
+   "d": "12-29 12:44",
+   "link": "https://linux.do/t/topic/3448361",
+   "t": "2026-12-29 04:46:55",
+   "title": "送gpt6.3astra，每日预算2000刀"
+  },
   {
    "ai": {
     "amount": "4B模型/额度",
@@ -940,20 +970,6 @@
    "link": "https://linux.do/t/topic/3439165",
    "t": "2026-12-27 12:11:25",
    "title": "Zlibrary可领取半个月会员"
-  },
-  {
-   "ai": {
-    "amount": "26个key",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "muse"
-   },
-   "d": "12-27 19:51",
-   "link": "https://linux.do/t/topic/3439129",
-   "t": "2026-12-27 11:56:25",
-   "title": "有人要muse 词元的吗 买多了 剩下送26个key"
   }
  ],
  "links": {
@@ -2523,6 +2539,7 @@
   "https://linux.do/t/topic/3447999": "1",
   "https://linux.do/t/topic/3448036": "1",
   "https://linux.do/t/topic/3448142": "1",
+  "https://linux.do/t/topic/3448361": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5660,6 +5677,7 @@
   "linux.do-最新:e9c143c229df": "最近感觉gpt6.3有点厉害，搞了个team席位，想问下team有3倍额度吗？",
   "linux.do-最新:e9c3019c95e5": "啊啊啊啊啊啊啊，额度蹬不完了啊，怎么办怎么办",
   "linux.do-最新:e9d263ca816a": "“天才就是 1% 的灵感加 99% 的 Token”",
+  "linux.do-最新:ea1159b83037": "送gpt6.3astra，每日预算2000刀",
   "linux.do-最新:ea33c3be993a": "可恶的谷歌给我代理ip送中了",
   "linux.do-最新:ea41db32062c": "O/ 在免费送一个月 Plus？",
   "linux.do-最新:ea4c9cca5220": "法国部署7万名警察，禁止在市中心举行示威活动，抗议生活成本上涨的示威者情绪激动",
