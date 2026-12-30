@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "10刀API额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "TPSRouter"
+   },
+   "d": "12-30 14:45",
+   "link": "https://linux.do/t/topic/3454793",
+   "t": "2026-12-30 06:54:01",
+   "title": "【富可敌国】【抽奖中！】【TPSRouter】欢庆元旦，再抽 10 位佬友，每人 10 刀 API 额度！"
+  },
+  {
+   "ai": {
     "amount": "40额度",
     "deadline": "2026-12-30 23:59",
     "start": "2026-12-30 00:00",
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3445938",
    "t": "2026-12-28 16:00:14",
    "title": "3分钟用完Plus 5小时额度"
-  },
-  {
-   "ai": {
-    "amount": "10x Pro100额度",
-    "deadline": null,
-    "start": null,
-    "urgent": null,
-    "value": null,
-    "vendor": "linux.do"
-   },
-   "d": "12-28 23:39",
-   "link": "https://linux.do/t/topic/3445868",
-   "t": "2026-12-28 15:45:07",
-   "title": "10x，Pro100额度"
   }
  ]
 }
