@@ -332,6 +332,20 @@
     "value": null,
     "vendor": null
    },
+   "d": "12-30 22:28",
+   "link": "https://linux.do/t/topic/3457052",
+   "t": "2026-12-30 14:40:17",
+   "title": "gpt疑似降了额度"
+  },
+  {
+   "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
    "d": "12-30 22:18",
    "link": "https://linux.do/t/topic/3456996",
    "t": "2026-12-30 14:25:58",
@@ -1148,20 +1162,6 @@
    "link": "https://linux.do/t/topic/3449725",
    "t": "2026-12-29 08:21:05",
    "title": "有什么好用的免费的本地部署的配音模型吗"
-  },
-  {
-   "ai": {
-    "amount": "5.6额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Opus"
-   },
-   "d": "12-29 15:35",
-   "link": "https://linux.do/t/topic/3449429",
-   "t": "2026-12-29 07:37:17",
-   "title": "送点 Opus 5.6 额度做测试"
   }
  ],
  "links": {
@@ -2895,6 +2895,7 @@
   "https://linux.do/t/topic/3456949": "1",
   "https://linux.do/t/topic/3456994": "1",
   "https://linux.do/t/topic/3456996": "1",
+  "https://linux.do/t/topic/3457052": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5466,6 +5467,7 @@
   "linux.do-最新:32ca268c4f71": "类似于今天的ultra羊毛bug，佬们这种大薅羊的处罚是什么呀",
   "linux.do-最新:34cffa805b36": "Gemini 20x 前三个月100刀的活动还在嘛？？？",
   "linux.do-最新:35181fb97c99": "最新美股可投资额度 20261217",
+  "linux.do-最新:3521d98d9e2c": "gpt疑似降了额度",
   "linux.do-最新:35409329d7e5": "devin只要有gpt会员就可以领200美金的额度",
   "linux.do-最新:35632d3ba71e": "etherfi圣诞活动开始，记录一次注册流程",
   "linux.do-最新:357e9af637a8": "佬哥们你们国内安卓机在Google play上下载的APP信息推送实时精准吗？",
