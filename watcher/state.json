@@ -271,10 +271,40 @@
    "id": "linux.do-福利羊毛板块:d07176e6f488",
    "link": "https://linux.do/t/topic/3455242",
    "title": "【免费API】毛子的站，最高每天100亿token有deepseek1017、1214破甲，gpt系列等，应该卖数据的，感兴趣的佬可以看看"
+  },
+  {
+   "_age": 0.0008868457175925926,
+   "ai": {
+    "amount": "Business羊毛及学生优惠",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "ChatGPT"
+   },
+   "date": "Wed, 30 Dec 2026 08:48:35 +0000",
+   "date_str": "12-30 16:48",
+   "id": "linux.do-最新:b61ad8adab50",
+   "link": "https://linux.do/t/topic/3455583",
+   "title": "使用Krak卡终于薅到了ChatGPT Business的羊毛以及重新认证了咕咕嘎嘎的学生优惠。"
   }
  ],
  "digest_date": "2026-12-30",
  "feed": [
+  {
+   "ai": {
+    "amount": "Business羊毛及学生优惠",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "ChatGPT"
+   },
+   "d": "12-30 16:48",
+   "link": "https://linux.do/t/topic/3455583",
+   "t": "2026-12-30 08:50:09",
+   "title": "使用Krak卡终于薅到了ChatGPT Business的羊毛以及重新认证了咕咕嘎嘎的学生优惠。"
+  },
   {
    "ai": {
     "amount": "每日预算2000刀",
@@ -1100,20 +1130,6 @@
    "link": "https://linux.do/t/topic/3446353",
    "t": "2026-12-28 23:52:23",
    "title": "前一秒还在因为觉得自己在做垃圾浪费额度而懊悔。重置之后，只觉得用的还不够多。"
-  },
-  {
-   "ai": {
-    "amount": "额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "ChatGPT"
-   },
-   "d": "12-29 07:33",
-   "link": "https://linux.do/t/topic/3446351",
-   "t": "2026-12-28 23:37:25",
-   "title": "chatgpt已重置额度"
   }
  ],
  "links": {
@@ -2813,6 +2829,8 @@
   "https://linux.do/t/topic/3455365": "1",
   "https://linux.do/t/topic/3455405": "1",
   "https://linux.do/t/topic/3455452": "1",
+  "https://linux.do/t/topic/3455551": "1",
+  "https://linux.do/t/topic/3455583": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5239,6 +5257,7 @@
   "linux.do-最新:0f6ba47bbd47": "【开源分享】给佬推荐我平时在mac上用的全免费4MB多的typeless ai语音输入法工具-Tarobird Voice-清语。",
   "linux.do-最新:1026159b5f82": "SanJose的免费机这么难开吗",
   "linux.do-最新:108cca6669f3": "佬们，咨询一下有没有免费的Windows和macOS应用发布签名的渠道？",
+  "linux.do-最新:1092cc01b13e": "gpt和ds的单位token价格对比",
   "linux.do-最新:10bced823d50": "claude这额度翻倍也太爽了吧，反观gpt的pro200两天就用完了",
   "linux.do-最新:10e72a773fec": "codex这额度怎么看的，一分钟不到干了一半额度",
   "linux.do-最新:11232f70fb8a": "GPT是不是又砍额度了?pro200只有 864.50了",
@@ -5848,6 +5867,7 @@
   "linux.do-最新:b5711baa72a3": "claude setup-token登录也可以看到限额了",
   "linux.do-最新:b5b29b5141b9": "现在个人用的token订阅, api管理啥的, 是不是magpie最好了",
   "linux.do-最新:b5eec058a648": "如何发送邀请码给朋友 让朋友加入LinuxDo呢 求问",
+  "linux.do-最新:b61ad8adab50": "使用Krak卡终于薅到了ChatGPT Business的羊毛以及重新认证了咕咕嘎嘎的学生优惠。",
   "linux.do-最新:b670d6471097": "成功订阅 ChatGPT PLUS 一个月免费试用",
   "linux.do-最新:b6b90d6f46ee": "不懂就问，sub2api,你们绑定pro100的额度是多少啊？",
   "linux.do-最新:b6bf415ac67e": "兄弟们Modal的羊毛86手机薅不到吗？",
