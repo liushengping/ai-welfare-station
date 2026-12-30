@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "linux.do"
+   },
+   "d": "12-31 06:17",
+   "link": "https://linux.do/t/topic/3457817",
+   "t": "2026-12-30 22:27:37",
+   "title": "codex auto review真的不扣额度吗"
+  },
+  {
+   "ai": {
     "amount": "免费开源",
     "deadline": null,
     "start": "2026-12-31 00:00",
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3452499",
    "t": "2026-12-30 00:32:21",
    "title": "速维云 100M 三网CN2 CIA 免费"
-  },
-  {
-   "ai": {
-    "amount": "免费一个月",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "ChatGPT"
-   },
-   "d": "12-30 03:36",
-   "link": "https://linux.do/t/topic/3452284",
-   "t": "2026-12-29 19:45:29",
-   "title": "chatgpt 日本地区免费一个月，国内招商万事达卡 不能付款，咋搞啊！"
   }
  ]
 }

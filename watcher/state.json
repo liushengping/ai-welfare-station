@@ -367,10 +367,40 @@
    "id": "小众软件论坛:c6554bf196c4",
    "link": "https://meta.appinn.net/t/topic/100669",
    "title": "【开发者自荐】Launch Readiness（在线，免费开源）：网站上线前，先看看别人拿到的是什么"
+  },
+  {
+   "_age": 0.0065243382754629625,
+   "ai": {
+    "amount": "token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "linux.do"
+   },
+   "date": "Wed, 30 Dec 2026 22:17:56 +0000",
+   "date_str": "12-31 06:17",
+   "id": "linux.do-最新:9f038353c2f4",
+   "link": "https://linux.do/t/topic/3457817",
+   "title": "codex auto review真的不扣额度吗"
   }
  ],
  "digest_date": "2026-12-30",
  "feed": [
+  {
+   "ai": {
+    "amount": "token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "linux.do"
+   },
+   "d": "12-31 06:17",
+   "link": "https://linux.do/t/topic/3457817",
+   "t": "2026-12-30 22:27:37",
+   "title": "codex auto review真的不扣额度吗"
+  },
   {
    "ai": {
     "amount": "免费开源",
@@ -1196,20 +1226,6 @@
    "link": "https://linux.do/t/topic/3452499",
    "t": "2026-12-30 00:32:21",
    "title": "速维云 100M 三网CN2 CIA 免费"
-  },
-  {
-   "ai": {
-    "amount": "免费一个月",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "ChatGPT"
-   },
-   "d": "12-30 03:36",
-   "link": "https://linux.do/t/topic/3452284",
-   "t": "2026-12-29 19:45:29",
-   "title": "chatgpt 日本地区免费一个月，国内招商万事达卡 不能付款，咋搞啊！"
   }
  ],
  "links": {
@@ -2959,6 +2975,7 @@
   "https://linux.do/t/topic/3457656": "1",
   "https://linux.do/t/topic/3457658": "1",
   "https://linux.do/t/topic/3457660": "1",
+  "https://linux.do/t/topic/3457817": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5923,6 +5940,7 @@
   "linux.do-最新:9d68629765d3": "亚马逊与 Zipline 达成首个无人机送货合作协议",
   "linux.do-最新:9ed717337a63": "Arena API 说送 25 刀额度，我账号余额还是 0，有佬友到账了吗",
   "linux.do-最新:9ed7663fe556": "奶蛙-浪费GPT的额度",
+  "linux.do-最新:9f038353c2f4": "codex auto review真的不扣额度吗",
   "linux.do-最新:9f21e9f6fc61": "【开源】很多佬友想要基于现有的圣诞树添加自己的创意，我直接把原版发出来给佬友们省点token",
   "linux.do-最新:9f53cb3ab48c": "合并后第二周，两个号不到3天周额度又归0了",
   "linux.do-最新:9facdf61da7d": "gpt送的api额度你们一般用来干嘛",
