@@ -277,6 +277,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "用多少返多少",
+    "deadline": "2027-01-01 00:00",
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "飓星API"
+   },
+   "d": "12-30 16:12",
+   "link": "https://linux.do/t/topic/3455365",
+   "t": "2026-12-30 08:21:26",
+   "title": "【富可敌国】飓星API活动加码，元旦福利预告篇-用多少返多少｜顶帖送3刀，进群秒领5刀｜2027扬帆起航！！！"
+  },
+  {
+   "ai": {
     "amount": "每天100亿token",
     "deadline": null,
     "start": null,
@@ -1100,20 +1114,6 @@
    "link": "https://linux.do/t/topic/3446309",
    "t": "2026-12-28 23:37:25",
    "title": "12.29 哈基米 gemini 又重置了？？只重置了额度，不重置时间！"
-  },
-  {
-   "ai": {
-    "amount": "账号",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Muse"
-   },
-   "d": "12-29 04:38",
-   "link": "https://linux.do/t/topic/3446266",
-   "t": "2026-12-28 23:37:25",
-   "title": "【已送完】之前手搓的几个muse账号，现在用不到了想送给各位佬，想请教一下各位佬，怎么搞抽奖呀"
   }
  ],
  "links": {
@@ -2808,6 +2808,10 @@
   "https://linux.do/t/topic/3455249": "1",
   "https://linux.do/t/topic/3455274": "1",
   "https://linux.do/t/topic/3455289": "1",
+  "https://linux.do/t/topic/3455320": "1",
+  "https://linux.do/t/topic/3455341": "1",
+  "https://linux.do/t/topic/3455365": "1",
+  "https://linux.do/t/topic/3455405": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5428,6 +5432,7 @@
   "linux.do-最新:450e171a22a3": "MiniMax今天额度重置+额外赠送了一次重置吗",
   "linux.do-最新:451dab2e3789": "Claude Opus 5.6 和Sonnet 5.6 现已正式发布（web已正式上线，圣诞节享双倍额度和重置卡）",
   "linux.do-最新:457dee01ff73": "现在Gemini 还有什么优惠或者羊毛渠道吗",
+  "linux.do-最新:45d9450af060": "见互联网邻居第一次见面送伴手礼好吗以及应该聊些什么话题？",
   "linux.do-最新:46272944968a": "现在dot还是无限额度吗？子代理扣的不会是账号codex额度吧？",
   "linux.do-最新:473bda602ca4": "推荐个Mac免费开源小神器AltTab,终于能像Win一样切窗口了",
   "linux.do-最新:47ad43dd0a69": "Ollama cloud老套餐额度估计",
@@ -6151,6 +6156,7 @@
   "linux.do-福利羊毛板块:09754691fc8c": "commandcode go不用了免费分享了要的自取",
   "linux.do-福利羊毛板块:0977cd77c18f": "找到一个AI薅羊毛的站点，每天更新",
   "linux.do-福利羊毛板块:09cb5f50a806": "说几个关于开通gemini 5x/20x ultra大家可能忽略的福利",
+  "linux.do-福利羊毛板块:09e72c14a89e": "「豆包工作年度回顾」赠送大鸡腿",
   "linux.do-福利羊毛板块:0a41761bc04d": "#【富可敌国 | orcai中转站】 重磅回归｜CCKiro & GPT 全线 0.5 倍率｜进群即送 $7",
   "linux.do-福利羊毛板块:0b2d18cd381f": "【富可敌国】Claude 认证号池正式入驻飓星API，假一赔十！请各位佬免费验货，留ID送5刀鸡蛋，新用户进群再领5刀！",
   "linux.do-福利羊毛板块:0cdd0d4678e5": "支付宝财富黑卡福利",
@@ -6593,6 +6599,7 @@
   "linux.do-福利羊毛板块:a97f7466b03b": "Northwest 免费域名注册攻略",
   "linux.do-福利羊毛板块:a9d9406c4301": "【哔哩公益站】快来挖哔哩的矿，100M永久额度",
   "linux.do-福利羊毛板块:aa6b1310a404": "zcode刚刚突然推送周末3亿token，大家收到的可以领一波",
+  "linux.do-福利羊毛板块:aabf29d9b6d9": "送两张芒果TV周卡",
   "linux.do-福利羊毛板块:ab12bd70f01d": "【RelayRouter】留 ID 送最高价值人民币 50 元额度｜GPT-6.3 Astra 比 OpenAI 官方最高优惠 96%、deepseek-v4.1-flash-1214 最高优惠 50%｜送 CDK 持续补量 | 年终狂欢节：国产 AI 模型最高省 25%",
   "linux.do-福利羊毛板块:ab73f35175f2": "Claude年终福利，2倍用量到1月4号+重置卡一张+实体贴纸",
   "linux.do-福利羊毛板块:aba115bf13e6": "GLM编程计划似乎可以免费调用付费服务了？",
@@ -6603,6 +6610,7 @@
   "linux.do-福利羊毛板块:ac7b0612a161": "薅到HubSpot羊毛的，你们的ChatGPT订阅还在吗？",
   "linux.do-福利羊毛板块:acd282739bf0": "tibo免费送pro了",
   "linux.do-福利羊毛板块:ad433d3d2fa8": "【无过期，先领了备用】免费领 esim 500mb流量，告诉 ai 目的地可以再领 1g 流量",
+  "linux.do-福利羊毛板块:ad74481929e8": "【富可敌国】飓星API活动加码，元旦福利预告篇-用多少返多少｜顶帖送3刀，进群秒领5刀｜2027扬帆起航！！！",
   "linux.do-福利羊毛板块:ad92402088fe": "给佬友们送18张美团大牌饮品升杯权益",
   "linux.do-福利羊毛板块:addb658eb2a0": "gpt退款流羊毛",
   "linux.do-福利羊毛板块:ade380877cae": "中信境外Apple pay返现活动",

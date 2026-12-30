@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "用多少返多少",
+    "deadline": "2027-01-01 00:00",
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "飓星API"
+   },
+   "d": "12-30 16:12",
+   "link": "https://linux.do/t/topic/3455365",
+   "t": "2026-12-30 08:21:26",
+   "title": "【富可敌国】飓星API活动加码，元旦福利预告篇-用多少返多少｜顶帖送3刀，进群秒领5刀｜2027扬帆起航！！！"
+  },
+  {
+   "ai": {
     "amount": "每天100亿token",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3446309",
    "t": "2026-12-28 23:37:25",
    "title": "12.29 哈基米 gemini 又重置了？？只重置了额度，不重置时间！"
-  },
-  {
-   "ai": {
-    "amount": "账号",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Muse"
-   },
-   "d": "12-29 04:38",
-   "link": "https://linux.do/t/topic/3446266",
-   "t": "2026-12-28 23:37:25",
-   "title": "【已送完】之前手搓的几个muse账号，现在用不到了想送给各位佬，想请教一下各位佬，怎么搞抽奖呀"
   }
  ]
 }
