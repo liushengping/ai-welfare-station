@@ -239,10 +239,40 @@
    "id": "linux.do-福利羊毛板块:a75653177ab8",
    "link": "https://linux.do/t/topic/3454860",
    "title": "送一个 500pro 的额度给大家用下"
+  },
+  {
+   "_age": 0.0037286929745370366,
+   "ai": {
+    "amount": "$1000",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "adaptionlabs"
+   },
+   "date": "Wed, 30 Dec 2026 07:46:12 +0000",
+   "date_str": "12-30 15:46",
+   "id": "linux.do-福利羊毛板块:ce107460a223",
+   "link": "https://linux.do/t/topic/3455186",
+   "title": "【无门槛】adaptionlabs 注册送$1000，可用glm-5.3-flash、deepseek-v4.1-flash-1017等等模型"
   }
  ],
  "digest_date": "2026-12-30",
  "feed": [
+  {
+   "ai": {
+    "amount": "$1000",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "adaptionlabs"
+   },
+   "d": "12-30 15:46",
+   "link": "https://linux.do/t/topic/3455186",
+   "t": "2026-12-30 07:51:49",
+   "title": "【无门槛】adaptionlabs 注册送$1000，可用glm-5.3-flash、deepseek-v4.1-flash-1017等等模型"
+  },
   {
    "ai": {
     "amount": "周额度",
@@ -1068,20 +1098,6 @@
    "link": "https://linux.do/t/topic/3446212",
    "t": "2026-12-28 18:54:29",
    "title": "【Claude Kyc 验证】继续给佬友上福利、免费验证Kcy、订阅Kyc、门户验证、继续免费Kyc，随机抽取！"
-  },
-  {
-   "ai": {
-    "amount": "2个月Google AI Pro",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Google"
-   },
-   "d": "12-29 01:55",
-   "link": "https://linux.do/t/topic/3446148",
-   "t": "2026-12-28 17:57:21",
-   "title": "德国沃达丰手机号领取2个月Google AI Pro + YouTube Premium"
   }
  ],
  "links": {
@@ -2769,6 +2785,8 @@
   "https://linux.do/t/topic/3455011": "1",
   "https://linux.do/t/topic/3455060": "1",
   "https://linux.do/t/topic/3455078": "1",
+  "https://linux.do/t/topic/3455161": "1",
+  "https://linux.do/t/topic/3455186": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5759,6 +5777,7 @@
   "linux.do-最新:acac7478ae5a": "反重力20X蹬不完了，还不让反代，有什么花token的好点子吗？",
   "linux.do-最新:acd66abf3542": "Chatgpt Plus用临时对话好像好像不扣额度？",
   "linux.do-最新:acdab857c157": "Gemini Ultra 0元羊毛这波，如果放在国内互联网会如何处罚涉事部门？",
+  "linux.do-最新:acf0ea50a820": "花云元旦有活动的吗",
   "linux.do-最新:ad26ffdaf3e2": "现2026年11月。在还有什么可以白嫖gemini pro的方式吗？",
   "linux.do-最新:adbb1b4d4ca4": "视频模型中，除了MUSE还有什么能薅羊毛的吗？",
   "linux.do-最新:addb55b9a7d1": "招商万事达可以订购gpt的免费plus吗",
@@ -6634,6 +6653,7 @@
   "linux.do-福利羊毛板块:cc42b3ce12e9": "Epic 免费游戏《碧海黑帆》豪华版",
   "linux.do-福利羊毛板块:cc662e8eae9d": "【FastAI·双旦年末福利】$5,000 豪华奖池来袭！最高 $100 额度大奖，次次有奖，首次十连再享 8 折！",
   "linux.do-福利羊毛板块:cd370eb2e42c": "分享一个美国虚拟号码的领取方法，Photon 赠金可养号约 7 个月",
+  "linux.do-福利羊毛板块:ce107460a223": "【无门槛】adaptionlabs 注册送$1000，可用glm-5.3-flash、deepseek-v4.1-flash-1017等等模型",
   "linux.do-福利羊毛板块:ce476f89c735": "分享一个白嫖500MB eSIM流量的方法，而且永久有效",
   "linux.do-福利羊毛板块:cf58b06f4811": "送1000000刀为止，原 FoxCode 已焕新 RunToken，每天签到领 2～20 元，评论领10元",
   "linux.do-福利羊毛板块:cf5f70977735": "gpt升级订阅会重置额度吗?比如说plus升级pro 听说和不同的区有关系? 智利会重置吗?",

@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "$1000",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "adaptionlabs"
+   },
+   "d": "12-30 15:46",
+   "link": "https://linux.do/t/topic/3455186",
+   "t": "2026-12-30 07:51:49",
+   "title": "【无门槛】adaptionlabs 注册送$1000，可用glm-5.3-flash、deepseek-v4.1-flash-1017等等模型"
+  },
+  {
+   "ai": {
     "amount": "周额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3446212",
    "t": "2026-12-28 18:54:29",
    "title": "【Claude Kyc 验证】继续给佬友上福利、免费验证Kcy、订阅Kyc、门户验证、继续免费Kyc，随机抽取！"
-  },
-  {
-   "ai": {
-    "amount": "2个月Google AI Pro",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Google"
-   },
-   "d": "12-29 01:55",
-   "link": "https://linux.do/t/topic/3446148",
-   "t": "2026-12-28 17:57:21",
-   "title": "德国沃达丰手机号领取2个月Google AI Pro + YouTube Premium"
   }
  ]
 }
