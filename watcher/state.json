@@ -287,10 +287,40 @@
    "id": "linux.do-最新:b61ad8adab50",
    "link": "https://linux.do/t/topic/3455583",
    "title": "使用Krak卡终于薅到了ChatGPT Business的羊毛以及重新认证了咕咕嘎嘎的学生优惠。"
+  },
+  {
+   "_age": 0.004905149594907407,
+   "ai": {
+    "amount": "Business会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "OpenAI"
+   },
+   "date": "Wed, 30 Dec 2026 08:57:09 +0000",
+   "date_str": "12-30 16:57",
+   "id": "linux.do-最新:444e3647ddc0",
+   "link": "https://linux.do/t/topic/3455638",
+   "title": "GPT送Business"
   }
  ],
  "digest_date": "2026-12-30",
  "feed": [
+  {
+   "ai": {
+    "amount": "Business会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "OpenAI"
+   },
+   "d": "12-30 16:57",
+   "link": "https://linux.do/t/topic/3455638",
+   "t": "2026-12-30 09:04:59",
+   "title": "GPT送Business"
+  },
   {
    "ai": {
     "amount": "Business羊毛及学生优惠",
@@ -1116,20 +1146,6 @@
    "link": "https://linux.do/t/topic/3446367",
    "t": "2026-12-28 23:52:23",
    "title": "哎……一觉醒来，咕鸽额度又满了"
-  },
-  {
-   "ai": {
-    "amount": "咕鸽额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "linux.do"
-   },
-   "d": "12-29 07:39",
-   "link": "https://linux.do/t/topic/3446353",
-   "t": "2026-12-28 23:52:23",
-   "title": "前一秒还在因为觉得自己在做垃圾浪费额度而懊悔。重置之后，只觉得用的还不够多。"
   }
  ],
  "links": {
@@ -2831,6 +2847,10 @@
   "https://linux.do/t/topic/3455452": "1",
   "https://linux.do/t/topic/3455551": "1",
   "https://linux.do/t/topic/3455583": "1",
+  "https://linux.do/t/topic/3455617": "1",
+  "https://linux.do/t/topic/3455638": "1",
+  "https://linux.do/t/topic/3455652": "1",
+  "https://linux.do/t/topic/3455670": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5448,12 +5468,14 @@
   "linux.do-最新:4309c73f10dd": "OpenHands中opus5.6是满智商吗？送100刀",
   "linux.do-最新:43b6e487dbf0": "OpenAI Pro 100周额度为1370$，正常不？",
   "linux.do-最新:442265a1ddc2": "ChatGPT Web Chat 额度居然还没有被合并",
+  "linux.do-最新:444e3647ddc0": "GPT送Business",
   "linux.do-最新:44fd65d5d036": "这对吗？GPT五小时额度一直是这样吗？",
   "linux.do-最新:450e171a22a3": "MiniMax今天额度重置+额外赠送了一次重置吗",
   "linux.do-最新:451dab2e3789": "Claude Opus 5.6 和Sonnet 5.6 现已正式发布（web已正式上线，圣诞节享双倍额度和重置卡）",
   "linux.do-最新:457dee01ff73": "现在Gemini 还有什么优惠或者羊毛渠道吗",
   "linux.do-最新:45d9450af060": "见互联网邻居第一次见面送伴手礼好吗以及应该聊些什么话题？",
   "linux.do-最新:46272944968a": "现在dot还是无限额度吗？子代理扣的不会是账号codex额度吧？",
+  "linux.do-最新:467f87097271": "刚刚南方纳指的额度也从200->40了，佬们现在还有什么渠道吗",
   "linux.do-最新:473bda602ca4": "推荐个Mac免费开源小神器AltTab,终于能像Win一样切窗口了",
   "linux.do-最新:47ad43dd0a69": "Ollama cloud老套餐额度估计",
   "linux.do-最新:47b532a98306": "怪不得KIMI昨晚重置额度了，今天加了月限额",
@@ -5805,6 +5827,7 @@
   "linux.do-最新:a797d5bcc69e": "Gemini的额度太少了，实测十一个账号额度如下 :smiling_face_with_tear:",
   "linux.do-最新:a79f0b628654": "【圣诞节活动】ChatGPT Business 买一送一，12月31日截止",
   "linux.do-最新:a7a9ba60d1a7": "中行2233卡已经配送快三天了，制卡中心发到银行，路程很远吗？",
+  "linux.do-最新:a7ae7ea79c39": "【开源】MemoWagon，让 Claude Code、Codex 和本地模型共享项目记忆，跨聊天室实测 100 题答对 91 题，附 Token 与速度对比",
   "linux.do-最新:a7d0e883d270": "UU 远程 Q&A：文件传输等多项功能免费版可用",
   "linux.do-最新:a7fb5c18ba22": "MCP光报个菜名就吃了4.6万token",
   "linux.do-最新:a83aa92f75cf": "A/节日双倍额度 有没有佬友跟催一下tibo",
@@ -6141,6 +6164,7 @@
   "linux.do-最新:fdcc8b3c7dab": "给codex一个什么任务能让她蹬一晚上，直到把额度消耗完",
   "linux.do-最新:fe3afb889cc9": "求wb之外的ds免费反代渠道，glm也行",
   "linux.do-最新:fe7381903bd8": "Northwest薅的免费域名可以改NS了",
+  "linux.do-最新:fea2a0eb798e": "有没有佬测过豆包工作免费的额度是多少？",
   "linux.do-最新:feea6761b2ba": "codex没使用额度消失？",
   "linux.do-最新:ff139a86f8f4": "内塔尼亚胡呼吁推翻艾森科特政府，特拉维夫的抗议活动再次演变为暴力冲突",
   "linux.do-最新:ff3fc1b70ca3": "想问下各位佬目前GPT 10x Pro的额度怎么样？和Claude对比起来如何？",
