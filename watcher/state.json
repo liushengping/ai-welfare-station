@@ -325,6 +325,34 @@
  "feed": [
   {
    "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
+   "d": "12-30 21:25",
+   "link": "https://linux.do/t/topic/3456792",
+   "t": "2026-12-30 13:27:09",
+   "title": "【抽奖】试试抽奖功能，抽个GPT free 普号 200个，可用于反代生图，欢迎参与"
+  },
+  {
+   "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
+   "d": "12-30 21:20",
+   "link": "https://linux.do/t/topic/3456774",
+   "t": "2026-12-30 13:27:09",
+   "title": "Azure学生会员是不是不能无限续杯免费服务器了"
+  },
+  {
+   "ai": {
     "amount": "fast和双倍额度",
     "deadline": null,
     "start": null,
@@ -1134,34 +1162,6 @@
    "link": "https://linux.do/t/topic/3448459",
    "t": "2026-12-29 05:01:51",
    "title": "送一个muse账号，bot签到换的，需要自己换邮箱"
-  },
-  {
-   "ai": {
-    "amount": "每日2000刀",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 85,
-    "vendor": "未知"
-   },
-   "d": "12-29 12:44",
-   "link": "https://linux.do/t/topic/3448361",
-   "t": "2026-12-29 04:46:55",
-   "title": "送gpt6.3astra，每日预算2000刀"
-  },
-  {
-   "ai": {
-    "amount": "4B模型/额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "muse"
-   },
-   "d": "12-29 11:59",
-   "link": "https://linux.do/t/topic/3448142",
-   "t": "2026-12-29 04:03:57",
-   "title": "muse新号两个免费送，最高4B"
   }
  ],
  "links": {
@@ -2888,6 +2888,8 @@
   "https://linux.do/t/topic/3456570": "1",
   "https://linux.do/t/topic/3456591": "1",
   "https://linux.do/t/topic/3456637": "1",
+  "https://linux.do/t/topic/3456774": "1",
+  "https://linux.do/t/topic/3456792": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5757,6 +5759,7 @@
   "linux.do-最新:85a171ded3e7": "送点 Opus 5.6 额度做测试",
   "linux.do-最新:85bd73764923": "muse 生视频额度，不同账号还不一样吗？",
   "linux.do-最新:8610695f578c": "cursor 30美金的套餐 一个月大概有多少token",
+  "linux.do-最新:86390b31ca97": "Azure学生会员是不是不能无限续杯免费服务器了",
   "linux.do-最新:867c0dd8b3e9": "claude提示OAuth token revoked · Please run /login",
   "linux.do-最新:86afd0141ec3": "有没有大佬能共享下 colab 的额度？",
   "linux.do-最新:870d82e4788c": "平安夜（的前一夜）到了（，佬们觉得圣诞都有什么例行活动呢？",
@@ -6636,6 +6639,7 @@
   "linux.do-福利羊毛板块:8d17afff1584": "【RelayRouter】Seedance 2.6 flash、Kling 4.5 上架，兑换码免费领！留ID领最高价值人民币 50 元额度 | 支持开票对公",
   "linux.do-福利羊毛板块:8db36adb111d": "【富可敌国】中转站VelaMost双十一钜惠！佬友注册即送$2 评论ID再送$5 加群再送$2！充50送50，充100送100！支持对公",
   "linux.do-福利羊毛板块:8e178b1d0694": "【已送完】之前手搓的几个muse账号，现在用不到了想送给各位佬，想请教一下各位佬，怎么搞抽奖呀",
+  "linux.do-福利羊毛板块:8f971f8356da": "【抽奖】试试抽奖功能，抽个GPT free 普号 200个，可用于反代生图，欢迎参与",
   "linux.do-福利羊毛板块:8fa9f1639b9d": "咨询：轻量邮件客户端，本地按月单文件存储 + AI 搜索/发送",
   "linux.do-福利羊毛板块:8fb06ea3d79b": "德国 Vodafone 免费领取两个月 Google AI Pro（5TB），可开通即退订，附赠 YouTube Premium 羊毛",
   "linux.do-福利羊毛板块:9053cf8779a0": "OpenHands免费Teams",
