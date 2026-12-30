@@ -2,6 +2,62 @@
  "items": [
   {
    "ai": {
+    "amount": "$6",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "富可敌国"
+   },
+   "d": "12-30 12:18",
+   "link": "https://linux.do/t/topic/3454017",
+   "t": "2026-12-30 04:39:16",
+   "title": "【富可敌国】SAIL API 企业对接｜对公转账与开票｜L 站首登＋回帖共送 $6，元旦充值加赠 5%"
+  },
+  {
+   "ai": {
+    "amount": "$5",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "富可敌国"
+   },
+   "d": "12-30 12:17",
+   "link": "https://linux.do/t/topic/3454014",
+   "t": "2026-12-30 04:39:16",
+   "title": "【富可敌国】Xoras AI聚合：注册回帖就送＄5丨GPT6.3：0.16x丨Seedance2.6系列现已上线：0.6元/秒丨HappyWan：0.2元/秒"
+  },
+  {
+   "ai": {
+    "amount": "ChatGPT Plus",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "geeksforgeeks"
+   },
+   "d": "12-30 11:27",
+   "link": "https://linux.do/t/topic/3453736",
+   "t": "2026-12-30 04:39:16",
+   "title": "送一个geeksforgeeks 的 ChatGPT Plus 领取链接，需要印度节点"
+  },
+  {
+   "ai": {
+    "amount": "1W张",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "GPT2.6"
+   },
+   "d": "12-30 10:54",
+   "link": "https://linux.do/t/topic/3453502",
+   "t": "2026-12-30 04:39:16",
+   "title": "GPT2.6生图free(1W+张) 压测继续"
+  },
+  {
+   "ai": {
     "amount": "积分",
     "deadline": null,
     "start": null,
@@ -783,62 +839,6 @@
    "link": "https://linux.do/t/topic/3444529",
    "t": "2026-12-28 13:33:48",
    "title": "1个月免费、无限制存储空间"
-  },
-  {
-   "ai": {
-    "amount": "1API",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 60,
-    "vendor": "云 Magpie 或 CPA"
-   },
-   "d": "12-28 19:40",
-   "link": "https://linux.do/t/topic/3444891",
-   "t": "2026-12-28 13:33:48",
-   "title": "【1API 工艺站】领取一个自己的 云 Magpie 或 CPA，数量有限先到先得。"
-  },
-  {
-   "ai": {
-    "amount": "14天免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 55,
-    "vendor": "grok"
-   },
-   "d": "12-28 21:00",
-   "link": "https://linux.do/t/topic/3445215",
-   "t": "2026-12-28 13:33:48",
-   "title": "grok 14天免费，如何支付有佬知道么？"
-  },
-  {
-   "ai": {
-    "amount": "免费音频工具箱",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 40,
-    "vendor": "Reklamushkin"
-   },
-   "d": "12-28 18:24",
-   "link": "https://meta.appinn.net/t/topic/100326",
-   "t": "2026-12-28 13:33:48",
-   "title": "【开发者自荐】Reklamushkin — 免费在线音频处理工具箱，无需注册，无需上传文件"
-  },
-  {
-   "ai": {
-    "amount": "提示词",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "6.3"
-   },
-   "d": "12-28 17:35",
-   "link": "https://linux.do/t/topic/3444241",
-   "t": "2026-12-28 09:47:54",
-   "title": "给plus 用户的一个提示词,让 6.3 来审查指定规则, dots来执行, 省点token"
   }
  ]
 }
