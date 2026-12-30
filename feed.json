@@ -2,6 +2,48 @@
  "items": [
   {
    "ai": {
+    "amount": "400美元token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "未知"
+   },
+   "d": "12-30 12:53",
+   "link": "https://linux.do/t/topic/3454186",
+   "t": "2026-12-30 05:08:51",
+   "title": "400美元token"
+  },
+  {
+   "ai": {
+    "amount": "ChatGPT Plus 额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "OpenAI"
+   },
+   "d": "12-30 13:03",
+   "link": "https://linux.do/t/topic/3454243",
+   "t": "2026-12-30 05:08:51",
+   "title": "OpenAPI ChatGPT Plus 额度大砍 3 分钟干完 5 h limit"
+  },
+  {
+   "ai": {
+    "amount": "免费鸡蛋",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "商汤"
+   },
+   "d": "12-30 12:56",
+   "link": "https://linux.do/t/topic/3454202",
+   "t": "2026-12-30 05:08:51",
+   "title": "新一期免费鸡蛋来咯——商汤日日新"
+  },
+  {
+   "ai": {
     "amount": "大会员/亲友卡",
     "deadline": null,
     "start": null,
@@ -797,48 +839,6 @@
    "link": "https://linux.do/t/topic/3445419",
    "t": "2026-12-28 14:04:28",
    "title": "【富可敌国】【OpenLux】12/28｜claude-opus-5-6、claude-sonnet-5-6 等上新，留 ID 送 3.5 元"
-  },
-  {
-   "ai": {
-    "amount": "5000万 token",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 90,
-    "vendor": "鱼鱼 API 模型市场"
-   },
-   "d": "12-28 18:26",
-   "link": "https://linux.do/t/topic/3444569",
-   "t": "2026-12-28 13:33:48",
-   "title": "鱼鱼 API 模型市场｜万家渠道比价｜新注册领 2000 万 token，回帖再领 3000 万"
-  },
-  {
-   "ai": {
-    "amount": "250credit",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "GPT Plus&Pro"
-   },
-   "d": "12-28 21:00",
-   "link": "https://linux.do/t/topic/3445213",
-   "t": "2026-12-28 13:33:48",
-   "title": "GPT Plus&Pro 白送250credit"
-  },
-  {
-   "ai": {
-    "amount": "16倍羊毛",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 75,
-    "vendor": "kimi"
-   },
-   "d": "12-28 19:14",
-   "link": "https://linux.do/t/topic/3444765",
-   "t": "2026-12-28 13:33:48",
-   "title": "kimi羊毛，付1到账16"
   }
  ]
 }

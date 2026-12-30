@@ -143,10 +143,100 @@
    "id": "linux.do-最新:d1d408d5d92f",
    "link": "https://linux.do/t/topic/3454124",
    "title": "krio送的10000w积分不让用clude模型了，恨"
+  },
+  {
+   "_age": 0.009850149537037037,
+   "ai": {
+    "amount": "400美元token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "未知"
+   },
+   "date": "Wed, 30 Dec 2026 04:53:38 +0000",
+   "date_str": "12-30 12:53",
+   "id": "linux.do-福利羊毛板块:31038f73e039",
+   "link": "https://linux.do/t/topic/3454186",
+   "title": "400美元token"
+  },
+  {
+   "_age": 0.003265099513888889,
+   "ai": {
+    "amount": "ChatGPT Plus 额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "OpenAI"
+   },
+   "date": "Wed, 30 Dec 2026 05:03:07 +0000",
+   "date_str": "12-30 13:03",
+   "id": "linux.do-最新:e2a061047d21",
+   "link": "https://linux.do/t/topic/3454243",
+   "title": "OpenAPI ChatGPT Plus 额度大砍 3 分钟干完 5 h limit"
+  },
+  {
+   "_age": 0.008125612337962962,
+   "ai": {
+    "amount": "免费鸡蛋",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "商汤"
+   },
+   "date": "Wed, 30 Dec 2026 04:56:07 +0000",
+   "date_str": "12-30 12:56",
+   "id": "linux.do-福利羊毛板块:641d225ca5c7",
+   "link": "https://linux.do/t/topic/3454202",
+   "title": "新一期免费鸡蛋来咯——商汤日日新"
   }
  ],
  "digest_date": "2026-12-30",
  "feed": [
+  {
+   "ai": {
+    "amount": "400美元token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "未知"
+   },
+   "d": "12-30 12:53",
+   "link": "https://linux.do/t/topic/3454186",
+   "t": "2026-12-30 05:08:51",
+   "title": "400美元token"
+  },
+  {
+   "ai": {
+    "amount": "ChatGPT Plus 额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "OpenAI"
+   },
+   "d": "12-30 13:03",
+   "link": "https://linux.do/t/topic/3454243",
+   "t": "2026-12-30 05:08:51",
+   "title": "OpenAPI ChatGPT Plus 额度大砍 3 分钟干完 5 h limit"
+  },
+  {
+   "ai": {
+    "amount": "免费鸡蛋",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "商汤"
+   },
+   "d": "12-30 12:56",
+   "link": "https://linux.do/t/topic/3454202",
+   "t": "2026-12-30 05:08:51",
+   "title": "新一期免费鸡蛋来咯——商汤日日新"
+  },
   {
    "ai": {
     "amount": "大会员/亲友卡",
@@ -944,48 +1034,6 @@
    "link": "https://linux.do/t/topic/3445419",
    "t": "2026-12-28 14:04:28",
    "title": "【富可敌国】【OpenLux】12/28｜claude-opus-5-6、claude-sonnet-5-6 等上新，留 ID 送 3.5 元"
-  },
-  {
-   "ai": {
-    "amount": "5000万 token",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 90,
-    "vendor": "鱼鱼 API 模型市场"
-   },
-   "d": "12-28 18:26",
-   "link": "https://linux.do/t/topic/3444569",
-   "t": "2026-12-28 13:33:48",
-   "title": "鱼鱼 API 模型市场｜万家渠道比价｜新注册领 2000 万 token，回帖再领 3000 万"
-  },
-  {
-   "ai": {
-    "amount": "250credit",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "GPT Plus&Pro"
-   },
-   "d": "12-28 21:00",
-   "link": "https://linux.do/t/topic/3445213",
-   "t": "2026-12-28 13:33:48",
-   "title": "GPT Plus&Pro 白送250credit"
-  },
-  {
-   "ai": {
-    "amount": "16倍羊毛",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 75,
-    "vendor": "kimi"
-   },
-   "d": "12-28 19:14",
-   "link": "https://linux.do/t/topic/3444765",
-   "t": "2026-12-28 13:33:48",
-   "title": "kimi羊毛，付1到账16"
   }
  ],
  "links": {
@@ -2645,6 +2693,12 @@
   "https://linux.do/t/topic/3454041": "1",
   "https://linux.do/t/topic/3454124": "1",
   "https://linux.do/t/topic/3454172": "1",
+  "https://linux.do/t/topic/3454186": "1",
+  "https://linux.do/t/topic/3454195": "1",
+  "https://linux.do/t/topic/3454202": "1",
+  "https://linux.do/t/topic/3454225": "1",
+  "https://linux.do/t/topic/3454237": "1",
+  "https://linux.do/t/topic/3454243": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -2655,6 +2709,7 @@
   "https://meta.appinn.net/t/topic/100432": "1",
   "https://meta.appinn.net/t/topic/100495": "1",
   "https://meta.appinn.net/t/topic/100527": "1",
+  "https://meta.appinn.net/t/topic/100588": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
   "https://meta.appinn.net/t/topic/91304": "1",
@@ -5461,6 +5516,7 @@
   "linux.do-最新:7ee4a75a06c3": "tibo 发文了，明天重置 Codex 额度（北京时间周日早上 8 点前）",
   "linux.do-最新:7ef9c5b313de": "gpt6.3a纯代码写一张动图就花费了我11.5M token,太离谱了，这正常吗？",
   "linux.do-最新:7f136f959d7b": "Gemini Team额度哪里是x5了? 加4人在试用期也不会共享额度",
+  "linux.do-最新:7f7ef1e9d9a6": "2026年消耗的 Token 里，你觉得花得最值的是哪一笔？(Top榜单)",
   "linux.do-最新:7f981d76af1a": "Workbuddy 国内/海外 版本都已上线 Hy4.1 Flash （免费使用）",
   "linux.do-最新:7fcf680d5d75": "免费的muse帮我撬开了龟壳",
   "linux.do-最新:7feaee1603db": "大家的token都用来干嘛啊？",
@@ -5615,6 +5671,7 @@
   "linux.do-最新:ab3119e815ff": "有没有服务器的羊毛可以薅一薅",
   "linux.do-最新:abb6c8547104": "分享一个自建网关！可以给你的小伙伴们分发你的订阅用不完的额度！",
   "linux.do-最新:abff696d1e16": "免费域名搞定，还是MUSE靠谱啊 ，我正式宣布破了甲的MUSE无敌！！！",
+  "linux.do-最新:ac18a1b8252d": "别浪费GPT订阅送的官Key额度，拿来跑skydive爽歪歪",
   "linux.do-最新:ac9d8645b8c7": "新免费api logo征集",
   "linux.do-最新:acac7478ae5a": "反重力20X蹬不完了，还不让反代，有什么花token的好点子吗？",
   "linux.do-最新:acd66abf3542": "Chatgpt Plus用临时对话好像好像不扣额度？",
@@ -5827,6 +5884,7 @@
   "linux.do-最新:e21730461f12": "成功退了Google AI Studio预付款，但被降级为免费层了",
   "linux.do-最新:e2984113be93": "买 TCL 电视送爱奇艺“终身会员”结果 12 年失效，客服称电视超出“安全使用期限”",
   "linux.do-最新:e29fdc11a577": "Gemini的额度重置",
+  "linux.do-最新:e2a061047d21": "OpenAPI ChatGPT Plus 额度大砍 3 分钟干完 5 h limit",
   "linux.do-最新:e2c59d662756": "求问：学生认证被杀了后只给 Plus 免费一年，Pro 要 $8.99/月，还有更便宜的路子吗？",
   "linux.do-最新:e307f69f5157": "PLUS 和 TEAM已经推送6.2 都来测测耐用不",
   "linux.do-最新:e32f0574cde2": "【开源推广】通过本地工具薅Web端AI的羊毛，AIHelper新增截图及多标签切换",
@@ -6064,6 +6122,7 @@
   "linux.do-福利羊毛板块:2f7f640d3264": "【LV中转】周五了，福利接着送：充值 8.8 折，10 元免费额度别漏领！周末快乐！",
   "linux.do-福利羊毛板块:3063d135a610": "浙江联通 每月一次的抽羊毛，大部分都是1块话费",
   "linux.do-福利羊毛板块:3096a0074620": "【MoonUp API】 AZ GPT 分组 6.2 模型已同步上线, 倍率0.8x。进群回帖送 5 刀，反馈再送 3 刀",
+  "linux.do-福利羊毛板块:31038f73e039": "400美元token",
   "linux.do-福利羊毛板块:313419c66641": "EPIC喜+1 | 假日特卖第6款免费领取《我在地府打麻将》【仅24小时】【截止至12月23日0点】",
   "linux.do-福利羊毛板块:3167be809264": "咕噜咕噜Verizon前六月免费有佬搞过吗",
   "linux.do-福利羊毛板块:320c2124ca39": "【高级推广】Alpha Code第二期｜GPT全系0.55倍率，Claude Opus 1.2倍率，注册留言送5额度，连续使用再送10额度，早鸟充值最高送20%",
@@ -6192,6 +6251,7 @@
   "linux.do-福利羊毛板块:622bb00fc654": "【富可敌国】【流光AI】11/13｜Kling V4 Flash、Gemini 4 Carbon 等上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:62589afd374e": "Devin max 轮椅攻略，按顺序来就可以领取到1个月max会员",
   "linux.do-福利羊毛板块:63ab5f6dc34d": "deekseepv4fas 等模型免费蹬",
+  "linux.do-福利羊毛板块:641d225ca5c7": "新一期免费鸡蛋来咯——商汤日日新",
   "linux.do-福利羊毛板块:64583cfeb1a3": "我搞到了一个免费白嫖三个月的gemini的机器人",
   "linux.do-福利羊毛板块:646f212ea708": "白嫖号池 爱优腾 bili 等等",
   "linux.do-福利羊毛板块:6472fc70a964": "【富可敌国】【NewCodex】又来拉新了~注册+评论回复ID赠送3刀，加群再增3刀~新增GPT-6.2系列模型，欢迎体验~~",
@@ -6247,6 +6307,7 @@
   "linux.do-福利羊毛板块:759aaeeb995c": "qwen code 1.x preview + qoder auth 可以领 500 credit",
   "linux.do-福利羊毛板块:75f878905a64": "【富可敌国】PQH｜CCMAX 0注入现签 1.75x，可蒸馏、可溯源、能给管理｜Gemini 4 Hydrogen、Neon 上新｜新用户留 ID 送 $3",
   "linux.do-福利羊毛板块:762928512c48": "2G 内存免费容器 Uppcoder，不绑卡，常驻不休眠",
+  "linux.do-福利羊毛板块:762fba60c2ec": "【抽奖】升2级了！送3个炉石国服小号（含800金+93卡包 / 共3名）",
   "linux.do-福利羊毛板块:76cf4c50023a": "免费薯条，麦当劳满15随单送",
   "linux.do-福利羊毛板块:77bbbc53c25a": "支付宝AI福利社领各种AI积分和会员了",
   "linux.do-福利羊毛板块:77ef1e9220f5": "美团会员送您饮品升杯劵 * 18 ,互相领取",
@@ -6712,6 +6773,7 @@
   "小众软件论坛:3fc834c7d135": "Epic 限时免费 截止于2026/12/26 00:00",
   "小众软件论坛:4131f23c2a10": "你被微软推送更新了吗？突然被删除的win11“照片”软件",
   "小众软件论坛:45ae40c39997": "【开发者自荐】KimiCat & KimiFish：15MB 免费无广桌面打字猫 & 4K 像素共创桌面鱼缸",
+  "小众软件论坛:45f7c52c3338": "【开发者自荐｜免费内测】做了个手绘猫咪动画小工具，想听听大家的意见",
   "小众软件论坛:4974e6e142cc": "【开发者自荐】慢记 SlowRecap：按遗忘曲线安排复习的记忆工具（免费开源，Windows/Linux/Web/小程序）",
   "小众软件论坛:4a9dbec3a219": "【开发者自荐】LiorUI 一款AI驱动的免费跨平台桌面端 UI原型构建器",
   "小众软件论坛:4b0fe3131faf": "【开发者自荐】一款网易云&QQ音乐会员领取网站来啦！",
