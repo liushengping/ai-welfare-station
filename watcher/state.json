@@ -15,10 +15,40 @@
    "id": "linux.do-最新:e49dfa86da1e",
    "link": "https://linux.do/t/topic/3452654",
    "title": "kiro送的10000积分抓紧蹬了！"
+  },
+  {
+   "_age": 0.0015728932175925927,
+   "ai": {
+    "amount": "子key",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "天翼星辰"
+   },
+   "date": "Wed, 30 Dec 2026 02:13:44 +0000",
+   "date_str": "12-30 10:13",
+   "id": "linux.do-福利羊毛板块:d3068c0bdcd1",
+   "link": "https://linux.do/t/topic/3453192",
+   "title": "天翼星辰额度用不完，抽5个佬友送子key"
   }
  ],
  "digest_date": "2026-12-30",
  "feed": [
+  {
+   "ai": {
+    "amount": "子key",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "天翼星辰"
+   },
+   "d": "12-30 10:13",
+   "link": "https://linux.do/t/topic/3453192",
+   "t": "2026-12-30 02:16:23",
+   "title": "天翼星辰额度用不完，抽5个佬友送子key"
+  },
   {
    "ai": {
     "amount": "10000积分",
@@ -844,20 +874,6 @@
    "link": "https://linux.do/t/topic/3444040",
    "t": "2026-12-28 09:17:33",
    "title": "MoMa免费薅2500万Token"
-  },
-  {
-   "ai": {
-    "amount": "Google AI Pro（5TB）2个月",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Vodafone"
-   },
-   "d": "12-28 16:46",
-   "link": "https://linux.do/t/topic/3443892",
-   "t": "2026-12-28 08:47:57",
-   "title": "德国 Vodafone 免费领取两个月 Google AI Pro（5TB），可开通即退订，附赠 YouTube Premium 羊毛"
   }
  ],
  "links": {
@@ -2505,6 +2521,7 @@
   "https://linux.do/t/topic/3452806": "1",
   "https://linux.do/t/topic/3452974": "1",
   "https://linux.do/t/topic/3453021": "1",
+  "https://linux.do/t/topic/3453192": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -6346,6 +6363,7 @@
   "linux.do-福利羊毛板块:d22b58140b30": "【富可敌国】SoleAPI｜Kiro Claude 分组恢复：0.5x 倍率、纯血企业号，约一折使用 Claude | 新人注册送 $5，回帖加群再送 $5",
   "linux.do-福利羊毛板块:d2acd1be33b5": "支付宝国模token 1000Credit 额度",
   "linux.do-福利羊毛板块:d2e03db668fb": "OpenHands 申请领 $100 额度，实测能用 6.3a、opus5.6",
+  "linux.do-福利羊毛板块:d3068c0bdcd1": "天翼星辰额度用不完，抽5个佬友送子key",
   "linux.do-福利羊毛板块:d33f08bd5aa4": "马斯克发邮箱送两周grok bot",
   "linux.do-福利羊毛板块:d38fe2399213": "免费ds10.17（11.15 16：）网站半宕机",
   "linux.do-福利羊毛板块:d3daadc826db": "【富可敌国】【LLMlux】12/19｜Gemini Helium、GPT-5.2 Codex 等上新，留 ID 送 3 元",

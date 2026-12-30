@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "子key",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "天翼星辰"
+   },
+   "d": "12-30 10:13",
+   "link": "https://linux.do/t/topic/3453192",
+   "t": "2026-12-30 02:16:23",
+   "title": "天翼星辰额度用不完，抽5个佬友送子key"
+  },
+  {
+   "ai": {
     "amount": "10000积分",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3444040",
    "t": "2026-12-28 09:17:33",
    "title": "MoMa免费薅2500万Token"
-  },
-  {
-   "ai": {
-    "amount": "Google AI Pro（5TB）2个月",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "Vodafone"
-   },
-   "d": "12-28 16:46",
-   "link": "https://linux.do/t/topic/3443892",
-   "t": "2026-12-28 08:47:57",
-   "title": "德国 Vodafone 免费领取两个月 Google AI Pro（5TB），可开通即退订，附赠 YouTube Premium 羊毛"
   }
  ]
 }
