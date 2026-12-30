@@ -364,6 +364,20 @@
     "value": null,
     "vendor": null
    },
+   "d": "12-31 01:13",
+   "link": "https://linux.do/t/topic/3457581",
+   "t": "2026-12-30 17:18:54",
+   "title": "EPIC喜+1 | 假日特卖第15款免费领取《蟹蟹寻宝奇遇》【仅24小时】【截止至1月1日0点】"
+  },
+  {
+   "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
    "d": "12-31 00:41",
    "link": "https://linux.do/t/topic/3457528",
    "t": "2026-12-30 16:50:18",
@@ -1180,20 +1194,6 @@
    "link": "https://linux.do/t/topic/3451530",
    "t": "2026-12-29 15:10:49",
    "title": "国家超算中心每天领取3000万token"
-  },
-  {
-   "ai": {
-    "amount": "2000万 token",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 95,
-    "vendor": "A6API"
-   },
-   "d": "12-29 22:08",
-   "link": "https://linux.do/t/topic/3451400",
-   "t": "2026-12-29 14:25:53",
-   "title": "【富可敌国】跨年加码！A6API 全网最低价源头，不限并发、破甲无审核｜老佬留言再领 500 万，新注册+留言最高拿 2000 万 token"
   }
  ],
  "links": {
@@ -2938,6 +2938,7 @@
   "https://linux.do/t/topic/3457430": "1",
   "https://linux.do/t/topic/3457432": "1",
   "https://linux.do/t/topic/3457528": "1",
+  "https://linux.do/t/topic/3457581": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -6620,6 +6621,7 @@
   "linux.do-福利羊毛板块:762928512c48": "2G 内存免费容器 Uppcoder，不绑卡，常驻不休眠",
   "linux.do-福利羊毛板块:762fba60c2ec": "【抽奖】升2级了！送3个炉石国服小号（含800金+93卡包 / 共3名）",
   "linux.do-福利羊毛板块:76cf4c50023a": "免费薯条，麦当劳满15随单送",
+  "linux.do-福利羊毛板块:771642a15d45": "EPIC喜+1 | 假日特卖第15款免费领取《蟹蟹寻宝奇遇》【仅24小时】【截止至1月1日0点】",
   "linux.do-福利羊毛板块:77bbbc53c25a": "支付宝AI福利社领各种AI积分和会员了",
   "linux.do-福利羊毛板块:77ef1e9220f5": "美团会员送您饮品升杯劵 * 18 ,互相领取",
   "linux.do-福利羊毛板块:77fdae1c8915": "中国电信-积分清零抽话费活动（中了20元话费）",
