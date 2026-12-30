@@ -332,6 +332,20 @@
     "value": null,
     "vendor": null
    },
+   "d": "12-30 22:48",
+   "link": "https://linux.do/t/topic/3457158",
+   "t": "2026-12-30 14:54:37",
+   "title": "我去！Muse繁体版正式采用为我造的词作为Token的官方译法了"
+  },
+  {
+   "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
    "d": "12-30 22:28",
    "link": "https://linux.do/t/topic/3457052",
    "t": "2026-12-30 14:40:17",
@@ -1148,20 +1162,6 @@
    "link": "https://linux.do/t/topic/3450063",
    "t": "2026-12-29 09:05:52",
    "title": "中国电信-积分清零抽话费活动（中了20元话费）"
-  },
-  {
-   "ai": {
-    "amount": "免费模型",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "免费本地部署配音模型"
-   },
-   "d": "12-29 16:13",
-   "link": "https://linux.do/t/topic/3449725",
-   "t": "2026-12-29 08:21:05",
-   "title": "有什么好用的免费的本地部署的配音模型吗"
   }
  ],
  "links": {
@@ -2896,6 +2896,7 @@
   "https://linux.do/t/topic/3456994": "1",
   "https://linux.do/t/topic/3456996": "1",
   "https://linux.do/t/topic/3457052": "1",
+  "https://linux.do/t/topic/3457158": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -6163,6 +6164,7 @@
   "linux.do-最新:ea33c3be993a": "可恶的谷歌给我代理ip送中了",
   "linux.do-最新:ea41db32062c": "O/ 在免费送一个月 Plus？",
   "linux.do-最新:ea4c9cca5220": "法国部署7万名警察，禁止在市中心举行示威活动，抗议生活成本上涨的示威者情绪激动",
+  "linux.do-最新:eabb3d8e3fe6": "我去！Muse繁体版正式采用为我造的词作为Token的官方译法了",
   "linux.do-最新:eac180f5921c": "最悲伤的莫过于token花了，事没办成",
   "linux.do-最新:eaff83f80ede": "都没有是吧，那我先来！实测Vercel token pass",
   "linux.do-最新:eb2d845ef6b9": "这算是白嫖gemini吗？",
