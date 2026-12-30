@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "10000积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "kiro"
+   },
+   "d": "12-30 09:09",
+   "link": "https://linux.do/t/topic/3452654",
+   "t": "2026-12-30 01:16:55",
+   "title": "kiro送的10000积分抓紧蹬了！"
+  },
+  {
+   "ai": {
     "amount": "100M 三网CN2 CIA",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3443892",
    "t": "2026-12-28 08:47:57",
    "title": "德国 Vodafone 免费领取两个月 Google AI Pro（5TB），可开通即退订，附赠 YouTube Premium 羊毛"
-  },
-  {
-   "ai": {
-    "amount": "5元",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "佬友"
-   },
-   "d": "12-28 16:44",
-   "link": "https://linux.do/t/topic/3443879",
-   "t": "2026-12-28 08:47:57",
-   "title": "佬友上架 稳定国模破甲 deepseek-v4.1-flash-abliterated 1倍率 欢迎老板体验 回复主贴送5元"
   }
  ]
 }
