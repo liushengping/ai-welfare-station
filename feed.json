@@ -9,6 +9,34 @@
     "value": null,
     "vendor": null
    },
+   "d": "12-30 22:18",
+   "link": "https://linux.do/t/topic/3456996",
+   "t": "2026-12-30 14:25:58",
+   "title": "openai的credits啥时候到期"
+  },
+  {
+   "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
+   "d": "12-30 22:18",
+   "link": "https://linux.do/t/topic/3456994",
+   "t": "2026-12-30 14:25:58",
+   "title": "12.12到现在居然干了70亿token，属于什么水平，这个pro计划佬门我赚了么？"
+  },
+  {
+   "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
    "d": "12-30 22:06",
    "link": "https://linux.do/t/topic/3456949",
    "t": "2026-12-30 14:11:40",
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3449429",
    "t": "2026-12-29 07:37:17",
    "title": "送点 Opus 5.6 额度做测试"
-  },
-  {
-   "ai": {
-    "amount": "30分钟",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "RoxyBrowser"
-   },
-   "d": "12-29 15:25",
-   "link": "https://linux.do/t/topic/3449371",
-   "t": "2026-12-29 07:37:17",
-   "title": "RoxyBrowser v4.1.6 更新：新增云手机，可免费体验30分钟！"
-  },
-  {
-   "ai": {
-    "amount": "0元go，满额度70对半50",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Mistral Pro"
-   },
-   "d": "12-29 15:06",
-   "link": "https://linux.do/t/topic/3449214",
-   "t": "2026-12-29 07:22:17",
-   "title": "收几个0元go的Mistral Pro，满额度70对半50"
   }
  ]
 }

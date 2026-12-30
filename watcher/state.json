@@ -332,6 +332,34 @@
     "value": null,
     "vendor": null
    },
+   "d": "12-30 22:18",
+   "link": "https://linux.do/t/topic/3456996",
+   "t": "2026-12-30 14:25:58",
+   "title": "openai的credits啥时候到期"
+  },
+  {
+   "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
+   "d": "12-30 22:18",
+   "link": "https://linux.do/t/topic/3456994",
+   "t": "2026-12-30 14:25:58",
+   "title": "12.12到现在居然干了70亿token，属于什么水平，这个pro计划佬门我赚了么？"
+  },
+  {
+   "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
    "d": "12-30 22:06",
    "link": "https://linux.do/t/topic/3456949",
    "t": "2026-12-30 14:11:40",
@@ -1134,34 +1162,6 @@
    "link": "https://linux.do/t/topic/3449429",
    "t": "2026-12-29 07:37:17",
    "title": "送点 Opus 5.6 额度做测试"
-  },
-  {
-   "ai": {
-    "amount": "30分钟",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "RoxyBrowser"
-   },
-   "d": "12-29 15:25",
-   "link": "https://linux.do/t/topic/3449371",
-   "t": "2026-12-29 07:37:17",
-   "title": "RoxyBrowser v4.1.6 更新：新增云手机，可免费体验30分钟！"
-  },
-  {
-   "ai": {
-    "amount": "0元go，满额度70对半50",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "Mistral Pro"
-   },
-   "d": "12-29 15:06",
-   "link": "https://linux.do/t/topic/3449214",
-   "t": "2026-12-29 07:22:17",
-   "title": "收几个0元go的Mistral Pro，满额度70对半50"
   }
  ],
  "links": {
@@ -2893,6 +2893,8 @@
   "https://linux.do/t/topic/3456824": "1",
   "https://linux.do/t/topic/3456879": "1",
   "https://linux.do/t/topic/3456949": "1",
+  "https://linux.do/t/topic/3456994": "1",
+  "https://linux.do/t/topic/3456996": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5571,6 +5573,7 @@
   "linux.do-最新:512b504c5a45": "哈基米5x，使用carbon的token用量是多少",
   "linux.do-最新:513881e96f50": "为什么发个免费2周的grok bot也被人举报？",
   "linux.do-最新:51ac00d76340": "Gemini agent 推送情况",
+  "linux.do-最新:51e78fccf087": "openai的credits啥时候到期",
   "linux.do-最新:523d5b8f59d5": "Muse的周免费额度重置呢？",
   "linux.do-最新:524750a3f1d8": "【开源推广】NoteMark：给macOS原生备忘录加上Markdown、AI助手、分栏预览与快捷搜索（免费ProNotes平替）",
   "linux.do-最新:524d933bbaa5": "闲置的 mistral 学生订阅，还有点额度没用完，放 hub 了，0.05 倍率",
@@ -5864,6 +5867,7 @@
   "linux.do-最新:a4137050d6a6": "我的muse被封了有没有什么方法解封310亿额度的",
   "linux.do-最新:a42dcfac6be1": "O/网页版UI改了，是不是快要合并额度了",
   "linux.do-最新:a447003867ce": "Outlook 邮箱----密码----clientId----refreshToken 这种方式快速取件会在 24 小时内失效吗",
+  "linux.do-最新:a46d5b63cea7": "12.12到现在居然干了70亿token，属于什么水平，这个pro计划佬门我赚了么？",
   "linux.do-最新:a48fe7f1d530": "有了 ai 更累了，半夜起来，也要登完，，5 小时额度，半小时干完了",
   "linux.do-最新:a515758d1757": "GPT降额度的疑问",
   "linux.do-最新:a525324a46ba": "马大善人免费发放M5pro芯片云端虚拟机",
