@@ -351,10 +351,40 @@
    "id": "linux.do-最新:8d683507b244",
    "link": "https://linux.do/t/topic/3457249",
    "title": "【RelayFor】突击红包（额度LDC都有）"
+  },
+  {
+   "_age": 0.0723270000925926,
+   "ai": {
+    "amount": "免费开源",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "Launch Readiness"
+   },
+   "date": "Wed, 30 Dec 2026 18:06:12 +0000",
+   "date_str": "12-31 02:06",
+   "id": "小众软件论坛:c6554bf196c4",
+   "link": "https://meta.appinn.net/t/topic/100669",
+   "title": "【开发者自荐】Launch Readiness（在线，免费开源）：网站上线前，先看看别人拿到的是什么"
   }
  ],
  "digest_date": "2026-12-30",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费开源",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "Launch Readiness"
+   },
+   "d": "12-31 02:06",
+   "link": "https://meta.appinn.net/t/topic/100669",
+   "t": "2026-12-30 19:50:51",
+   "title": "【开发者自荐】Launch Readiness（在线，免费开源）：网站上线前，先看看别人拿到的是什么"
+  },
   {
    "ai": {
     "amount": null,
@@ -1180,20 +1210,6 @@
    "link": "https://linux.do/t/topic/3452284",
    "t": "2026-12-29 19:45:29",
    "title": "chatgpt 日本地区免费一个月，国内招商万事达卡 不能付款，咋搞啊！"
-  },
-  {
-   "ai": {
-    "amount": "30次Muse 0token",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 10,
-    "vendor": "Muse"
-   },
-   "d": "12-29 23:57",
-   "link": "https://linux.do/t/topic/3451928",
-   "t": "2026-12-29 16:10:46",
-   "title": "抽一个Muse 0token的30次老号"
   }
  ],
  "links": {
@@ -2940,6 +2956,9 @@
   "https://linux.do/t/topic/3457528": "1",
   "https://linux.do/t/topic/3457581": "1",
   "https://linux.do/t/topic/3457638": "1",
+  "https://linux.do/t/topic/3457656": "1",
+  "https://linux.do/t/topic/3457658": "1",
+  "https://linux.do/t/topic/3457660": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -2954,6 +2973,7 @@
   "https://meta.appinn.net/t/topic/100606": "1",
   "https://meta.appinn.net/t/topic/100611": "1",
   "https://meta.appinn.net/t/topic/100647": "1",
+  "https://meta.appinn.net/t/topic/100669": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
   "https://meta.appinn.net/t/topic/91304": "1",
@@ -5467,6 +5487,7 @@
   "linux.do-最新:261c429677f7": "有没有感觉gpt合并额度只会更加不耐用了",
   "linux.do-最新:264629616688": "感觉gemini的pro额度比gpt plus要少好多啊",
   "linux.do-最新:267563420d15": "想问一下Gemini cli走的是哪个的额度",
+  "linux.do-最新:26b46032e731": "明天北京哪里有跨年活动没？",
   "linux.do-最新:26cd470572a0": "还有类似于商汤sensenova的免费ai模型平台吗？",
   "linux.do-最新:26eb554539a2": "meta送中后，2天拉回了",
   "linux.do-最新:270bc5f51f28": "gpt发放100刀的api额度",
@@ -5860,6 +5881,7 @@
   "linux.do-最新:92f718846a26": "羊毛没了吗～我的羊毛token啊～ 啊啊啊 求",
   "linux.do-最新:9323c6c6d4b6": "ChatGPT Plus 留着无味弃之可惜，5 小时额度到底能干什么？",
   "linux.do-最新:9340e89cfb3e": "1000亿TokenUsage即将达成,就在今晚",
+  "linux.do-最新:9344d7a05099": "分享一下做项目省 token 的一种工程思维：分层索引、拆分文件、缩短上下文、一次模型调用多干点活",
   "linux.do-最新:9379f9458039": "最简单的方式，定时刷新 5H 额度，只需通过 Antigravity 网页端设置定时任务",
   "linux.do-最新:93a60e374df7": "我的 VM 被黑，token被转走：一个 Vite 开发服务器引发的事故",
   "linux.do-最新:93d8a26a97fe": "AI额度不知道干嘛",
@@ -6273,6 +6295,7 @@
   "linux.do-最新:fb1c1e85c841": "ChatGPT额度合并网页端和手机端是分开的吗🤔",
   "linux.do-最新:fb9593863353": "谷歌员工回应白嫖Gemini Ultra事件",
   "linux.do-最新:fc90fa5a5ff8": "不知道哪里还能薅点deepseek额度",
+  "linux.do-最新:fcb2991fffae": "新年总结： 过去一年 没任何收入，token花了1864亿",
   "linux.do-最新:fcc9bbeee5ac": "百度搭子（Dumate）里的 DeepSeek羊毛 是被薅秃了吗？",
   "linux.do-最新:fcee7087c3a6": "Vercel Token Pass注册出现Your account requires further verification. Complete theaccount recovery form for further assistance.",
   "linux.do-最新:fd55264c2b27": "Mistral的反代消耗的是“Included API usage”了，即使创建的是Vibe API，也无法使用“Included Vibe usage”额度，后者只能在Vibe CLI/Desktop中使用",
@@ -7236,6 +7259,7 @@
   "小众软件论坛:c092e13a9c71": "Hermes 提供 7 款免费模型，从安装到选择模型",
   "小众软件论坛:c3a40f2ae724": "Radicle - 免费去中心化代码托管，GitHub、GitLab 的替代品",
   "小众软件论坛:c65136640864": "Epic 免费游戏 2026-12-11",
+  "小众软件论坛:c6554bf196c4": "【开发者自荐】Launch Readiness（在线，免费开源）：网站上线前，先看看别人拿到的是什么",
   "小众软件论坛:c6804e8d7a2a": "Win顺：免费开源的 Windows 快速搜索启动器、文本搜索、、剪贴板管理、截图等工具",
   "小众软件论坛:c9229b78d221": "【开发者自荐】Tedcub：像微信群一样使唤本地 AI 队友干活，长对话省 48%–57% Token（MIT 开源）",
   "小众软件论坛:c930a349cfd5": "Epic 免费游戏 截止 2026-12-22 00:00",

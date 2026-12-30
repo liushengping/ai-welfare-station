@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费开源",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "Launch Readiness"
+   },
+   "d": "12-31 02:06",
+   "link": "https://meta.appinn.net/t/topic/100669",
+   "t": "2026-12-30 19:50:51",
+   "title": "【开发者自荐】Launch Readiness（在线，免费开源）：网站上线前，先看看别人拿到的是什么"
+  },
+  {
+   "ai": {
     "amount": null,
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3452284",
    "t": "2026-12-29 19:45:29",
    "title": "chatgpt 日本地区免费一个月，国内招商万事达卡 不能付款，咋搞啊！"
-  },
-  {
-   "ai": {
-    "amount": "30次Muse 0token",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 10,
-    "vendor": "Muse"
-   },
-   "d": "12-29 23:57",
-   "link": "https://linux.do/t/topic/3451928",
-   "t": "2026-12-29 16:10:46",
-   "title": "抽一个Muse 0token的30次老号"
   }
  ]
 }
