@@ -277,6 +277,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "每日预算2000刀",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "gpt6.3astra"
+   },
+   "d": "12-30 16:25",
+   "link": "https://linux.do/t/topic/3455452",
+   "t": "2026-12-30 08:35:47",
+   "title": "送gpt6.3astra，每日预算2000刀-第二日"
+  },
+  {
+   "ai": {
     "amount": "用多少返多少",
     "deadline": "2027-01-01 00:00",
     "start": null,
@@ -1100,20 +1114,6 @@
    "link": "https://linux.do/t/topic/3446351",
    "t": "2026-12-28 23:37:25",
    "title": "chatgpt已重置额度"
-  },
-  {
-   "ai": {
-    "amount": "额度",
-    "deadline": null,
-    "start": "2026-12-29 00:00",
-    "urgent": false,
-    "value": 60,
-    "vendor": "Gemini"
-   },
-   "d": "12-29 06:28",
-   "link": "https://linux.do/t/topic/3446309",
-   "t": "2026-12-28 23:37:25",
-   "title": "12.29 哈基米 gemini 又重置了？？只重置了额度，不重置时间！"
   }
  ],
  "links": {
@@ -2812,6 +2812,7 @@
   "https://linux.do/t/topic/3455341": "1",
   "https://linux.do/t/topic/3455365": "1",
   "https://linux.do/t/topic/3455405": "1",
+  "https://linux.do/t/topic/3455452": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5865,6 +5866,7 @@
   "linux.do-最新:b8fd7340533e": "有木有白嫖小浣熊ds1214的佬友呀 降智严重呀",
   "linux.do-最新:b917f3507974": "muse疑似全面推送语音通话",
   "linux.do-最新:b918c3a902e5": "额度好迷啊codex",
+  "linux.do-最新:b962912b543c": "送gpt6.3astra，每日预算2000刀-第二日",
   "linux.do-最新:b99262de2d6e": "免费的Gemini学生PRO成本最低升级成能用agy neon的途径是什么呢",
   "linux.do-最新:b9af57e04e26": "【EasySpeak 2026 年度回顾】年度限定徽章 + 30 分钟 AI 对话 + 元旦 8 期打卡营免费领",
   "linux.do-最新:ba382cdeee57": "NBAPI公益站 调查调查 各位佬们 每天签到的额度够用吗？",

@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "每日预算2000刀",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "gpt6.3astra"
+   },
+   "d": "12-30 16:25",
+   "link": "https://linux.do/t/topic/3455452",
+   "t": "2026-12-30 08:35:47",
+   "title": "送gpt6.3astra，每日预算2000刀-第二日"
+  },
+  {
+   "ai": {
     "amount": "用多少返多少",
     "deadline": "2027-01-01 00:00",
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3446351",
    "t": "2026-12-28 23:37:25",
    "title": "chatgpt已重置额度"
-  },
-  {
-   "ai": {
-    "amount": "额度",
-    "deadline": null,
-    "start": "2026-12-29 00:00",
-    "urgent": false,
-    "value": 60,
-    "vendor": "Gemini"
-   },
-   "d": "12-29 06:28",
-   "link": "https://linux.do/t/topic/3446309",
-   "t": "2026-12-28 23:37:25",
-   "title": "12.29 哈基米 gemini 又重置了？？只重置了额度，不重置时间！"
   }
  ]
 }
