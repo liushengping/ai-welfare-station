@@ -335,10 +335,54 @@
    "id": "linux.do-福利羊毛板块:50114322e4fa",
    "link": "https://linux.do/t/topic/3457178",
    "title": "发现自己的claude客户端有这个送好友pro"
+  },
+  {
+   "_age": 0.0035834600115740743,
+   "ai": {
+    "amount": "额度LDC都有",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "RelayFor"
+   },
+   "date": "Wed, 30 Dec 2026 15:18:01 +0000",
+   "date_str": "12-30 23:18",
+   "id": "linux.do-最新:8d683507b244",
+   "link": "https://linux.do/t/topic/3457249",
+   "title": "【RelayFor】突击红包（额度LDC都有）"
   }
  ],
  "digest_date": "2026-12-30",
  "feed": [
+  {
+   "ai": {
+    "amount": "100元体验额度",
+    "deadline": "2026-12-30 23:59",
+    "start": "2026-12-30 00:00",
+    "urgent": true,
+    "value": 90,
+    "vendor": "天府词元"
+   },
+   "d": "12-30 22:55",
+   "link": "https://linux.do/t/topic/3457175",
+   "t": "2026-12-30 15:24:03",
+   "title": "【富可敌国】【元旦前最后24h】天府词元正式登录L站！送100元体验额度！用完再送！｜纯官方一手 Seedance 2.6 满血｜越充越便宜最高+80%（5.55折）｜正规企业开票"
+  },
+  {
+   "ai": {
+    "amount": "额度LDC都有",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "RelayFor"
+   },
+   "d": "12-30 23:18",
+   "link": "https://linux.do/t/topic/3457249",
+   "t": "2026-12-30 15:24:03",
+   "title": "【RelayFor】突击红包（额度LDC都有）"
+  },
   {
    "ai": {
     "amount": "邀请好友Pro会员",
@@ -1150,34 +1194,6 @@
    "link": "https://linux.do/t/topic/3450311",
    "t": "2026-12-29 09:50:51",
    "title": "【AI4S】快来摇一摇！圣诞活动即将结束，科研平台 Plus 年卡等你来薅！"
-  },
-  {
-   "ai": {
-    "amount": "5000积分",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "Anthropic"
-   },
-   "d": "12-29 17:29",
-   "link": "https://linux.do/t/topic/3450249",
-   "t": "2026-12-29 09:50:51",
-   "title": "用推荐码免费领取claude5000积分，实测可以多账号领取（无aff）"
-  },
-  {
-   "ai": {
-    "amount": "顶级美西家宽",
-    "deadline": "2027-01-01 23:59",
-    "start": "2027-01-01 00:00",
-    "urgent": false,
-    "value": 20,
-    "vendor": "Vircs（NodeMach）"
-   },
-   "d": "12-29 16:56",
-   "link": "https://linux.do/t/topic/3450043",
-   "t": "2026-12-29 09:05:52",
-   "title": "Vircs（NodeMach）顶级美西家宽 元旦活动"
   }
  ],
  "links": {
@@ -2913,7 +2929,9 @@
   "https://linux.do/t/topic/3456996": "1",
   "https://linux.do/t/topic/3457052": "1",
   "https://linux.do/t/topic/3457158": "1",
+  "https://linux.do/t/topic/3457175": "1",
   "https://linux.do/t/topic/3457178": "1",
+  "https://linux.do/t/topic/3457249": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5806,6 +5824,7 @@
   "linux.do-最新:8c7ea9ed114a": "如果codex里面也有free模型可以用的话",
   "linux.do-最新:8cd719820837": "agy的claude额度真烧心",
   "linux.do-最新:8cf25233d4a6": "百度官方也弄中转站了（大模型交易平台词元所，日均调用Token超7000亿）",
+  "linux.do-最新:8d683507b244": "【RelayFor】突击红包（额度LDC都有）",
   "linux.do-最新:8dc74ad9bb89": "gpt chat 和 work 合并的话 free 号额度会不会变高",
   "linux.do-最新:8e65b8703e81": "【muse是最好用的bot】让 Muse 当「夜班包工头」：我是如何靠长期守候，一夜榨干 5 个 Codex 账号额度的",
   "linux.do-最新:8e7347c5ecaa": "O/的羊毛没有那么好薅 日抛plus降智到5.6luna了",
@@ -6694,6 +6713,7 @@
   "linux.do-福利羊毛板块:97ad6a1ca48d": "送一个 IProyal 的 ISP IP，S5 的，21 号过期了",
   "linux.do-福利羊毛板块:97ea830fc628": "【富可敌国】SoleAPI｜元旦充值加赠 12.24–1.3：累计最高加赠 1,200 Credits，充 ¥500 到账 ¥565 | 新人注册送 $5，回帖加群再送 $5",
   "linux.do-福利羊毛板块:98bc9ad2dcf9": "美团会员送您饮品升杯劵 * 18",
+  "linux.do-福利羊毛板块:98dc04eca5b6": "【富可敌国】【元旦前最后24h】天府词元正式登录L站！送100元体验额度！用完再送！｜纯官方一手 Seedance 2.6 满血｜越充越便宜最高+80%（5.55折）｜正规企业开票",
   "linux.do-福利羊毛板块:98e201c63b8f": "免费板烧鸡腿堡，麦当劳随单满20送",
   "linux.do-福利羊毛板块:993e1cee0bd5": "【富可敌国】嘀嘀嘀 AI 注册就能用 Gemini Helium Neon Carbon，GPT 绘图和 Luna 免费用，新用户评论再送 ¥3",
   "linux.do-福利羊毛板块:993eaf20b253": "Grok新加坡免费14天",

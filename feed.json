@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "100元体验额度",
+    "deadline": "2026-12-30 23:59",
+    "start": "2026-12-30 00:00",
+    "urgent": true,
+    "value": 90,
+    "vendor": "天府词元"
+   },
+   "d": "12-30 22:55",
+   "link": "https://linux.do/t/topic/3457175",
+   "t": "2026-12-30 15:24:03",
+   "title": "【富可敌国】【元旦前最后24h】天府词元正式登录L站！送100元体验额度！用完再送！｜纯官方一手 Seedance 2.6 满血｜越充越便宜最高+80%（5.55折）｜正规企业开票"
+  },
+  {
+   "ai": {
+    "amount": "额度LDC都有",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "RelayFor"
+   },
+   "d": "12-30 23:18",
+   "link": "https://linux.do/t/topic/3457249",
+   "t": "2026-12-30 15:24:03",
+   "title": "【RelayFor】突击红包（额度LDC都有）"
+  },
+  {
+   "ai": {
     "amount": "邀请好友Pro会员",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3450311",
    "t": "2026-12-29 09:50:51",
    "title": "【AI4S】快来摇一摇！圣诞活动即将结束，科研平台 Plus 年卡等你来薅！"
-  },
-  {
-   "ai": {
-    "amount": "5000积分",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "Anthropic"
-   },
-   "d": "12-29 17:29",
-   "link": "https://linux.do/t/topic/3450249",
-   "t": "2026-12-29 09:50:51",
-   "title": "用推荐码免费领取claude5000积分，实测可以多账号领取（无aff）"
-  },
-  {
-   "ai": {
-    "amount": "顶级美西家宽",
-    "deadline": "2027-01-01 23:59",
-    "start": "2027-01-01 00:00",
-    "urgent": false,
-    "value": 20,
-    "vendor": "Vircs（NodeMach）"
-   },
-   "d": "12-29 16:56",
-   "link": "https://linux.do/t/topic/3450043",
-   "t": "2026-12-29 09:05:52",
-   "title": "Vircs（NodeMach）顶级美西家宽 元旦活动"
   }
  ]
 }
