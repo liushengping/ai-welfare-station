@@ -9,6 +9,20 @@
     "value": null,
     "vendor": null
    },
+   "d": "12-30 21:33",
+   "link": "https://linux.do/t/topic/3456824",
+   "t": "2026-12-30 13:42:09",
+   "title": "大阪ARM免费机试了上千次还没抢到，佬友们都等了多久？"
+  },
+  {
+   "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
    "d": "12-30 21:25",
    "link": "https://linux.do/t/topic/3456792",
    "t": "2026-12-30 13:27:09",
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3448556",
    "t": "2026-12-29 05:38:49",
    "title": "【富可敌国】SAIL API｜L 站注册送 3 元，回帖再送 3 元，合计 6 元站内额度｜元旦充值送 5%｜GPT-6.3 Astra 三档实测免登录可查"
-  },
-  {
-   "ai": {
-    "amount": "muse账号",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "linux.do"
-   },
-   "d": "12-29 12:59",
-   "link": "https://linux.do/t/topic/3448459",
-   "t": "2026-12-29 05:01:51",
-   "title": "送一个muse账号，bot签到换的，需要自己换邮箱"
   }
  ]
 }

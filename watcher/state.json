@@ -332,6 +332,20 @@
     "value": null,
     "vendor": null
    },
+   "d": "12-30 21:33",
+   "link": "https://linux.do/t/topic/3456824",
+   "t": "2026-12-30 13:42:09",
+   "title": "大阪ARM免费机试了上千次还没抢到，佬友们都等了多久？"
+  },
+  {
+   "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
    "d": "12-30 21:25",
    "link": "https://linux.do/t/topic/3456792",
    "t": "2026-12-30 13:27:09",
@@ -1148,20 +1162,6 @@
    "link": "https://linux.do/t/topic/3448556",
    "t": "2026-12-29 05:38:49",
    "title": "【富可敌国】SAIL API｜L 站注册送 3 元，回帖再送 3 元，合计 6 元站内额度｜元旦充值送 5%｜GPT-6.3 Astra 三档实测免登录可查"
-  },
-  {
-   "ai": {
-    "amount": "muse账号",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "linux.do"
-   },
-   "d": "12-29 12:59",
-   "link": "https://linux.do/t/topic/3448459",
-   "t": "2026-12-29 05:01:51",
-   "title": "送一个muse账号，bot签到换的，需要自己换邮箱"
   }
  ],
  "links": {
@@ -2890,6 +2890,7 @@
   "https://linux.do/t/topic/3456637": "1",
   "https://linux.do/t/topic/3456774": "1",
   "https://linux.do/t/topic/3456792": "1",
+  "https://linux.do/t/topic/3456824": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5899,6 +5900,7 @@
   "linux.do-最新:acdab857c157": "Gemini Ultra 0元羊毛这波，如果放在国内互联网会如何处罚涉事部门？",
   "linux.do-最新:acf0ea50a820": "花云元旦有活动的吗",
   "linux.do-最新:ad26ffdaf3e2": "现2026年11月。在还有什么可以白嫖gemini pro的方式吗？",
+  "linux.do-最新:ad39195ca6d1": "大阪ARM免费机试了上千次还没抢到，佬友们都等了多久？",
   "linux.do-最新:adbb1b4d4ca4": "视频模型中，除了MUSE还有什么能薅羊毛的吗？",
   "linux.do-最新:addb55b9a7d1": "招商万事达可以订购gpt的免费plus吗",
   "linux.do-最新:ae1e6804ac09": "想问佬关于利用muse薅各种羊毛，google登录点手机数字的问题",
