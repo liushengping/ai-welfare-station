@@ -207,10 +207,70 @@
    "id": "linux.do-福利羊毛板块:67183c06251a",
    "link": "https://linux.do/t/topic/3454793",
    "title": "【富可敌国】【抽奖中！】【TPSRouter】欢庆元旦，再抽 10 位佬友，每人 10 刀 API 额度！"
+  },
+  {
+   "_age": 0.006329602094907407,
+   "ai": {
+    "amount": "2个月 Google One ➕ YouTube Premium",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "德国沃达丰"
+   },
+   "date": "Wed, 30 Dec 2026 07:13:43 +0000",
+   "date_str": "12-30 15:13",
+   "id": "linux.do-福利羊毛板块:6aad7781353a",
+   "link": "https://linux.do/t/topic/3454992",
+   "title": "德国沃达丰 白嫖2个月 Google One ➕ YouTube Premium"
+  },
+  {
+   "_age": 0.016549509814814813,
+   "ai": {
+    "amount": "500pro",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "未知"
+   },
+   "date": "Wed, 30 Dec 2026 06:59:00 +0000",
+   "date_str": "12-30 14:59",
+   "id": "linux.do-福利羊毛板块:a75653177ab8",
+   "link": "https://linux.do/t/topic/3454860",
+   "title": "送一个 500pro 的额度给大家用下"
   }
  ],
  "digest_date": "2026-12-30",
  "feed": [
+  {
+   "ai": {
+    "amount": "2个月 Google One ➕ YouTube Premium",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "德国沃达丰"
+   },
+   "d": "12-30 15:13",
+   "link": "https://linux.do/t/topic/3454992",
+   "t": "2026-12-30 07:23:09",
+   "title": "德国沃达丰 白嫖2个月 Google One ➕ YouTube Premium"
+  },
+  {
+   "ai": {
+    "amount": "500pro",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "未知"
+   },
+   "d": "12-30 14:59",
+   "link": "https://linux.do/t/topic/3454860",
+   "t": "2026-12-30 07:23:09",
+   "title": "送一个 500pro 的额度给大家用下"
+  },
   {
    "ai": {
     "amount": "10刀API额度",
@@ -1022,34 +1082,6 @@
    "link": "https://linux.do/t/topic/3446077",
    "t": "2026-12-28 17:14:29",
    "title": "EPIC喜+1 | 假日特卖第13款免费领取《异形：隔离》【仅24小时】【截止至12月30日0点】"
-  },
-  {
-   "ai": {
-    "amount": "60亿Token",
-    "deadline": "2026-12-28 23:59",
-    "start": "2026-12-28 00:00",
-    "urgent": true,
-    "value": 20,
-    "vendor": "linux.do"
-   },
-   "d": "12-28 23:50",
-   "link": "https://linux.do/t/topic/3445907",
-   "t": "2026-12-28 16:00:14",
-   "title": "一天蹬了六十亿Token哈哈"
-  },
-  {
-   "ai": {
-    "amount": "5小时额度",
-    "deadline": "2026-12-28 00:05",
-    "start": "2026-12-28 00:00",
-    "urgent": true,
-    "value": 10,
-    "vendor": "linux.do"
-   },
-   "d": "12-28 23:57",
-   "link": "https://linux.do/t/topic/3445938",
-   "t": "2026-12-28 16:00:14",
-   "title": "3分钟用完Plus 5小时额度"
   }
  ],
  "links": {
@@ -2730,6 +2762,11 @@
   "https://linux.do/t/topic/3454793": "1",
   "https://linux.do/t/topic/3454799": "1",
   "https://linux.do/t/topic/3454805": "1",
+  "https://linux.do/t/topic/3454860": "1",
+  "https://linux.do/t/topic/3454917": "1",
+  "https://linux.do/t/topic/3454967": "1",
+  "https://linux.do/t/topic/3454992": "1",
+  "https://linux.do/t/topic/3455011": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5255,6 +5292,7 @@
   "linux.do-最新:29682c93df4a": "大家收到ChatGPT年度信的推送了吗, 老泪纵横了 T_T",
   "linux.do-最新:29bb7f45d4e4": "无限 token 用 orca 是什么感受？1天30e token 够不够？",
   "linux.do-最新:29ca6f2e972a": "ChatGPT免费0刀单席位Team/Business卡网还没出来吗",
+  "linux.do-最新:29ec82cbc259": "使用orca后，发现多 Agent 协作太烧 Token，换了套“点对点便签 + 离线接力”的思路",
   "linux.do-最新:2a4521a258bc": "Claude发双倍额度+免费重置卡了",
   "linux.do-最新:2a9b57ee5968": "现在还有什么白嫖token的渠道呢",
   "linux.do-最新:2b3ff216a974": "stepfun接入deepseek，可用deepseek额度是每月额度的10%",
@@ -5269,6 +5307,7 @@
   "linux.do-最新:2d95a7c89e39": "GPT额度重置了？",
   "linux.do-最新:2dbcc3e63254": "【开源】可灵极端表演 · Kling Extreme Performance - 16000 tokens 的极致表演",
   "linux.do-最新:2dcb86b36ee5": "各位佬们有 tg 链接吗 签到领 muse token",
+  "linux.do-最新:2e28a1cbeda9": "求助！我的反重力额度被别人蹬了",
   "linux.do-最新:2e415bb34c73": "学校送了DuMate企业版订阅，请教佬们Kimi-K3.2 Flash和MiniMax-M4可用性如何？",
   "linux.do-最新:2e4fc200bc4f": "论ai送福利还得是gpt",
   "linux.do-最新:2e5a2763ca30": "gemini又重置额度了",
@@ -5351,6 +5390,7 @@
   "linux.do-最新:47ea80c387fa": "建议所有自费 Token 上班的 AI 严格遵守",
   "linux.do-最新:48260fd3e4fc": "gpt6.3astra做的圣诞节活动demo",
   "linux.do-最新:4863c14b4e9d": "现在还有team免费5席位么",
+  "linux.do-最新:48916d2b7cbb": "面对同学的白嫖就挺无语！！！！！",
   "linux.do-最新:48997ce21279": "chatgpt dots 额度问题",
   "linux.do-最新:48e7d1f2214e": "NorthWest白嫖的域名 他这个dns动不了怎么回事啊啊？",
   "linux.do-最新:494ca2abc374": "我注册了muse，谁给我送10亿token",
@@ -6314,6 +6354,7 @@
   "linux.do-福利羊毛板块:69be62d85d9e": "b站免费大会员限时领取",
   "linux.do-福利羊毛板块:69fb6981abb1": "网易云音乐最高7天，我这显示是可以送出258天，佬们凭运气了",
   "linux.do-福利羊毛板块:6a78c4729af2": "【高级推广】Alpha Code｜Claude、GPT、Gemini三家额度通用，注册留言送5额度，有效反馈送10-20额度，深度体验送50额度",
+  "linux.do-福利羊毛板块:6aad7781353a": "德国沃达丰 白嫖2个月 Google One ➕ YouTube Premium",
   "linux.do-福利羊毛板块:6af76bf96c8d": "领今日最大份羊毛-虾蹬联合国全球至尊版 1000份",
   "linux.do-福利羊毛板块:6b0155a97d49": "Solare 免费领服务器",
   "linux.do-福利羊毛板块:6b540c7f75b9": "各位佬gemini在苹果手机上4.99刀3个月活动还有吗？要怎么刷出来？",
@@ -6496,6 +6537,7 @@
   "linux.do-福利羊毛板块:a674d3055444": "【哔哩公益站】（试运行）快来挖哔哩的矿，总1亿token",
   "linux.do-福利羊毛板块:a6b4a763a65c": "【AI4S】快来摇一摇！圣诞活动即将结束，科研平台 Plus 年卡等你来薅！",
   "linux.do-福利羊毛板块:a72fc53b2606": "GPT Dot免费无限Astra子代理",
+  "linux.do-福利羊毛板块:a75653177ab8": "送一个 500pro 的额度给大家用下",
   "linux.do-福利羊毛板块:a78547e58cf0": "【散了散了】切换代理地址可以刷出gpt的免费plus试用",
   "linux.do-福利羊毛板块:a7c2e3199125": "Devin 送羊毛了 200🔪gpt 额度，只需要订阅 chatgpt 的账号即可",
   "linux.do-福利羊毛板块:a82d43364f08": "免费薅云主机",

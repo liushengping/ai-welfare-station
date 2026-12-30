@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "2个月 Google One ➕ YouTube Premium",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "德国沃达丰"
+   },
+   "d": "12-30 15:13",
+   "link": "https://linux.do/t/topic/3454992",
+   "t": "2026-12-30 07:23:09",
+   "title": "德国沃达丰 白嫖2个月 Google One ➕ YouTube Premium"
+  },
+  {
+   "ai": {
+    "amount": "500pro",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "未知"
+   },
+   "d": "12-30 14:59",
+   "link": "https://linux.do/t/topic/3454860",
+   "t": "2026-12-30 07:23:09",
+   "title": "送一个 500pro 的额度给大家用下"
+  },
+  {
+   "ai": {
     "amount": "10刀API额度",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3446077",
    "t": "2026-12-28 17:14:29",
    "title": "EPIC喜+1 | 假日特卖第13款免费领取《异形：隔离》【仅24小时】【截止至12月30日0点】"
-  },
-  {
-   "ai": {
-    "amount": "60亿Token",
-    "deadline": "2026-12-28 23:59",
-    "start": "2026-12-28 00:00",
-    "urgent": true,
-    "value": 20,
-    "vendor": "linux.do"
-   },
-   "d": "12-28 23:50",
-   "link": "https://linux.do/t/topic/3445907",
-   "t": "2026-12-28 16:00:14",
-   "title": "一天蹬了六十亿Token哈哈"
-  },
-  {
-   "ai": {
-    "amount": "5小时额度",
-    "deadline": "2026-12-28 00:05",
-    "start": "2026-12-28 00:00",
-    "urgent": true,
-    "value": 10,
-    "vendor": "linux.do"
-   },
-   "d": "12-28 23:57",
-   "link": "https://linux.do/t/topic/3445938",
-   "t": "2026-12-28 16:00:14",
-   "title": "3分钟用完Plus 5小时额度"
   }
  ]
 }
