@@ -303,10 +303,40 @@
    "id": "linux.do-最新:444e3647ddc0",
    "link": "https://linux.do/t/topic/3455638",
    "title": "GPT送Business"
+  },
+  {
+   "_age": 0.009018471712962963,
+   "ai": {
+    "amount": "约150张",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "AI生图"
+   },
+   "date": "Wed, 30 Dec 2026 09:20:16 +0000",
+   "date_str": "12-30 17:20",
+   "id": "linux.do-福利羊毛板块:2d7ebc637952",
+   "link": "https://linux.do/t/topic/3455786",
+   "title": "免费生图大约150张"
   }
  ],
  "digest_date": "2026-12-30",
  "feed": [
+  {
+   "ai": {
+    "amount": "约150张",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "AI生图"
+   },
+   "d": "12-30 17:20",
+   "link": "https://linux.do/t/topic/3455786",
+   "t": "2026-12-30 09:34:04",
+   "title": "免费生图大约150张"
+  },
   {
    "ai": {
     "amount": "Business会员",
@@ -1132,20 +1162,6 @@
    "link": "https://linux.do/t/topic/3446482",
    "t": "2026-12-29 00:49:44",
    "title": "AMD yes免费领取deepseek glm使用额度 ，还有google 的免费域名"
-  },
-  {
-   "ai": {
-    "amount": "咕鸽额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "linux.do"
-   },
-   "d": "12-29 07:45",
-   "link": "https://linux.do/t/topic/3446367",
-   "t": "2026-12-28 23:52:23",
-   "title": "哎……一觉醒来，咕鸽额度又满了"
   }
  ],
  "links": {
@@ -2851,6 +2867,8 @@
   "https://linux.do/t/topic/3455638": "1",
   "https://linux.do/t/topic/3455652": "1",
   "https://linux.do/t/topic/3455670": "1",
+  "https://linux.do/t/topic/3455786": "1",
+  "https://linux.do/t/topic/3455826": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -6050,6 +6068,7 @@
   "linux.do-最新:dedbbda5194b": "Google这个大学生优惠是怎么出来的?我好像不是学生了,但是白嫖了一年Pro",
   "linux.do-最新:dee0beabbfdd": "佬们我发现反重力每次刚重置额度后用的很快",
   "linux.do-最新:deea17cda9ed": "Google AI 学生 12 个月免费试用已生效，请问现在就能取消订阅吗？还是等快到期？",
+  "linux.do-最新:def5a8667d9a": "跨年约会能有什么活动呢",
   "linux.do-最新:df176e3ee708": "【RelayFor】额度红包，但是挖矿（？",
   "linux.do-最新:df9e43bf6025": "原来 astra6.3 的视频理解本质还是抽帧，一直以为是直接将视频作变成Token 输入",
   "linux.do-最新:dfa73f79fad8": "大家有遇到过Grok bot到期变FREE后还能继续用的情况吗",
@@ -6296,6 +6315,7 @@
   "linux.do-福利羊毛板块:2d270147f397": "再送两个Muse 10亿token号",
   "linux.do-福利羊毛板块:2d6c2551d460": "dl.new 送羊毛了 每周1000万 DeepSeek token，免绑卡 GitHub 登录即可",
   "linux.do-福利羊毛板块:2d7d97f8532c": "Gigsky × Visa 免费领取esim流量卡 中国可用",
+  "linux.do-福利羊毛板块:2d7ebc637952": "免费生图大约150张",
   "linux.do-福利羊毛板块:2dd2044d4757": "天翼那个免费的云电脑有佬用过吗，好用吗",
   "linux.do-福利羊毛板块:2f1f1e3349f1": "佬速！Altare 直接送免费服务器，全程免绑卡Always Free 1台 4G/1.25核/15G NVMe，",
   "linux.do-福利羊毛板块:2f66010774c9": "请问哪里有免费的千问大模型的 API 或者公益站呢？",
