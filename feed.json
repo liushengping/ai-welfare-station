@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "40额度",
+    "deadline": "2026-12-30 23:59",
+    "start": "2026-12-30 00:00",
+    "urgent": true,
+    "value": 80,
+    "vendor": "Fireworks Nexus"
+   },
+   "d": "12-30 14:16",
+   "link": "https://linux.do/t/topic/3454598",
+   "t": "2026-12-30 06:24:12",
+   "title": "Fireworks Nexus 7 日狂蹬：$8 档位给 $40 额度，Ultra-fast 能跑 1000+ token/s"
+  },
+  {
+   "ai": {
     "amount": "0.01倍率",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3445868",
    "t": "2026-12-28 15:45:07",
    "title": "10x，Pro100额度"
-  },
-  {
-   "ai": {
-    "amount": "1个月",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "GPT business"
-   },
-   "d": "12-28 21:50",
-   "link": "https://linux.do/t/topic/3445412",
-   "t": "2026-12-28 14:04:28",
-   "title": "GPT business 白嫖一个月的"
   }
  ]
 }

@@ -197,6 +197,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "40额度",
+    "deadline": "2026-12-30 23:59",
+    "start": "2026-12-30 00:00",
+    "urgent": true,
+    "value": 80,
+    "vendor": "Fireworks Nexus"
+   },
+   "d": "12-30 14:16",
+   "link": "https://linux.do/t/topic/3454598",
+   "t": "2026-12-30 06:24:12",
+   "title": "Fireworks Nexus 7 日狂蹬：$8 档位给 $40 额度，Ultra-fast 能跑 1000+ token/s"
+  },
+  {
+   "ai": {
     "amount": "0.01倍率",
     "deadline": null,
     "start": null,
@@ -1020,20 +1034,6 @@
    "link": "https://linux.do/t/topic/3445868",
    "t": "2026-12-28 15:45:07",
    "title": "10x，Pro100额度"
-  },
-  {
-   "ai": {
-    "amount": "1个月",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "GPT business"
-   },
-   "d": "12-28 21:50",
-   "link": "https://linux.do/t/topic/3445412",
-   "t": "2026-12-28 14:04:28",
-   "title": "GPT business 白嫖一个月的"
   }
  ],
  "links": {
@@ -2706,6 +2706,8 @@
   "https://linux.do/t/topic/3454452": "1",
   "https://linux.do/t/topic/3454484": "1",
   "https://linux.do/t/topic/3454538": "1",
+  "https://linux.do/t/topic/3454559": "1",
+  "https://linux.do/t/topic/3454598": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5488,6 +5490,7 @@
   "linux.do-最新:7580add036b9": "token消耗大比拼，佬们让我见识一下你们谁的消耗总token最多",
   "linux.do-最新:7588cbadc058": "刚买的服务器，meta就送中了，muse给我写了个拉回指导",
   "linux.do-最新:759f50946091": "AGY 额度持续下降，怎么回事？",
+  "linux.do-最新:760fb95d40cc": "谷歌送中后怎么处理",
   "linux.do-最新:763fc8b95beb": "claude额度真的是双倍额度吗？感觉pro额度和GPT的5X差不多了",
   "linux.do-最新:7642006949d8": "之前那个northwest的免费com域名终于弄下来了",
   "linux.do-最新:76ad903eb061": "6.2 Astra发布了，会重置额度吗",
@@ -5508,6 +5511,7 @@
   "linux.do-最新:7b59feebfec2": "Token plan 的API，能当普通的API用嘛？",
   "linux.do-最新:7be379e809dc": "对开中转站的人来说，tibo重置额度是不是相当于在发钱",
   "linux.do-最新:7c24d5500bbb": "Antigravity 每次发送消息，很大概率会出现模型不可用，尝试之后就连上了，怎么解决？",
+  "linux.do-最新:7c35f28d6e32": "Fireworks Nexus 7 日狂蹬：$8 档位给 $40 额度，Ultra-fast 能跑 1000+ token/s",
   "linux.do-最新:7c47c6488f5d": "antinuous 注册送一周免费Pro",
   "linux.do-最新:7cb20255e138": "避雷快跑AI（kuai pao AI）：低价引流严重降智、耗完额度零产出，反馈问题还纵容群员辱骂踢人",
   "linux.do-最新:7cec49307c06": "gemini额度实在用不完,真心话大冒险",
