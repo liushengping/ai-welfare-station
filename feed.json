@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "100M 三网CN2 CIA",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "速维云"
+   },
+   "d": "12-30 08:31",
+   "link": "https://linux.do/t/topic/3452499",
+   "t": "2026-12-30 00:32:21",
+   "title": "速维云 100M 三网CN2 CIA 免费"
+  },
+  {
+   "ai": {
     "amount": "免费一个月",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3443879",
    "t": "2026-12-28 08:47:57",
    "title": "佬友上架 稳定国模破甲 deepseek-v4.1-flash-abliterated 1倍率 欢迎老板体验 回复主贴送5元"
-  },
-  {
-   "ai": {
-    "amount": "免费ProNotes平替",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "NoteMark"
-   },
-   "d": "12-28 16:43",
-   "link": "https://linux.do/t/topic/3443871",
-   "t": "2026-12-28 08:47:57",
-   "title": "【开源推广】NoteMark：给macOS原生备忘录加上Markdown、AI助手、分栏预览与快捷搜索（免费ProNotes平替）"
   }
  ]
 }

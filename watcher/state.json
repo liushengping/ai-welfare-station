@@ -367,10 +367,40 @@
    "id": "linux.do-福利羊毛板块:ac2abd62a965",
    "link": "https://linux.do/t/topic/3452284",
    "title": "chatgpt 日本地区免费一个月，国内招商万事达卡 不能付款，咋搞啊！"
+  },
+  {
+   "_age": 0.00014036833333333333,
+   "ai": {
+    "amount": "100M 三网CN2 CIA",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "速维云"
+   },
+   "date": "Wed, 30 Dec 2026 00:31:02 +0000",
+   "date_str": "12-30 08:31",
+   "id": "linux.do-福利羊毛板块:b7b8fb7ecd79",
+   "link": "https://linux.do/t/topic/3452499",
+   "title": "速维云 100M 三网CN2 CIA 免费"
   }
  ],
  "digest_date": "2026-12-29",
  "feed": [
+  {
+   "ai": {
+    "amount": "100M 三网CN2 CIA",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "速维云"
+   },
+   "d": "12-30 08:31",
+   "link": "https://linux.do/t/topic/3452499",
+   "t": "2026-12-30 00:32:21",
+   "title": "速维云 100M 三网CN2 CIA 免费"
+  },
   {
    "ai": {
     "amount": "免费一个月",
@@ -1196,20 +1226,6 @@
    "link": "https://linux.do/t/topic/3443879",
    "t": "2026-12-28 08:47:57",
    "title": "佬友上架 稳定国模破甲 deepseek-v4.1-flash-abliterated 1倍率 欢迎老板体验 回复主贴送5元"
-  },
-  {
-   "ai": {
-    "amount": "免费ProNotes平替",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "NoteMark"
-   },
-   "d": "12-28 16:43",
-   "link": "https://linux.do/t/topic/3443871",
-   "t": "2026-12-28 08:47:57",
-   "title": "【开源推广】NoteMark：给macOS原生备忘录加上Markdown、AI助手、分栏预览与快捷搜索（免费ProNotes平替）"
   }
  ],
  "links": {
@@ -2847,6 +2863,9 @@
   "https://linux.do/t/topic/3452328": "1",
   "https://linux.do/t/topic/3452404": "1",
   "https://linux.do/t/topic/3452412": "1",
+  "https://linux.do/t/topic/3452477": "1",
+  "https://linux.do/t/topic/3452492": "1",
+  "https://linux.do/t/topic/3452499": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -4147,6 +4166,7 @@
   "https://www.ithome.com/1/049/427.htm": "1",
   "https://www.ithome.com/1/049/428.htm": "1",
   "https://www.ithome.com/1/049/438.htm": "1",
+  "https://www.ithome.com/1/049/454.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -4585,6 +4605,7 @@
   "IT之家:696b43e910c0": "古尔曼：苹果计划在多个直营店举办 iPhone Duo 大型体验活动，最多摆出 150 台以上样机",
   "IT之家:698c50c30a3d": "为境外电诈团伙提供技术服务，公安部网安局公布帮助信息网络犯罪活动罪 5 起典型案例",
   "IT之家:6992b04b1618": "王自如披露“顺丰同城急送订单遭掉包”后续：物品已全部找回，事件最终以警方调查结论为准",
+  "IT之家:6a2d27449401": "通用汽车新专利可预判车辆被盗抢风险，还能免费直送窃贼到警局",
   "IT之家:6ab5f2e61c28": "苹果计划限制 Apple Intelligence 云端 AI 使用额度：可订阅 iCloud+ 套餐扩容，Logic Pro 已单独售卖用量包",
   "IT之家:6ae44455cfc6": "酷态科 10 Ultra 确认存在低压设备损坏隐患，已 OTA 推送修复固件",
   "IT之家:6c2856e0a85d": "向员工道歉后，腾讯被曝已正式取消对外部模型额度比例的限制",
@@ -5807,6 +5828,7 @@
   "linux.do-最新:acdab857c157": "Gemini Ultra 0元羊毛这波，如果放在国内互联网会如何处罚涉事部门？",
   "linux.do-最新:ad26ffdaf3e2": "现2026年11月。在还有什么可以白嫖gemini pro的方式吗？",
   "linux.do-最新:adbb1b4d4ca4": "视频模型中，除了MUSE还有什么能薅羊毛的吗？",
+  "linux.do-最新:addb55b9a7d1": "招商万事达可以订购gpt的免费plus吗",
   "linux.do-最新:ae22137b22b2": "chat work合并后还有没有pro免费次数？如果扣的话那削麻了吧",
   "linux.do-最新:ae40df1935a9": "避雷vercel的token pass",
   "linux.do-最新:ae995b36add9": "谷歌 Gemini 提高闲时可用额度：对应北京时间 4 时至 14 时",
@@ -6034,6 +6056,7 @@
   "linux.do-最新:e83a745880ab": "gpt额度耗尽后甚至不能继续之前的instant会话",
   "linux.do-最新:e8926931b63a": "gpt free帐号不能用gpt5.6-terra了吗？",
   "linux.do-最新:e89d4d8035b5": "google AI ultra 20x的colab额度突然少了1000",
+  "linux.do-最新:e8bfd1a4f17a": "大家codex额度都刷完了吗",
   "linux.do-最新:e908ea3e42c7": "王者荣耀谁有王者段位的号，免费帮上分，求扫个码",
   "linux.do-最新:e9277db812ae": "想接入使用Gemini赠送的10美元赠金，为什么会显示为5000日元？",
   "linux.do-最新:e9550a1888b0": "Gemini重置额度了，但是世间最伤心的事情莫过于此，尤其是在我本来还有40%额度的情况下他给我刷新的，结果重置之后我只能用52%我真服了。好难过啊。",
@@ -6611,6 +6634,7 @@
   "linux.do-福利羊毛板块:b6c50f9029fb": "亲测到手：参加一场直播，白嫖 1 个月 ChatGPT Plus（GeeksforGeeks × OpenAI）",
   "linux.do-福利羊毛板块:b6f944227bc7": "Epic2026 假日特卖连送第七款神秘游戏《抓抓地牢》",
   "linux.do-福利羊毛板块:b771de65c356": "[apple music]限时免费3个月～",
+  "linux.do-福利羊毛板块:b7b8fb7ecd79": "速维云 100M 三网CN2 CIA 免费",
   "linux.do-福利羊毛板块:b7ce526155e1": "【已无】抽几个佬友送月抛Apple Music家庭组（美区）",
   "linux.do-福利羊毛板块:b7e168f9dae3": "Replit领取两个月pro",
   "linux.do-福利羊毛板块:b7ebe5ef9d90": "【富可敌国】CUN.AI 【限量200份｜首充低至3.55折】实充 $119 拿下 GPT‑6 / Claude Fable 5.1 的 $335 额度！新用户注册就送5.8刀！内附300张兑换码",
