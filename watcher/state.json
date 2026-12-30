@@ -325,6 +325,34 @@
  "feed": [
   {
    "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
+   "d": "12-30 22:06",
+   "link": "https://linux.do/t/topic/3456949",
+   "t": "2026-12-30 14:11:40",
+   "title": "使用Krak卡成功订阅GPT plus免费优惠"
+  },
+  {
+   "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
+   "d": "12-30 21:56",
+   "link": "https://meta.appinn.net/t/topic/100647",
+   "t": "2026-12-30 14:11:40",
+   "title": "AutoSOP - 网页点击自动生成图文操作手册，支持自动打码和导出 Word/PDF（开源免费 / 100% 本地）[Chrome/Edge]"
+  },
+  {
+   "ai": {
     "amount": "claude额度",
     "deadline": null,
     "start": null,
@@ -1134,34 +1162,6 @@
    "link": "https://linux.do/t/topic/3449214",
    "t": "2026-12-29 07:22:17",
    "title": "收几个0元go的Mistral Pro，满额度70对半50"
-  },
-  {
-   "ai": {
-    "amount": "¥5",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "Infistar"
-   },
-   "d": "12-29 14:22",
-   "link": "https://linux.do/t/topic/3448913",
-   "t": "2026-12-29 06:52:52",
-   "title": "【富可敌国】无限星河AI（Infistar）｜低至官方 0.1 折｜注册送 ¥5，回帖留 ID 再送 ¥5，签到月领 ¥12｜真高缓可验真·渠道全透明·无门槛开票·随时退"
-  },
-  {
-   "ai": {
-    "amount": "免费多轨编辑器",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Kino"
-   },
-   "d": "12-29 13:44",
-   "link": "https://meta.appinn.net/t/topic/100432",
-   "t": "2026-12-29 05:54:27",
-   "title": "〖开发者自荐〗Kino，能让 Codex 直接动手剪的免费 Mac 多轨编辑器"
   }
  ],
  "links": {
@@ -2892,6 +2892,7 @@
   "https://linux.do/t/topic/3456792": "1",
   "https://linux.do/t/topic/3456824": "1",
   "https://linux.do/t/topic/3456879": "1",
+  "https://linux.do/t/topic/3456949": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -2905,6 +2906,7 @@
   "https://meta.appinn.net/t/topic/100588": "1",
   "https://meta.appinn.net/t/topic/100606": "1",
   "https://meta.appinn.net/t/topic/100611": "1",
+  "https://meta.appinn.net/t/topic/100647": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
   "https://meta.appinn.net/t/topic/91304": "1",
@@ -6205,6 +6207,7 @@
   "linux.do-最新:f9256c1621dc": "之前咕咕嘎嘎土区20x的号陨落了，同一个号开正价，flow额度还会恢复吗",
   "linux.do-最新:f93193fc47a9": "WorkBuddy 美团优惠券是不是额度变低了",
   "linux.do-最新:f9b0b2d7c22c": "土区 Gemini Team Premium 5 席位：$50 起付线扣款被拒，当天订阅被暂停，Antigravity 掉回免费版",
+  "linux.do-最新:f9f0198f30bc": "使用Krak卡成功订阅GPT plus免费优惠",
   "linux.do-最新:fa51707f76cc": "muse引入定时任务轮次限额，free账号定时任务每日限额200轮次",
   "linux.do-最新:fa66bb758712": "提问，银行、支付宝、信用卡等出的免息活动真香么？",
   "linux.do-最新:fafde372b160": "gpt team的额度翻倍了吗？感觉很耐用",
@@ -7136,6 +7139,7 @@
   "小众软件论坛:a60f89275382": "【PI-Desktop】两个月，300 亿 Token，终于把自己想要的 Agent 桌面端搓出来了",
   "小众软件论坛:a815b6ef47f9": "AI 编程卷起来了：OpenCode、Command Code 都在 $10 套餐里送 6 倍 DeepSeek V4.1 Flash 额度",
   "小众软件论坛:a838465674e9": "QuotaBar：在 Mac 菜单栏和刘海上看 Claude Code / Codex / Cursor 的额度还剩多少",
+  "小众软件论坛:a848fac8c4dc": "AutoSOP - 网页点击自动生成图文操作手册，支持自动打码和导出 Word/PDF（开源免费 / 100% 本地）[Chrome/Edge]",
   "小众软件论坛:a8da884ff190": "20 款免费 Mac 清理工具实测，开源的、带 GUI 的、命令行的都有",
   "小众软件论坛:a9b5e9f54d6d": "Epic 免费游戏 2026-9-18",
   "小众软件论坛:aaa00ac905b8": "〖开发者自荐〗JetAtlas：免费公务机对比、航线估算与 3D 航空体验",

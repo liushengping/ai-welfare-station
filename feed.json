@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
+   "d": "12-30 22:06",
+   "link": "https://linux.do/t/topic/3456949",
+   "t": "2026-12-30 14:11:40",
+   "title": "使用Krak卡成功订阅GPT plus免费优惠"
+  },
+  {
+   "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
+   "d": "12-30 21:56",
+   "link": "https://meta.appinn.net/t/topic/100647",
+   "t": "2026-12-30 14:11:40",
+   "title": "AutoSOP - 网页点击自动生成图文操作手册，支持自动打码和导出 Word/PDF（开源免费 / 100% 本地）[Chrome/Edge]"
+  },
+  {
+   "ai": {
     "amount": "claude额度",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3449214",
    "t": "2026-12-29 07:22:17",
    "title": "收几个0元go的Mistral Pro，满额度70对半50"
-  },
-  {
-   "ai": {
-    "amount": "¥5",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "Infistar"
-   },
-   "d": "12-29 14:22",
-   "link": "https://linux.do/t/topic/3448913",
-   "t": "2026-12-29 06:52:52",
-   "title": "【富可敌国】无限星河AI（Infistar）｜低至官方 0.1 折｜注册送 ¥5，回帖留 ID 再送 ¥5，签到月领 ¥12｜真高缓可验真·渠道全透明·无门槛开票·随时退"
-  },
-  {
-   "ai": {
-    "amount": "免费多轨编辑器",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "Kino"
-   },
-   "d": "12-29 13:44",
-   "link": "https://meta.appinn.net/t/topic/100432",
-   "t": "2026-12-29 05:54:27",
-   "title": "〖开发者自荐〗Kino，能让 Codex 直接动手剪的免费 Mac 多轨编辑器"
   }
  ]
 }
