@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "每天100亿token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "毛子"
+   },
+   "d": "12-30 15:55",
+   "link": "https://linux.do/t/topic/3455242",
+   "t": "2026-12-30 08:06:20",
+   "title": "【免费API】毛子的站，最高每天100亿token有deepseek1017、1214破甲，gpt系列等，应该卖数据的，感兴趣的佬可以看看"
+  },
+  {
+   "ai": {
+    "amount": "元旦福利",
+    "deadline": "2027-01-02 23:59",
+    "start": "2026-12-31 00:00",
+    "urgent": true,
+    "value": 10,
+    "vendor": "豆包"
+   },
+   "d": "12-30 15:55",
+   "link": "https://linux.do/t/topic/3455249",
+   "t": "2026-12-30 08:06:20",
+   "title": "豆包元旦福利羊毛"
+  },
+  {
+   "ai": {
     "amount": "$1000",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3446266",
    "t": "2026-12-28 23:37:25",
    "title": "【已送完】之前手搓的几个muse账号，现在用不到了想送给各位佬，想请教一下各位佬，怎么搞抽奖呀"
-  },
-  {
-   "ai": {
-    "amount": "额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 40,
-    "vendor": "反重力"
-   },
-   "d": "12-29 05:34",
-   "link": "https://linux.do/t/topic/3446283",
-   "t": "2026-12-28 23:37:25",
-   "title": "反重力重置了 不过额度并没有刷新？"
-  },
-  {
-   "ai": {
-    "amount": "免费KYC验证/订阅",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 60,
-    "vendor": "Claude"
-   },
-   "d": "12-29 02:46",
-   "link": "https://linux.do/t/topic/3446212",
-   "t": "2026-12-28 18:54:29",
-   "title": "【Claude Kyc 验证】继续给佬友上福利、免费验证Kcy、订阅Kyc、门户验证、继续免费Kyc，随机抽取！"
   }
  ]
 }

@@ -255,10 +255,54 @@
    "id": "linux.do-福利羊毛板块:ce107460a223",
    "link": "https://linux.do/t/topic/3455186",
    "title": "【无门槛】adaptionlabs 注册送$1000，可用glm-5.3-flash、deepseek-v4.1-flash-1017等等模型"
+  },
+  {
+   "_age": 0.007532807141203703,
+   "ai": {
+    "amount": "每天100亿token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "毛子"
+   },
+   "date": "Wed, 30 Dec 2026 07:55:01 +0000",
+   "date_str": "12-30 15:55",
+   "id": "linux.do-福利羊毛板块:d07176e6f488",
+   "link": "https://linux.do/t/topic/3455242",
+   "title": "【免费API】毛子的站，最高每天100亿token有deepseek1017、1214破甲，gpt系列等，应该卖数据的，感兴趣的佬可以看看"
   }
  ],
  "digest_date": "2026-12-30",
  "feed": [
+  {
+   "ai": {
+    "amount": "每天100亿token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 20,
+    "vendor": "毛子"
+   },
+   "d": "12-30 15:55",
+   "link": "https://linux.do/t/topic/3455242",
+   "t": "2026-12-30 08:06:20",
+   "title": "【免费API】毛子的站，最高每天100亿token有deepseek1017、1214破甲，gpt系列等，应该卖数据的，感兴趣的佬可以看看"
+  },
+  {
+   "ai": {
+    "amount": "元旦福利",
+    "deadline": "2027-01-02 23:59",
+    "start": "2026-12-31 00:00",
+    "urgent": true,
+    "value": 10,
+    "vendor": "豆包"
+   },
+   "d": "12-30 15:55",
+   "link": "https://linux.do/t/topic/3455249",
+   "t": "2026-12-30 08:06:20",
+   "title": "豆包元旦福利羊毛"
+  },
   {
    "ai": {
     "amount": "$1000",
@@ -1070,34 +1114,6 @@
    "link": "https://linux.do/t/topic/3446266",
    "t": "2026-12-28 23:37:25",
    "title": "【已送完】之前手搓的几个muse账号，现在用不到了想送给各位佬，想请教一下各位佬，怎么搞抽奖呀"
-  },
-  {
-   "ai": {
-    "amount": "额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 40,
-    "vendor": "反重力"
-   },
-   "d": "12-29 05:34",
-   "link": "https://linux.do/t/topic/3446283",
-   "t": "2026-12-28 23:37:25",
-   "title": "反重力重置了 不过额度并没有刷新？"
-  },
-  {
-   "ai": {
-    "amount": "免费KYC验证/订阅",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 60,
-    "vendor": "Claude"
-   },
-   "d": "12-29 02:46",
-   "link": "https://linux.do/t/topic/3446212",
-   "t": "2026-12-28 18:54:29",
-   "title": "【Claude Kyc 验证】继续给佬友上福利、免费验证Kcy、订阅Kyc、门户验证、继续免费Kyc，随机抽取！"
   }
  ],
  "links": {
@@ -2787,6 +2803,11 @@
   "https://linux.do/t/topic/3455078": "1",
   "https://linux.do/t/topic/3455161": "1",
   "https://linux.do/t/topic/3455186": "1",
+  "https://linux.do/t/topic/3455242": "1",
+  "https://linux.do/t/topic/3455243": "1",
+  "https://linux.do/t/topic/3455249": "1",
+  "https://linux.do/t/topic/3455274": "1",
+  "https://linux.do/t/topic/3455289": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -2799,6 +2820,7 @@
   "https://meta.appinn.net/t/topic/100527": "1",
   "https://meta.appinn.net/t/topic/100588": "1",
   "https://meta.appinn.net/t/topic/100606": "1",
+  "https://meta.appinn.net/t/topic/100611": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
   "https://meta.appinn.net/t/topic/91304": "1",
@@ -5311,6 +5333,7 @@
   "linux.do-最新:27d1027b4015": "反重力额度怎么越来越水",
   "linux.do-最新:2836b765c799": "当大家在讨论 AI 是否会使人放弃思考时，有着无限额度的 XQC：",
   "linux.do-最新:29682c93df4a": "大家收到ChatGPT年度信的推送了吗, 老泪纵横了 T_T",
+  "linux.do-最新:298e2c843537": "该怎么烧掉多余的AI额度",
   "linux.do-最新:29bb7f45d4e4": "无限 token 用 orca 是什么感受？1天30e token 够不够？",
   "linux.do-最新:29ca6f2e972a": "ChatGPT免费0刀单席位Team/Business卡网还没出来吗",
   "linux.do-最新:29ec82cbc259": "使用orca后，发现多 Agent 协作太烧 Token，换了套“点对点便签 + 离线接力”的思路",
@@ -5473,6 +5496,7 @@
   "linux.do-最新:573c975f7f11": "高价回收Claude过解封号，申诉成功的解封号，已经是Free或是订阅中的都可以",
   "linux.do-最新:5758aea3bdbe": "谷谷歌歌取消了Team订阅的免费1月试用",
   "linux.do-最新:57828d25654b": "给你的 Muse 加三个 Bot 帮手，免费不绑卡！",
+  "linux.do-最新:585ff99b0b5d": "想问一下佬友们怎么组织agent来省token",
   "linux.do-最新:5942e8d8c6ca": "谷歌5x和20x的差距好大啊 5x的额度消耗非常快 20x的用不完",
   "linux.do-最新:59a412c14a07": "问问佬，哪个agent工具接deepseek模型好使啊？从工作交付能力和节省token两方面评价",
   "linux.do-最新:5a17ecc3e52a": "Claude圣诞福利",
@@ -5771,6 +5795,7 @@
   "linux.do-最新:ab112412682a": "按照教程，为什么招行开通了境外支付的万事达卡，不能领取ChatGPT Plus一月的优惠呢？",
   "linux.do-最新:ab3119e815ff": "有没有服务器的羊毛可以薅一薅",
   "linux.do-最新:abb6c8547104": "分享一个自建网关！可以给你的小伙伴们分发你的订阅用不完的额度！",
+  "linux.do-最新:abb6c9e67d84": "有在做数据清洗类项目的佬吗？请教如何控制Token？现在一天百亿",
   "linux.do-最新:abff696d1e16": "免费域名搞定，还是MUSE靠谱啊 ，我正式宣布破了甲的MUSE无敌！！！",
   "linux.do-最新:ac18a1b8252d": "别浪费GPT订阅送的官Key额度，拿来跑skydive爽歪歪",
   "linux.do-最新:ac9d8645b8c7": "新免费api logo征集",
@@ -6639,6 +6664,7 @@
   "linux.do-福利羊毛板块:c4ede714bd0a": "美团小羊毛，等级不同领取的福利不同",
   "linux.do-福利羊毛板块:c5ca2bd098cb": "【FastAIToken】双十一活动：GPT 低至 0.06 倍率 / 混元 5 折 / 充值加赠 双十一福利整理：GPT 0.06 倍率、混元 ¥0.15/M，顺便抽 10 个 ¥158 订阅 佬友们，FastAIToken 双十一活动细则都在这一帖，跑量的可以来看看",
   "linux.do-福利羊毛板块:c5cb07b95b41": "devin 这个月还有活动吗 我的3个max 到期了",
+  "linux.do-福利羊毛板块:c61d7230c5e8": "豆包元旦福利羊毛",
   "linux.do-福利羊毛板块:c634add44b02": "ChatGPT 圣诞福利，送一个月 Team 订阅",
   "linux.do-福利羊毛板块:c6b9a74f395f": "一加15海外版免费领取3个月gemini pro有大佬研究吗",
   "linux.do-福利羊毛板块:c80cef728ee5": "GPT 深度思考，站长深度检讨：17号服务中断的补偿已发，再补偿100台香港4核4G云服务器，0.05 倍率套餐继续开，回帖送 30 刀试用卡！",
@@ -6660,6 +6686,7 @@
   "linux.do-福利羊毛板块:cfbe49ebd3d6": "hub站免费6.1 sol",
   "linux.do-福利羊毛板块:cfd23f3d131f": "Devsky 免费 4核8G VPS，实测要排队",
   "linux.do-福利羊毛板块:d0404aadeeae": "移动羊毛福利",
+  "linux.do-福利羊毛板块:d07176e6f488": "【免费API】毛子的站，最高每天100亿token有deepseek1017、1214破甲，gpt系列等，应该卖数据的，感兴趣的佬可以看看",
   "linux.do-福利羊毛板块:d0e5c13aa43c": "工行和交行储蓄卡的每周活动各一个(2026.12.21-12.27)",
   "linux.do-福利羊毛板块:d1b06544852e": "豆包app领取优惠券",
   "linux.do-福利羊毛板块:d1f41211a1d5": "华为云白嫖5个月新加坡 VPS 能做什么？",
@@ -6830,6 +6857,7 @@
   "小众软件论坛:1b0f8ecdeae7": "【开发者自荐】致富模拟器：免费的A股K线训练工具，支持离线回放与模拟交易",
   "小众软件论坛:1b980a93af8f": "NodeWarden - 不用服务器，在 Cloudflare 上免费自建密码管理器【续】",
   "小众软件论坛:1bc7cd715b83": "Epic 免费游戏 2026-12-18",
+  "小众软件论坛:1c096a6b75cf": "【开发者自荐】PaperWash 洗卷侠（Web，免费开源）—— 把拍灰的试卷洗白，去阴影、消红蓝笔迹、一键导出 A4 打印 PDF",
   "小众软件论坛:1ee8a478b9ea": "观辰阁：八字排盘、古籍研习网站，招募10位免费内测用户",
   "小众软件论坛:1f067523121b": "Magpie Pulse：把 Claude、Codex 等 AI 额度贴在屏幕边上",
   "小众软件论坛:1fbe6a73f4db": "〖开发者自荐〗Online Video Editor：免费在线剪辑，本地视频无需上传",
