@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "大会员/亲友卡",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "WPS"
+   },
+   "d": "12-30 12:52",
+   "link": "https://linux.do/t/topic/3454172",
+   "t": "2026-12-30 04:53:46",
+   "title": "wps免费大会员，亲友卡天数随机"
+  },
+  {
+   "ai": {
+    "amount": "10000w积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Krio"
+   },
+   "d": "12-30 12:39",
+   "link": "https://linux.do/t/topic/3454124",
+   "t": "2026-12-30 04:53:46",
+   "title": "krio送的10000w积分不让用clude模型了，恨"
+  },
+  {
+   "ai": {
     "amount": "$6",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3444765",
    "t": "2026-12-28 13:33:48",
    "title": "kimi羊毛，付1到账16"
-  },
-  {
-   "ai": {
-    "amount": "免费API",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "英伟达"
-   },
-   "d": "12-28 20:38",
-   "link": "https://linux.do/t/topic/3445129",
-   "t": "2026-12-28 13:33:48",
-   "title": "英伟达免费 API，邮箱注册就能领"
-  },
-  {
-   "ai": {
-    "amount": "1个月免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 65,
-    "vendor": "存储空间"
-   },
-   "d": "12-28 18:18",
-   "link": "https://linux.do/t/topic/3444529",
-   "t": "2026-12-28 13:33:48",
-   "title": "1个月免费、无限制存储空间"
   }
  ]
 }

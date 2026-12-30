@@ -111,10 +111,70 @@
    "id": "linux.do-福利羊毛板块:b8c9bb9af08e",
    "link": "https://linux.do/t/topic/3453502",
    "title": "GPT2.6生图free(1W+张) 压测继续"
+  },
+  {
+   "_age": 0.0006911212152777778,
+   "ai": {
+    "amount": "大会员/亲友卡",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "WPS"
+   },
+   "date": "Wed, 30 Dec 2026 04:52:19 +0000",
+   "date_str": "12-30 12:52",
+   "id": "linux.do-福利羊毛板块:3463ee504223",
+   "link": "https://linux.do/t/topic/3454172",
+   "title": "wps免费大会员，亲友卡天数随机"
+  },
+  {
+   "_age": 0.009650210752314814,
+   "ai": {
+    "amount": "10000w积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Krio"
+   },
+   "date": "Wed, 30 Dec 2026 04:39:25 +0000",
+   "date_str": "12-30 12:39",
+   "id": "linux.do-最新:d1d408d5d92f",
+   "link": "https://linux.do/t/topic/3454124",
+   "title": "krio送的10000w积分不让用clude模型了，恨"
   }
  ],
  "digest_date": "2026-12-30",
  "feed": [
+  {
+   "ai": {
+    "amount": "大会员/亲友卡",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "WPS"
+   },
+   "d": "12-30 12:52",
+   "link": "https://linux.do/t/topic/3454172",
+   "t": "2026-12-30 04:53:46",
+   "title": "wps免费大会员，亲友卡天数随机"
+  },
+  {
+   "ai": {
+    "amount": "10000w积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 60,
+    "vendor": "Krio"
+   },
+   "d": "12-30 12:39",
+   "link": "https://linux.do/t/topic/3454124",
+   "t": "2026-12-30 04:53:46",
+   "title": "krio送的10000w积分不让用clude模型了，恨"
+  },
   {
    "ai": {
     "amount": "$6",
@@ -926,34 +986,6 @@
    "link": "https://linux.do/t/topic/3444765",
    "t": "2026-12-28 13:33:48",
    "title": "kimi羊毛，付1到账16"
-  },
-  {
-   "ai": {
-    "amount": "免费API",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "英伟达"
-   },
-   "d": "12-28 20:38",
-   "link": "https://linux.do/t/topic/3445129",
-   "t": "2026-12-28 13:33:48",
-   "title": "英伟达免费 API，邮箱注册就能领"
-  },
-  {
-   "ai": {
-    "amount": "1个月免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 65,
-    "vendor": "存储空间"
-   },
-   "d": "12-28 18:18",
-   "link": "https://linux.do/t/topic/3444529",
-   "t": "2026-12-28 13:33:48",
-   "title": "1个月免费、无限制存储空间"
   }
  ],
  "links": {
@@ -2611,6 +2643,8 @@
   "https://linux.do/t/topic/3454014": "1",
   "https://linux.do/t/topic/3454017": "1",
   "https://linux.do/t/topic/3454041": "1",
+  "https://linux.do/t/topic/3454124": "1",
+  "https://linux.do/t/topic/3454172": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5730,6 +5764,7 @@
   "linux.do-最新:d132d5810e7b": "【RelayFor】为纪元公益站的佬提供了注册资格，并开放限时解密2rd",
   "linux.do-最新:d1637376ec3c": "悲 疑似agy ip被送中了",
   "linux.do-最新:d1c3da6cf05c": "已经发生了部分账号反重力额度刷新",
+  "linux.do-最新:d1d408d5d92f": "krio送的10000w积分不让用clude模型了，恨",
   "linux.do-最新:d20d21756b39": "送自己的圣诞节礼物喵",
   "linux.do-最新:d24fdb4b0c7e": "双倍额度的opus5.6真是蹬爽了、、",
   "linux.do-最新:d27388c96c8a": "Gemini Ultra 的第三方额度是不是刷新了？",
@@ -6039,6 +6074,7 @@
   "linux.do-福利羊毛板块:33c56566572e": "1个月免费、无限制存储空间",
   "linux.do-福利羊毛板块:343423527d50": "求助gpt team圣诞活动bybit支付失败",
   "linux.do-福利羊毛板块:345e0f647129": "Muse 抽拉满 token",
+  "linux.do-福利羊毛板块:3463ee504223": "wps免费大会员，亲友卡天数随机",
   "linux.do-福利羊毛板块:34975e61bd41": "GPT6.1和一些其他模型，情况未知，自测吧。hub免费-0.01倍",
   "linux.do-福利羊毛板块:34d962c311c8": "免费送一个云悠洛杉矶4837ISP-TCVM - Mini NTT伪家宽",
   "linux.do-福利羊毛板块:352ca9e28b30": "deepseek api176元额度发不出来(已结束)",
