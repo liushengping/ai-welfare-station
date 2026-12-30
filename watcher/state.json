@@ -31,10 +31,40 @@
    "id": "linux.do-福利羊毛板块:d3068c0bdcd1",
    "link": "https://linux.do/t/topic/3453192",
    "title": "天翼星辰额度用不完，抽5个佬友送子key"
+  },
+  {
+   "_age": 0.0039047992476851853,
+   "ai": {
+    "amount": "积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "GPT pro"
+   },
+   "date": "Wed, 30 Dec 2026 02:24:49 +0000",
+   "date_str": "12-30 10:24",
+   "id": "linux.do-最新:3aba8219e015",
+   "link": "https://linux.do/t/topic/3453296",
+   "title": "GPT pro 赠送的积分"
   }
  ],
  "digest_date": "2026-12-30",
  "feed": [
+  {
+   "ai": {
+    "amount": "积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "GPT pro"
+   },
+   "d": "12-30 10:24",
+   "link": "https://linux.do/t/topic/3453296",
+   "t": "2026-12-30 02:30:55",
+   "title": "GPT pro 赠送的积分"
+  },
   {
    "ai": {
     "amount": "子key",
@@ -860,20 +890,6 @@
    "link": "https://linux.do/t/topic/3444241",
    "t": "2026-12-28 09:47:54",
    "title": "给plus 用户的一个提示词,让 6.3 来审查指定规则, dots来执行, 省点token"
-  },
-  {
-   "ai": {
-    "amount": "2500万Token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "MoMa"
-   },
-   "d": "12-28 17:06",
-   "link": "https://linux.do/t/topic/3444040",
-   "t": "2026-12-28 09:17:33",
-   "title": "MoMa免费薅2500万Token"
   }
  ],
  "links": {
@@ -2522,6 +2538,7 @@
   "https://linux.do/t/topic/3452974": "1",
   "https://linux.do/t/topic/3453021": "1",
   "https://linux.do/t/topic/3453192": "1",
+  "https://linux.do/t/topic/3453296": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5096,6 +5113,7 @@
   "linux.do-最新:3832d7504a28": "Gemini和Antigravity的额度是分开的吗？",
   "linux.do-最新:3a36d4e4fb70": "claude 5.6上新送的pro重置卡 现在升级到max 还可以用不？",
   "linux.do-最新:3a4b6c87dc49": "今天北京时间凌晨5点，Codex将重置额度",
+  "linux.do-最新:3aba8219e015": "GPT pro 赠送的积分",
   "linux.do-最新:3ad25e68322d": "【开源推广】把 Qwen4-35B 塞进 8G 显存 / 16G Mac 本地干活：支持多 Agent、控浏览器和免费会议转写",
   "linux.do-最新:3b10017ff411": "之前注册的免费二级域名打不开官网",
   "linux.do-最新:3b4be3b26e7d": "free claude code 弹 kyc是不是可以直接丢了",

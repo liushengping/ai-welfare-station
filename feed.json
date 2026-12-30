@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "GPT pro"
+   },
+   "d": "12-30 10:24",
+   "link": "https://linux.do/t/topic/3453296",
+   "t": "2026-12-30 02:30:55",
+   "title": "GPT pro 赠送的积分"
+  },
+  {
+   "ai": {
     "amount": "子key",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3444241",
    "t": "2026-12-28 09:47:54",
    "title": "给plus 用户的一个提示词,让 6.3 来审查指定规则, dots来执行, 省点token"
-  },
-  {
-   "ai": {
-    "amount": "2500万Token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "MoMa"
-   },
-   "d": "12-28 17:06",
-   "link": "https://linux.do/t/topic/3444040",
-   "t": "2026-12-28 09:17:33",
-   "title": "MoMa免费薅2500万Token"
   }
  ]
 }
