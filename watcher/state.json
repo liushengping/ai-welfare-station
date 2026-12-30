@@ -357,6 +357,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "充值最高加送 10%",
+    "deadline": "2027-01-01 23:59",
+    "start": "2027-01-01 00:00",
+    "urgent": true,
+    "value": 10,
+    "vendor": "淘淘AI"
+   },
+   "d": "12-30 23:48",
+   "link": "https://linux.do/t/topic/3457391",
+   "t": "2026-12-30 15:52:58",
+   "title": "【富可敌国】🎉 淘淘AI 2027 元旦双重好礼｜充值最高加送 10%，商家服务费降至 10%！"
+  },
+  {
+   "ai": {
     "amount": "100元体验额度",
     "deadline": "2026-12-30 23:59",
     "start": "2026-12-30 00:00",
@@ -1180,20 +1194,6 @@
    "link": "https://linux.do/t/topic/3450378",
    "t": "2026-12-29 10:05:51",
    "title": "muse引入定时任务轮次限额，free账号定时任务每日限额200轮次"
-  },
-  {
-   "ai": {
-    "amount": "科研平台 Plus 年卡",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 90,
-    "vendor": "AI4S"
-   },
-   "d": "12-29 17:41",
-   "link": "https://linux.do/t/topic/3450311",
-   "t": "2026-12-29 09:50:51",
-   "title": "【AI4S】快来摇一摇！圣诞活动即将结束，科研平台 Plus 年卡等你来薅！"
   }
  ],
  "links": {
@@ -2932,6 +2932,8 @@
   "https://linux.do/t/topic/3457175": "1",
   "https://linux.do/t/topic/3457178": "1",
   "https://linux.do/t/topic/3457249": "1",
+  "https://linux.do/t/topic/3457370": "1",
+  "https://linux.do/t/topic/3457391": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5361,6 +5363,7 @@
   "linux.do-最新:0f6ba47bbd47": "【开源分享】给佬推荐我平时在mac上用的全免费4MB多的typeless ai语音输入法工具-Tarobird Voice-清语。",
   "linux.do-最新:0f9cc41e5f55": "免费fast和双倍额度要到期了",
   "linux.do-最新:1026159b5f82": "SanJose的免费机这么难开吗",
+  "linux.do-最新:105b6544d2eb": "Claude 免费能用，一付款就弹 KYC，怎么避免？",
   "linux.do-最新:108cca6669f3": "佬们，咨询一下有没有免费的Windows和macOS应用发布签名的渠道？",
   "linux.do-最新:1092cc01b13e": "gpt和ds的单位token价格对比",
   "linux.do-最新:10bced823d50": "claude这额度翻倍也太爽了吧，反观gpt的pro200两天就用完了",
@@ -6510,6 +6513,7 @@
   "linux.do-福利羊毛板块:53218096bd9f": "kimi羊毛，付1到账16",
   "linux.do-福利羊毛板块:533047283d91": "新人入站一个月 来给前辈们送几个纯公益emby服注册",
   "linux.do-福利羊毛板块:53395fbd3b57": "【已领完】送大家几张 GLM Coding Plan 体验卡",
+  "linux.do-福利羊毛板块:5350d4144852": "【富可敌国】🎉 淘淘AI 2027 元旦双重好礼｜充值最高加送 10%，商家服务费降至 10%！",
   "linux.do-福利羊毛板块:537382862c12": "白嫖咪咕会员1年方法",
   "linux.do-福利羊毛板块:53e78c48f437": "阿里云的11月定制杯垫还有库存可领取",
   "linux.do-福利羊毛板块:53fdcfa15c5b": "OpenHands送一百刀额度可用opus5.6",

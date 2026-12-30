@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "充值最高加送 10%",
+    "deadline": "2027-01-01 23:59",
+    "start": "2027-01-01 00:00",
+    "urgent": true,
+    "value": 10,
+    "vendor": "淘淘AI"
+   },
+   "d": "12-30 23:48",
+   "link": "https://linux.do/t/topic/3457391",
+   "t": "2026-12-30 15:52:58",
+   "title": "【富可敌国】🎉 淘淘AI 2027 元旦双重好礼｜充值最高加送 10%，商家服务费降至 10%！"
+  },
+  {
+   "ai": {
     "amount": "100元体验额度",
     "deadline": "2026-12-30 23:59",
     "start": "2026-12-30 00:00",
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3450378",
    "t": "2026-12-29 10:05:51",
    "title": "muse引入定时任务轮次限额，free账号定时任务每日限额200轮次"
-  },
-  {
-   "ai": {
-    "amount": "科研平台 Plus 年卡",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 90,
-    "vendor": "AI4S"
-   },
-   "d": "12-29 17:41",
-   "link": "https://linux.do/t/topic/3450311",
-   "t": "2026-12-29 09:50:51",
-   "title": "【AI4S】快来摇一摇！圣诞活动即将结束，科研平台 Plus 年卡等你来薅！"
   }
  ]
 }
