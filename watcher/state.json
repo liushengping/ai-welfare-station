@@ -197,6 +197,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "0.01倍率",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "未知"
+   },
+   "d": "12-30 13:25",
+   "link": "https://linux.do/t/topic/3454349",
+   "t": "2026-12-30 05:38:27",
+   "title": "【限时福利】0.01倍率 6-6.3a 随便登"
+  },
+  {
+   "ai": {
     "amount": "400美元token",
     "deadline": null,
     "start": null,
@@ -1020,20 +1034,6 @@
    "link": "https://linux.do/t/topic/3445412",
    "t": "2026-12-28 14:04:28",
    "title": "GPT business 白嫖一个月的"
-  },
-  {
-   "ai": {
-    "amount": "3.5元",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "OpenLux"
-   },
-   "d": "12-28 21:51",
-   "link": "https://linux.do/t/topic/3445419",
-   "t": "2026-12-28 14:04:28",
-   "title": "【富可敌国】【OpenLux】12/28｜claude-opus-5-6、claude-sonnet-5-6 等上新，留 ID 送 3.5 元"
   }
  ],
  "links": {
@@ -2701,6 +2701,8 @@
   "https://linux.do/t/topic/3454243": "1",
   "https://linux.do/t/topic/3454256": "1",
   "https://linux.do/t/topic/3454286": "1",
+  "https://linux.do/t/topic/3454349": "1",
+  "https://linux.do/t/topic/3454354": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5609,6 +5611,7 @@
   "linux.do-最新:96f728b63acb": "gpt 额度点数到期时间疑问",
   "linux.do-最新:9711924e6c0f": "Command Code，Go套餐额度 ds用量统计（今天到期）",
   "linux.do-最新:971d9cab0ccb": "credit登录提示服务器错误，为哈啊",
+  "linux.do-最新:9773b37ca0ac": "账号没有送中，ip 也没有送中，agy 缺提示不支持地区。。。。",
   "linux.do-最新:978e6fd802fc": "急，很急，免费 GPT Pro 就差一步",
   "linux.do-最新:98c8e4a6cce5": "给 X 重度用户做的归档与出图插件 Infold，刚上架 Chrome 商店（评论里面送 50 个月卡码）",
   "linux.do-最新:98e1b602261d": "Claude 合作超半年送两次fable重置",
@@ -6242,6 +6245,7 @@
   "linux.do-福利羊毛板块:5965f226247d": "【小程序已无，某团有套餐】霸王茶姬新品买一送一",
   "linux.do-福利羊毛板块:59af891fe599": "蚂蚁maas注册送积分谁有邀请码给一个",
   "linux.do-福利羊毛板块:5a1bef9c701f": "我的极品muse号的2fa丢了，我决定送给佬友30个muse1B账号😫",
+  "linux.do-福利羊毛板块:5b88339860b0": "【限时福利】0.01倍率 6-6.3a 随便登",
   "linux.do-福利羊毛板块:5c790d644b17": "【富可敌国】淘淘AI-已有佬友上架 gpt-6.3-astra 专属特价004倍率，欢迎佬友注册，回复主帖送5元测试额度！",
   "linux.do-福利羊毛板块:5cfc84205221": "GPTplus试用/免费一月支付成功",
   "linux.do-福利羊毛板块:5e4003eff1e5": "白嫖seedance 30000 积分（价值官方价1000元），直接复制丢给muse",

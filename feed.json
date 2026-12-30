@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "0.01倍率",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "未知"
+   },
+   "d": "12-30 13:25",
+   "link": "https://linux.do/t/topic/3454349",
+   "t": "2026-12-30 05:38:27",
+   "title": "【限时福利】0.01倍率 6-6.3a 随便登"
+  },
+  {
+   "ai": {
     "amount": "400美元token",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3445412",
    "t": "2026-12-28 14:04:28",
    "title": "GPT business 白嫖一个月的"
-  },
-  {
-   "ai": {
-    "amount": "3.5元",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "OpenLux"
-   },
-   "d": "12-28 21:51",
-   "link": "https://linux.do/t/topic/3445419",
-   "t": "2026-12-28 14:04:28",
-   "title": "【富可敌国】【OpenLux】12/28｜claude-opus-5-6、claude-sonnet-5-6 等上新，留 ID 送 3.5 元"
   }
  ]
 }
