@@ -2,6 +2,48 @@
  "items": [
   {
    "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
+   "d": "12-31 00:03",
+   "link": "https://linux.do/t/topic/3457432",
+   "t": "2026-12-30 16:07:17",
+   "title": "求助：Google 账号挂了梯子，安全活动仍显示“中国/Windows”？"
+  },
+  {
+   "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
+   "d": "12-31 00:03",
+   "link": "https://linux.do/t/topic/3457430",
+   "t": "2026-12-30 16:07:17",
+   "title": "Claude 新号直接升订阅，和免费用几天再升区别大吗？"
+  },
+  {
+   "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
+   "d": "12-30 23:58",
+   "link": "https://linux.do/t/topic/3457419",
+   "t": "2026-12-30 16:07:17",
+   "title": "【求教】谷歌号被送中了咋办"
+  },
+  {
+   "ai": {
     "amount": "充值最高加送 10%",
     "deadline": "2027-01-01 23:59",
     "start": "2027-01-01 00:00",
@@ -797,48 +839,6 @@
    "link": "https://linux.do/t/topic/3451246",
    "t": "2026-12-29 14:25:53",
    "title": "Zlibrary新年福利，+5次下载，持续2周"
-  },
-  {
-   "ai": {
-    "amount": "科雷点数",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "饥荒"
-   },
-   "d": "12-29 17:52",
-   "link": "https://linux.do/t/topic/3450375",
-   "t": "2026-12-29 10:05:51",
-   "title": "饥荒送科雷点数"
-  },
-  {
-   "ai": {
-    "amount": "token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 30,
-    "vendor": "Gemini"
-   },
-   "d": "12-29 18:01",
-   "link": "https://linux.do/t/topic/3450420",
-   "t": "2026-12-29 10:05:51",
-   "title": "最近 token 太多了，整点活"
-  },
-  {
-   "ai": {
-    "amount": "200轮次",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 20,
-    "vendor": "muse"
-   },
-   "d": "12-29 17:52",
-   "link": "https://linux.do/t/topic/3450378",
-   "t": "2026-12-29 10:05:51",
-   "title": "muse引入定时任务轮次限额，free账号定时任务每日限额200轮次"
   }
  ]
 }
