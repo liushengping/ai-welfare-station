@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "邀请好友Pro会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Claude"
+   },
+   "d": "12-30 22:56",
+   "link": "https://linux.do/t/topic/3457178",
+   "t": "2026-12-30 15:09:07",
+   "title": "发现自己的claude客户端有这个送好友pro"
+  },
+  {
+   "ai": {
     "amount": null,
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3450043",
    "t": "2026-12-29 09:05:52",
    "title": "Vircs（NodeMach）顶级美西家宽 元旦活动"
-  },
-  {
-   "ai": {
-    "amount": "20元话费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "中国电信"
-   },
-   "d": "12-29 17:00",
-   "link": "https://linux.do/t/topic/3450063",
-   "t": "2026-12-29 09:05:52",
-   "title": "中国电信-积分清零抽话费活动（中了20元话费）"
   }
  ]
 }

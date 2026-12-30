@@ -319,10 +319,40 @@
    "id": "linux.do-福利羊毛板块:2d7ebc637952",
    "link": "https://linux.do/t/topic/3455786",
    "title": "免费生图大约150张"
+  },
+  {
+   "_age": 0.008628994756944446,
+   "ai": {
+    "amount": "邀请好友Pro会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Claude"
+   },
+   "date": "Wed, 30 Dec 2026 14:56:15 +0000",
+   "date_str": "12-30 22:56",
+   "id": "linux.do-福利羊毛板块:50114322e4fa",
+   "link": "https://linux.do/t/topic/3457178",
+   "title": "发现自己的claude客户端有这个送好友pro"
   }
  ],
  "digest_date": "2026-12-30",
  "feed": [
+  {
+   "ai": {
+    "amount": "邀请好友Pro会员",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Claude"
+   },
+   "d": "12-30 22:56",
+   "link": "https://linux.do/t/topic/3457178",
+   "t": "2026-12-30 15:09:07",
+   "title": "发现自己的claude客户端有这个送好友pro"
+  },
   {
    "ai": {
     "amount": null,
@@ -1148,20 +1178,6 @@
    "link": "https://linux.do/t/topic/3450043",
    "t": "2026-12-29 09:05:52",
    "title": "Vircs（NodeMach）顶级美西家宽 元旦活动"
-  },
-  {
-   "ai": {
-    "amount": "20元话费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "中国电信"
-   },
-   "d": "12-29 17:00",
-   "link": "https://linux.do/t/topic/3450063",
-   "t": "2026-12-29 09:05:52",
-   "title": "中国电信-积分清零抽话费活动（中了20元话费）"
   }
  ],
  "links": {
@@ -2897,6 +2913,7 @@
   "https://linux.do/t/topic/3456996": "1",
   "https://linux.do/t/topic/3457052": "1",
   "https://linux.do/t/topic/3457158": "1",
+  "https://linux.do/t/topic/3457178": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -6464,6 +6481,7 @@
   "linux.do-福利羊毛板块:4ed923a1b164": "豆包除了教师还有医护活动",
   "linux.do-福利羊毛板块:4f600d40691b": "再送一个muse号，已经有的佬点麻烦让给没有的",
   "linux.do-福利羊毛板块:4f7a7662ece9": "建行速领取滴滴11.01-11卷*2，可以薅实物",
+  "linux.do-福利羊毛板块:50114322e4fa": "发现自己的claude客户端有这个送好友pro",
   "linux.do-福利羊毛板块:50f247ddd3f4": "【门槛有点高，用处不大】【coursera】免费领 3 个月 Gemini Pro",
   "linux.do-福利羊毛板块:51028da9a5fe": "【双十一抽奖】拿出 600 美刀额度，请 22 位佬友用模型",
   "linux.do-福利羊毛板块:5150b28bcfea": "【富可敌国】VelaMost老板不过了！充50送50 充100送100还可双档位一起领！注册$2，评论ID再送$5，进群再送$2！",
