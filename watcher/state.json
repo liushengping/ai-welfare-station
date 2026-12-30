@@ -325,6 +325,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "claude额度",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "agy"
+   },
+   "d": "12-30 21:47",
+   "link": "https://linux.do/t/topic/3456879",
+   "t": "2026-12-30 13:57:20",
+   "title": "agy的claude额度真烧心"
+  },
+  {
+   "ai": {
     "amount": null,
     "deadline": null,
     "start": null,
@@ -1148,20 +1162,6 @@
    "link": "https://meta.appinn.net/t/topic/100432",
    "t": "2026-12-29 05:54:27",
    "title": "〖开发者自荐〗Kino，能让 Codex 直接动手剪的免费 Mac 多轨编辑器"
-  },
-  {
-   "ai": {
-    "amount": "6元站内额度",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "SAIL API"
-   },
-   "d": "12-29 13:19",
-   "link": "https://linux.do/t/topic/3448556",
-   "t": "2026-12-29 05:38:49",
-   "title": "【富可敌国】SAIL API｜L 站注册送 3 元，回帖再送 3 元，合计 6 元站内额度｜元旦充值送 5%｜GPT-6.3 Astra 三档实测免登录可查"
   }
  ],
  "links": {
@@ -2891,6 +2891,7 @@
   "https://linux.do/t/topic/3456774": "1",
   "https://linux.do/t/topic/3456792": "1",
   "https://linux.do/t/topic/3456824": "1",
+  "https://linux.do/t/topic/3456879": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5778,6 +5779,7 @@
   "linux.do-最新:8bcce7118143": "阿里云企业邮箱免费版无法购买",
   "linux.do-最新:8c6cc40fc6cf": "咕咕嘎嘎三方额度已经与Antigravity合并,望周知",
   "linux.do-最新:8c7ea9ed114a": "如果codex里面也有free模型可以用的话",
+  "linux.do-最新:8cd719820837": "agy的claude额度真烧心",
   "linux.do-最新:8cf25233d4a6": "百度官方也弄中转站了（大模型交易平台词元所，日均调用Token超7000亿）",
   "linux.do-最新:8dc74ad9bb89": "gpt chat 和 work 合并的话 free 号额度会不会变高",
   "linux.do-最新:8e65b8703e81": "【muse是最好用的bot】让 Muse 当「夜班包工头」：我是如何靠长期守候，一夜榨干 5 个 Codex 账号额度的",
