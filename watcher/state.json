@@ -325,6 +325,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "fast和双倍额度",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "linux.do"
+   },
+   "d": "12-30 20:41",
+   "link": "https://linux.do/t/topic/3456591",
+   "t": "2026-12-30 12:44:09",
+   "title": "免费fast和双倍额度要到期了"
+  },
+  {
+   "ai": {
     "amount": null,
     "deadline": null,
     "start": null,
@@ -1148,20 +1162,6 @@
    "link": "https://linux.do/t/topic/3448142",
    "t": "2026-12-29 04:03:57",
    "title": "muse新号两个免费送，最高4B"
-  },
-  {
-   "ai": {
-    "amount": "6k张",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 30,
-    "vendor": "GPT2.6"
-   },
-   "d": "12-29 11:33",
-   "link": "https://linux.do/t/topic/3447954",
-   "t": "2026-12-29 03:49:08",
-   "title": "GPT2.6生图free测高负载(6k张)"
   }
  ],
  "links": {
@@ -2885,6 +2885,8 @@
   "https://linux.do/t/topic/3456464": "1",
   "https://linux.do/t/topic/3456498": "1",
   "https://linux.do/t/topic/3456515": "1",
+  "https://linux.do/t/topic/3456570": "1",
+  "https://linux.do/t/topic/3456591": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5311,6 +5313,7 @@
   "linux.do-最新:0efef1f8b2ef": "看见羊毛，我要忍住",
   "linux.do-最新:0f6420b53be2": "又有免费服务器了",
   "linux.do-最新:0f6ba47bbd47": "【开源分享】给佬推荐我平时在mac上用的全免费4MB多的typeless ai语音输入法工具-Tarobird Voice-清语。",
+  "linux.do-最新:0f9cc41e5f55": "免费fast和双倍额度要到期了",
   "linux.do-最新:1026159b5f82": "SanJose的免费机这么难开吗",
   "linux.do-最新:108cca6669f3": "佬们，咨询一下有没有免费的Windows和macOS应用发布签名的渠道？",
   "linux.do-最新:1092cc01b13e": "gpt和ds的单位token价格对比",
@@ -5687,6 +5690,7 @@
   "linux.do-最新:760fb95d40cc": "谷歌送中后怎么处理",
   "linux.do-最新:763fc8b95beb": "claude额度真的是双倍额度吗？感觉pro额度和GPT的5X差不多了",
   "linux.do-最新:7642006949d8": "之前那个northwest的免费com域名终于弄下来了",
+  "linux.do-最新:766a3f03207a": "想问下各位佬，这个不额外付费但是会多扣额度吗？",
   "linux.do-最新:76ad903eb061": "6.2 Astra发布了，会重置额度吗",
   "linux.do-最新:76f9242f6bb6": "Muse被盗与找回经过-警惕Cue的free手机接码",
   "linux.do-最新:7705b34f0800": "Gemini team 5x额度问题",

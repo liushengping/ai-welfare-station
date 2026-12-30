@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "fast和双倍额度",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "linux.do"
+   },
+   "d": "12-30 20:41",
+   "link": "https://linux.do/t/topic/3456591",
+   "t": "2026-12-30 12:44:09",
+   "title": "免费fast和双倍额度要到期了"
+  },
+  {
+   "ai": {
     "amount": null,
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3448142",
    "t": "2026-12-29 04:03:57",
    "title": "muse新号两个免费送，最高4B"
-  },
-  {
-   "ai": {
-    "amount": "6k张",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 30,
-    "vendor": "GPT2.6"
-   },
-   "d": "12-29 11:33",
-   "link": "https://linux.do/t/topic/3447954",
-   "t": "2026-12-29 03:49:08",
-   "title": "GPT2.6生图free测高负载(6k张)"
   }
  ]
 }
