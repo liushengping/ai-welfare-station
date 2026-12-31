@@ -245,6 +245,34 @@
  "feed": [
   {
    "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
+   "d": "12-31 21:34",
+   "link": "https://linux.do/t/topic/3461904",
+   "t": "2026-12-31 13:35:15",
+   "title": "我chovy咕咕嘎嘎你还藏了一个额度"
+  },
+  {
+   "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
+   "d": "12-31 21:24",
+   "link": "https://linux.do/t/topic/3461869",
+   "t": "2026-12-31 13:35:15",
+   "title": "想免费为一些学生提供100美元的AI额度"
+  },
+  {
+   "ai": {
     "amount": "100注册码",
     "deadline": null,
     "start": null,
@@ -1054,34 +1082,6 @@
    "link": "https://linux.do/t/topic/3456498",
    "t": "2026-12-30 12:29:38",
    "title": "我们发现您的 Google 账号存在可疑活动，需要上传身份证明"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 20:03",
-   "link": "https://linux.do/t/topic/3456454",
-   "t": "2026-12-30 12:29:38",
-   "title": "今年用了多少Token？2026年底总结"
-  },
-  {
-   "ai": {
-    "amount": "约150张",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 40,
-    "vendor": "AI生图"
-   },
-   "d": "12-30 17:20",
-   "link": "https://linux.do/t/topic/3455786",
-   "t": "2026-12-30 09:34:04",
-   "title": "免费生图大约150张"
   }
  ],
  "links": {
@@ -2871,6 +2871,8 @@
   "https://linux.do/t/topic/3461769": "1",
   "https://linux.do/t/topic/3461790": "1",
   "https://linux.do/t/topic/3461844": "1",
+  "https://linux.do/t/topic/3461869": "1",
+  "https://linux.do/t/topic/3461904": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5752,6 +5754,7 @@
   "linux.do-最新:7ee4a75a06c3": "tibo 发文了，明天重置 Codex 额度（北京时间周日早上 8 点前）",
   "linux.do-最新:7ef9c5b313de": "gpt6.3a纯代码写一张动图就花费了我11.5M token,太离谱了，这正常吗？",
   "linux.do-最新:7f136f959d7b": "Gemini Team额度哪里是x5了? 加4人在试用期也不会共享额度",
+  "linux.do-最新:7f1dcebbbaf4": "我chovy咕咕嘎嘎你还藏了一个额度",
   "linux.do-最新:7f7ef1e9d9a6": "2026年消耗的 Token 里，你觉得花得最值的是哪一笔？(Top榜单)",
   "linux.do-最新:7f981d76af1a": "Workbuddy 国内/海外 版本都已上线 Hy4.1 Flash （免费使用）",
   "linux.do-最新:7fcf680d5d75": "免费的muse帮我撬开了龟壳",
@@ -5983,6 +5986,7 @@
   "linux.do-最新:b80a31c4381b": "Pixel开的Pro会员 没有额度的限制？？",
   "linux.do-最新:b899bfdeef9f": "Claude 额度又暗砍了么",
   "linux.do-最新:b8b285355a19": "免费Token，无上限",
+  "linux.do-最新:b8f038c1843c": "想免费为一些学生提供100美元的AI额度",
   "linux.do-最新:b8f2fa3a7773": "grok bot免费14天兑换不了是为啥",
   "linux.do-最新:b8fc23fe7e16": "不懂就问大家是如何把muse邀请额度做到320亿的",
   "linux.do-最新:b8fd7340533e": "有木有白嫖小浣熊ds1214的佬友呀 降智严重呀",
