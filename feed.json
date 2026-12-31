@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "5份Muse 10e词元",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "Muse"
+   },
+   "d": "01-01 06:18",
+   "link": "https://linux.do/t/topic/3463137",
+   "t": "2026-12-31 22:30:28",
+   "title": "【抽奖】新年福利：送 5 份 Muse 10e 词元，回复参与"
+  },
+  {
+   "ai": {
     "amount": "积分兑换码",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3456591",
    "t": "2026-12-30 12:44:09",
    "title": "免费fast和双倍额度要到期了"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 20:07",
-   "link": "https://linux.do/t/topic/3456464",
-   "t": "2026-12-30 12:29:38",
-   "title": "有德国手机号码的有福利了 Gemini pro 2M"
   }
  ]
 }

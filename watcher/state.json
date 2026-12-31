@@ -309,6 +309,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "5份Muse 10e词元",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "Muse"
+   },
+   "d": "01-01 06:18",
+   "link": "https://linux.do/t/topic/3463137",
+   "t": "2026-12-31 22:30:28",
+   "title": "【抽奖】新年福利：送 5 份 Muse 10e 词元，回复参与"
+  },
+  {
+   "ai": {
     "amount": "积分兑换码",
     "deadline": null,
     "start": null,
@@ -1132,20 +1146,6 @@
    "link": "https://linux.do/t/topic/3456591",
    "t": "2026-12-30 12:44:09",
    "title": "免费fast和双倍额度要到期了"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 20:07",
-   "link": "https://linux.do/t/topic/3456464",
-   "t": "2026-12-30 12:29:38",
-   "title": "有德国手机号码的有福利了 Gemini pro 2M"
   }
  ],
  "links": {
@@ -2960,6 +2960,7 @@
   "https://linux.do/t/topic/3462959": "1",
   "https://linux.do/t/topic/3463007": "1",
   "https://linux.do/t/topic/3463022": "1",
+  "https://linux.do/t/topic/3463137": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -7114,6 +7115,7 @@
   "linux.do-福利羊毛板块:f85f25720547": "【上班摸鱼中】送 10 张UU远程 VIP 年卡！",
   "linux.do-福利羊毛板块:f86bfc21d958": "ChatGpt Free账号100个，先到先得",
   "linux.do-福利羊毛板块:f9195b56b2bc": "免费获取 民航局无人机 操作员 合格证",
+  "linux.do-福利羊毛板块:fab203433423": "【抽奖】新年福利：送 5 份 Muse 10e 词元，回复参与",
   "linux.do-福利羊毛板块:fadd1d4a874c": "截至今天21点免费使用MinxMaxH3，最高6秒，可以玩一下",
   "linux.do-福利羊毛板块:fb108f4393b0": "免费福利！每天白嫖 30GB 流量，还能用全球住宅 IP",
   "linux.do-福利羊毛板块:fb153b417291": "kiro又送10000积分",
