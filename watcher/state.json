@@ -223,10 +223,54 @@
    "id": "linux.do-福利羊毛板块:3120afc4a486",
    "link": "https://linux.do/t/topic/3461054",
    "title": "【AI4S】过什么元旦，起来卷！送点积分给科研老哥们蹬！🎁"
+  },
+  {
+   "_age": 0.011930076608796296,
+   "ai": {
+    "amount": "100注册码",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Magius"
+   },
+   "date": "Thu, 31 Dec 2026 13:02:42 +0000",
+   "date_str": "12-31 21:02",
+   "id": "linux.do-福利羊毛板块:86130c10cb73",
+   "link": "https://linux.do/t/topic/3461790",
+   "title": "【跨年福利】100个Magius公益生图站的注册码！"
   }
  ],
  "digest_date": "2026-12-31",
  "feed": [
+  {
+   "ai": {
+    "amount": "100注册码",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Magius"
+   },
+   "d": "12-31 21:02",
+   "link": "https://linux.do/t/topic/3461790",
+   "t": "2026-12-31 13:20:57",
+   "title": "【跨年福利】100个Magius公益生图站的注册码！"
+  },
+  {
+   "ai": {
+    "amount": "限时注册码",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 70,
+    "vendor": "RelayFor"
+   },
+   "d": "12-31 21:16",
+   "link": "https://linux.do/t/topic/3461844",
+   "t": "2026-12-31 13:20:57",
+   "title": "【RelayFor】限时注册码~"
+  },
   {
    "ai": {
     "amount": null,
@@ -1038,34 +1082,6 @@
    "link": "https://linux.do/t/topic/3455786",
    "t": "2026-12-30 09:34:04",
    "title": "免费生图大约150张"
-  },
-  {
-   "ai": {
-    "amount": "Business会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "OpenAI"
-   },
-   "d": "12-30 16:57",
-   "link": "https://linux.do/t/topic/3455638",
-   "t": "2026-12-30 09:04:59",
-   "title": "GPT送Business"
-  },
-  {
-   "ai": {
-    "amount": "Business羊毛及学生优惠",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "ChatGPT"
-   },
-   "d": "12-30 16:48",
-   "link": "https://linux.do/t/topic/3455583",
-   "t": "2026-12-30 08:50:09",
-   "title": "使用Krak卡终于薅到了ChatGPT Business的羊毛以及重新认证了咕咕嘎嘎的学生优惠。"
   }
  ],
  "links": {
@@ -2851,6 +2867,10 @@
   "https://linux.do/t/topic/3461131": "1",
   "https://linux.do/t/topic/3461465": "1",
   "https://linux.do/t/topic/3461702": "1",
+  "https://linux.do/t/topic/3461754": "1",
+  "https://linux.do/t/topic/3461769": "1",
+  "https://linux.do/t/topic/3461790": "1",
+  "https://linux.do/t/topic/3461844": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5789,6 +5809,7 @@
   "linux.do-最新:8f03f1d1271d": "gpt plus skydive 额度池重置了吗",
   "linux.do-最新:8fdb430bc897": "佬们，aws的200刀额度可以用来干什么",
   "linux.do-最新:90030b969104": "【开源推广】WebsiteGPS：给 AI 浏览器 Agent 装上确定性导航与 0-Token 自愈雷达（DOM Token 直降 93%+，零依赖）",
+  "linux.do-最新:90417b01de26": "workbuddy的ds不是免费的吗",
   "linux.do-最新:90477a0f81ef": "智谱送鸡蛋了",
   "linux.do-最新:90588eef08aa": "圣诞活动demo！",
   "linux.do-最新:90687cd630fb": "内塔尼亚胡下台后，号召民众反对新政府，反对游行演变为暴力活动",
@@ -5810,6 +5831,7 @@
   "linux.do-最新:93d8a26a97fe": "AI额度不知道干嘛",
   "linux.do-最新:940ca70faef3": "Kimi 取消老套餐周额度限制，同步为全体订阅用户重置一周额度",
   "linux.do-最新:94628e16b4ab": "关于Google Pro额度",
+  "linux.do-最新:948ebc5f975e": "锐评vercel token pass 质量不错，速度极慢，缓存稳定90%，看重质量的话可以购买",
   "linux.do-最新:94a00cad1d4b": "GPT 额度用不完了，有没有有意思的提示词？",
   "linux.do-最新:94d651b074a9": "freeteam跑6.3astra persistent这么快正常吗？",
   "linux.do-最新:950836688c30": "gpt明天重置了，怎么一晚上花完pro20x 88%周额度",
@@ -6216,6 +6238,7 @@
   "linux.do-最新:f9b0b2d7c22c": "土区 Gemini Team Premium 5 席位：$50 起付线扣款被拒，当天订阅被暂停，Antigravity 掉回免费版",
   "linux.do-最新:f9f0198f30bc": "使用Krak卡成功订阅GPT plus免费优惠",
   "linux.do-最新:fa51707f76cc": "muse引入定时任务轮次限额，free账号定时任务每日限额200轮次",
+  "linux.do-最新:fa6346ef08d8": "【RelayFor】限时注册码~",
   "linux.do-最新:fa66bb758712": "提问，银行、支付宝、信用卡等出的免息活动真香么？",
   "linux.do-最新:fafde372b160": "gpt team的额度翻倍了吗？感觉很耐用",
   "linux.do-最新:fb1c1e85c841": "ChatGPT额度合并网页端和手机端是分开的吗🤔",
@@ -6641,6 +6664,7 @@
   "linux.do-福利羊毛板块:856eced77070": "【Emrank 公益】圣诞小福利",
   "linux.do-福利羊毛板块:859131f4a9c4": "众安银行lv2拼团， anonaddy.com 域名群组认证免费领实体卡",
   "linux.do-福利羊毛板块:85f4a3696a5c": "抽【Premier League Live英超官方线下观赛活动】 12月21日（周日）阿森纳 vs 曼联 观赛入场资格！",
+  "linux.do-福利羊毛板块:86130c10cb73": "【跨年福利】100个Magius公益生图站的注册码！",
   "linux.do-福利羊毛板块:86a4039773ef": "numes.ai多个模型限时免费（超级慢，分享给有能者用）",
   "linux.do-福利羊毛板块:8711be6d3f71": "keyruo公益站 AI API 中转：Linux.do 登录送 100 额度，可用 GPT-6.3 Astra /6.1sol，再抽 20 位送 300 额度",
   "linux.do-福利羊毛板块:873953508b40": "Epic圣诞免费领",
