@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "跨年礼物",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "Google"
+   },
+   "d": "12-31 16:16",
+   "link": "https://linux.do/t/topic/3460525",
+   "t": "2026-12-31 08:17:58",
+   "title": "google 送了个跨年礼物给我"
+  },
+  {
+   "ai": {
     "amount": "2000万Token",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3454992",
    "t": "2026-12-30 07:23:09",
    "title": "德国沃达丰 白嫖2个月 Google One ➕ YouTube Premium"
-  },
-  {
-   "ai": {
-    "amount": "500pro",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "未知"
-   },
-   "d": "12-30 14:59",
-   "link": "https://linux.do/t/topic/3454860",
-   "t": "2026-12-30 07:23:09",
-   "title": "送一个 500pro 的额度给大家用下"
   }
  ]
 }

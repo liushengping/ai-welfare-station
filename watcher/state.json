@@ -213,6 +213,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "跨年礼物",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "Google"
+   },
+   "d": "12-31 16:16",
+   "link": "https://linux.do/t/topic/3460525",
+   "t": "2026-12-31 08:17:58",
+   "title": "google 送了个跨年礼物给我"
+  },
+  {
+   "ai": {
     "amount": "2000万Token",
     "deadline": null,
     "start": null,
@@ -1036,20 +1050,6 @@
    "link": "https://linux.do/t/topic/3454992",
    "t": "2026-12-30 07:23:09",
    "title": "德国沃达丰 白嫖2个月 Google One ➕ YouTube Premium"
-  },
-  {
-   "ai": {
-    "amount": "500pro",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "未知"
-   },
-   "d": "12-30 14:59",
-   "link": "https://linux.do/t/topic/3454860",
-   "t": "2026-12-30 07:23:09",
-   "title": "送一个 500pro 的额度给大家用下"
   }
  ],
  "links": {
@@ -2819,6 +2819,7 @@
   "https://linux.do/t/topic/3460305": "1",
   "https://linux.do/t/topic/3460328": "1",
   "https://linux.do/t/topic/3460412": "1",
+  "https://linux.do/t/topic/3460525": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -6386,6 +6387,7 @@
   "linux.do-福利羊毛板块:440f1f0e2dab": "【富可敌国】【LLMlux】11/29｜Gemini 4 Neon、Gemini 3.8 Flash等上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:4440a04cd269": "【富可敌国】再抽 100 台服务器！回帖送 30 刀试用套餐，上回漏选「抽奖」，差点被老板一键蒸馏｜GLM、Kimi、DS、Claude 上新，DS 低至 0.35 倍率，长上下文不加价！",
   "linux.do-福利羊毛板块:44dbb622fd26": "鱼鱼 API 模型市场｜万家渠道比价｜新注册领 2000 万 token，回帖再领 3000 万",
+  "linux.do-福利羊毛板块:451744c6eb22": "google 送了个跨年礼物给我",
   "linux.do-福利羊毛板块:453128496cdf": "WonderFox 圣诞 2026 免费送 5 款软件 1 年授权",
   "linux.do-福利羊毛板块:4538318ff1a0": "wb国际版k3.2f免费三天，雷速蹬",
   "linux.do-福利羊毛板块:456aa3b16c66": "【富可敌国】【最后50席｜2026最后一天】昨晚¥15000跨年国补已发完，但87%的佬友还没开蹬！48h清零前赶紧去蹬完（用完再自动送¥30）｜纯官方一手 Seedance 2.6 满血",
