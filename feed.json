@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "积分兑换码",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 50,
+    "vendor": "WorkBuddy"
+   },
+   "d": "01-01 02:24",
+   "link": "https://linux.do/t/topic/3462959",
+   "t": "2026-12-31 20:22:13",
+   "title": "【抽奖】送一份 WorkBuddy 积分兑换码，新年快乐！"
+  },
+  {
+   "ai": {
     "amount": "免费生图",
     "deadline": null,
     "start": "2027-01-01 00:00",
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3456464",
    "t": "2026-12-30 12:29:38",
    "title": "有德国手机号码的有福利了 Gemini pro 2M"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 19:44",
-   "link": "https://linux.do/t/topic/3456379",
-   "t": "2026-12-30 12:29:38",
-   "title": "ChatGPT Adobe 送250 额度（价值 $10）🎁"
   }
  ]
 }

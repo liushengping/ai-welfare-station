@@ -309,6 +309,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "积分兑换码",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 50,
+    "vendor": "WorkBuddy"
+   },
+   "d": "01-01 02:24",
+   "link": "https://linux.do/t/topic/3462959",
+   "t": "2026-12-31 20:22:13",
+   "title": "【抽奖】送一份 WorkBuddy 积分兑换码，新年快乐！"
+  },
+  {
+   "ai": {
     "amount": "免费生图",
     "deadline": null,
     "start": "2027-01-01 00:00",
@@ -1132,20 +1146,6 @@
    "link": "https://linux.do/t/topic/3456464",
    "t": "2026-12-30 12:29:38",
    "title": "有德国手机号码的有福利了 Gemini pro 2M"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 19:44",
-   "link": "https://linux.do/t/topic/3456379",
-   "t": "2026-12-30 12:29:38",
-   "title": "ChatGPT Adobe 送250 额度（价值 $10）🎁"
   }
  ],
  "links": {
@@ -2957,6 +2957,9 @@
   "https://linux.do/t/topic/3462718": "1",
   "https://linux.do/t/topic/3462733": "1",
   "https://linux.do/t/topic/3462831": "1",
+  "https://linux.do/t/topic/3462959": "1",
+  "https://linux.do/t/topic/3463007": "1",
+  "https://linux.do/t/topic/3463022": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -2976,6 +2979,7 @@
   "https://meta.appinn.net/t/topic/100690": "1",
   "https://meta.appinn.net/t/topic/100703": "1",
   "https://meta.appinn.net/t/topic/100730": "1",
+  "https://meta.appinn.net/t/topic/100820": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
   "https://meta.appinn.net/t/topic/91304": "1",
@@ -5584,6 +5588,7 @@
   "linux.do-最新:37b48bd643c7": "muse互联会失去刷token机会？？",
   "linux.do-最新:37c8d8e704b6": "GPT plus额度不够用",
   "linux.do-最新:3832d7504a28": "Gemini和Antigravity的额度是分开的吗？",
+  "linux.do-最新:39d143755861": "成功拿下northwest免费域名，新年的第一个喜报",
   "linux.do-最新:3a36d4e4fb70": "claude 5.6上新送的pro重置卡 现在升级到max 还可以用不？",
   "linux.do-最新:3a4b6c87dc49": "今天北京时间凌晨5点，Codex将重置额度",
   "linux.do-最新:3aba8219e015": "GPT pro 赠送的积分",
@@ -6705,6 +6710,7 @@
   "linux.do-福利羊毛板块:71e0a639f712": "支付宝领取邮储信用卡6（3元✖️2）元碰一碰红包",
   "linux.do-福利羊毛板块:71fa845a6fce": "EPIC喜+1 | 假日特卖第13款免费领取《异形：隔离》【仅24小时】【截止至12月30日0点】",
   "linux.do-福利羊毛板块:739c7636fcb6": "晚间福利 0.01倍率 6.2 sol 速蹬",
+  "linux.do-福利羊毛板块:73b97bd719a7": "华为云的羊毛再也薅不到了吗 成长中心已下线",
   "linux.do-福利羊毛板块:73bbaff6771a": "美团会员送您饮品升杯券",
   "linux.do-福利羊毛板块:73bf8ea26e71": "赠送2周grok bot，免费领",
   "linux.do-福利羊毛板块:73d21fb8d63c": "【已无】送个腾讯视频体验 vip",
@@ -7053,6 +7059,7 @@
   "linux.do-福利羊毛板块:e2fb00fbfe12": "中国广电每月送50G流量，送一年",
   "linux.do-福利羊毛板块:e38d3ffed6c2": "【富可敌国】Sidrune AI中转站｜评论送$3，注册再送$3，盖楼抽$10美元现金或$100余额丨Router升级：全站分组价格不变 & 稳定性再上一层楼（爬楼中未完成）",
   "linux.do-福利羊毛板块:e3c3f35b3c72": "建行特邀活动（自测）30立减金",
+  "linux.do-福利羊毛板块:e50aa958be78": "【抽奖】送一份 WorkBuddy 积分兑换码，新年快乐！",
   "linux.do-福利羊毛板块:e57deb6e3492": "gemini pro 特殊IOS渠道100%开出免费pro一个月",
   "linux.do-福利羊毛板块:e69f975135b7": "Muse 15个需要过人机验证的，送15个",
   "linux.do-福利羊毛板块:e6b74eb9302f": "【公益福利加码】6.1 Sol 模型上线！技术交流群正式开放，进群再送1000见面礼！",
@@ -7132,6 +7139,7 @@
   "小众软件论坛:0080ca9844b6": "赛博领鸡蛋：智谱 ZCode 1024 程序员节免费送 5 亿 Tokens｜现在领，周末用。",
   "小众软件论坛:0098bf0b84d6": "小绿豆 • Little Mungbean • 一个免费、开源、简单、轻量的 AI 网关管理器",
   "小众软件论坛:02c2450c731c": "【开发者自荐】牌友迹：微信小程序打牌记分、管筹码，送 3 个月会员",
+  "小众软件论坛:02c29e1672f2": "Epic 限时免费游戏 2027-1-1",
   "小众软件论坛:044b5c5099e6": "又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器",
   "小众软件论坛:05cee51e21f6": "【开发者自荐】雾光 Mist：免费离线 Metal 胶片相机，直拍原生 LIVE 实况与拍立得相框（iOS）",
   "小众软件论坛:05db84a1f1b3": "【开发者自荐】毛剪剪·MaoCut：Mac上的免费剪辑软件，用它已经剪了40期环中国游记",
