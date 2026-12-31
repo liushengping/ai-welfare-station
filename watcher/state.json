@@ -261,6 +261,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "12月份credit",
+    "deadline": "2026-12-31 23:59",
+    "start": null,
+    "urgent": true,
+    "value": 60,
+    "vendor": "OpenAI"
+   },
+   "d": "12-31 22:32",
+   "link": "https://linux.do/t/topic/3462143",
+   "t": "2026-12-31 14:48:55",
+   "title": "gpt business记得领12月份的credit活动"
+  },
+  {
+   "ai": {
     "amount": "1.5倍高速模式",
     "deadline": "2027-01-01 23:59:59",
     "start": null,
@@ -1084,20 +1098,6 @@
    "link": "https://linux.do/t/topic/3456229",
    "t": "2026-12-30 12:29:38",
    "title": "免费deepseek-v4.1-flash-1017和glm-5.3-flash，免绑卡直接api加key使用"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 18:43",
-   "link": "https://linux.do/t/topic/3456163",
-   "t": "2026-12-30 12:29:38",
-   "title": "【无需绑卡】免费1000刀，可用deepseek1017"
   }
  ],
  "links": {
@@ -2893,6 +2893,7 @@
   "https://linux.do/t/topic/3462072": "1",
   "https://linux.do/t/topic/3462088": "1",
   "https://linux.do/t/topic/3462140": "1",
+  "https://linux.do/t/topic/3462143": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -6848,6 +6849,7 @@
   "linux.do-福利羊毛板块:b8c9bb9af08e": "GPT2.6生图free(1W+张) 压测继续",
   "linux.do-福利羊毛板块:b8eb5f74676a": "英伟达免费 API，邮箱注册就能领",
   "linux.do-福利羊毛板块:b97260dff4b0": "千问办公的羊毛，送会员还能抽咖啡",
+  "linux.do-福利羊毛板块:b9794eadc60d": "gpt business记得领12月份的credit活动",
   "linux.do-福利羊毛板块:b998ffb121fc": "昨夜用了大佬的喵萌邮箱，有感而发，于是连夜搓了一个邮局，用自建邮箱搓了几个muse,抽五个送了，可以长久持有，非日抛号，咋没人评论呢",
   "linux.do-福利羊毛板块:ba46a4d5389b": "给佬友谋福利",
   "linux.do-福利羊毛板块:bad7a92192b3": "跟风送几个muse号",
