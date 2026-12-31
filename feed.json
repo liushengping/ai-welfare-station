@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费生图",
+    "deadline": null,
+    "start": "2027-01-01 00:00",
+    "urgent": false,
+    "value": 50,
+    "vendor": "adminpix"
+   },
+   "d": "01-01 00:23",
+   "link": "https://linux.do/t/topic/3462663",
+   "t": "2026-12-31 16:31:35",
+   "title": "新的一年,给大家送一个公益生图网站,adminpix.com"
+  },
+  {
+   "ai": {
     "amount": "DeepSeek-V4.1-Flash",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3456379",
    "t": "2026-12-30 12:29:38",
    "title": "ChatGPT Adobe 送250 额度（价值 $10）🎁"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 19:25",
-   "link": "https://linux.do/t/topic/3456314",
-   "t": "2026-12-30 12:29:38",
-   "title": "逊梦云免费vps放货了，速领"
   }
  ]
 }

@@ -287,10 +287,40 @@
    "id": "IT之家:43d0fba4ac80",
    "link": "https://www.ithome.com/1/050/668.htm",
    "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%"
+  },
+  {
+   "_age": 0.005463923101851852,
+   "ai": {
+    "amount": "免费生图",
+    "deadline": null,
+    "start": "2027-01-01 00:00",
+    "urgent": false,
+    "value": 50,
+    "vendor": "adminpix"
+   },
+   "date": "Thu, 31 Dec 2026 16:23:03 +0000",
+   "date_str": "01-01 00:23",
+   "id": "linux.do-福利羊毛板块:65e8799aefc3",
+   "link": "https://linux.do/t/topic/3462663",
+   "title": "新的一年,给大家送一个公益生图网站,adminpix.com"
   }
  ],
  "digest_date": "2026-12-31",
  "feed": [
+  {
+   "ai": {
+    "amount": "免费生图",
+    "deadline": null,
+    "start": "2027-01-01 00:00",
+    "urgent": false,
+    "value": 50,
+    "vendor": "adminpix"
+   },
+   "d": "01-01 00:23",
+   "link": "https://linux.do/t/topic/3462663",
+   "t": "2026-12-31 16:31:35",
+   "title": "新的一年,给大家送一个公益生图网站,adminpix.com"
+  },
   {
    "ai": {
     "amount": "DeepSeek-V4.1-Flash",
@@ -1116,20 +1146,6 @@
    "link": "https://linux.do/t/topic/3456379",
    "t": "2026-12-30 12:29:38",
    "title": "ChatGPT Adobe 送250 额度（价值 $10）🎁"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 19:25",
-   "link": "https://linux.do/t/topic/3456314",
-   "t": "2026-12-30 12:29:38",
-   "title": "逊梦云免费vps放货了，速领"
   }
  ],
  "links": {
@@ -2935,6 +2951,7 @@
   "https://linux.do/t/topic/3462411": "1",
   "https://linux.do/t/topic/3462456": "1",
   "https://linux.do/t/topic/3462601": "1",
+  "https://linux.do/t/topic/3462663": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -6635,6 +6652,7 @@
   "linux.do-福利羊毛板块:6472fc70a964": "【富可敌国】【NewCodex】又来拉新了~注册+评论回复ID赠送3刀，加群再增3刀~新增GPT-6.2系列模型，欢迎体验~~",
   "linux.do-福利羊毛板块:647cf8bf9bee": "移动app灵犀送6元话费",
   "linux.do-福利羊毛板块:64cd843057bf": "GPT Business白嫖一月后领取积分",
+  "linux.do-福利羊毛板块:65e8799aefc3": "新的一年,给大家送一个公益生图网站,adminpix.com",
   "linux.do-福利羊毛板块:662061bf9fad": "River AI 推出的开源多智能体编程工具 River Pilot 可以免费使用Kimi 3.1 Pro",
   "linux.do-福利羊毛板块:666038955dc7": "免费节点分享,不会发ldc免费送了（名额有限，送满50为止）",
   "linux.do-福利羊毛板块:667f0cfbd86e": "薅羊毛，旺仔牛奶30周年活动送100w份牛奶",
