@@ -383,10 +383,40 @@
    "id": "linux.do-最新:9f038353c2f4",
    "link": "https://linux.do/t/topic/3457817",
    "title": "codex auto review真的不扣额度吗"
+  },
+  {
+   "_age": 0.0015399050115740742,
+   "ai": {
+    "amount": "AI Pro 前两月9.9活动",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 95,
+    "vendor": "Google"
+   },
+   "date": "Thu, 31 Dec 2026 00:34:16 +0000",
+   "date_str": "12-31 08:34",
+   "id": "linux.do-最新:0c03f5790437",
+   "link": "https://linux.do/t/topic/3457964",
+   "title": "黑五被清退的，Google AI Pro 前两月9.9活动又来了"
   }
  ],
  "digest_date": "2026-12-30",
  "feed": [
+  {
+   "ai": {
+    "amount": "AI Pro 前两月9.9活动",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 95,
+    "vendor": "Google"
+   },
+   "d": "12-31 08:34",
+   "link": "https://linux.do/t/topic/3457964",
+   "t": "2026-12-31 00:37:01",
+   "title": "黑五被清退的，Google AI Pro 前两月9.9活动又来了"
+  },
   {
    "ai": {
     "amount": "token",
@@ -1212,20 +1242,6 @@
    "link": "https://linux.do/t/topic/3452654",
    "t": "2026-12-30 01:16:55",
    "title": "kiro送的10000积分抓紧蹬了！"
-  },
-  {
-   "ai": {
-    "amount": "100M 三网CN2 CIA",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "速维云"
-   },
-   "d": "12-30 08:31",
-   "link": "https://linux.do/t/topic/3452499",
-   "t": "2026-12-30 00:32:21",
-   "title": "速维云 100M 三网CN2 CIA 免费"
   }
  ],
  "links": {
@@ -2976,6 +2992,7 @@
   "https://linux.do/t/topic/3457658": "1",
   "https://linux.do/t/topic/3457660": "1",
   "https://linux.do/t/topic/3457817": "1",
+  "https://linux.do/t/topic/3457964": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -4286,6 +4303,7 @@
   "https://www.ithome.com/1/049/476.htm": "1",
   "https://www.ithome.com/1/049/951.htm": "1",
   "https://www.ithome.com/1/050/062.htm": "1",
+  "https://www.ithome.com/1/050/071.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -5295,6 +5313,7 @@
   "IT之家:fcd1bbc3851e": "代码显示苹果正为 iOS 27.4 的 App Store 引入实时活动功能，可在锁屏 / 灵动岛显示应用下载安装进度",
   "IT之家:fd207ca08fa1": "微信鸿蒙版 App 获 8.0.24.45 尝鲜升级，支持将地址发送至车机导航等",
   "IT之家:fde69bd0a3db": "2026 年国庆假期七天铁路发送旅客超 1.52 亿人次，多项指标创历史新高",
+  "IT之家:fe85a8d7a4fd": "IT早报 1231：2027 首批国补资金下达；曝微信 iOS 灰测云备份聊天记录功能；谷歌承认两款最强 Gemini 4 模型被盗；格力推出家用冰箱十年免费包修服务...",
   "IT之家:fe9327b4e966": "苦 Adobe 高价订阅久矣？四人团队借 AI 开发免费开源“平替”ArtCraft 套件",
   "IT之家:feb80588b986": "2027 款长安启源 A06 家轿上市：CLTC 800km 纯电续航、800V 碳化硅高压平台，限时 11.69 万元起",
   "IT之家:fee862564dd6": "《潜水员戴夫》“哥斯拉”联动免费 DLC 将于 12 月 31 日下架，主机玩家需手动领取",
@@ -5398,6 +5417,7 @@
   "linux.do-最新:0a89f40fe88f": "使用bybit支付成功白嫖了一个月的chatgpt team",
   "linux.do-最新:0abbbbe8b7a8": "刚注册的google账号就被送中了，给大家整个活，告诉google我是中国人，会让我改地址吗",
   "linux.do-最新:0bcf28501324": "免费Pro也能用Helium，它的定位是高于还是低于Hydrogen？",
+  "linux.do-最新:0c03f5790437": "黑五被清退的，Google AI Pro 前两月9.9活动又来了",
   "linux.do-最新:0c7c11559f37": "Agy 重置完，感觉额度掉得比以前快了很多",
   "linux.do-最新:0d737c728d9a": "有什么好用的免费的本地部署的配音模型吗",
   "linux.do-最新:0d970fdddfba": "怎么让Muse自己上NRnetwork拿免费的家宽ip？",
