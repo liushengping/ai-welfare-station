@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "Credit额度",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "Codex"
+   },
+   "d": "12-31 08:44",
+   "link": "https://linux.do/t/topic/3457989",
+   "t": "2026-12-31 00:51:41",
+   "title": "大家别忘了尽快把 Codex 的 Credit 用完 马上要过期了"
+  },
+  {
+   "ai": {
     "amount": "AI Pro 前两月9.9活动",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3453192",
    "t": "2026-12-30 02:16:23",
    "title": "天翼星辰额度用不完，抽5个佬友送子key"
-  },
-  {
-   "ai": {
-    "amount": "10000积分",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "kiro"
-   },
-   "d": "12-30 09:09",
-   "link": "https://linux.do/t/topic/3452654",
-   "t": "2026-12-30 01:16:55",
-   "title": "kiro送的10000积分抓紧蹬了！"
   }
  ]
 }

@@ -405,6 +405,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "Credit额度",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "Codex"
+   },
+   "d": "12-31 08:44",
+   "link": "https://linux.do/t/topic/3457989",
+   "t": "2026-12-31 00:51:41",
+   "title": "大家别忘了尽快把 Codex 的 Credit 用完 马上要过期了"
+  },
+  {
+   "ai": {
     "amount": "AI Pro 前两月9.9活动",
     "deadline": null,
     "start": null,
@@ -1228,20 +1242,6 @@
    "link": "https://linux.do/t/topic/3453192",
    "t": "2026-12-30 02:16:23",
    "title": "天翼星辰额度用不完，抽5个佬友送子key"
-  },
-  {
-   "ai": {
-    "amount": "10000积分",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "kiro"
-   },
-   "d": "12-30 09:09",
-   "link": "https://linux.do/t/topic/3452654",
-   "t": "2026-12-30 01:16:55",
-   "title": "kiro送的10000积分抓紧蹬了！"
   }
  ],
  "links": {
@@ -2993,6 +2993,7 @@
   "https://linux.do/t/topic/3457660": "1",
   "https://linux.do/t/topic/3457817": "1",
   "https://linux.do/t/topic/3457964": "1",
+  "https://linux.do/t/topic/3457989": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -4304,6 +4305,7 @@
   "https://www.ithome.com/1/049/951.htm": "1",
   "https://www.ithome.com/1/050/062.htm": "1",
   "https://www.ithome.com/1/050/071.htm": "1",
+  "https://www.ithome.com/1/050/084.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -4534,6 +4536,7 @@
   "IT之家:333cf6dfa562": "报告称红果免费短剧用户量超越豆包，成为抖音集团第二大应用",
   "IT之家:3398415bc02f": "北汽星钽 5X 上市：方盒子 + 华为乾崑 ADS 5 Pro，限时焕新价 12.69 万元起",
   "IT之家:33fcf8c065aa": "谷歌宣布安卓地震预警累计推送超 10 亿次，覆盖范围扩展至全球 200 多个国家和地区",
+  "IT之家:343353fea76c": "华为 Mate 90 手机全系限时降价，至高可享 1000 元优惠",
   "IT之家:349c4e99baf6": "奇瑞风云 A9 夜影版车型发售，限时置换价 131899 元",
   "IT之家:351e88f0edb6": "上汽奥迪 E7X 首次 OTA 推送：新增屏幕护眼模式、零重力座椅倾角调节功能等",
   "IT之家:3522c71758a1": "长城猛龙家族上市：燃油、混动双动力选择，限时换新价 13.69 万元起",
@@ -5456,6 +5459,7 @@
   "linux.do-最新:148b44cd1a83": "ollma 59刀额度 15刀",
   "linux.do-最新:14f043e4c737": "我部署了magpie 有哪些稳定薅羊毛的渠道吗",
   "linux.do-最新:150a6feb6319": "才发现GPT1.5倍数限时免费了，速登",
+  "linux.do-最新:153cea69052a": "大家别忘了尽快把 Codex 的 Credit 用完 马上要过期了",
   "linux.do-最新:155870625fcc": "佬 ，白嫖 Google Ultra 1个月 需要用什么卡呢？",
   "linux.do-最新:159e287ae640": "佬们有没有感觉gemini反重力额度变多了",
   "linux.do-最新:15bafa9132bc": "创新的软件许可：禁止Claude使用免费获取代码",
