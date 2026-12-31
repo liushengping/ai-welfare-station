@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "一个月免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Google"
+   },
+   "d": "12-31 22:15",
+   "link": "https://linux.do/t/topic/3462072",
+   "t": "2026-12-31 14:18:53",
+   "title": "美区账号ios账号 一个月免费的Google AI Pro 免费试用"
+  },
+  {
+   "ai": {
     "amount": "15美元",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3456010",
    "t": "2026-12-30 12:29:38",
    "title": "【富可敌国】鱼鱼 API 模型市场｜上万渠道自动比价，不用自己挑｜新注册领 2000 万 token，回帖再领 3000 万"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 20:22",
-   "link": "https://linux.do/t/topic/3456515",
-   "t": "2026-12-30 12:29:38",
-   "title": "美区学生免费一年Pro转台区刷不出160台币的小Pro"
   }
  ]
 }

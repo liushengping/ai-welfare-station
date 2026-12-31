@@ -239,10 +239,40 @@
    "id": "linux.do-福利羊毛板块:86130c10cb73",
    "link": "https://linux.do/t/topic/3461790",
    "title": "【跨年福利】100个Magius公益生图站的注册码！"
+  },
+  {
+   "_age": 0.00227643287037037,
+   "ai": {
+    "amount": "一个月免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Google"
+   },
+   "date": "Thu, 31 Dec 2026 14:15:01 +0000",
+   "date_str": "12-31 22:15",
+   "id": "linux.do-福利羊毛板块:4cbdf8496446",
+   "link": "https://linux.do/t/topic/3462072",
+   "title": "美区账号ios账号 一个月免费的Google AI Pro 免费试用"
   }
  ],
  "digest_date": "2026-12-31",
  "feed": [
+  {
+   "ai": {
+    "amount": "一个月免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "Google"
+   },
+   "d": "12-31 22:15",
+   "link": "https://linux.do/t/topic/3462072",
+   "t": "2026-12-31 14:18:53",
+   "title": "美区账号ios账号 一个月免费的Google AI Pro 免费试用"
+  },
   {
    "ai": {
     "amount": "15美元",
@@ -1068,20 +1098,6 @@
    "link": "https://linux.do/t/topic/3456010",
    "t": "2026-12-30 12:29:38",
    "title": "【富可敌国】鱼鱼 API 模型市场｜上万渠道自动比价，不用自己挑｜新注册领 2000 万 token，回帖再领 3000 万"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 20:22",
-   "link": "https://linux.do/t/topic/3456515",
-   "t": "2026-12-30 12:29:38",
-   "title": "美区学生免费一年Pro转台区刷不出160台币的小Pro"
   }
  ],
  "links": {
@@ -2874,6 +2890,7 @@
   "https://linux.do/t/topic/3461869": "1",
   "https://linux.do/t/topic/3461904": "1",
   "https://linux.do/t/topic/3461910": "1",
+  "https://linux.do/t/topic/3462072": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -4197,6 +4214,7 @@
   "https://www.ithome.com/1/050/521.htm": "1",
   "https://www.ithome.com/1/050/588.htm": "1",
   "https://www.ithome.com/1/050/636.htm": "1",
+  "https://www.ithome.com/1/050/654.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -4712,6 +4730,7 @@
   "IT之家:7a7403587586": "科乐美《恶魔城》系列 IP 迎 40 周年，FC 初代游戏移动平台移植版限时免费喜加一",
   "IT之家:7a894fcc80b5": "AI 额度已重置：OpenAI 欢庆 GPT-6.3 Astra 发布，ChatGPT Plus 等享 3x 额度",
   "IT之家:7b3d3ea52594": "Steam 喜加一：原价 33 元休闲游戏《Fireside Feelings》免费领",
+  "IT之家:7b708494d644": "历经 57 天维权、美光售后方案两度升级，用户送保 2TB SATA 固态硬盘最终换回 4TB PCIe 5.0 旗舰盘",
   "IT之家:7baa9083235f": "英伟达展示 DSX MaxLPS 技术，AI 工厂每兆瓦 token 吞吐量最高提升 40%",
   "IT之家:7bbe248011ea": "限时返场：WPS 京东 PLUS 联合会员 191 元随缘发车，单个会员 1 年仅需 47 元",
   "IT之家:7c19b559a28f": "红旗天工 07 中大型纯电轿车开启预售：最高纯电续航 730km，限时 16.99 万元起",
@@ -6488,6 +6507,7 @@
   "linux.do-福利羊毛板块:4b6d91cd54d5": "ChatGPT 圣诞福利，送一个月 Team 订阅(实测bybit卡秒过)",
   "linux.do-福利羊毛板块:4c1343d94dd0": "GPT-6.3 Astra 免费申请6个月试试？",
   "linux.do-福利羊毛板块:4c98ac140d1c": "免费48team优惠码 8折优惠码 不限地区",
+  "linux.do-福利羊毛板块:4cbdf8496446": "美区账号ios账号 一个月免费的Google AI Pro 免费试用",
   "linux.do-福利羊毛板块:4d09035a8909": "BLG夺冠 bilibili赠送大会员7天",
   "linux.do-福利羊毛板块:4d3831e0abb1": "免费的glm-5.3",
   "linux.do-福利羊毛板块:4d605a829f8f": "送一个OpenAI 和印度编程教育平台 GeeksforGeeks的PLUS链接",
