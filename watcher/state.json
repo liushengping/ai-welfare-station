@@ -245,6 +245,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "15美元",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "Muse AI"
+   },
+   "d": "12-31 21:35",
+   "link": "https://linux.do/t/topic/3461910",
+   "t": "2026-12-31 13:49:45",
+   "title": "免费领取美国手机号！注册送15美元，最长白嫖7个月，还能直接在Muse AI里收短信！"
+  },
+  {
+   "ai": {
     "amount": null,
     "deadline": null,
     "start": null,
@@ -1068,20 +1082,6 @@
    "link": "https://linux.do/t/topic/3456515",
    "t": "2026-12-30 12:29:38",
    "title": "美区学生免费一年Pro转台区刷不出160台币的小Pro"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 20:16",
-   "link": "https://linux.do/t/topic/3456498",
-   "t": "2026-12-30 12:29:38",
-   "title": "我们发现您的 Google 账号存在可疑活动，需要上传身份证明"
   }
  ],
  "links": {
@@ -2873,6 +2873,7 @@
   "https://linux.do/t/topic/3461844": "1",
   "https://linux.do/t/topic/3461869": "1",
   "https://linux.do/t/topic/3461904": "1",
+  "https://linux.do/t/topic/3461910": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -6314,6 +6315,7 @@
   "linux.do-福利羊毛板块:0fdd16dcce7d": "Oracle免费服务器",
   "linux.do-福利羊毛板块:0fed6609daa4": "众安银行lv2拼团，免费领实体卡、股票返现",
   "linux.do-福利羊毛板块:108cb8245561": "快毕业了薅一下大学生福利",
+  "linux.do-福利羊毛板块:10bd3ca1128e": "免费领取美国手机号！注册送15美元，最长白嫖7个月，还能直接在Muse AI里收短信！",
   "linux.do-福利羊毛板块:10f1d22785c4": "支付宝ai福利社可以领体验卡",
   "linux.do-福利羊毛板块:10f8f83cbed5": "【RelayRouter】留 ID 送最高价值人民币 50 元额度｜gemini-helium 已上架，最高比官方优惠 85%｜送 CDK 持续补量",
   "linux.do-福利羊毛板块:11a4aa80f3cb": "抓包了下gemini team标准版和高级版的额度和共享信息",
