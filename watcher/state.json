@@ -191,10 +191,40 @@
    "id": "小众软件论坛:825b4a56112d",
    "link": "https://meta.appinn.net/t/topic/100730",
    "title": "最近很火的3D日历，我搞了个免费DIY的，可以上传图片，正在支持多种版式~"
+  },
+  {
+   "_age": 0.00979024304398148,
+   "ai": {
+    "amount": "2000万Token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "富可敌国"
+   },
+   "date": "Thu, 31 Dec 2026 07:49:19 +0000",
+   "date_str": "12-31 15:49",
+   "id": "linux.do-福利羊毛板块:8930c36fd2ad",
+   "link": "https://linux.do/t/topic/3460328",
+   "title": "【富可敌国】【9key多商户入驻的Token交易市场】每天送【2000万Token!!!】共释放【10000亿免费Token！！】另征集佬友们：哪些是你们更喜爱的模型？征集后增加大家更为喜爱模型的Token免费送！！！"
   }
  ],
  "digest_date": "2026-12-31",
  "feed": [
+  {
+   "ai": {
+    "amount": "2000万Token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "富可敌国"
+   },
+   "d": "12-31 15:49",
+   "link": "https://linux.do/t/topic/3460328",
+   "t": "2026-12-31 08:03:39",
+   "title": "【富可敌国】【9key多商户入驻的Token交易市场】每天送【2000万Token!!!】共释放【10000亿免费Token！！】另征集佬友们：哪些是你们更喜爱的模型？征集后增加大家更为喜爱模型的Token免费送！！！"
+  },
   {
    "ai": {
     "amount": "DeepSeek-V4.1-Flash、GLM-5.3-Flash",
@@ -1020,20 +1050,6 @@
    "link": "https://linux.do/t/topic/3454860",
    "t": "2026-12-30 07:23:09",
    "title": "送一个 500pro 的额度给大家用下"
-  },
-  {
-   "ai": {
-    "amount": "10刀API额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "TPSRouter"
-   },
-   "d": "12-30 14:45",
-   "link": "https://linux.do/t/topic/3454793",
-   "t": "2026-12-30 06:54:01",
-   "title": "【富可敌国】【抽奖中！】【TPSRouter】欢庆元旦，再抽 10 位佬友，每人 10 刀 API 额度！"
   }
  ],
  "links": {
@@ -2801,6 +2817,8 @@
   "https://linux.do/t/topic/3460183": "1",
   "https://linux.do/t/topic/3460199": "1",
   "https://linux.do/t/topic/3460305": "1",
+  "https://linux.do/t/topic/3460328": "1",
+  "https://linux.do/t/topic/3460412": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5429,6 +5447,7 @@
   "linux.do-最新:3ed0238c0010": "token滞销，帮帮老农",
   "linux.do-最新:3ef877d4c0ba": "GPT plus 5小时额度用完不能发消息怎么搞？",
   "linux.do-最新:3f2bff9646d1": "【求助】老马送的 grok bot 网速很快，能用来给我当节点刷刷网页视频吗",
+  "linux.do-最新:3f3561a5b086": "kettu可以接workbuddy吗，元旦能白嫖ds4.1f啊",
   "linux.do-最新:3fdaf394fb28": "等这个周限用完，就到下个月了，GPT TEAM就没有双倍用量的，那可怎么办哦，要陷入TOKENS危机了。",
   "linux.do-最新:400433dadd6b": "AWS的VPS，免费得到，自建节点，今天发现IP是被墙？ 新人",
   "linux.do-最新:402575c05cfc": "Claude 新号直接升订阅，和免费用几天再升区别大吗？",
@@ -6577,6 +6596,7 @@
   "linux.do-福利羊毛板块:88471d57ed72": "numes.ai多个模型限时免费（很慢很慢经常503）",
   "linux.do-福利羊毛板块:886eff8868d7": "【富可敌国】SAIL API｜L 站注册送 3 元，回帖再送 3 元，合计 6 元站内额度｜元旦充值送 5%｜GPT-6.3 Astra 三档实测免登录可查",
   "linux.do-福利羊毛板块:888d5ba5916a": "【富可敌国】【OpenLux】11/15｜Gemini 4 Hydrogen 上新，留 ID 送 3.5 元",
+  "linux.do-福利羊毛板块:8930c36fd2ad": "【富可敌国】【9key多商户入驻的Token交易市场】每天送【2000万Token!!!】共释放【10000亿免费Token！！】另征集佬友们：哪些是你们更喜爱的模型？征集后增加大家更为喜爱模型的Token免费送！！！",
   "linux.do-福利羊毛板块:894be45ef13e": "有点小激动，白嫖Plus试用竟然付款成功了，哈哈哈！",
   "linux.do-福利羊毛板块:897534453bf9": "[富可敌国] fun123.ai：Claude Opus 5.5 最低 1.4 折、Codex 最低 0.7 折，注册送 $1、进群再送 $1、首充满 ¥30 再送 $1",
   "linux.do-福利羊毛板块:89b57dd7fc94": "【LV中转】双十一到了，GPT（不降智）0.08，10 元免费额度继续领！",

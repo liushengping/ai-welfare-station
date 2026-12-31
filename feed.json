@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "2000万Token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "富可敌国"
+   },
+   "d": "12-31 15:49",
+   "link": "https://linux.do/t/topic/3460328",
+   "t": "2026-12-31 08:03:39",
+   "title": "【富可敌国】【9key多商户入驻的Token交易市场】每天送【2000万Token!!!】共释放【10000亿免费Token！！】另征集佬友们：哪些是你们更喜爱的模型？征集后增加大家更为喜爱模型的Token免费送！！！"
+  },
+  {
+   "ai": {
     "amount": "DeepSeek-V4.1-Flash、GLM-5.3-Flash",
     "deadline": null,
     "start": "2026-12-31 00:00",
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3454860",
    "t": "2026-12-30 07:23:09",
    "title": "送一个 500pro 的额度给大家用下"
-  },
-  {
-   "ai": {
-    "amount": "10刀API额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "TPSRouter"
-   },
-   "d": "12-30 14:45",
-   "link": "https://linux.do/t/topic/3454793",
-   "t": "2026-12-30 06:54:01",
-   "title": "【富可敌国】【抽奖中！】【TPSRouter】欢庆元旦，再抽 10 位佬友，每人 10 刀 API 额度！"
   }
  ]
 }
