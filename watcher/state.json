@@ -213,6 +213,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "334元特等奖, GPT模型省37%",
+    "deadline": "2026-12-31 23:59",
+    "start": "2026-12-31 00:00",
+    "urgent": true,
+    "value": 100,
+    "vendor": "RelayRouter"
+   },
+   "d": "12-31 17:05",
+   "link": "https://linux.do/t/topic/3460850",
+   "t": "2026-12-31 09:15:17",
+   "title": "【RelayRouter】元旦抽奖｜留 ID 抽最高价值 334元 特等奖，共 26 个奖｜GPT 模型限时 7 天最高省 37%｜1 月 1 日额度刷新"
+  },
+  {
+   "ai": {
     "amount": "跨年礼物",
     "deadline": null,
     "start": null,
@@ -1036,20 +1050,6 @@
    "link": "https://linux.do/t/topic/3455078",
    "t": "2026-12-30 07:37:31",
    "title": "蹬不完GPT pro周额度和Claude额度Belike"
-  },
-  {
-   "ai": {
-    "amount": "2个月 Google One ➕ YouTube Premium",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "德国沃达丰"
-   },
-   "d": "12-30 15:13",
-   "link": "https://linux.do/t/topic/3454992",
-   "t": "2026-12-30 07:23:09",
-   "title": "德国沃达丰 白嫖2个月 Google One ➕ YouTube Premium"
   }
  ],
  "links": {
@@ -2828,6 +2828,8 @@
   "https://linux.do/t/topic/3460692": "1",
   "https://linux.do/t/topic/3460743": "1",
   "https://linux.do/t/topic/3460753": "1",
+  "https://linux.do/t/topic/3460821": "1",
+  "https://linux.do/t/topic/3460850": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5912,6 +5914,7 @@
   "linux.do-最新:b4cc797eb06d": "甲骨文免费 ARM 4C24G 抢机记录",
   "linux.do-最新:b53e325d56e8": "谷歌team彻底结束了？有额度但显示达到上限",
   "linux.do-最新:b5711baa72a3": "claude setup-token登录也可以看到限额了",
+  "linux.do-最新:b5abe9bd0a2f": "你们公司发福利了吗？",
   "linux.do-最新:b5b29b5141b9": "现在个人用的token订阅, api管理啥的, 是不是magpie最好了",
   "linux.do-最新:b5eec058a648": "如何发送邀请码给朋友 让朋友加入LinuxDo呢 求问",
   "linux.do-最新:b61ad8adab50": "使用Krak卡终于薅到了ChatGPT Business的羊毛以及重新认证了咕咕嘎嘎的学生优惠。",
@@ -6398,6 +6401,7 @@
   "linux.do-福利羊毛板块:43de3435b62b": "gorkbot可以免费使用了？？",
   "linux.do-福利羊毛板块:440f1f0e2dab": "【富可敌国】【LLMlux】11/29｜Gemini 4 Neon、Gemini 3.8 Flash等上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:4440a04cd269": "【富可敌国】再抽 100 台服务器！回帖送 30 刀试用套餐，上回漏选「抽奖」，差点被老板一键蒸馏｜GLM、Kimi、DS、Claude 上新，DS 低至 0.35 倍率，长上下文不加价！",
+  "linux.do-福利羊毛板块:445b889cc38f": "【RelayRouter】元旦抽奖｜留 ID 抽最高价值 334元 特等奖，共 26 个奖｜GPT 模型限时 7 天最高省 37%｜1 月 1 日额度刷新",
   "linux.do-福利羊毛板块:44dbb622fd26": "鱼鱼 API 模型市场｜万家渠道比价｜新注册领 2000 万 token，回帖再领 3000 万",
   "linux.do-福利羊毛板块:451744c6eb22": "google 送了个跨年礼物给我",
   "linux.do-福利羊毛板块:453128496cdf": "WonderFox 圣诞 2026 免费送 5 款软件 1 年授权",

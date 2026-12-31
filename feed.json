@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "334元特等奖, GPT模型省37%",
+    "deadline": "2026-12-31 23:59",
+    "start": "2026-12-31 00:00",
+    "urgent": true,
+    "value": 100,
+    "vendor": "RelayRouter"
+   },
+   "d": "12-31 17:05",
+   "link": "https://linux.do/t/topic/3460850",
+   "t": "2026-12-31 09:15:17",
+   "title": "【RelayRouter】元旦抽奖｜留 ID 抽最高价值 334元 特等奖，共 26 个奖｜GPT 模型限时 7 天最高省 37%｜1 月 1 日额度刷新"
+  },
+  {
+   "ai": {
     "amount": "跨年礼物",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3455078",
    "t": "2026-12-30 07:37:31",
    "title": "蹬不完GPT pro周额度和Claude额度Belike"
-  },
-  {
-   "ai": {
-    "amount": "2个月 Google One ➕ YouTube Premium",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "德国沃达丰"
-   },
-   "d": "12-30 15:13",
-   "link": "https://linux.do/t/topic/3454992",
-   "t": "2026-12-30 07:23:09",
-   "title": "德国沃达丰 白嫖2个月 Google One ➕ YouTube Premium"
   }
  ]
 }
