@@ -1,7 +1,382 @@
 {
- "digest": [],
+ "digest": [
+  {
+   "_age": 0.17166223261574073,
+   "ai": {
+    "amount": "DeepSeek-V4.1-Flash、GLM-5.3-Flash",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "腾讯 WorkBuddy"
+   },
+   "date": "Thu, 31 Dec 2026 03:40:39 GMT",
+   "date_str": "12-31 11:40",
+   "id": "IT之家:482a32d79d31",
+   "link": "https://www.ithome.com/1/050/193.htm",
+   "title": "腾讯 WorkBuddy 推出 DeepSeek-V4.1-Flash、GLM-5.3-Flash 大模型限免活动"
+  },
+  {
+   "_age": 0.01540510267361111,
+   "ai": {
+    "amount": "$1000",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "新平台Adaption"
+   },
+   "date": "Thu, 31 Dec 2026 07:25:40 +0000",
+   "date_str": "12-31 15:25",
+   "id": "linux.do-福利羊毛板块:cabf2c222bc1",
+   "link": "https://linux.do/t/topic/3460199",
+   "title": "新平台Adaption 薅 $1000 额度，可用GLM-5.2、DeepSeek V4.1 Flash、Qwen 397B"
+  },
+  {
+   "_age": 0.02484954724537037,
+   "ai": {
+    "amount": "dsv4.1f",
+    "deadline": "2027-01-15 00:00",
+    "start": "2026-12-30 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "workbuddy"
+   },
+   "date": "Thu, 31 Dec 2026 07:12:04 +0000",
+   "date_str": "12-31 15:12",
+   "id": "linux.do-福利羊毛板块:80d96f5b37b6",
+   "link": "https://linux.do/t/topic/3460108",
+   "title": "workbuddy 国内版本的 dsv4.1f 也免费半个月了"
+  },
+  {
+   "_age": 0.034155102916666666,
+   "ai": {
+    "amount": "Claude官价1.9折 GPT0.9折",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "X6AI"
+   },
+   "date": "Thu, 31 Dec 2026 06:58:40 +0000",
+   "date_str": "12-31 14:58",
+   "id": "linux.do-福利羊毛板块:b272c6973bc6",
+   "link": "https://linux.do/t/topic/3460005",
+   "title": "【富可敌国】【X6AI｜陪您跨年迎接2027】跨年福利抽奖最高100美刀｜100+大模型 Claude官价1.9折 GPT0.9折"
+  },
+  {
+   "_age": 0.043240751284722226,
+   "ai": {
+    "amount": "1000刀6.3-astra(第二话)",
+    "deadline": null,
+    "start": "2027-01-01 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "元"
+   },
+   "date": "Thu, 31 Dec 2026 06:45:35 +0000",
+   "date_str": "12-31 14:45",
+   "id": "linux.do-福利羊毛板块:38a05c61258a",
+   "link": "https://linux.do/t/topic/3459926",
+   "title": "元旦快乐，年末助力jy们加速摸鱼送1000刀6.3-astra(第二话)"
+  },
+  {
+   "_age": 0.06724538113425926,
+   "ai": {
+    "amount": "鸡腿或者豆包额度",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "豆包"
+   },
+   "date": "Thu, 31 Dec 2026 06:11:01 +0000",
+   "date_str": "12-31 14:11",
+   "id": "linux.do-福利羊毛板块:b58f49b32f19",
+   "link": "https://linux.do/t/topic/3459700",
+   "title": "豆包免费领鸡腿或者豆包额度"
+  },
+  {
+   "_age": 0.15935186293981482,
+   "ai": {
+    "amount": "新年免费flash",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "workbuddy"
+   },
+   "date": "Thu, 31 Dec 2026 03:58:23 +0000",
+   "date_str": "12-31 11:58",
+   "id": "linux.do-福利羊毛板块:a14b03aceb5c",
+   "link": "https://linux.do/t/topic/3459079",
+   "title": "workbuddy新年免费flash"
+  },
+  {
+   "_age": 0.19782408590277778,
+   "ai": {
+    "amount": "Token",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "AMD"
+   },
+   "date": "Thu, 31 Dec 2026 03:02:59 +0000",
+   "date_str": "12-31 11:02",
+   "id": "linux.do-福利羊毛板块:60b852e9f5e0",
+   "link": "https://linux.do/t/topic/3458705",
+   "title": "AMD白嫖Token"
+  },
+  {
+   "_age": 0.2127083454861111,
+   "ai": {
+    "amount": "麦当劳麦麦脆汁鸡",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "豆包"
+   },
+   "date": "Thu, 31 Dec 2026 02:41:33 +0000",
+   "date_str": "12-31 10:41",
+   "id": "linux.do-福利羊毛板块:8ad99e6147d5",
+   "link": "https://linux.do/t/topic/3458543",
+   "title": "pc 版豆包免费领麦当劳麦麦脆汁鸡（无需满减）"
+  },
+  {
+   "_age": 0.2395930374537037,
+   "ai": {
+    "amount": "《蟹蟹寻宝奇遇》免费领取",
+    "deadline": "2027-01-01 23:59",
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 70,
+    "vendor": "Epic Games Store"
+   },
+   "date": "Thu, 31 Dec 2026 02:02:52 +0000",
+   "date_str": "12-31 10:02",
+   "id": "小众软件论坛:ea316829ba29",
+   "link": "https://meta.appinn.net/t/topic/100690",
+   "title": "Epic Games Store 免费领取《蟹蟹寻宝奇遇》2027-1-1截止"
+  },
+  {
+   "_age": 0.24481294496527778,
+   "ai": {
+    "amount": "Anna's Quest免费领取",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 65,
+    "vendor": "GOG"
+   },
+   "date": "Thu, 31 Dec 2026 01:55:21 +0000",
+   "date_str": "12-31 09:55",
+   "id": "小众软件论坛:112cc662cc17",
+   "link": "https://meta.appinn.net/t/topic/100687",
+   "title": "GOG 免费领取 Anna's Quest"
+  },
+  {
+   "_age": 0.07519488846064815,
+   "ai": {
+    "amount": "免费DIY额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "3D日历"
+   },
+   "date": "Thu, 31 Dec 2026 05:59:36 +0000",
+   "date_str": "12-31 13:59",
+   "id": "小众软件论坛:825b4a56112d",
+   "link": "https://meta.appinn.net/t/topic/100730",
+   "title": "最近很火的3D日历，我搞了个免费DIY的，可以上传图片，正在支持多种版式~"
+  }
+ ],
  "digest_date": "2026-12-31",
  "feed": [
+  {
+   "ai": {
+    "amount": "DeepSeek-V4.1-Flash、GLM-5.3-Flash",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "腾讯 WorkBuddy"
+   },
+   "d": "12-31 11:40",
+   "link": "https://www.ithome.com/1/050/193.htm",
+   "t": "2026-12-31 07:49:21",
+   "title": "腾讯 WorkBuddy 推出 DeepSeek-V4.1-Flash、GLM-5.3-Flash 大模型限免活动"
+  },
+  {
+   "ai": {
+    "amount": "$1000",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "新平台Adaption"
+   },
+   "d": "12-31 15:25",
+   "link": "https://linux.do/t/topic/3460199",
+   "t": "2026-12-31 07:49:21",
+   "title": "新平台Adaption 薅 $1000 额度，可用GLM-5.2、DeepSeek V4.1 Flash、Qwen 397B"
+  },
+  {
+   "ai": {
+    "amount": "dsv4.1f",
+    "deadline": "2027-01-15 00:00",
+    "start": "2026-12-30 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "workbuddy"
+   },
+   "d": "12-31 15:12",
+   "link": "https://linux.do/t/topic/3460108",
+   "t": "2026-12-31 07:49:21",
+   "title": "workbuddy 国内版本的 dsv4.1f 也免费半个月了"
+  },
+  {
+   "ai": {
+    "amount": "Claude官价1.9折 GPT0.9折",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "X6AI"
+   },
+   "d": "12-31 14:58",
+   "link": "https://linux.do/t/topic/3460005",
+   "t": "2026-12-31 07:49:21",
+   "title": "【富可敌国】【X6AI｜陪您跨年迎接2027】跨年福利抽奖最高100美刀｜100+大模型 Claude官价1.9折 GPT0.9折"
+  },
+  {
+   "ai": {
+    "amount": "1000刀6.3-astra(第二话)",
+    "deadline": null,
+    "start": "2027-01-01 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "元"
+   },
+   "d": "12-31 14:45",
+   "link": "https://linux.do/t/topic/3459926",
+   "t": "2026-12-31 07:49:21",
+   "title": "元旦快乐，年末助力jy们加速摸鱼送1000刀6.3-astra(第二话)"
+  },
+  {
+   "ai": {
+    "amount": "鸡腿或者豆包额度",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "豆包"
+   },
+   "d": "12-31 14:11",
+   "link": "https://linux.do/t/topic/3459700",
+   "t": "2026-12-31 07:49:21",
+   "title": "豆包免费领鸡腿或者豆包额度"
+  },
+  {
+   "ai": {
+    "amount": "新年免费flash",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "workbuddy"
+   },
+   "d": "12-31 11:58",
+   "link": "https://linux.do/t/topic/3459079",
+   "t": "2026-12-31 07:49:21",
+   "title": "workbuddy新年免费flash"
+  },
+  {
+   "ai": {
+    "amount": "用不完了给有需要的佬友蹬",
+    "deadline": "2026-12-31 23:59",
+    "start": "2026-12-31 12:00",
+    "urgent": true,
+    "value": 100,
+    "vendor": "deepseek"
+   },
+   "d": "12-31 11:08",
+   "link": "https://linux.do/t/topic/3458742",
+   "t": "2026-12-31 07:49:21",
+   "title": "[12月31]午间福利deepseek用不完了给有需要的佬友蹬"
+  },
+  {
+   "ai": {
+    "amount": "Token",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "AMD"
+   },
+   "d": "12-31 11:02",
+   "link": "https://linux.do/t/topic/3458705",
+   "t": "2026-12-31 07:49:21",
+   "title": "AMD白嫖Token"
+  },
+  {
+   "ai": {
+    "amount": "麦当劳麦麦脆汁鸡",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "豆包"
+   },
+   "d": "12-31 10:41",
+   "link": "https://linux.do/t/topic/3458543",
+   "t": "2026-12-31 07:49:21",
+   "title": "pc 版豆包免费领麦当劳麦麦脆汁鸡（无需满减）"
+  },
+  {
+   "ai": {
+    "amount": "《蟹蟹寻宝奇遇》免费领取",
+    "deadline": "2027-01-01 23:59",
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 70,
+    "vendor": "Epic Games Store"
+   },
+   "d": "12-31 10:02",
+   "link": "https://meta.appinn.net/t/topic/100690",
+   "t": "2026-12-31 07:49:21",
+   "title": "Epic Games Store 免费领取《蟹蟹寻宝奇遇》2027-1-1截止"
+  },
+  {
+   "ai": {
+    "amount": "Anna's Quest免费领取",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 65,
+    "vendor": "GOG"
+   },
+   "d": "12-31 09:55",
+   "link": "https://meta.appinn.net/t/topic/100687",
+   "t": "2026-12-31 07:49:21",
+   "title": "GOG 免费领取 Anna's Quest"
+  },
+  {
+   "ai": {
+    "amount": "免费DIY额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "3D日历"
+   },
+   "d": "12-31 13:59",
+   "link": "https://meta.appinn.net/t/topic/100730",
+   "t": "2026-12-31 07:49:21",
+   "title": "最近很火的3D日历，我搞了个免费DIY的，可以上传图片，正在支持多种版式~"
+  },
   {
    "ai": {
     "amount": "Credit额度",
@@ -659,188 +1034,6 @@
    "link": "https://linux.do/t/topic/3454793",
    "t": "2026-12-30 06:54:01",
    "title": "【富可敌国】【抽奖中！】【TPSRouter】欢庆元旦，再抽 10 位佬友，每人 10 刀 API 额度！"
-  },
-  {
-   "ai": {
-    "amount": "40额度",
-    "deadline": "2026-12-30 23:59",
-    "start": "2026-12-30 00:00",
-    "urgent": true,
-    "value": 80,
-    "vendor": "Fireworks Nexus"
-   },
-   "d": "12-30 14:16",
-   "link": "https://linux.do/t/topic/3454598",
-   "t": "2026-12-30 06:24:12",
-   "title": "Fireworks Nexus 7 日狂蹬：$8 档位给 $40 额度，Ultra-fast 能跑 1000+ token/s"
-  },
-  {
-   "ai": {
-    "amount": "0.01倍率",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "未知"
-   },
-   "d": "12-30 13:25",
-   "link": "https://linux.do/t/topic/3454349",
-   "t": "2026-12-30 05:38:27",
-   "title": "【限时福利】0.01倍率 6-6.3a 随便登"
-  },
-  {
-   "ai": {
-    "amount": "400美元token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "未知"
-   },
-   "d": "12-30 12:53",
-   "link": "https://linux.do/t/topic/3454186",
-   "t": "2026-12-30 05:08:51",
-   "title": "400美元token"
-  },
-  {
-   "ai": {
-    "amount": "ChatGPT Plus 额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "OpenAI"
-   },
-   "d": "12-30 13:03",
-   "link": "https://linux.do/t/topic/3454243",
-   "t": "2026-12-30 05:08:51",
-   "title": "OpenAPI ChatGPT Plus 额度大砍 3 分钟干完 5 h limit"
-  },
-  {
-   "ai": {
-    "amount": "免费鸡蛋",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "商汤"
-   },
-   "d": "12-30 12:56",
-   "link": "https://linux.do/t/topic/3454202",
-   "t": "2026-12-30 05:08:51",
-   "title": "新一期免费鸡蛋来咯——商汤日日新"
-  },
-  {
-   "ai": {
-    "amount": "大会员/亲友卡",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "WPS"
-   },
-   "d": "12-30 12:52",
-   "link": "https://linux.do/t/topic/3454172",
-   "t": "2026-12-30 04:53:46",
-   "title": "wps免费大会员，亲友卡天数随机"
-  },
-  {
-   "ai": {
-    "amount": "10000w积分",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "Krio"
-   },
-   "d": "12-30 12:39",
-   "link": "https://linux.do/t/topic/3454124",
-   "t": "2026-12-30 04:53:46",
-   "title": "krio送的10000w积分不让用clude模型了，恨"
-  },
-  {
-   "ai": {
-    "amount": "$6",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "富可敌国"
-   },
-   "d": "12-30 12:18",
-   "link": "https://linux.do/t/topic/3454017",
-   "t": "2026-12-30 04:39:16",
-   "title": "【富可敌国】SAIL API 企业对接｜对公转账与开票｜L 站首登＋回帖共送 $6，元旦充值加赠 5%"
-  },
-  {
-   "ai": {
-    "amount": "$5",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "富可敌国"
-   },
-   "d": "12-30 12:17",
-   "link": "https://linux.do/t/topic/3454014",
-   "t": "2026-12-30 04:39:16",
-   "title": "【富可敌国】Xoras AI聚合：注册回帖就送＄5丨GPT6.3：0.16x丨Seedance2.6系列现已上线：0.6元/秒丨HappyWan：0.2元/秒"
-  },
-  {
-   "ai": {
-    "amount": "ChatGPT Plus",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "geeksforgeeks"
-   },
-   "d": "12-30 11:27",
-   "link": "https://linux.do/t/topic/3453736",
-   "t": "2026-12-30 04:39:16",
-   "title": "送一个geeksforgeeks 的 ChatGPT Plus 领取链接，需要印度节点"
-  },
-  {
-   "ai": {
-    "amount": "1W张",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "GPT2.6"
-   },
-   "d": "12-30 10:54",
-   "link": "https://linux.do/t/topic/3453502",
-   "t": "2026-12-30 04:39:16",
-   "title": "GPT2.6生图free(1W+张) 压测继续"
-  },
-  {
-   "ai": {
-    "amount": "积分",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "GPT pro"
-   },
-   "d": "12-30 10:24",
-   "link": "https://linux.do/t/topic/3453296",
-   "t": "2026-12-30 02:30:55",
-   "title": "GPT pro 赠送的积分"
-  },
-  {
-   "ai": {
-    "amount": "子key",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 40,
-    "vendor": "天翼星辰"
-   },
-   "d": "12-30 10:13",
-   "link": "https://linux.do/t/topic/3453192",
-   "t": "2026-12-30 02:16:23",
-   "title": "天翼星辰额度用不完，抽5个佬友送子key"
   }
  ],
  "links": {
@@ -854,6 +1047,7 @@
   "https://bailian.console.aliyun.com": "1",
   "https://bailian.console.aliyun.com/?apiKey=1&amp;tab=globalset": "1",
   "https://bailian.console.aliyun.com/?tab=costing-balance": "1",
+  "https://bailian.console.aliyun.com/ap-southeast-1/model/settings/api-key": "1",
   "https://bailian.console.aliyun.com/cn-beijing/costing-balance/free-quota": "1",
   "https://bailian.console.aliyun.com/cn-beijing/model/market/detail/qwen3.8-max?serviceSite=asia-pacific-china&amp;ref=suggest": "1",
   "https://bailian.console.aliyun.com/cn-beijing?tab=model": "1",
@@ -2593,6 +2787,20 @@
   "https://linux.do/t/topic/3457817": "1",
   "https://linux.do/t/topic/3457964": "1",
   "https://linux.do/t/topic/3457989": "1",
+  "https://linux.do/t/topic/3458543": "1",
+  "https://linux.do/t/topic/3458626": "1",
+  "https://linux.do/t/topic/3458705": "1",
+  "https://linux.do/t/topic/3458742": "1",
+  "https://linux.do/t/topic/3458761": "1",
+  "https://linux.do/t/topic/3459079": "1",
+  "https://linux.do/t/topic/3459155": "1",
+  "https://linux.do/t/topic/3459700": "1",
+  "https://linux.do/t/topic/3459926": "1",
+  "https://linux.do/t/topic/3460005": "1",
+  "https://linux.do/t/topic/3460108": "1",
+  "https://linux.do/t/topic/3460183": "1",
+  "https://linux.do/t/topic/3460199": "1",
+  "https://linux.do/t/topic/3460305": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -2608,6 +2816,10 @@
   "https://meta.appinn.net/t/topic/100611": "1",
   "https://meta.appinn.net/t/topic/100647": "1",
   "https://meta.appinn.net/t/topic/100669": "1",
+  "https://meta.appinn.net/t/topic/100687": "1",
+  "https://meta.appinn.net/t/topic/100690": "1",
+  "https://meta.appinn.net/t/topic/100703": "1",
+  "https://meta.appinn.net/t/topic/100730": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
   "https://meta.appinn.net/t/topic/91304": "1",
@@ -3905,6 +4117,9 @@
   "https://www.ithome.com/1/050/062.htm": "1",
   "https://www.ithome.com/1/050/071.htm": "1",
   "https://www.ithome.com/1/050/084.htm": "1",
+  "https://www.ithome.com/1/050/193.htm": "1",
+  "https://www.ithome.com/1/050/215.htm": "1",
+  "https://www.ithome.com/1/050/390.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -4225,6 +4440,8 @@
   "IT之家:47785f2c566e": "百度宣布将搜索 API 活动价压至 4.9 元 / 千次，低于 DeepSeek 标准 5 元定价",
   "IT之家:47c3576a86c0": "华为 MateBook 鸿蒙电脑“鸿蒙有礼”权益上新，可免费领三个月标准版小艺 AI 会员",
   "IT之家:47c671fe4b85": "豆包工作宣布面向全国教师赠送 6 个月会员，每人价值 1000 元",
+  "IT之家:482a32d79d31": "腾讯 WorkBuddy 推出 DeepSeek-V4.1-Flash、GLM-5.3-Flash 大模型限免活动",
+  "IT之家:4894fbccd508": "以为你出车祸了：英国窃贼撞墙抢提款机被判刑，智能手表为警方送上“神助攻”",
   "IT之家:48da314e2da0": "TypeSafe AI 决策模型 Jev 日处理量达 1 万亿 Token，硅谷巨头火速跟进复刻",
   "IT之家:490769011860": "苹果推送 macOS 27.2 首个公测版：新增 16 段条形音量 / 亮度滑块",
   "IT之家:4949fcea7f9d": "吉利星瑞 L PLUS 将于 10 月 17 日正式上市，限时预售价 11.57 万元起",
@@ -4716,6 +4933,7 @@
   "IT之家:c96d0810e223": "MiniMax 入驻天猫开设其首家官方旗舰店，开卖 Token 套餐",
   "IT之家:c99ef9955ee4": "iCAR V25 增程方盒子 SUV 上市，限时超级红包价 11.98 万元起",
   "IT之家:c9b8583e2f03": "英伟达在韩举办 AI Day 活动，韩国政府、三星、LG 电子、现代汽车集团等排队合作",
+  "IT之家:ca8e8b993e14": "奇瑞 2027 款第五代瑞虎 8 上市：鲲鹏动力 1.6T，限时 9.29 万元起",
   "IT之家:cac6b8a2f259": "Kimi 将为所有会员重置周额度，助大家畅蹬 Kimi K3.2 Flash",
   "IT之家:caeb62898b2b": "芝奇保修政策获用户称赞：内存价值暴涨 8 倍仍免费换新",
   "IT之家:cb37443b8868": "被 AI 假学生薅了 2 亿美元贷款羊毛，美国司法部紧急调查",
@@ -5350,6 +5568,7 @@
   "linux.do-最新:649abb17276d": "A/也偷砍额度了么",
   "linux.do-最新:64d14d9ff8a1": "Gemini 圣诞还会有优惠活动吗?",
   "linux.do-最新:65356cf4fd50": "最近用gpt做了个微信小程序，额度完全不够用啊！",
+  "linux.do-最新:65a83c692bda": "用tibo重置的额度 做出来的桌面音乐播放器 现在有walkman和ipod，可以直接在播放器里放网易云歌单的歌或者直接放本地音乐。",
   "linux.do-最新:66bee824cc15": "阿斯加特内存能个人送保吗",
   "linux.do-最新:66cc8d250376": "真正的羊毛或许并不会在公共视线分享",
   "linux.do-最新:679198d8a025": "Gemini Ultra的生图额度大概在多少",
@@ -5371,6 +5590,7 @@
   "linux.do-最新:6b4916d4ae5a": "甲骨文免费账户抢半个月抢不到实例，升级账户5分钟就抢到了",
   "linux.do-最新:6b7443af2682": "注册四五年的claude老free号也被弹验证了怎么办啊",
   "linux.do-最新:6b9c93cfe713": "deepseek貌似对企业账号推送了网络安全模型申请",
+  "linux.do-最新:6bb6a62de0a0": "自从有了AI，游戏都不爱玩了，今年至少用了上千亿token了",
   "linux.do-最新:6c0d39b9adf1": "给 DeepSeek Harness 做了个零依赖「插件体检医生」+ 离线 git bisect 排障工具（已开源 / 0 Token 税）",
   "linux.do-最新:6c1079b2ee80": "英伟达羊毛？",
   "linux.do-最新:6cf4f97da6a0": "Claude Code 开启 Code Mode 一周实测：Token、速度、压缩与体感变化整理",
@@ -6113,6 +6333,7 @@
   "linux.do-福利羊毛板块:373f730ba31d": "【RelayRouter】claude Opus 5.5 低至 1 折起、GPT-6 Astra 4 折｜ 旗舰模型价格表，新人留 ID 送 ¥3.5",
   "linux.do-福利羊毛板块:379b69d65e95": "关于我白嫖半个月 GPT 会员这件事",
   "linux.do-福利羊毛板块:37bd66bb1e64": "OpenOrange 免费送 $20 额度，能调 DeepSeek-V4.1-Flash-1214 最新版（7天有效需排队已领到）",
+  "linux.do-福利羊毛板块:38a05c61258a": "元旦快乐，年末助力jy们加速摸鱼送1000刀6.3-astra(第二话)",
   "linux.do-福利羊毛板块:38af675e006b": "GPT48Team买一送一那个席位的优惠码，现在还能申请下来吗？2026.12.27问",
   "linux.do-福利羊毛板块:38e48468da0c": "【YesCode】双11团队套餐永久降价，订阅套餐折上加折，PayGo 折扣包限时开售。",
   "linux.do-福利羊毛板块:38f5637da2a8": "限时免费获取 Epic 游戏 UNBEATABLE[Windows][¥98→0]",
@@ -6148,6 +6369,7 @@
   "linux.do-福利羊毛板块:44dbb622fd26": "鱼鱼 API 模型市场｜万家渠道比价｜新注册领 2000 万 token，回帖再领 3000 万",
   "linux.do-福利羊毛板块:453128496cdf": "WonderFox 圣诞 2026 免费送 5 款软件 1 年授权",
   "linux.do-福利羊毛板块:4538318ff1a0": "wb国际版k3.2f免费三天，雷速蹬",
+  "linux.do-福利羊毛板块:456aa3b16c66": "【富可敌国】【最后50席｜2026最后一天】昨晚¥15000跨年国补已发完，但87%的佬友还没开蹬！48h清零前赶紧去蹬完（用完再自动送¥30）｜纯官方一手 Seedance 2.6 满血",
   "linux.do-福利羊毛板块:4602aa7ea2dd": "印度的chatgpt 活动领取攻略",
   "linux.do-福利羊毛板块:462c12af6edc": "免费发放100000张！苏州NFC交通卡可领5折叠加券",
   "linux.do-福利羊毛板块:4660312e2e7d": "entrim 绑卡送10刀",
@@ -6178,6 +6400,7 @@
   "linux.do-福利羊毛板块:4e469fc36820": "美团免费升杯劵18张",
   "linux.do-福利羊毛板块:4ed774462473": "GPT Business 白嫖一个月",
   "linux.do-福利羊毛板块:4ed923a1b164": "豆包除了教师还有医护活动",
+  "linux.do-福利羊毛板块:4f11abecf846": "移动充话费羊毛",
   "linux.do-福利羊毛板块:4f600d40691b": "再送一个muse号，已经有的佬点麻烦让给没有的",
   "linux.do-福利羊毛板块:4f7a7662ece9": "建行速领取滴滴11.01-11卷*2，可以薅实物",
   "linux.do-福利羊毛板块:50114322e4fa": "发现自己的claude客户端有这个送好友pro",
@@ -6213,6 +6436,7 @@
   "linux.do-福利羊毛板块:5a1bef9c701f": "我的极品muse号的2fa丢了，我决定送给佬友30个muse1B账号😫",
   "linux.do-福利羊毛板块:5a8a38b37561": "白嫖4核8G服务器，1月10号会被收回",
   "linux.do-福利羊毛板块:5b88339860b0": "【限时福利】0.01倍率 6-6.3a 随便登",
+  "linux.do-福利羊毛板块:5c395729bfec": "[12月31]午间福利deepseek用不完了给有需要的佬友蹬",
   "linux.do-福利羊毛板块:5c790d644b17": "【富可敌国】淘淘AI-已有佬友上架 gpt-6.3-astra 专属特价004倍率，欢迎佬友注册，回复主帖送5元测试额度！",
   "linux.do-福利羊毛板块:5cfc84205221": "GPTplus试用/免费一月支付成功",
   "linux.do-福利羊毛板块:5e4003eff1e5": "白嫖seedance 30000 积分（价值官方价1000元），直接复制丢给muse",
@@ -6222,6 +6446,7 @@
   "linux.do-福利羊毛板块:5f4be8ada31a": "gpt free账号 可用来反代生图 一共200个 不够再补",
   "linux.do-福利羊毛板块:5f6cac5d99ca": "免费一级域名一年",
   "linux.do-福利羊毛板块:606c35b33439": "晚睡福利 0.01倍率 deepseek 1214 和 opus-4-5",
+  "linux.do-福利羊毛板块:60b852e9f5e0": "AMD白嫖Token",
   "linux.do-福利羊毛板块:6164a26c1403": "放一个公共 Key 给大家免费体验，总额度 $2000，用完即止，欢迎正常使用和反馈体验。",
   "linux.do-福利羊毛板块:61b5825befb0": "逊梦云 - 公益免费云电脑",
   "linux.do-福利羊毛板块:622bb00fc654": "【富可敌国】【流光AI】11/13｜Kling V4 Flash、Gemini 4 Carbon 等上新，留 ID 送 3 元",
@@ -6323,6 +6548,7 @@
   "linux.do-福利羊毛板块:807d7bd67ef9": "【富可敌国】之前免费组放了 Luna，这次把 GPT 绘图也加进来了，常规组支持大量生图欢迎体验。Gemini 4 稳定。新注册用户评论再送 ¥3",
   "linux.do-福利羊毛板块:809fead26512": "【富可敌国】daNew ai，祝贺各位佬友圣诞快乐，上线充值抽奖活动！！！",
   "linux.do-福利羊毛板块:80cdd35bfb73": "快讯，智谱又发3亿token",
+  "linux.do-福利羊毛板块:80d96f5b37b6": "workbuddy 国内版本的 dsv4.1f 也免费半个月了",
   "linux.do-福利羊毛板块:8104cb63c118": "还有20小时可用免费DeepSeek-V4.1-Flash-1214",
   "linux.do-福利羊毛板块:8105e1dfc16b": "workbuddyai免费调用kimi-3.2-flash",
   "linux.do-福利羊毛板块:8107f3ebcdf3": "【须绑卡】NameOcean免费一年VPS，1核1G带root、SSH、20T流量",
@@ -6357,12 +6583,14 @@
   "linux.do-福利羊毛板块:89e6e8a0f937": "分享一个自己做的 AI 额度共享站 Kill AI，站长免费模型自带破甲",
   "linux.do-福利羊毛板块:8a33b7ef1c2a": "之前0刀薅的chatgpt team要到期了 不知道以后还有没有类似的羊毛",
   "linux.do-福利羊毛板块:8a703fbe5154": "【富可敌国】【OpenLux】12/28｜claude-opus-5-6、claude-sonnet-5-6 等上新，留 ID 送 3.5 元",
+  "linux.do-福利羊毛板块:8ad99e6147d5": "pc 版豆包免费领麦当劳麦麦脆汁鸡（无需满减）",
   "linux.do-福利羊毛板块:8addbdc3ae51": "【富可敌国】【TeamoRouter】Claude Opus 5.6 & Sonnet 5.6 已上线丨纯血无降智，仅售 2.9 折丨 SLA≥99.8%，可用于生产环境丨评论即送 $1 体验金",
   "linux.do-福利羊毛板块:8aec55a50b2b": "【赶快来蹬】大肥鱼1214和glm5.3/超高速200t/s 额度200我起床后会关闭。",
   "linux.do-福利羊毛板块:8afa592fbe8e": "【富可敌国】【OpenLux】11/12｜Kling V4 Flash 等模型上新，留 ID 送 3.5 元",
   "linux.do-福利羊毛板块:8b369353b39c": "【富可敌国】嘀嘀嘀 AI 免费周卡可再领一次",
   "linux.do-福利羊毛板块:8b64d73674c4": "如果你是很早一批的谷歌学生认证，现在请检查你的邮箱。继续免费一年",
   "linux.do-福利羊毛板块:8b947dd28ee2": "移动周四送话费啦！人均0.5-9元！",
+  "linux.do-福利羊毛板块:8bbe1450dbe3": "【富可敌国】Xoras AI聚合：注册回帖就送＄5丨GPT6.3满血：0.31x丨Wan全系官Key：0.15元/秒起丨Seedance2.6系列现已上线：0.6元/秒",
   "linux.do-福利羊毛板块:8c1c962a7593": "我也分享几个免费订阅链接",
   "linux.do-福利羊毛板块:8c1ed427b3bf": "（十七公益）17号free生图GPT 2w+",
   "linux.do-福利羊毛板块:8c3db4ebab7b": "免费升杯券 18张",
@@ -6420,6 +6648,7 @@
   "linux.do-福利羊毛板块:9f6ece4e062c": "送两个之前注册成功的muse【已挂】",
   "linux.do-福利羊毛板块:9fb014d545b5": "【RelayRouter】claude-opus-5-6 / claude-sonnet-5-6 重磅上新，最高优惠 82%｜留 ID 送最高价值 50 元额度｜Seedance 2.6 同步上线",
   "linux.do-福利羊毛板块:a0336cd28783": "ChatGPT Business 12 months free 用Muse绑bybit秒过",
+  "linux.do-福利羊毛板块:a14b03aceb5c": "workbuddy新年免费flash",
   "linux.do-福利羊毛板块:a1a51fc8d597": "救助geeksforgeeks联合chapgpt看90分钟直播领的免费一个月plus付款未或批准",
   "linux.do-福利羊毛板块:a21d484cc1b2": "送一个GPT TEAM八折码(无)",
   "linux.do-福利羊毛板块:a21e0f132441": "（已送出）有个家宽还有10来G流量，来个佬友帮测试下问题",
@@ -6465,11 +6694,13 @@
   "linux.do-福利羊毛板块:b02bf935dcd2": "【RelayFor】我免费辣",
   "linux.do-福利羊毛板块:b0a488b4030f": "GeeksforGeeks 印度活动一个月gpt plus，有能力的佬来领吧！",
   "linux.do-福利羊毛板块:b24d0e5fc144": "做了一个归档管理X/推特的插件，送会员码",
+  "linux.do-福利羊毛板块:b272c6973bc6": "【富可敌国】【X6AI｜陪您跨年迎接2027】跨年福利抽奖最高100美刀｜100+大模型 Claude官价1.9折 GPT0.9折",
   "linux.do-福利羊毛板块:b292a63802b9": "隐藏福利？Claude 送 Holiday Sticker (只要订阅用户都有，包括试用）",
   "linux.do-福利羊毛板块:b31a0e65d2d0": "0$ 白嫖美国 ACC 终身会员",
   "linux.do-福利羊毛板块:b459c3ea1b0a": "chatgpt安装插件获得credit",
   "linux.do-福利羊毛板块:b486595d5565": "Claude订阅Kyc、门户验证、连续三天免费帮过验证！随机抽取！",
   "linux.do-福利羊毛板块:b528377ee8cf": "德国沃达丰手机号领取2个月Google AI Pro + YouTube Premium",
+  "linux.do-福利羊毛板块:b58f49b32f19": "豆包免费领鸡腿或者豆包额度",
   "linux.do-福利羊毛板块:b59e659b6ee7": "GPT business 白嫖一个月的",
   "linux.do-福利羊毛板块:b5cc44712951": "EPIC喜+1 | 假日特卖第14款免费领取《岛屿生存者》【仅24小时】【截止至12月31日0点】",
   "linux.do-福利羊毛板块:b5de7ffca769": "14号Free生图GPT （剩余1.5w+额度）",
@@ -6524,6 +6755,7 @@
   "linux.do-福利羊毛板块:caa5e055e8d6": "免费DeepSeek+GLM+Qwen！AMD每日重置额度，18个模型白嫖调",
   "linux.do-福利羊毛板块:caaf379498d5": "【富可敌国 | 抽奖】 Adal AI 试运营，纯血官渠，注册就送 $2，福利抽奖，1 * $200，2 * $100，3 * $20",
   "linux.do-福利羊毛板块:cab9ecf385a1": "NBAPI公益站正式接入LinuxDO登录 新用户送10$(很抗用) 不定时发放兑换码福利(不开放充值！纯福利！)",
+  "linux.do-福利羊毛板块:cabf2c222bc1": "新平台Adaption 薅 $1000 额度，可用GLM-5.2、DeepSeek V4.1 Flash、Qwen 397B",
   "linux.do-福利羊毛板块:cb7cd5d40e15": "【富可敌国】【TPSRouter】庆祝 6.3astra 上线！「Astra专享」分组仅 0.1x！｜白嫖 6 刀 API 额度｜抽 3 台 4 核 8G 独立 KVM",
   "linux.do-福利羊毛板块:cbb24f067907": "[6张]美团免费升杯劵18张",
   "linux.do-福利羊毛板块:cc009f3b7243": "【富可敌国】Gemini 4 Argon / Carbon / Hydrogen / Neon 稳定调用，GPT / Claude / Grok 等也能用，支持企业开票，新用户评论送 ¥3",
@@ -6696,6 +6928,7 @@
   "小众软件论坛:0bddf2d0871a": "【开发者自荐】技艺宝盒 V2 - 免费的 Unity / UE 本地游戏开发工具箱：导入体检、一键修粉与报错排查",
   "小众软件论坛:0d132c4c7c1b": "10 款在 GitHub 发现的免费小工具[260919]",
   "小众软件论坛:0d28c019f711": "CloudCone 再次开启50%赠送：充值 5.1 美元，送 2.55 美元",
+  "小众软件论坛:112cc662cc17": "GOG 免费领取 Anna's Quest",
   "小众软件论坛:12fe8920628c": "NormalMapAI — 免费浏览器本地 AI 法线贴图与 PBR 材质生成器 (normalmapai.com)",
   "小众软件论坛:136310284535": "苹果隔空投送 AirDrop 已被逆向成功，正在被搬到普通电脑上｜omdrop-owl",
   "小众软件论坛:13aab27ee66f": "圣诞限免：免费获得 DearMob iPhone Manager，一键解决 iPhone 手机存储空间不足问题【Windows/Mac】",
@@ -6821,6 +7054,7 @@
   "小众软件论坛:7ec7984b0419": "免费征集各种损坏文件，协助诊断与修复（PDF、EPUB、Office、图片、压缩包等，其他格式也欢迎）",
   "小众软件论坛:7fdb7b4e8267": "告别iCloud月费，更赢免费注册码！这款神器让iPhone数据管理既省心又省钱",
   "小众软件论坛:807ce96fd5de": "Epic 限时免费 5款游戏",
+  "小众软件论坛:825b4a56112d": "最近很火的3D日历，我搞了个免费DIY的，可以上传图片，正在支持多种版式~",
   "小众软件论坛:84919fb2ffc6": "【开发者自荐】贝拈指输入法：完全离线的免费输入法，支持拼音、五笔、混合输入，能把工作文件夹内容变成专属词库",
   "小众软件论坛:84a383b563a0": "【开发者自荐】KAIJUMIETZ：输入你家地址，让巨型猫把整条街踩平的免费网页游戏",
   "小众软件论坛:863e7d02a651": "【开源自荐】旁白/Aside：一款免费的浏览器插件，自选 AI 模型，在网页里翻译、解释和提问",
@@ -6834,6 +7068,7 @@
   "小众软件论坛:8edac67a9908": "【开发者自荐】《云端信箱》用排除法送信的解谜游戏，想找安卓玩家试试前五关",
   "小众软件论坛:8f510a9e50e0": "腾讯专家招募：认证送100-300元-提现秒到账",
   "小众软件论坛:8f5e9c6da8b9": "轻档PDF：免费的在线 PDF 工具，支持页面替换、合并和中文 OCR",
+  "小众软件论坛:8fbf10699276": "【开发者自荐】ezNTFS：在 Mac 上免费读写 NTFS 移动硬盘",
   "小众软件论坛:8fd7be1e0279": "【收集】你电脑里有没有一件\"每个月都要手动重复做一遍\"的操作？我挑几个场景写成免费小工具",
   "小众软件论坛:8ff2d33b6ede": "腾讯云双 12 秒杀：.xyz 域名免费，轻量应用服务器 58 元/年起",
   "小众软件论坛:90a661cec00f": "【AI 工具】万象引擎：本地运行的 AI 文字跑团引擎（开源免费）",
@@ -6939,6 +7174,7 @@
   "小众软件论坛:e7624122914e": "能超越macOS原生dock的一款效率软件（内测免费）",
   "小众软件论坛:e780a021aed2": "OpenCode 免费提供 DeepSeek V4.1 Flash 模型",
   "小众软件论坛:e8da55c05581": "【开发者自荐】一起野：免费的多人露营装备认领清单，无需注册",
+  "小众软件论坛:ea316829ba29": "Epic Games Store 免费领取《蟹蟹寻宝奇遇》2027-1-1截止",
   "小众软件论坛:eae0c39bb8df": "赛博领鸡蛋加餐：E 宝一口气送 13 款小游戏，11 月 9 日凌晨截止",
   "小众软件论坛:eb22e355854f": "《你的城来》（Your City Coming）：每天随机收集全世界的城市的免费 Steam 游戏",
   "小众软件论坛:eb864fc5cf0f": "【开发者自荐】nopaywall：整理免费 AI 额度、免费 API 和付费工具替代品的目录",
@@ -7000,6 +7236,7 @@
   "阿里百炼-免费额度文档:4afc1531b714": "解决方案免费试用",
   "阿里百炼-免费额度文档:5ce42dd9d969": "浙B2-20080101-4",
   "阿里百炼-免费额度文档:6877728c5545": "技术解决方案",
+  "阿里百炼-免费额度文档:6891f29ee8b8": "API-Key（新加坡）",
   "阿里百炼-免费额度文档:73fe912aa40e": "Qwen3-Coder-Plus 模型详情页",
   "阿里百炼-免费额度文档:81695a558e70": "大模型服务平台",
   "阿里百炼-免费额度文档:84f72268aefd": "AI 应用市场",

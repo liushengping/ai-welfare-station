@@ -2,6 +2,188 @@
  "items": [
   {
    "ai": {
+    "amount": "DeepSeek-V4.1-Flash、GLM-5.3-Flash",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "腾讯 WorkBuddy"
+   },
+   "d": "12-31 11:40",
+   "link": "https://www.ithome.com/1/050/193.htm",
+   "t": "2026-12-31 07:49:21",
+   "title": "腾讯 WorkBuddy 推出 DeepSeek-V4.1-Flash、GLM-5.3-Flash 大模型限免活动"
+  },
+  {
+   "ai": {
+    "amount": "$1000",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "新平台Adaption"
+   },
+   "d": "12-31 15:25",
+   "link": "https://linux.do/t/topic/3460199",
+   "t": "2026-12-31 07:49:21",
+   "title": "新平台Adaption 薅 $1000 额度，可用GLM-5.2、DeepSeek V4.1 Flash、Qwen 397B"
+  },
+  {
+   "ai": {
+    "amount": "dsv4.1f",
+    "deadline": "2027-01-15 00:00",
+    "start": "2026-12-30 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "workbuddy"
+   },
+   "d": "12-31 15:12",
+   "link": "https://linux.do/t/topic/3460108",
+   "t": "2026-12-31 07:49:21",
+   "title": "workbuddy 国内版本的 dsv4.1f 也免费半个月了"
+  },
+  {
+   "ai": {
+    "amount": "Claude官价1.9折 GPT0.9折",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "X6AI"
+   },
+   "d": "12-31 14:58",
+   "link": "https://linux.do/t/topic/3460005",
+   "t": "2026-12-31 07:49:21",
+   "title": "【富可敌国】【X6AI｜陪您跨年迎接2027】跨年福利抽奖最高100美刀｜100+大模型 Claude官价1.9折 GPT0.9折"
+  },
+  {
+   "ai": {
+    "amount": "1000刀6.3-astra(第二话)",
+    "deadline": null,
+    "start": "2027-01-01 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "元"
+   },
+   "d": "12-31 14:45",
+   "link": "https://linux.do/t/topic/3459926",
+   "t": "2026-12-31 07:49:21",
+   "title": "元旦快乐，年末助力jy们加速摸鱼送1000刀6.3-astra(第二话)"
+  },
+  {
+   "ai": {
+    "amount": "鸡腿或者豆包额度",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "豆包"
+   },
+   "d": "12-31 14:11",
+   "link": "https://linux.do/t/topic/3459700",
+   "t": "2026-12-31 07:49:21",
+   "title": "豆包免费领鸡腿或者豆包额度"
+  },
+  {
+   "ai": {
+    "amount": "新年免费flash",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "workbuddy"
+   },
+   "d": "12-31 11:58",
+   "link": "https://linux.do/t/topic/3459079",
+   "t": "2026-12-31 07:49:21",
+   "title": "workbuddy新年免费flash"
+  },
+  {
+   "ai": {
+    "amount": "用不完了给有需要的佬友蹬",
+    "deadline": "2026-12-31 23:59",
+    "start": "2026-12-31 12:00",
+    "urgent": true,
+    "value": 100,
+    "vendor": "deepseek"
+   },
+   "d": "12-31 11:08",
+   "link": "https://linux.do/t/topic/3458742",
+   "t": "2026-12-31 07:49:21",
+   "title": "[12月31]午间福利deepseek用不完了给有需要的佬友蹬"
+  },
+  {
+   "ai": {
+    "amount": "Token",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "AMD"
+   },
+   "d": "12-31 11:02",
+   "link": "https://linux.do/t/topic/3458705",
+   "t": "2026-12-31 07:49:21",
+   "title": "AMD白嫖Token"
+  },
+  {
+   "ai": {
+    "amount": "麦当劳麦麦脆汁鸡",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 100,
+    "vendor": "豆包"
+   },
+   "d": "12-31 10:41",
+   "link": "https://linux.do/t/topic/3458543",
+   "t": "2026-12-31 07:49:21",
+   "title": "pc 版豆包免费领麦当劳麦麦脆汁鸡（无需满减）"
+  },
+  {
+   "ai": {
+    "amount": "《蟹蟹寻宝奇遇》免费领取",
+    "deadline": "2027-01-01 23:59",
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 70,
+    "vendor": "Epic Games Store"
+   },
+   "d": "12-31 10:02",
+   "link": "https://meta.appinn.net/t/topic/100690",
+   "t": "2026-12-31 07:49:21",
+   "title": "Epic Games Store 免费领取《蟹蟹寻宝奇遇》2027-1-1截止"
+  },
+  {
+   "ai": {
+    "amount": "Anna's Quest免费领取",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 65,
+    "vendor": "GOG"
+   },
+   "d": "12-31 09:55",
+   "link": "https://meta.appinn.net/t/topic/100687",
+   "t": "2026-12-31 07:49:21",
+   "title": "GOG 免费领取 Anna's Quest"
+  },
+  {
+   "ai": {
+    "amount": "免费DIY额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 40,
+    "vendor": "3D日历"
+   },
+   "d": "12-31 13:59",
+   "link": "https://meta.appinn.net/t/topic/100730",
+   "t": "2026-12-31 07:49:21",
+   "title": "最近很火的3D日历，我搞了个免费DIY的，可以上传图片，正在支持多种版式~"
+  },
+  {
+   "ai": {
     "amount": "Credit额度",
     "deadline": null,
     "start": null,
@@ -657,188 +839,6 @@
    "link": "https://linux.do/t/topic/3454793",
    "t": "2026-12-30 06:54:01",
    "title": "【富可敌国】【抽奖中！】【TPSRouter】欢庆元旦，再抽 10 位佬友，每人 10 刀 API 额度！"
-  },
-  {
-   "ai": {
-    "amount": "40额度",
-    "deadline": "2026-12-30 23:59",
-    "start": "2026-12-30 00:00",
-    "urgent": true,
-    "value": 80,
-    "vendor": "Fireworks Nexus"
-   },
-   "d": "12-30 14:16",
-   "link": "https://linux.do/t/topic/3454598",
-   "t": "2026-12-30 06:24:12",
-   "title": "Fireworks Nexus 7 日狂蹬：$8 档位给 $40 额度，Ultra-fast 能跑 1000+ token/s"
-  },
-  {
-   "ai": {
-    "amount": "0.01倍率",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "未知"
-   },
-   "d": "12-30 13:25",
-   "link": "https://linux.do/t/topic/3454349",
-   "t": "2026-12-30 05:38:27",
-   "title": "【限时福利】0.01倍率 6-6.3a 随便登"
-  },
-  {
-   "ai": {
-    "amount": "400美元token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "未知"
-   },
-   "d": "12-30 12:53",
-   "link": "https://linux.do/t/topic/3454186",
-   "t": "2026-12-30 05:08:51",
-   "title": "400美元token"
-  },
-  {
-   "ai": {
-    "amount": "ChatGPT Plus 额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "OpenAI"
-   },
-   "d": "12-30 13:03",
-   "link": "https://linux.do/t/topic/3454243",
-   "t": "2026-12-30 05:08:51",
-   "title": "OpenAPI ChatGPT Plus 额度大砍 3 分钟干完 5 h limit"
-  },
-  {
-   "ai": {
-    "amount": "免费鸡蛋",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "商汤"
-   },
-   "d": "12-30 12:56",
-   "link": "https://linux.do/t/topic/3454202",
-   "t": "2026-12-30 05:08:51",
-   "title": "新一期免费鸡蛋来咯——商汤日日新"
-  },
-  {
-   "ai": {
-    "amount": "大会员/亲友卡",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "WPS"
-   },
-   "d": "12-30 12:52",
-   "link": "https://linux.do/t/topic/3454172",
-   "t": "2026-12-30 04:53:46",
-   "title": "wps免费大会员，亲友卡天数随机"
-  },
-  {
-   "ai": {
-    "amount": "10000w积分",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 60,
-    "vendor": "Krio"
-   },
-   "d": "12-30 12:39",
-   "link": "https://linux.do/t/topic/3454124",
-   "t": "2026-12-30 04:53:46",
-   "title": "krio送的10000w积分不让用clude模型了，恨"
-  },
-  {
-   "ai": {
-    "amount": "$6",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "富可敌国"
-   },
-   "d": "12-30 12:18",
-   "link": "https://linux.do/t/topic/3454017",
-   "t": "2026-12-30 04:39:16",
-   "title": "【富可敌国】SAIL API 企业对接｜对公转账与开票｜L 站首登＋回帖共送 $6，元旦充值加赠 5%"
-  },
-  {
-   "ai": {
-    "amount": "$5",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "富可敌国"
-   },
-   "d": "12-30 12:17",
-   "link": "https://linux.do/t/topic/3454014",
-   "t": "2026-12-30 04:39:16",
-   "title": "【富可敌国】Xoras AI聚合：注册回帖就送＄5丨GPT6.3：0.16x丨Seedance2.6系列现已上线：0.6元/秒丨HappyWan：0.2元/秒"
-  },
-  {
-   "ai": {
-    "amount": "ChatGPT Plus",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "geeksforgeeks"
-   },
-   "d": "12-30 11:27",
-   "link": "https://linux.do/t/topic/3453736",
-   "t": "2026-12-30 04:39:16",
-   "title": "送一个geeksforgeeks 的 ChatGPT Plus 领取链接，需要印度节点"
-  },
-  {
-   "ai": {
-    "amount": "1W张",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "GPT2.6"
-   },
-   "d": "12-30 10:54",
-   "link": "https://linux.do/t/topic/3453502",
-   "t": "2026-12-30 04:39:16",
-   "title": "GPT2.6生图free(1W+张) 压测继续"
-  },
-  {
-   "ai": {
-    "amount": "积分",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 50,
-    "vendor": "GPT pro"
-   },
-   "d": "12-30 10:24",
-   "link": "https://linux.do/t/topic/3453296",
-   "t": "2026-12-30 02:30:55",
-   "title": "GPT pro 赠送的积分"
-  },
-  {
-   "ai": {
-    "amount": "子key",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 40,
-    "vendor": "天翼星辰"
-   },
-   "d": "12-30 10:13",
-   "link": "https://linux.do/t/topic/3453192",
-   "t": "2026-12-30 02:16:23",
-   "title": "天翼星辰额度用不完，抽5个佬友送子key"
   }
  ]
 }
