@@ -229,6 +229,76 @@
  "feed": [
   {
    "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
+   "d": "12-31 20:20",
+   "link": "https://www.ithome.com/1/050/636.htm",
+   "t": "2026-12-31 12:51:00",
+   "title": "小米澎程 2027 年 1-2 月限时权益公布：珍珠白车漆、砂陶米 / 摩卡棕双色内饰等免费送"
+  },
+  {
+   "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
+   "d": "12-31 18:21",
+   "link": "https://www.ithome.com/1/050/588.htm",
+   "t": "2026-12-31 12:51:00",
+   "title": "领取我的「IT之家 2026 年度报告」"
+  },
+  {
+   "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
+   "d": "12-31 19:19",
+   "link": "https://linux.do/t/topic/3461465",
+   "t": "2026-12-31 12:51:00",
+   "title": "【元旦福利】入站49天，即将飞升三级，抽1个月QQ音乐豪华绿钻！"
+  },
+  {
+   "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
+   "d": "12-31 16:00",
+   "link": "https://linux.do/t/topic/3460415",
+   "t": "2026-12-31 12:51:00",
+   "title": "免费的新年ldc彩票，还没有领的佬可以去领"
+  },
+  {
+   "ai": {
+    "amount": null,
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": null,
+    "vendor": null
+   },
+   "d": "12-31 20:32",
+   "link": "https://linux.do/t/topic/3461702",
+   "t": "2026-12-31 12:51:00",
+   "title": "腾讯总办发新年全员信：所有核心业务站上 AI 前线，Token 日调用超 100T"
+  },
+  {
+   "ai": {
     "amount": "积分",
     "deadline": null,
     "start": null,
@@ -996,76 +1066,6 @@
    "link": "https://linux.do/t/topic/3455583",
    "t": "2026-12-30 08:50:09",
    "title": "使用Krak卡终于薅到了ChatGPT Business的羊毛以及重新认证了咕咕嘎嘎的学生优惠。"
-  },
-  {
-   "ai": {
-    "amount": "每日预算2000刀",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "gpt6.3astra"
-   },
-   "d": "12-30 16:25",
-   "link": "https://linux.do/t/topic/3455452",
-   "t": "2026-12-30 08:35:47",
-   "title": "送gpt6.3astra，每日预算2000刀-第二日"
-  },
-  {
-   "ai": {
-    "amount": "用多少返多少",
-    "deadline": "2027-01-01 00:00",
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "飓星API"
-   },
-   "d": "12-30 16:12",
-   "link": "https://linux.do/t/topic/3455365",
-   "t": "2026-12-30 08:21:26",
-   "title": "【富可敌国】飓星API活动加码，元旦福利预告篇-用多少返多少｜顶帖送3刀，进群秒领5刀｜2027扬帆起航！！！"
-  },
-  {
-   "ai": {
-    "amount": "每天100亿token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 20,
-    "vendor": "毛子"
-   },
-   "d": "12-30 15:55",
-   "link": "https://linux.do/t/topic/3455242",
-   "t": "2026-12-30 08:06:20",
-   "title": "【免费API】毛子的站，最高每天100亿token有deepseek1017、1214破甲，gpt系列等，应该卖数据的，感兴趣的佬可以看看"
-  },
-  {
-   "ai": {
-    "amount": "元旦福利",
-    "deadline": "2027-01-02 23:59",
-    "start": "2026-12-31 00:00",
-    "urgent": true,
-    "value": 10,
-    "vendor": "豆包"
-   },
-   "d": "12-30 15:55",
-   "link": "https://linux.do/t/topic/3455249",
-   "t": "2026-12-30 08:06:20",
-   "title": "豆包元旦福利羊毛"
-  },
-  {
-   "ai": {
-    "amount": "$1000",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 100,
-    "vendor": "adaptionlabs"
-   },
-   "d": "12-30 15:46",
-   "link": "https://linux.do/t/topic/3455186",
-   "t": "2026-12-30 07:51:49",
-   "title": "【无门槛】adaptionlabs 注册送$1000，可用glm-5.3-flash、deepseek-v4.1-flash-1017等等模型"
   }
  ],
  "links": {
@@ -2835,6 +2835,7 @@
   "https://linux.do/t/topic/3460305": "1",
   "https://linux.do/t/topic/3460328": "1",
   "https://linux.do/t/topic/3460412": "1",
+  "https://linux.do/t/topic/3460415": "1",
   "https://linux.do/t/topic/3460525": "1",
   "https://linux.do/t/topic/3460533": "1",
   "https://linux.do/t/topic/3460561": "1",
@@ -2848,6 +2849,8 @@
   "https://linux.do/t/topic/3460850": "1",
   "https://linux.do/t/topic/3461054": "1",
   "https://linux.do/t/topic/3461131": "1",
+  "https://linux.do/t/topic/3461465": "1",
+  "https://linux.do/t/topic/3461702": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -4169,6 +4172,8 @@
   "https://www.ithome.com/1/050/390.htm": "1",
   "https://www.ithome.com/1/050/465.htm": "1",
   "https://www.ithome.com/1/050/521.htm": "1",
+  "https://www.ithome.com/1/050/588.htm": "1",
+  "https://www.ithome.com/1/050/636.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -4564,6 +4569,7 @@
   "IT之家:5b87f0be3189": "长城大狗 HEV 混动版车型上市，限时换新价 10.59 万元起",
   "IT之家:5b8ae1ad679e": "Take-Two 两大招牌：《NBA 2K27》官宣联动《GTA 6》，新增罪恶都市球场及主题活动",
   "IT之家:5cd19374c577": "理想汽车法务部：不法分子假借“理想汽车”名义发送诈骗短信，所称“召回事项”纯属虚构",
+  "IT之家:5cda3a069962": "小米澎程 2027 年 1-2 月限时权益公布：珍珠白车漆、砂陶米 / 摩卡棕双色内饰等免费送",
   "IT之家:5d74f43ee8a7": "2027 款领克 08 EM-P 上市：标配 192 线激光雷达、至高千里浩瀚 H7，限时 15.98 万元起",
   "IT之家:5d9bbf44dad6": "Kimi 取消老套餐周额度限制，同步为全体订阅用户重置一周额度",
   "IT之家:5e11d575c488": "支付宝服务升级：失效银行卡可一键换绑或解绑，内测亲情卡额度提现功能",
@@ -5173,6 +5179,7 @@
   "IT之家:fad9096434ee": "10 月 1 日全国铁路发送旅客 2520.4 万人次，创单日旅客发送量历史新高",
   "IT之家:faee9ce74347": "微软推送 Win11 26H1 十月累积更新 28000.3231：任务栏可四边贴靠",
   "IT之家:fafede3f222e": "烟威 1000 千伏特高压工程竣工投产，核电送往山东全省",
+  "IT之家:fb1d25d6988a": "领取我的「IT之家 2026 年度报告」",
   "IT之家:fb6f7bc3ada2": "小鹏第二代 VLA Lite 蒸馏版 12 月开启双 Orin-X 车型首批推送，能力对齐单图灵 Max",
   "IT之家:fb70902e8d0c": "韩国电信运营商 LG U+ 明年进军 AI Token 业务，帮助企业降低 AI 转型成本",
   "IT之家:fbd227efd7a0": "华为发布《智能世界 2035》最新报告，预测到 2035 年全球年度 Token 消耗量将增长 10 万倍",
@@ -5395,6 +5402,7 @@
   "linux.do-最新:24e3514dd655": "福利来啦，鸭掌柜-订阅管理软件，限时免费",
   "linux.do-最新:25e00da15c7b": "cursor 送三方额度了，1月1日到期，有开grok会员的抓紧蹬opus5.6",
   "linux.do-最新:261c429677f7": "有没有感觉gpt合并额度只会更加不耐用了",
+  "linux.do-最新:26280c64bc42": "腾讯总办发新年全员信：所有核心业务站上 AI 前线，Token 日调用超 100T",
   "linux.do-最新:264629616688": "感觉gemini的pro额度比gpt plus要少好多啊",
   "linux.do-最新:267563420d15": "想问一下Gemini cli走的是哪个的额度",
   "linux.do-最新:26b46032e731": "明天北京哪里有跨年活动没？",
@@ -6330,6 +6338,7 @@
   "linux.do-福利羊毛板块:21969d9052a9": "grok bot免费两周试用",
   "linux.do-福利羊毛板块:222b737ec9f5": "[求助] 现在 GPT Plus 0元试用怎么开通领取",
   "linux.do-福利羊毛板块:22d2301b9acd": "【OpenLux】12/25｜客户端GPT-4o 免费用，留 ID 送 3.5 元体验额度",
+  "linux.do-福利羊毛板块:22f3e07ce21f": "免费的新年ldc彩票，还没有领的佬可以去领",
   "linux.do-福利羊毛板块:238dda6e3e8a": "（无了）抽个奖吧！claude访客通行证可免费使用一周",
   "linux.do-福利羊毛板块:23c8dcfc59fb": "阿里 126 元赛博鸡蛋！千问办公 28+98 会员免费领，DeepSeek V4.1 Flash 1214 版可用",
   "linux.do-福利羊毛板块:24ed692783e9": "速薅，gpt team 送 500刀积分(Codex可用)",
@@ -6495,6 +6504,7 @@
   "linux.do-福利羊毛板块:58f742344be6": "mlh联合Grok Premium 免费一个月",
   "linux.do-福利羊毛板块:5965f226247d": "【小程序已无，某团有套餐】霸王茶姬新品买一送一",
   "linux.do-福利羊毛板块:59af891fe599": "蚂蚁maas注册送积分谁有邀请码给一个",
+  "linux.do-福利羊毛板块:5a15bf9bd4ce": "【元旦福利】入站49天，即将飞升三级，抽1个月QQ音乐豪华绿钻！",
   "linux.do-福利羊毛板块:5a1bef9c701f": "我的极品muse号的2fa丢了，我决定送给佬友30个muse1B账号😫",
   "linux.do-福利羊毛板块:5a8a38b37561": "白嫖4核8G服务器，1月10号会被收回",
   "linux.do-福利羊毛板块:5b88339860b0": "【限时福利】0.01倍率 6-6.3a 随便登",
