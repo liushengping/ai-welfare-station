@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "20M",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Gonka"
+   },
+   "d": "12-31 23:44",
+   "link": "https://linux.do/t/topic/3462411",
+   "t": "2026-12-31 15:47:09",
+   "title": "分享一个去中心化算力接口（Gonka），注册自带 20M 免费额度，可白嫖 DeepSeek V4 Flash / GLM-5.3"
+  },
+  {
+   "ai": {
     "amount": "12月份credit",
     "deadline": "2026-12-31 23:59",
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3456247",
    "t": "2026-12-30 12:29:38",
    "title": "逊梦云 - 公益免费云电脑"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 19:02",
-   "link": "https://linux.do/t/topic/3456229",
-   "t": "2026-12-30 12:29:38",
-   "title": "免费deepseek-v4.1-flash-1017和glm-5.3-flash，免绑卡直接api加key使用"
   }
  ]
 }

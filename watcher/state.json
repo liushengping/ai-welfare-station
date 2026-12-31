@@ -255,10 +255,40 @@
    "id": "linux.do-福利羊毛板块:4cbdf8496446",
    "link": "https://linux.do/t/topic/3462072",
    "title": "美区账号ios账号 一个月免费的Google AI Pro 免费试用"
+  },
+  {
+   "_age": 0.000796192662037037,
+   "ai": {
+    "amount": "20M",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Gonka"
+   },
+   "date": "Thu, 31 Dec 2026 15:44:52 +0000",
+   "date_str": "12-31 23:44",
+   "id": "linux.do-福利羊毛板块:626a519aedcc",
+   "link": "https://linux.do/t/topic/3462411",
+   "title": "分享一个去中心化算力接口（Gonka），注册自带 20M 免费额度，可白嫖 DeepSeek V4 Flash / GLM-5.3"
   }
  ],
  "digest_date": "2026-12-31",
  "feed": [
+  {
+   "ai": {
+    "amount": "20M",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Gonka"
+   },
+   "d": "12-31 23:44",
+   "link": "https://linux.do/t/topic/3462411",
+   "t": "2026-12-31 15:47:09",
+   "title": "分享一个去中心化算力接口（Gonka），注册自带 20M 免费额度，可白嫖 DeepSeek V4 Flash / GLM-5.3"
+  },
   {
    "ai": {
     "amount": "12月份credit",
@@ -1084,20 +1114,6 @@
    "link": "https://linux.do/t/topic/3456247",
    "t": "2026-12-30 12:29:38",
    "title": "逊梦云 - 公益免费云电脑"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 19:02",
-   "link": "https://linux.do/t/topic/3456229",
-   "t": "2026-12-30 12:29:38",
-   "title": "免费deepseek-v4.1-flash-1017和glm-5.3-flash，免绑卡直接api加key使用"
   }
  ],
  "links": {
@@ -2898,6 +2914,9 @@
   "https://linux.do/t/topic/3462247": "1",
   "https://linux.do/t/topic/3462251": "1",
   "https://linux.do/t/topic/3462271": "1",
+  "https://linux.do/t/topic/3462399": "1",
+  "https://linux.do/t/topic/3462400": "1",
+  "https://linux.do/t/topic/3462411": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -6029,6 +6048,7 @@
   "linux.do-最新:ba5907b8dc28": "gemini pro 有多少刀额度",
   "linux.do-最新:ba95029321db": "RoxyBrowser v4.1.6 更新：新增云手机，可免费体验30分钟！",
   "linux.do-最新:baa097064283": "Gemini Team怎么白嫖高级版",
+  "linux.do-最新:bac226afd7b7": "2026的token总结，留个纪念",
   "linux.do-最新:bb3c653a20df": "史上最幽默的重置，提前45分钟刷新额度的反重力",
   "linux.do-最新:bb734aaece1e": "感谢微软送来的macmini！",
   "linux.do-最新:bb8716808314": "有佬薅kiro羊毛的时候遇到被要求扣费的情况吗",
@@ -6267,6 +6287,7 @@
   "linux.do-最新:f6b0ddd3eeb9": "Google AI Ultra的额度这么多吗？",
   "linux.do-最新:f750eaf08fc6": "感谢佬友，薅到kiro的羊毛了",
   "linux.do-最新:f809525f5d18": "muse 免费版切到垃圾模型",
+  "linux.do-最新:f90e9caa3312": "共享服务器无权限隔离，远程跑 Claude Code / Open Code 如何保护个人账户额度？",
   "linux.do-最新:f917a9380e7e": "反重力调用Gemini额度",
   "linux.do-最新:f9256c1621dc": "之前咕咕嘎嘎土区20x的号陨落了，同一个号开正价，flow额度还会恢复吗",
   "linux.do-最新:f93193fc47a9": "WorkBuddy 美团优惠券是不是额度变低了",
@@ -6583,6 +6604,7 @@
   "linux.do-福利羊毛板块:61b5825befb0": "逊梦云 - 公益免费云电脑",
   "linux.do-福利羊毛板块:622bb00fc654": "【富可敌国】【流光AI】11/13｜Kling V4 Flash、Gemini 4 Carbon 等上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:62589afd374e": "Devin max 轮椅攻略，按顺序来就可以领取到1个月max会员",
+  "linux.do-福利羊毛板块:626a519aedcc": "分享一个去中心化算力接口（Gonka），注册自带 20M 免费额度，可白嫖 DeepSeek V4 Flash / GLM-5.3",
   "linux.do-福利羊毛板块:63ab5f6dc34d": "deekseepv4fas 等模型免费蹬",
   "linux.do-福利羊毛板块:641d225ca5c7": "新一期免费鸡蛋来咯——商汤日日新",
   "linux.do-福利羊毛板块:64583cfeb1a3": "我搞到了一个免费白嫖三个月的gemini的机器人",
