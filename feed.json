@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "AI4S"
+   },
+   "d": "12-31 17:33",
+   "link": "https://linux.do/t/topic/3461054",
+   "t": "2026-12-31 10:00:15",
+   "title": "【AI4S】过什么元旦，起来卷！送点积分给科研老哥们蹬！🎁"
+  },
+  {
+   "ai": {
     "amount": "334元特等奖, GPT模型省37%",
     "deadline": "2026-12-31 23:59",
     "start": "2026-12-31 00:00",
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3455186",
    "t": "2026-12-30 07:51:49",
    "title": "【无门槛】adaptionlabs 注册送$1000，可用glm-5.3-flash、deepseek-v4.1-flash-1017等等模型"
-  },
-  {
-   "ai": {
-    "amount": "周额度",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "GPT pro,Claude"
-   },
-   "d": "12-30 15:30",
-   "link": "https://linux.do/t/topic/3455078",
-   "t": "2026-12-30 07:37:31",
-   "title": "蹬不完GPT pro周额度和Claude额度Belike"
   }
  ]
 }
