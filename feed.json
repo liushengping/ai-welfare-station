@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "DeepSeek-V4.1-Flash",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 81.4,
+    "vendor": "华为昇腾"
+   },
+   "d": "12-31 23:33",
+   "link": "https://www.ithome.com/1/050/668.htm",
+   "t": "2026-12-31 16:02:16",
+   "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%"
+  },
+  {
+   "ai": {
     "amount": "20M",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3456314",
    "t": "2026-12-30 12:29:38",
    "title": "逊梦云免费vps放货了，速领"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 19:06",
-   "link": "https://linux.do/t/topic/3456247",
-   "t": "2026-12-30 12:29:38",
-   "title": "逊梦云 - 公益免费云电脑"
   }
  ]
 }

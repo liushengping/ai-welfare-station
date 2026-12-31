@@ -271,10 +271,40 @@
    "id": "linux.do-福利羊毛板块:626a519aedcc",
    "link": "https://linux.do/t/topic/3462411",
    "title": "分享一个去中心化算力接口（Gonka），注册自带 20M 免费额度，可白嫖 DeepSeek V4 Flash / GLM-5.3"
+  },
+  {
+   "_age": 0.019192227268518516,
+   "ai": {
+    "amount": "DeepSeek-V4.1-Flash",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 81.4,
+    "vendor": "华为昇腾"
+   },
+   "date": "Thu, 31 Dec 2026 15:33:34 GMT",
+   "date_str": "12-31 23:33",
+   "id": "IT之家:43d0fba4ac80",
+   "link": "https://www.ithome.com/1/050/668.htm",
+   "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%"
   }
  ],
  "digest_date": "2026-12-31",
  "feed": [
+  {
+   "ai": {
+    "amount": "DeepSeek-V4.1-Flash",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 81.4,
+    "vendor": "华为昇腾"
+   },
+   "d": "12-31 23:33",
+   "link": "https://www.ithome.com/1/050/668.htm",
+   "t": "2026-12-31 16:02:16",
+   "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%"
+  },
   {
    "ai": {
     "amount": "20M",
@@ -1100,20 +1130,6 @@
    "link": "https://linux.do/t/topic/3456314",
    "t": "2026-12-30 12:29:38",
    "title": "逊梦云免费vps放货了，速领"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 19:06",
-   "link": "https://linux.do/t/topic/3456247",
-   "t": "2026-12-30 12:29:38",
-   "title": "逊梦云 - 公益免费云电脑"
   }
  ],
  "links": {
@@ -2917,6 +2933,7 @@
   "https://linux.do/t/topic/3462399": "1",
   "https://linux.do/t/topic/3462400": "1",
   "https://linux.do/t/topic/3462411": "1",
+  "https://linux.do/t/topic/3462456": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -4241,6 +4258,8 @@
   "https://www.ithome.com/1/050/588.htm": "1",
   "https://www.ithome.com/1/050/636.htm": "1",
   "https://www.ithome.com/1/050/654.htm": "1",
+  "https://www.ithome.com/1/050/668.htm": "1",
+  "https://www.ithome.com/1/050/669.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -4548,6 +4567,7 @@
   "IT之家:4331f8eeda34": "特斯拉 TAD 辅助驾驶套件 2027 年 3 月 31 日前可免费转移至新车，覆盖 Model S/3/X/Y",
   "IT之家:434b313d10ac": "小米米家石墨烯暖风机 C 开售：80° 广角摆头送风、2000W 功率，政府补贴价 199 元",
   "IT之家:43cc58c33bf7": "华为官宣小艺 Work 上线：首次使用 31 天限时免费享 1000 AI 点",
+  "IT之家:43d0fba4ac80": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
   "IT之家:43eeca39bfa8": "美运营商 Verizon 为苹果 iPhone Duo 预购延迟发货致歉，向受影响顾客赠送 100 美元礼品卡",
   "IT之家:4407bde7898b": "中国嫦娥六号月背月壤样品赠送联合国，将在维也纳永久展出",
   "IT之家:440bb32d46af": "创历史同期新高！今年 1 至 11 月全国铁路发送旅客 45 亿人次，同比增长 5.1%",
@@ -4727,6 +4747,7 @@
   "IT之家:727cdfa43671": "小米 Civi 4 Pro、REDMI K70 手机新增电池升级服务，限时 8 折 151.2 元",
   "IT之家:7293548b10a9": "123 云盘回应免费用户呼声：每月赠送 20GB 文件首传流量，每日 2~9 点可取回私人文件",
   "IT之家:72f73e30a1bb": "被禁四年多后《Free Fire》印度本地化版本回归上线，加入游戏时长限制与消费上限",
+  "IT之家:730b0a29c1f7": "Epic 圣诞 15 连送正式收官：原价 102 元《收获日 3》一周内免费领",
   "IT之家:7319a6626483": "沃尔沃把人形机器人送进工厂：先学干活，明年年中正式上岗",
   "IT之家:7336f04b9ac3": "苹果发布 2026 年美国区 App Store 年度榜单：ChatGPT 连续两年登顶免费 iPhone 应用榜",
   "IT之家:735a9dfd6540": "价值 1950 美元，英特尔将送出一台《乐高蝙蝠侠：黑暗骑士之遗》定制游戏 PC",
@@ -5690,6 +5711,7 @@
   "linux.do-最新:60e78c4f9758": "圣诞小网页活动游戏初版可以联机了，还在加内容，各位来玩",
   "linux.do-最新:60ec44fbc57d": "求助，机场节点好多都被谷歌送中了，机场可以自定义配置socket5,怎么办",
   "linux.do-最新:612daf84db86": "有佬说说推荐买claude pro还是谷歌年费pro捏？A畜搞过活动吗？",
+  "linux.do-最新:61aaf34f4aad": "被Tibo鞭子狂抽，佬们圣诞到元旦这几天都蹬了多少额度",
   "linux.do-最新:61aafdd86c42": "手上持有bybit卡想0元低风险白嫖chatgpt高级版的看过来了",
   "linux.do-最新:6225231ab139": "免费试用一年的Google 学生 Pro 稳吗？",
   "linux.do-最新:62b5b682d354": "谷歌免费学生pro与付费pro的额度差距有多大？",
