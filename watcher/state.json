@@ -261,6 +261,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "1.5倍高速模式",
+    "deadline": "2027-01-01 23:59:59",
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "GPT"
+   },
+   "d": "12-31 22:32",
+   "link": "https://linux.do/t/topic/3462140",
+   "t": "2026-12-31 14:34:10",
+   "title": "提醒一下各位佬友，明天记得关GPT的1.5倍高速模式，免费要到期了"
+  },
+  {
+   "ai": {
     "amount": "一个月免费试用",
     "deadline": null,
     "start": null,
@@ -1084,20 +1098,6 @@
    "link": "https://linux.do/t/topic/3456163",
    "t": "2026-12-30 12:29:38",
    "title": "【无需绑卡】免费1000刀，可用deepseek1017"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 18:06",
-   "link": "https://linux.do/t/topic/3456010",
-   "t": "2026-12-30 12:29:38",
-   "title": "【富可敌国】鱼鱼 API 模型市场｜上万渠道自动比价，不用自己挑｜新注册领 2000 万 token，回帖再领 3000 万"
   }
  ],
  "links": {
@@ -2891,6 +2891,8 @@
   "https://linux.do/t/topic/3461904": "1",
   "https://linux.do/t/topic/3461910": "1",
   "https://linux.do/t/topic/3462072": "1",
+  "https://linux.do/t/topic/3462088": "1",
+  "https://linux.do/t/topic/3462140": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5503,6 +5505,7 @@
   "linux.do-最新:35c5b7c4b925": "【开源】用 Orca / T3 Code 实测节省 token 50% 以上：开源切窗接力小工具 context-baton",
   "linux.do-最新:35f5e18c321c": "2026年尾声了，佬还有什么福利/活动可以薅完呢？",
   "linux.do-最新:361995cd270e": "team 首月免费 5席位 的活动还有吗？",
+  "linux.do-最新:362f081a4f08": "提醒一下各位佬友，明天记得关GPT的1.5倍高速模式，免费要到期了",
   "linux.do-最新:367455d7f44c": "求助！甲骨文升级额度",
   "linux.do-最新:3692320a5a69": "workbuddy、小浣熊都g，便宜量大的打杂 token 没了，佬们有什么替代品吗？",
   "linux.do-最新:369d9143c69d": "求助：Google 账号挂了梯子，安全活动仍显示“中国/Windows”？",
@@ -5977,6 +5980,7 @@
   "linux.do-最新:b297aacd6760": "求 K12 用户分享一下目前的实际使用体验和额度",
   "linux.do-最新:b2a0f3142ed2": "10刀openai官方api额度",
   "linux.do-最新:b2d16b41f102": "话说抽奖贴或者福利帖怎么发的",
+  "linux.do-最新:b2d331442081": "muse 免费额度不够用啊",
   "linux.do-最新:b30ce0c8fd5f": "求助：有谁知道 美区 PayPal 关联 ChatGPT Plus 半价返现活动",
   "linux.do-最新:b326798c86c0": "谷歌账号异常活动需要恢复",
   "linux.do-最新:b342b9d3c98a": "freefall就是个垃圾，不接受反驳。",

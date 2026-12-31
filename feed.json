@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "1.5倍高速模式",
+    "deadline": "2027-01-01 23:59:59",
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "GPT"
+   },
+   "d": "12-31 22:32",
+   "link": "https://linux.do/t/topic/3462140",
+   "t": "2026-12-31 14:34:10",
+   "title": "提醒一下各位佬友，明天记得关GPT的1.5倍高速模式，免费要到期了"
+  },
+  {
+   "ai": {
     "amount": "一个月免费试用",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3456163",
    "t": "2026-12-30 12:29:38",
    "title": "【无需绑卡】免费1000刀，可用deepseek1017"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 18:06",
-   "link": "https://linux.do/t/topic/3456010",
-   "t": "2026-12-30 12:29:38",
-   "title": "【富可敌国】鱼鱼 API 模型市场｜上万渠道自动比价，不用自己挑｜新注册领 2000 万 token，回帖再领 3000 万"
   }
  ]
 }
