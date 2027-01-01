@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "一万刀 GPT-6.3 Astra 等值体验额度",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "BotCF"
+   },
+   "d": "01-01 15:17",
+   "link": "https://meta.appinn.net/t/topic/100874",
+   "t": "2027-01-01 07:22:02",
+   "title": "BotCF 给大家发红包了！新用户瓜分一万刀 GPT-6.3 Astra 等值体验额度"
+  },
+  {
+   "ai": {
     "amount": "1个月免费",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3456996",
    "t": "2026-12-30 14:25:58",
    "title": "openai的credits啥时候到期"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 22:18",
-   "link": "https://linux.do/t/topic/3456994",
-   "t": "2026-12-30 14:25:58",
-   "title": "12.12到现在居然干了70亿token，属于什么水平，这个pro计划佬门我赚了么？"
   }
  ]
 }

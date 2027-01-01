@@ -69,6 +69,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "一万刀 GPT-6.3 Astra 等值体验额度",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 100,
+    "vendor": "BotCF"
+   },
+   "d": "01-01 15:17",
+   "link": "https://meta.appinn.net/t/topic/100874",
+   "t": "2027-01-01 07:22:02",
+   "title": "BotCF 给大家发红包了！新用户瓜分一万刀 GPT-6.3 Astra 等值体验额度"
+  },
+  {
+   "ai": {
     "amount": "1个月免费",
     "deadline": null,
     "start": null,
@@ -892,20 +906,6 @@
    "link": "https://linux.do/t/topic/3456996",
    "t": "2026-12-30 14:25:58",
    "title": "openai的credits啥时候到期"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 22:18",
-   "link": "https://linux.do/t/topic/3456994",
-   "t": "2026-12-30 14:25:58",
-   "title": "12.12到现在居然干了70亿token，属于什么水平，这个pro计划佬门我赚了么？"
   }
  ],
  "links": {
@@ -2767,6 +2767,7 @@
   "https://meta.appinn.net/t/topic/100703": "1",
   "https://meta.appinn.net/t/topic/100730": "1",
   "https://meta.appinn.net/t/topic/100820": "1",
+  "https://meta.appinn.net/t/topic/100874": "1",
   "https://meta.appinn.net/t/topic/91202": "1",
   "https://meta.appinn.net/t/topic/91222": "1",
   "https://meta.appinn.net/t/topic/91304": "1",
@@ -7078,6 +7079,7 @@
   "小众软件论坛:67f1797c43e8": "【开发者自荐】【送Pro会员】 告别 Finder 抓狂折腾：macOS 键盘流双栏文件管理器 ATBCmder",
   "小众软件论坛:6acf798ef344": "【开发者自荐】ViiTor Memo：免费 AI 录音与项目记忆工具，让对话成为 Personal Agent 的长期记忆",
   "小众软件论坛:6c11b2e9fb32": "收费软件的末日，免费软件的好时代！",
+  "小众软件论坛:6db06edf41ce": "BotCF 给大家发红包了！新用户瓜分一万刀 GPT-6.3 Astra 等值体验额度",
   "小众软件论坛:6e16e16774e9": "【开发者自荐】TweetLen：免费下载公开的 Twitter/X 视频、图片和 GIF，无需注册",
   "小众软件论坛:7015ff74cba8": "【开发者自荐】sorta：动画特效一流的——黑胶相册清理工具；限时优惠！",
   "小众软件论坛:713755872042": "【Windows】寻找【轻量】【免费】【离线】的 .xlsx 电子表格软件",
