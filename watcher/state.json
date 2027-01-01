@@ -4,6 +4,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "额度重置",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 50,
+    "vendor": "codex"
+   },
+   "d": "01-01 09:12",
+   "link": "https://linux.do/t/topic/3463369",
+   "t": "2027-01-01 01:22:41",
+   "title": "codex 额度重置了, 佬们速度站起来蹬"
+  },
+  {
+   "ai": {
     "amount": "5份Muse 10e词元",
     "deadline": null,
     "start": null,
@@ -827,20 +841,6 @@
    "link": "https://linux.do/t/topic/3456774",
    "t": "2026-12-30 13:27:09",
    "title": "Azure学生会员是不是不能无限续杯免费服务器了"
-  },
-  {
-   "ai": {
-    "amount": "fast和双倍额度",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "linux.do"
-   },
-   "d": "12-30 20:41",
-   "link": "https://linux.do/t/topic/3456591",
-   "t": "2026-12-30 12:44:09",
-   "title": "免费fast和双倍额度要到期了"
   }
  ],
  "links": {
@@ -2661,6 +2661,7 @@
   "https://linux.do/t/topic/3463302": "1",
   "https://linux.do/t/topic/3463316": "1",
   "https://linux.do/t/topic/3463338": "1",
+  "https://linux.do/t/topic/3463369": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5269,6 +5270,7 @@
   "linux.do-最新:318810399ccf": "土区plus开了免费的team后回到plus还是原价吗？",
   "linux.do-最新:32c8915220f1": "Argonaut 免费 GPT-6.1 Sol、Qwen4 35B Abliterated 等模型，附送一台 1核0.5G 20G 硬盘云主机",
   "linux.do-最新:32ca268c4f71": "类似于今天的ultra羊毛bug，佬们这种大薅羊的处罚是什么呀",
+  "linux.do-最新:3365d0f6f04b": "codex 额度重置了, 佬们速度站起来蹬",
   "linux.do-最新:34cffa805b36": "Gemini 20x 前三个月100刀的活动还在嘛？？？",
   "linux.do-最新:35181fb97c99": "最新美股可投资额度 20261217",
   "linux.do-最新:3521d98d9e2c": "gpt疑似降了额度",
