@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "0.3美元体验金+1000万Token",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "9key Token交易市场"
+   },
+   "d": "01-01 21:22",
+   "link": "https://linux.do/t/topic/3465837",
+   "t": "2027-01-01 13:33:59",
+   "title": "【欢迎薅羊毛】9key Token交易市场，新用户注册即送0.3美元体验金！另送1000万Token！！平台自费验真，欢迎货比三家！"
+  },
+  {
+   "ai": {
+    "amount": "每天1000万API",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "毛子站"
+   },
+   "d": "01-01 19:26",
+   "link": "https://linux.do/t/topic/3465436",
+   "t": "2027-01-01 13:33:59",
+   "title": "【免费API】还是毛子的站，每天1000万，只有GPT-6.3 Astra、6.2 Astra、6.2 Sol、6.1 Sol，google账号直登，感兴趣的佬可以看"
+  },
+  {
+   "ai": {
     "amount": "三倍额度",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3457249",
    "t": "2026-12-30 15:24:03",
    "title": "【RelayFor】突击红包（额度LDC都有）"
-  },
-  {
-   "ai": {
-    "amount": "邀请好友Pro会员",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Claude"
-   },
-   "d": "12-30 22:56",
-   "link": "https://linux.do/t/topic/3457178",
-   "t": "2026-12-30 15:09:07",
-   "title": "发现自己的claude客户端有这个送好友pro"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 22:48",
-   "link": "https://linux.do/t/topic/3457158",
-   "t": "2026-12-30 14:54:37",
-   "title": "我去！Muse繁体版正式采用为我造的词作为Token的官方译法了"
   }
  ]
 }
