@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "88折",
+    "deadline": null,
+    "start": "2027-01-01 00:00",
+    "urgent": false,
+    "value": 88,
+    "vendor": "君の星辰"
+   },
+   "d": "01-01 15:36",
+   "link": "https://linux.do/t/topic/3464614",
+   "t": "2027-01-01 07:51:24",
+   "title": "【富可敌国】君の星辰 元旦充值活动已上线，充值88折~！"
+  },
+  {
+   "ai": {
     "amount": "一万刀 GPT-6.3 Astra 等值体验额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3457052",
    "t": "2026-12-30 14:40:17",
    "title": "gpt疑似降了额度"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 22:18",
-   "link": "https://linux.do/t/topic/3456996",
-   "t": "2026-12-30 14:25:58",
-   "title": "openai的credits啥时候到期"
   }
  ]
 }

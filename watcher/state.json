@@ -63,10 +63,40 @@
    "id": "linux.do-福利羊毛板块:f63c85f38dfa",
    "link": "https://linux.do/t/topic/3464463",
    "title": "刷出来一个月免费的 Gemini AI Pro"
+  },
+  {
+   "_age": 0.009666678217592593,
+   "ai": {
+    "amount": "88折",
+    "deadline": null,
+    "start": "2027-01-01 00:00",
+    "urgent": false,
+    "value": 88,
+    "vendor": "君の星辰"
+   },
+   "date": "Fri, 01 Jan 2027 07:36:33 +0000",
+   "date_str": "01-01 15:36",
+   "id": "linux.do-福利羊毛板块:3553d5dc8310",
+   "link": "https://linux.do/t/topic/3464614",
+   "title": "【富可敌国】君の星辰 元旦充值活动已上线，充值88折~！"
   }
  ],
  "digest_date": "2027-01-01",
  "feed": [
+  {
+   "ai": {
+    "amount": "88折",
+    "deadline": null,
+    "start": "2027-01-01 00:00",
+    "urgent": false,
+    "value": 88,
+    "vendor": "君の星辰"
+   },
+   "d": "01-01 15:36",
+   "link": "https://linux.do/t/topic/3464614",
+   "t": "2027-01-01 07:51:24",
+   "title": "【富可敌国】君の星辰 元旦充值活动已上线，充值88折~！"
+  },
   {
    "ai": {
     "amount": "一万刀 GPT-6.3 Astra 等值体验额度",
@@ -892,20 +922,6 @@
    "link": "https://linux.do/t/topic/3457052",
    "t": "2026-12-30 14:40:17",
    "title": "gpt疑似降了额度"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 22:18",
-   "link": "https://linux.do/t/topic/3456996",
-   "t": "2026-12-30 14:25:58",
-   "title": "openai的credits啥时候到期"
   }
  ],
  "links": {
@@ -2747,6 +2763,7 @@
   "https://linux.do/t/topic/3464392": "1",
   "https://linux.do/t/topic/3464463": "1",
   "https://linux.do/t/topic/3464492": "1",
+  "https://linux.do/t/topic/3464614": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -4078,6 +4095,7 @@
   "https://www.ithome.com/1/050/669.htm": "1",
   "https://www.ithome.com/1/050/691.htm": "1",
   "https://www.ithome.com/1/050/694.htm": "1",
+  "https://www.ithome.com/1/050/771.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -4577,6 +4595,7 @@
   "IT之家:7505e414a5b0": "马斯克获股份禁售限制豁免，将送持有“特朗普账户”的符合条件儿童每人一股 SpaceX 股票",
   "IT之家:750c8af3dabc": "小牛 FS 风驰电动摩托车上市，限时一口价 4499 元",
   "IT之家:75426bf171f8": "微软推送 11 月 Win10 扩展更新：修复打印机 87 错误，以及远程桌面故障",
+  "IT之家:76182d8eb853": "Zen 6 处理器 CES 2027 预期升温，AMD 先行推送 Ryzen 芯片组驱动修复多种 Bug",
   "IT之家:762bbb6a1bb4": "请升级：任天堂向初代 Switch 推送 23.0.0 固件，修复二维码漏洞",
   "IT之家:76a5850f0de2": "吉利星愿 STAR 限定系列 Ace / Chill 上市，限时权益价 8.88 万元",
   "IT之家:76c8e7f494e2": "京东物流保障 9 月“新机潮”，提前在全国部署过万个前置仓站实现手机新品“最快 9 分钟送达”",
@@ -6333,6 +6352,7 @@
   "linux.do-福利羊毛板块:34975e61bd41": "GPT6.1和一些其他模型，情况未知，自测吧。hub免费-0.01倍",
   "linux.do-福利羊毛板块:34d962c311c8": "免费送一个云悠洛杉矶4837ISP-TCVM - Mini NTT伪家宽",
   "linux.do-福利羊毛板块:352ca9e28b30": "deepseek api176元额度发不出来(已结束)",
+  "linux.do-福利羊毛板块:3553d5dc8310": "【富可敌国】君の星辰 元旦充值活动已上线，充值88折~！",
   "linux.do-福利羊毛板块:356404c98ef5": "已经薅了4个了 实测白嫖 Northwest 首年免费 .com 域名 + 美区虚拟号（Muse & 手搓双方案避坑）",
   "linux.do-福利羊毛板块:35a94fad4a79": "【已结束】赠送一个价值$200的Pascal max兑换码，16:00前过期",
   "linux.do-福利羊毛板块:35c5d97c75c0": "假如blg夺冠，b站138送一年大会员年卡",
