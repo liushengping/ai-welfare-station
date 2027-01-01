@@ -85,6 +85,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "三倍额度",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "astra"
+   },
+   "d": "01-01 16:08",
+   "link": "https://linux.do/t/topic/3464723",
+   "t": "2027-01-01 08:19:56",
+   "title": "Team用户注意立即关闭此选项！astra确认永久三倍额度"
+  },
+  {
+   "ai": {
     "amount": "88折",
     "deadline": null,
     "start": "2027-01-01 00:00",
@@ -908,20 +922,6 @@
    "link": "https://linux.do/t/topic/3457158",
    "t": "2026-12-30 14:54:37",
    "title": "我去！Muse繁体版正式采用为我造的词作为Token的官方译法了"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 22:28",
-   "link": "https://linux.do/t/topic/3457052",
-   "t": "2026-12-30 14:40:17",
-   "title": "gpt疑似降了额度"
   }
  ],
  "links": {
@@ -2764,6 +2764,8 @@
   "https://linux.do/t/topic/3464463": "1",
   "https://linux.do/t/topic/3464492": "1",
   "https://linux.do/t/topic/3464614": "1",
+  "https://linux.do/t/topic/3464688": "1",
+  "https://linux.do/t/topic/3464723": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -6018,6 +6020,7 @@
   "linux.do-最新:d43db1cb9fa6": "Gemini20X额度太多 怎么办？",
   "linux.do-最新:d459a75c65d4": "muse真好用，一句话部署自己的免费鸡场",
   "linux.do-最新:d48d4a1501cc": "Droid额度异常被官方解决了",
+  "linux.do-最新:d4a04807fda2": "佬们之前领的免费一个月的gptteam都是怎么用的呢，cpa还是直接去手动切换工作空间？",
   "linux.do-最新:d4a32ab8066e": "【开源推广】Vibe Coding 这一年，你烧了多少 token？生成一份你的年度回顾",
   "linux.do-最新:d4ac06db4b01": "剩蛋老人送token了/Claude套餐用量翻倍+重置卡",
   "linux.do-最新:d4b92d184e65": "可恶啊，openai的圣诞节活动怎么一点动静都没有",
@@ -6132,6 +6135,7 @@
   "linux.do-最新:f000bcaac08f": "Codex开发10小时游戏的效果，给佬友准备了题材，额度充裕的冲",
   "linux.do-最新:f027f204d3e5": "原来我一个月也用百亿token!",
   "linux.do-最新:f044a85dee82": "google是不是大赦天下了，额度重置了",
+  "linux.do-最新:f047d1876f2b": "Team用户注意立即关闭此选项！astra确认永久三倍额度",
   "linux.do-最新:f080fdbcc7b7": "o/真的/完了，这就是pro200的6.3三倍额度吗",
   "linux.do-最新:f089226ba4e3": "频繁重置，额度怎么高效使用？",
   "linux.do-最新:f0990e959445": "【顶级阳谋】谷歌Ultra免费试用之后留下了什么？",
