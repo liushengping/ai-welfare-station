@@ -117,6 +117,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "免费验证Kyc",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "Claude Kyc"
+   },
+   "d": "01-01 23:02",
+   "link": "https://linux.do/t/topic/3466223",
+   "t": "2027-01-01 15:04:42",
+   "title": "【Claude Kyc 验证】继续给佬友上福利、免费验证Kcy、订阅Kyc、门户验证、继续免费Kyc，随机抽取中！"
+  },
+  {
+   "ai": {
     "amount": "200tps",
     "deadline": null,
     "start": null,
@@ -940,20 +954,6 @@
    "link": "https://linux.do/t/topic/3457391",
    "t": "2026-12-30 15:52:58",
    "title": "【富可敌国】🎉 淘淘AI 2027 元旦双重好礼｜充值最高加送 10%，商家服务费降至 10%！"
-  },
-  {
-   "ai": {
-    "amount": "100元体验额度",
-    "deadline": "2026-12-30 23:59",
-    "start": "2026-12-30 00:00",
-    "urgent": true,
-    "value": 90,
-    "vendor": "天府词元"
-   },
-   "d": "12-30 22:55",
-   "link": "https://linux.do/t/topic/3457175",
-   "t": "2026-12-30 15:24:03",
-   "title": "【富可敌国】【元旦前最后24h】天府词元正式登录L站！送100元体验额度！用完再送！｜纯官方一手 Seedance 2.6 满血｜越充越便宜最高+80%（5.55折）｜正规企业开票"
   }
  ],
  "links": {
@@ -2811,6 +2811,7 @@
   "https://linux.do/t/topic/3465978": "1",
   "https://linux.do/t/topic/3466049": "1",
   "https://linux.do/t/topic/3466152": "1",
+  "https://linux.do/t/topic/3466223": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -6276,6 +6277,7 @@
   "linux.do-福利羊毛板块:0696ed3eb72a": "发现一个可以领6个月的免费vpn",
   "linux.do-福利羊毛板块:07459ce1b11f": "广电免费领12个月50G流量",
   "linux.do-福利羊毛板块:078d7ed8cd46": "【Crab AI 福利第6弹】再送 10,000+ 刀 OpenAI 官渠- standard渠道额度｜🥚鸡蛋不烧心｜回帖留 UID 领 5 刀，新用户入群至高 10 刀｜Plus 代充低至 115 元/月｜全渠道稳定运营",
+  "linux.do-福利羊毛板块:0793bb961848": "【Claude Kyc 验证】继续给佬友上福利、免费验证Kcy、订阅Kyc、门户验证、继续免费Kyc，随机抽取中！",
   "linux.do-福利羊毛板块:07c949a0f141": "Zlibrary新年福利，+5次下载，持续2周",
   "linux.do-福利羊毛板块:07d64c5bde57": "telnyx注册送25刀 白嫖美国手机号接码 还有K3 GLM5.3",
   "linux.do-福利羊毛板块:07e8053a6661": "免费抽一个印度chatgpt plus免费试用，需要自备咖喱节点和银行卡",

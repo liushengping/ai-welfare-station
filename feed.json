@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费验证Kyc",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 80,
+    "vendor": "Claude Kyc"
+   },
+   "d": "01-01 23:02",
+   "link": "https://linux.do/t/topic/3466223",
+   "t": "2027-01-01 15:04:42",
+   "title": "【Claude Kyc 验证】继续给佬友上福利、免费验证Kcy、订阅Kyc、门户验证、继续免费Kyc，随机抽取中！"
+  },
+  {
+   "ai": {
     "amount": "200tps",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3457391",
    "t": "2026-12-30 15:52:58",
    "title": "【富可敌国】🎉 淘淘AI 2027 元旦双重好礼｜充值最高加送 10%，商家服务费降至 10%！"
-  },
-  {
-   "ai": {
-    "amount": "100元体验额度",
-    "deadline": "2026-12-30 23:59",
-    "start": "2026-12-30 00:00",
-    "urgent": true,
-    "value": 90,
-    "vendor": "天府词元"
-   },
-   "d": "12-30 22:55",
-   "link": "https://linux.do/t/topic/3457175",
-   "t": "2026-12-30 15:24:03",
-   "title": "【富可敌国】【元旦前最后24h】天府词元正式登录L站！送100元体验额度！用完再送！｜纯官方一手 Seedance 2.6 满血｜越充越便宜最高+80%（5.55折）｜正规企业开票"
   }
  ]
 }
