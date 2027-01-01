@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "200刀额度CDK",
+    "deadline": "2027-01-01 23:59",
+    "start": "2027-01-01 00:00",
+    "urgent": true,
+    "value": 100,
+    "vendor": "奶啤"
+   },
+   "d": "01-01 13:26",
+   "link": "https://linux.do/t/topic/3464192",
+   "t": "2027-01-01 05:27:53",
+   "title": "【奶啤】公益真~“中转站” 200刀额度CDK 元旦大放送"
+  },
+  {
+   "ai": {
     "amount": "2000积分",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://meta.appinn.net/t/topic/100647",
    "t": "2026-12-30 14:11:40",
    "title": "AutoSOP - 网页点击自动生成图文操作手册，支持自动打码和导出 Word/PDF（开源免费 / 100% 本地）[Chrome/Edge]"
-  },
-  {
-   "ai": {
-    "amount": "claude额度",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "agy"
-   },
-   "d": "12-30 21:47",
-   "link": "https://linux.do/t/topic/3456879",
-   "t": "2026-12-30 13:57:20",
-   "title": "agy的claude额度真烧心"
   }
  ]
 }

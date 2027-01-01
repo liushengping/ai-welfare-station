@@ -37,6 +37,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "200刀额度CDK",
+    "deadline": "2027-01-01 23:59",
+    "start": "2027-01-01 00:00",
+    "urgent": true,
+    "value": 100,
+    "vendor": "奶啤"
+   },
+   "d": "01-01 13:26",
+   "link": "https://linux.do/t/topic/3464192",
+   "t": "2027-01-01 05:27:53",
+   "title": "【奶啤】公益真~“中转站” 200刀额度CDK 元旦大放送"
+  },
+  {
+   "ai": {
     "amount": "2000积分",
     "deadline": null,
     "start": null,
@@ -860,20 +874,6 @@
    "link": "https://meta.appinn.net/t/topic/100647",
    "t": "2026-12-30 14:11:40",
    "title": "AutoSOP - 网页点击自动生成图文操作手册，支持自动打码和导出 Word/PDF（开源免费 / 100% 本地）[Chrome/Edge]"
-  },
-  {
-   "ai": {
-    "amount": "claude额度",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 80,
-    "vendor": "agy"
-   },
-   "d": "12-30 21:47",
-   "link": "https://linux.do/t/topic/3456879",
-   "t": "2026-12-30 13:57:20",
-   "title": "agy的claude额度真烧心"
   }
  ],
  "links": {
@@ -2707,6 +2707,9 @@
   "https://linux.do/t/topic/3464090": "1",
   "https://linux.do/t/topic/3464127": "1",
   "https://linux.do/t/topic/3464158": "1",
+  "https://linux.do/t/topic/3464174": "1",
+  "https://linux.do/t/topic/3464186": "1",
+  "https://linux.do/t/topic/3464192": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5878,6 +5881,7 @@
   "linux.do-最新:c1249259bdd7": "谷歌承认因为需求过大，在黑五之前结束了黑五活动",
   "linux.do-最新:c191ce735380": "有需要数据API调用的佬吗，可以给免费额度",
   "linux.do-最新:c1b81d7fc47f": "【旧闻但是】关于astra/neon订阅额度速度小时消耗的今日本地答案",
+  "linux.do-最新:c1e6c09bd851": "gemini学生优惠活动是不是还在？",
   "linux.do-最新:c28c756d64d3": "Antigravity 重置了Gemini的额度",
   "linux.do-最新:c28feda8a433": "[Mistarl实测] mistrarl pro额度、速率、首字各方面实测",
   "linux.do-最新:c2d147e7e6b9": "800LDC求注册一个northwest的免费com域名",
@@ -6188,6 +6192,7 @@
   "linux.do-福利羊毛板块:12df4568f27f": "【富可敌国】Xoras AI聚合丨注册就送＄5丨GPT6.3：0.16x丨Seedance2.6系列现已上线：0.6元/秒丨HappyWan：0.2元/秒",
   "linux.do-福利羊毛板块:134cafb0776d": "【结束等下次】刚才没加公益推广，重新发布一下，公益免费爽蹬GPT",
   "linux.do-福利羊毛板块:1382a39f8b14": "赠送2周 Grok bot",
+  "linux.do-福利羊毛板块:13a216c52bcc": "【福利扫盲】移动网龄回馈部分等级用户可以每月领取音视频会员比如B站、QQ音乐等",
   "linux.do-福利羊毛板块:13ea9e4fb30a": "逊梦云免费vps放货了，速领",
   "linux.do-福利羊毛板块:1437a737f48e": "一个chatgpt free号，感兴趣的拿",
   "linux.do-福利羊毛板块:14b716f4d9db": "免费麦当劳琵琶腿",
@@ -6467,6 +6472,7 @@
   "linux.do-福利羊毛板块:70172dfd0ad8": "【富可敌国】回帖送 1,000 万 Token（晒实测图再送 5,000 万）：国产大厂直供 128K+ 实测前缀保留 99.98%，防吞缓存",
   "linux.do-福利羊毛板块:703429f64c07": "Solare 免费机——好消息抢到了，坏消息被墙了",
   "linux.do-福利羊毛板块:7071789478d1": "【富可敌国】无限星河AI（Infistar）｜低至官方 0.1 折｜注册送 ¥5，回帖留 ID 再送 ¥5，签到月领 ¥12｜真高缓可验真·渠道全透明·无门槛开票·随时退",
+  "linux.do-福利羊毛板块:70b77ef6e7c1": "【奶啤】公益真~“中转站” 200刀额度CDK 元旦大放送",
   "linux.do-福利羊毛板块:70d1dd57da55": "【快跑 AI】Claude 5.6 系列模型 上线啦！！！注册送10$",
   "linux.do-福利羊毛板块:7120260fb7be": "免费的grok bot",
   "linux.do-福利羊毛板块:71384bfe4eba": "中啦！招行卡年底活动底价抢拍成功~",
