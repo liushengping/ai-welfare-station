@@ -2,6 +2,48 @@
  "items": [
   {
    "ai": {
+    "amount": "2000积分",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "智谱"
+   },
+   "d": "01-01 10:54",
+   "link": "https://linux.do/t/topic/3463658",
+   "t": "2027-01-01 05:13:30",
+   "title": "智谱 免费 7天2000 积分，可用 GLM-5.4模型"
+  },
+  {
+   "ai": {
+    "amount": "1000额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "adaptionlabs"
+   },
+   "d": "01-01 12:15",
+   "link": "https://linux.do/t/topic/3463984",
+   "t": "2027-01-01 05:13:30",
+   "title": "送一批adaptionlabs的key1000额度"
+  },
+  {
+   "ai": {
+    "amount": "$10",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 70,
+    "vendor": "SAIL"
+   },
+   "d": "01-01 10:24",
+   "link": "https://linux.do/t/topic/3463576",
+   "t": "2027-01-01 05:13:30",
+   "title": "【富可敌国】SAIL API 元旦抽奖｜新老回帖抽 10 位送 $10（每百楼加 2 位）｜全员充送 5% 最后一天｜新客首登+回帖领 $6"
+  },
+  {
+   "ai": {
     "amount": "额度重置",
     "deadline": null,
     "start": null,
@@ -797,48 +839,6 @@
    "link": "https://linux.do/t/topic/3456879",
    "t": "2026-12-30 13:57:20",
    "title": "agy的claude额度真烧心"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 21:33",
-   "link": "https://linux.do/t/topic/3456824",
-   "t": "2026-12-30 13:42:09",
-   "title": "大阪ARM免费机试了上千次还没抢到，佬友们都等了多久？"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 21:25",
-   "link": "https://linux.do/t/topic/3456792",
-   "t": "2026-12-30 13:27:09",
-   "title": "【抽奖】试试抽奖功能，抽个GPT free 普号 200个，可用于反代生图，欢迎参与"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 21:20",
-   "link": "https://linux.do/t/topic/3456774",
-   "t": "2026-12-30 13:27:09",
-   "title": "Azure学生会员是不是不能无限续杯免费服务器了"
   }
  ]
 }
