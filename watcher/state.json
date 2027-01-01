@@ -47,10 +47,40 @@
    "id": "linux.do-福利羊毛板块:8950af121c37",
    "link": "https://linux.do/t/topic/3464375",
    "title": "WorkBuddy 国内版12月31日–1月14日每日赠送免费额度"
+  },
+  {
+   "_age": 0.00902663329861111,
+   "ai": {
+    "amount": "1个月免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Gemini AI"
+   },
+   "date": "Fri, 01 Jan 2027 06:54:30 +0000",
+   "date_str": "01-01 14:54",
+   "id": "linux.do-福利羊毛板块:f63c85f38dfa",
+   "link": "https://linux.do/t/topic/3464463",
+   "title": "刷出来一个月免费的 Gemini AI Pro"
   }
  ],
  "digest_date": "2027-01-01",
  "feed": [
+  {
+   "ai": {
+    "amount": "1个月免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Gemini AI"
+   },
+   "d": "01-01 14:54",
+   "link": "https://linux.do/t/topic/3464463",
+   "t": "2027-01-01 07:07:44",
+   "title": "刷出来一个月免费的 Gemini AI Pro"
+  },
   {
    "ai": {
     "amount": "每日赠送免费额度",
@@ -876,20 +906,6 @@
    "link": "https://linux.do/t/topic/3456994",
    "t": "2026-12-30 14:25:58",
    "title": "12.12到现在居然干了70亿token，属于什么水平，这个pro计划佬门我赚了么？"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 22:06",
-   "link": "https://linux.do/t/topic/3456949",
-   "t": "2026-12-30 14:11:40",
-   "title": "使用Krak卡成功订阅GPT plus免费优惠"
   }
  ],
  "links": {
@@ -2729,6 +2745,8 @@
   "https://linux.do/t/topic/3464346": "1",
   "https://linux.do/t/topic/3464375": "1",
   "https://linux.do/t/topic/3464392": "1",
+  "https://linux.do/t/topic/3464463": "1",
+  "https://linux.do/t/topic/3464492": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5388,6 +5406,7 @@
   "linux.do-最新:400433dadd6b": "AWS的VPS，免费得到，自建节点，今天发现IP是被墙？ 新人",
   "linux.do-最新:402575c05cfc": "Claude 新号直接升订阅，和免费用几天再升区别大吗？",
   "linux.do-最新:40585b60d550": "艾玛，A÷这回真大方，上新+送双倍+送重置",
+  "linux.do-最新:40a13a3e7058": "祝各位佬友元旦快乐！送点红包让大家高兴。",
   "linux.do-最新:40feaaa69b72": "claude送贴纸，和2倍用量重置",
   "linux.do-最新:41854aa7724c": "刚配置了两个账号到cpa,还没开始用，额度就没了。",
   "linux.do-最新:41ec9dd87be2": "Claude free 也被封了",
@@ -6905,6 +6924,7 @@
   "linux.do-福利羊毛板块:f594e6cbf5ad": "圣诞节后福利第一波（第三波吧） 0.01倍率的6.3 astra ，开了fast看看快不快些",
   "linux.do-福利羊毛板块:f624e680b09f": "每天赠送5美元使用claude，支持fable5.2 opus5.5等【纯公益】",
   "linux.do-福利羊毛板块:f62cb2159844": "湖南移动的流量羊毛（10+GB）",
+  "linux.do-福利羊毛板块:f63c85f38dfa": "刷出来一个月免费的 Gemini AI Pro",
   "linux.do-福利羊毛板块:f6b76bea8e27": "支付宝免费领体脂称了",
   "linux.do-福利羊毛板块:f7b33b77212c": "Grok Bot免费试用",
   "linux.do-福利羊毛板块:f855b29fc5c0": "🎉免费申请.edu美国正规大学的教育邮箱",

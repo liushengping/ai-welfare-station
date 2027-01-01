@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "1个月免费",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Gemini AI"
+   },
+   "d": "01-01 14:54",
+   "link": "https://linux.do/t/topic/3464463",
+   "t": "2027-01-01 07:07:44",
+   "title": "刷出来一个月免费的 Gemini AI Pro"
+  },
+  {
+   "ai": {
     "amount": "每日赠送免费额度",
     "deadline": "2027-01-14 23:59",
     "start": "2026-12-31 00:00",
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3456994",
    "t": "2026-12-30 14:25:58",
    "title": "12.12到现在居然干了70亿token，属于什么水平，这个pro计划佬门我赚了么？"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 22:06",
-   "link": "https://linux.do/t/topic/3456949",
-   "t": "2026-12-30 14:11:40",
-   "title": "使用Krak卡成功订阅GPT plus免费优惠"
   }
  ]
 }
