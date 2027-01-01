@@ -31,10 +31,40 @@
    "id": "linux.do-福利羊毛板块:41f68f415865",
    "link": "https://linux.do/t/topic/3463984",
    "title": "送一批adaptionlabs的key1000额度"
+  },
+  {
+   "_age": 0.010161500949074073,
+   "ai": {
+    "amount": "每日赠送免费额度",
+    "deadline": "2027-01-14 23:59",
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 10,
+    "vendor": "WorkBuddy"
+   },
+   "date": "Fri, 01 Jan 2027 06:24:18 +0000",
+   "date_str": "01-01 14:24",
+   "id": "linux.do-福利羊毛板块:8950af121c37",
+   "link": "https://linux.do/t/topic/3464375",
+   "title": "WorkBuddy 国内版12月31日–1月14日每日赠送免费额度"
   }
  ],
  "digest_date": "2027-01-01",
  "feed": [
+  {
+   "ai": {
+    "amount": "每日赠送免费额度",
+    "deadline": "2027-01-14 23:59",
+    "start": "2026-12-31 00:00",
+    "urgent": false,
+    "value": 10,
+    "vendor": "WorkBuddy"
+   },
+   "d": "01-01 14:24",
+   "link": "https://linux.do/t/topic/3464375",
+   "t": "2027-01-01 06:39:12",
+   "title": "WorkBuddy 国内版12月31日–1月14日每日赠送免费额度"
+  },
   {
    "ai": {
     "amount": "200刀额度CDK",
@@ -860,20 +890,6 @@
    "link": "https://linux.do/t/topic/3456949",
    "t": "2026-12-30 14:11:40",
    "title": "使用Krak卡成功订阅GPT plus免费优惠"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 21:56",
-   "link": "https://meta.appinn.net/t/topic/100647",
-   "t": "2026-12-30 14:11:40",
-   "title": "AutoSOP - 网页点击自动生成图文操作手册，支持自动打码和导出 Word/PDF（开源免费 / 100% 本地）[Chrome/Edge]"
   }
  ],
  "links": {
@@ -2711,6 +2727,8 @@
   "https://linux.do/t/topic/3464186": "1",
   "https://linux.do/t/topic/3464192": "1",
   "https://linux.do/t/topic/3464346": "1",
+  "https://linux.do/t/topic/3464375": "1",
+  "https://linux.do/t/topic/3464392": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -6563,6 +6581,7 @@
   "linux.do-福利羊毛板块:888d5ba5916a": "【富可敌国】【OpenLux】11/15｜Gemini 4 Hydrogen 上新，留 ID 送 3.5 元",
   "linux.do-福利羊毛板块:8930c36fd2ad": "【富可敌国】【9key多商户入驻的Token交易市场】每天送【2000万Token!!!】共释放【10000亿免费Token！！】另征集佬友们：哪些是你们更喜爱的模型？征集后增加大家更为喜爱模型的Token免费送！！！",
   "linux.do-福利羊毛板块:894be45ef13e": "有点小激动，白嫖Plus试用竟然付款成功了，哈哈哈！",
+  "linux.do-福利羊毛板块:8950af121c37": "WorkBuddy 国内版12月31日–1月14日每日赠送免费额度",
   "linux.do-福利羊毛板块:897534453bf9": "[富可敌国] fun123.ai：Claude Opus 5.5 最低 1.4 折、Codex 最低 0.7 折，注册送 $1、进群再送 $1、首充满 ¥30 再送 $1",
   "linux.do-福利羊毛板块:89b57dd7fc94": "【LV中转】双十一到了，GPT（不降智）0.08，10 元免费额度继续领！",
   "linux.do-福利羊毛板块:89e6e8a0f937": "分享一个自己做的 AI 额度共享站 Kill AI，站长免费模型自带破甲",
@@ -6712,6 +6731,7 @@
   "linux.do-福利羊毛板块:ba46a4d5389b": "给佬友谋福利",
   "linux.do-福利羊毛板块:bad7a92192b3": "跟风送几个muse号",
   "linux.do-福利羊毛板块:bdd2aa84a226": "请问现在还有免费薅gemini ultra的方法么",
+  "linux.do-福利羊毛板块:be535924bb12": "2027.1.1 今日羊毛合集",
   "linux.do-福利羊毛板块:be88b4ae56c0": "今天发现之前免费订阅的Google AI Pro 12/18个月都掉了",
   "linux.do-福利羊毛板块:bea310e27540": "开了infini lite卡的 有一个羊毛可以薅（20刀）",
   "linux.do-福利羊毛板块:befe623a087e": "【富可敌国】冬至快乐！PoloAPI 站点介绍｜长期采购 Claude、GPT、Gemini 一手资源，附佬友免费测试额度",
