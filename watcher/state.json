@@ -239,10 +239,40 @@
    "id": "linux.do-最新:37190fe06499",
    "link": "https://linux.do/t/topic/3469729",
    "title": "充分利用 Gemini Web 的无尽额度进行编码！畅享 Neon！文档持续更新中……（降智不降智的另说）"
+  },
+  {
+   "_age": 0.006506951018518518,
+   "ai": {
+    "amount": "12个月pro",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "哈基米"
+   },
+   "date": "Sat, 02 Jan 2027 15:37:41 +0000",
+   "date_str": "01-02 23:37",
+   "id": "linux.do-最新:1f962ed1b39f",
+   "link": "https://linux.do/t/topic/3469937",
+   "title": "哈基米美区学生认证免费12个月pro还在吗"
   }
  ],
  "digest_date": "2027-01-02",
  "feed": [
+  {
+   "ai": {
+    "amount": "12个月pro",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "哈基米"
+   },
+   "d": "01-02 23:37",
+   "link": "https://linux.do/t/topic/3469937",
+   "t": "2027-01-02 15:47:49",
+   "title": "哈基米美区学生认证免费12个月pro还在吗"
+  },
   {
    "ai": {
     "amount": "Gemini Web 无尽额度",
@@ -1068,20 +1098,6 @@
    "link": "https://linux.do/t/topic/3459700",
    "t": "2026-12-31 07:49:21",
    "title": "豆包免费领鸡腿或者豆包额度"
-  },
-  {
-   "ai": {
-    "amount": "新年免费flash",
-    "deadline": null,
-    "start": "2026-12-31 00:00",
-    "urgent": false,
-    "value": 100,
-    "vendor": "workbuddy"
-   },
-   "d": "12-31 11:58",
-   "link": "https://linux.do/t/topic/3459079",
-   "t": "2026-12-31 07:49:21",
-   "title": "workbuddy新年免费flash"
   }
  ],
  "links": {
@@ -2993,6 +3009,8 @@
   "https://linux.do/t/topic/3469666": "1",
   "https://linux.do/t/topic/3469729": "1",
   "https://linux.do/t/topic/3469743": "1",
+  "https://linux.do/t/topic/3469823": "1",
+  "https://linux.do/t/topic/3469937": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5459,6 +5477,7 @@
   "linux.do-最新:0723b91c70eb": "Agent开发讨论-上下文压缩、token估算",
   "linux.do-最新:074a574a9dad": "Tibo送pro",
   "linux.do-最新:074cfbb93db2": "antigravity三周的额度花了2000RMB",
+  "linux.do-最新:078912b217ab": "白宫发布 “有关伊朗致命阴谋与恐怖活动的解密情报报告”",
   "linux.do-最新:080476c67f0c": "请教下 Plus / Business 标准的 5h 与周额度大概多少？另外合并后怎么单独查 Chat 消耗？",
   "linux.do-最新:0806e8efd129": "佬们，大家怎么把GPT 额度用完的？",
   "linux.do-最新:08195f88e6b9": "muse生成视频额度从每天重置变成7天了",
@@ -5568,6 +5587,7 @@
   "linux.do-最新:1f37a7eb84ef": "AMD yes免费领取deepseek glm使用额度 ，还有google 的免费域名",
   "linux.do-最新:1f4ced3c558d": "安利一个免费的小插件SingleFile,存网页再也不担心原帖没了",
   "linux.do-最新:1f5761ade365": "我想问一下我gpt plus 用着用着没思考完就没额度暂停了，那等到时间了还能把截断接上吗",
+  "linux.do-最新:1f962ed1b39f": "哈基米美区学生认证免费12个月pro还在吗",
   "linux.do-最新:1f965bceabc0": "pi+agy+google ai pro，晚上11:30时每秒6个token。这个速度正常吗？",
   "linux.do-最新:1fa600f4a8bf": "cline-pass 一个月额度蹬完，汇报一下用量给大家参考",
   "linux.do-最新:1faa137b03d4": "马斯克是不是玩不起啊！x免费蓝v 14天给停掉了！！",

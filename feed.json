@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "12个月pro",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 50,
+    "vendor": "哈基米"
+   },
+   "d": "01-02 23:37",
+   "link": "https://linux.do/t/topic/3469937",
+   "t": "2027-01-02 15:47:49",
+   "title": "哈基米美区学生认证免费12个月pro还在吗"
+  },
+  {
+   "ai": {
     "amount": "Gemini Web 无尽额度",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3459700",
    "t": "2026-12-31 07:49:21",
    "title": "豆包免费领鸡腿或者豆包额度"
-  },
-  {
-   "ai": {
-    "amount": "新年免费flash",
-    "deadline": null,
-    "start": "2026-12-31 00:00",
-    "urgent": false,
-    "value": 100,
-    "vendor": "workbuddy"
-   },
-   "d": "12-31 11:58",
-   "link": "https://linux.do/t/topic/3459079",
-   "t": "2026-12-31 07:49:21",
-   "title": "workbuddy新年免费flash"
   }
  ]
 }
