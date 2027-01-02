@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "3台免费linux云电脑",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "linux.do"
+   },
+   "d": "01-02 13:19",
+   "link": "https://linux.do/t/topic/3467821",
+   "t": "2027-01-02 05:29:24",
+   "title": "免费档 $0，不用绑信用卡，3 台免费 linux 云电脑"
+  },
+  {
+   "ai": {
     "amount": "2RD",
     "deadline": null,
     "start": "2027-01-01 00:00",
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3457581",
    "t": "2026-12-30 17:18:54",
    "title": "EPIC喜+1 | 假日特卖第15款免费领取《蟹蟹寻宝奇遇》【仅24小时】【截止至1月1日0点】"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-31 00:41",
-   "link": "https://linux.do/t/topic/3457528",
-   "t": "2026-12-30 16:50:18",
-   "title": "【抽奖】NexDevice云手机，真机上云！实测 Claude 注册到付款一条龙，抽 30 位佬友每人送 5 刀"
   }
  ]
 }

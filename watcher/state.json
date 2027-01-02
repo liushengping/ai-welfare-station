@@ -63,10 +63,40 @@
    "id": "linux.do-最新:de6a15f361f7",
    "link": "https://linux.do/t/topic/3467718",
    "title": "【RelayFor】更新了集成能力，元旦活动2RD（？"
+  },
+  {
+   "_age": 0.006863193657407407,
+   "ai": {
+    "amount": "3台免费linux云电脑",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "linux.do"
+   },
+   "date": "Sat, 02 Jan 2027 05:19:15 +0000",
+   "date_str": "01-02 13:19",
+   "id": "linux.do-福利羊毛板块:db15ef9b31e7",
+   "link": "https://linux.do/t/topic/3467821",
+   "title": "免费档 $0，不用绑信用卡，3 台免费 linux 云电脑"
   }
  ],
  "digest_date": "2027-01-02",
  "feed": [
+  {
+   "ai": {
+    "amount": "3台免费linux云电脑",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "linux.do"
+   },
+   "d": "01-02 13:19",
+   "link": "https://linux.do/t/topic/3467821",
+   "t": "2027-01-02 05:29:24",
+   "title": "免费档 $0，不用绑信用卡，3 台免费 linux 云电脑"
+  },
   {
    "ai": {
     "amount": "2RD",
@@ -892,20 +922,6 @@
    "link": "https://linux.do/t/topic/3457581",
    "t": "2026-12-30 17:18:54",
    "title": "EPIC喜+1 | 假日特卖第15款免费领取《蟹蟹寻宝奇遇》【仅24小时】【截止至1月1日0点】"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-31 00:41",
-   "link": "https://linux.do/t/topic/3457528",
-   "t": "2026-12-30 16:50:18",
-   "title": "【抽奖】NexDevice云手机，真机上云！实测 Claude 注册到付款一条龙，抽 30 位佬友每人送 5 刀"
   }
  ],
  "links": {
@@ -2782,6 +2798,8 @@
   "https://linux.do/t/topic/3467670": "1",
   "https://linux.do/t/topic/3467718": "1",
   "https://linux.do/t/topic/3467754": "1",
+  "https://linux.do/t/topic/3467821": "1",
+  "https://linux.do/t/topic/3467844": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -6225,6 +6243,7 @@
   "linux.do-最新:f917a9380e7e": "反重力调用Gemini额度",
   "linux.do-最新:f9256c1621dc": "之前咕咕嘎嘎土区20x的号陨落了，同一个号开正价，flow额度还会恢复吗",
   "linux.do-最新:f93193fc47a9": "WorkBuddy 美团优惠券是不是额度变低了",
+  "linux.do-最新:f9911c26a961": "安装了腾讯视频 PC 客户端的要注意下，会白嫖你的固态与宽带",
   "linux.do-最新:f9b0b2d7c22c": "土区 Gemini Team Premium 5 席位：$50 起付线扣款被拒，当天订阅被暂停，Antigravity 掉回免费版",
   "linux.do-最新:f9f0198f30bc": "使用Krak卡成功订阅GPT plus免费优惠",
   "linux.do-最新:fa51707f76cc": "muse引入定时任务轮次限额，free账号定时任务每日限额200轮次",
@@ -6924,6 +6943,7 @@
   "linux.do-福利羊毛板块:da35c2e9c046": "Zlibrary可领取半个月会员",
   "linux.do-福利羊毛板块:da81ef73387b": "「佬友们检查收件箱」大模型竞技场Arena API平台上线，赠送 50 刀，可用Fable 5.2/Gemini 4 Carbon/6.1 Sol!",
   "linux.do-福利羊毛板块:dac3d61fd682": "阿里云ECS免费试用个人300元可用3个月",
+  "linux.do-福利羊毛板块:db15ef9b31e7": "免费档 $0，不用绑信用卡，3 台免费 linux 云电脑",
   "linux.do-福利羊毛板块:db472408bc68": "法国VPS无限流量订阅送给有缘人",
   "linux.do-福利羊毛板块:db5262fad598": "薅羊毛，十天WPS大会员 (看到大佬发，我也发一个)",
   "linux.do-福利羊毛板块:dbadf395ba57": "muse新号两个免费送，最高4B",
