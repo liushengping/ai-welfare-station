@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费验证/订阅/门户验证",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 90,
+    "vendor": "Claude"
+   },
+   "d": "01-03 02:53",
+   "link": "https://linux.do/t/topic/3470511",
+   "t": "2027-01-02 19:00:13",
+   "title": "【Claude Kyc】继续给佬友上硬菜、免费验证Kcy、订阅Kyc、门户验证、继续免费Kyc，随机抽取！"
+  },
+  {
+   "ai": {
     "amount": "免费抽Claude Kyc认证/订阅/门户",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3460005",
    "t": "2026-12-31 07:49:21",
    "title": "【富可敌国】【X6AI｜陪您跨年迎接2027】跨年福利抽奖最高100美刀｜100+大模型 Claude官价1.9折 GPT0.9折"
-  },
-  {
-   "ai": {
-    "amount": "1000刀6.3-astra(第二话)",
-    "deadline": null,
-    "start": "2027-01-01 00:00",
-    "urgent": false,
-    "value": 100,
-    "vendor": "元"
-   },
-   "d": "12-31 14:45",
-   "link": "https://linux.do/t/topic/3459926",
-   "t": "2026-12-31 07:49:21",
-   "title": "元旦快乐，年末助力jy们加速摸鱼送1000刀6.3-astra(第二话)"
   }
  ]
 }

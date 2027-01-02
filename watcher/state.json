@@ -261,6 +261,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "免费验证/订阅/门户验证",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 90,
+    "vendor": "Claude"
+   },
+   "d": "01-03 02:53",
+   "link": "https://linux.do/t/topic/3470511",
+   "t": "2027-01-02 19:00:13",
+   "title": "【Claude Kyc】继续给佬友上硬菜、免费验证Kcy、订阅Kyc、门户验证、继续免费Kyc，随机抽取！"
+  },
+  {
+   "ai": {
     "amount": "免费抽Claude Kyc认证/订阅/门户",
     "deadline": null,
     "start": null,
@@ -1084,20 +1098,6 @@
    "link": "https://linux.do/t/topic/3460005",
    "t": "2026-12-31 07:49:21",
    "title": "【富可敌国】【X6AI｜陪您跨年迎接2027】跨年福利抽奖最高100美刀｜100+大模型 Claude官价1.9折 GPT0.9折"
-  },
-  {
-   "ai": {
-    "amount": "1000刀6.3-astra(第二话)",
-    "deadline": null,
-    "start": "2027-01-01 00:00",
-    "urgent": false,
-    "value": 100,
-    "vendor": "元"
-   },
-   "d": "12-31 14:45",
-   "link": "https://linux.do/t/topic/3459926",
-   "t": "2026-12-31 07:49:21",
-   "title": "元旦快乐，年末助力jy们加速摸鱼送1000刀6.3-astra(第二话)"
   }
  ],
  "links": {
@@ -3016,6 +3016,8 @@
   "https://linux.do/t/topic/3470145": "1",
   "https://linux.do/t/topic/3470239": "1",
   "https://linux.do/t/topic/3470334": "1",
+  "https://linux.do/t/topic/3470511": "1",
+  "https://linux.do/t/topic/3470519": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5642,6 +5644,7 @@
   "linux.do-最新:2cf9df0ef9aa": "codex 20x 额度2200刀正常吗，一直用的6.3 astra",
   "linux.do-最新:2d2633e66a45": "token 節省大法",
   "linux.do-最新:2d95a7c89e39": "GPT额度重置了？",
+  "linux.do-最新:2db267c0ae10": "ultra推送grok-5了",
   "linux.do-最新:2dbcc3e63254": "【开源】可灵极端表演 · Kling Extreme Performance - 16000 tokens 的极致表演",
   "linux.do-最新:2dcb86b36ee5": "各位佬们有 tg 链接吗 签到领 muse token",
   "linux.do-最新:2e28a1cbeda9": "求助！我的反重力额度被别人蹬了",
@@ -6896,6 +6899,7 @@
   "linux.do-福利羊毛板块:77fdae1c8915": "中国电信-积分清零抽话费活动（中了20元话费）",
   "linux.do-福利羊毛板块:7844b65de825": "【富可敌国】【LLMlux】12/14｜GPT-6.3 Astra、MAGI-2 上新，留 ID 送 3 元",
   "linux.do-福利羊毛板块:7868924c5513": "【Vomni】分享免费抠图，无水印不限次｜上新Claude Fable 5.2、Gemini 4 Carbon｜留 ID 送人民币3.5元额度",
+  "linux.do-福利羊毛板块:789bfbba618e": "【Claude Kyc】继续给佬友上硬菜、免费验证Kcy、订阅Kyc、门户验证、继续免费Kyc，随机抽取！",
   "linux.do-福利羊毛板块:78a7fec258e5": "zcode周末撒福利了",
   "linux.do-福利羊毛板块:790dcd8391e9": "千问token自由岛",
   "linux.do-福利羊毛板块:79190febebea": "WonderFox三款软件1年授权送出",
