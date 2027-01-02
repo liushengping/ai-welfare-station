@@ -79,10 +79,40 @@
    "id": "linux.do-福利羊毛板块:db15ef9b31e7",
    "link": "https://linux.do/t/topic/3467821",
    "title": "免费档 $0，不用绑信用卡，3 台免费 linux 云电脑"
+  },
+  {
+   "_age": 0.0029876569675925924,
+   "ai": {
+    "amount": "一个月premium、cursor pro和grokbot",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "MLH"
+   },
+   "date": "Sat, 02 Jan 2027 06:37:00 +0000",
+   "date_str": "01-02 14:37",
+   "id": "linux.do-福利羊毛板块:9ea2a73dc2d0",
+   "link": "https://linux.do/t/topic/3468068",
+   "title": "报名MLH黑客松可以领取一个月premium、cursor pro和grokbot？"
   }
  ],
  "digest_date": "2027-01-02",
  "feed": [
+  {
+   "ai": {
+    "amount": "一个月premium、cursor pro和grokbot",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "MLH"
+   },
+   "d": "01-02 14:37",
+   "link": "https://linux.do/t/topic/3468068",
+   "t": "2027-01-02 06:41:32",
+   "title": "报名MLH黑客松可以领取一个月premium、cursor pro和grokbot？"
+  },
   {
    "ai": {
     "amount": "3台免费linux云电脑",
@@ -908,20 +938,6 @@
    "link": "https://linux.do/t/topic/3457638",
    "t": "2026-12-30 17:48:08",
    "title": "「科学上网」Shadowrocket小火箭/clash 规则分享（claude，muse，tg推送，siri解锁）"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-31 01:13",
-   "link": "https://linux.do/t/topic/3457581",
-   "t": "2026-12-30 17:18:54",
-   "title": "EPIC喜+1 | 假日特卖第15款免费领取《蟹蟹寻宝奇遇》【仅24小时】【截止至1月1日0点】"
   }
  ],
  "links": {
@@ -2802,6 +2818,7 @@
   "https://linux.do/t/topic/3467844": "1",
   "https://linux.do/t/topic/3467871": "1",
   "https://linux.do/t/topic/3467896": "1",
+  "https://linux.do/t/topic/3468068": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -6777,6 +6794,7 @@
   "linux.do-福利羊毛板块:9e7d4b6e0f04": "Kiro 10790 credit 新用户 0$ 升 PRO 拿，国卡+国址+直连拿下，快去冲！！",
   "linux.do-福利羊毛板块:9e80572e3b86": "书生的是不是白嫖不了了，需要补充手机号才能激活每月 token",
   "linux.do-福利羊毛板块:9e9e640bb63f": "移动周二送话费啦！人均1-9元充送券！黑号0.5元兑换券！",
+  "linux.do-福利羊毛板块:9ea2a73dc2d0": "报名MLH黑客松可以领取一个月premium、cursor pro和grokbot？",
   "linux.do-福利羊毛板块:9ecda7f2a25d": "【富可敌国】daNew ai 上线daNew中转，gpt、claude、gemini一应俱全，评论区回复ID，即可送5$，gpt最低0.06",
   "linux.do-福利羊毛板块:9f366bffed44": "闲置的 mistral 学生订阅，还有点额度没用完，放 hub 了，0.15 倍率",
   "linux.do-福利羊毛板块:9f6ece4e062c": "送两个之前注册成功的muse【已挂】",

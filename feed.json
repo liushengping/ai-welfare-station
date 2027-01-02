@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "一个月premium、cursor pro和grokbot",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "MLH"
+   },
+   "d": "01-02 14:37",
+   "link": "https://linux.do/t/topic/3468068",
+   "t": "2027-01-02 06:41:32",
+   "title": "报名MLH黑客松可以领取一个月premium、cursor pro和grokbot？"
+  },
+  {
+   "ai": {
     "amount": "3台免费linux云电脑",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3457638",
    "t": "2026-12-30 17:48:08",
    "title": "「科学上网」Shadowrocket小火箭/clash 规则分享（claude，muse，tg推送，siri解锁）"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-31 01:13",
-   "link": "https://linux.do/t/topic/3457581",
-   "t": "2026-12-30 17:18:54",
-   "title": "EPIC喜+1 | 假日特卖第15款免费领取《蟹蟹寻宝奇遇》【仅24小时】【截止至1月1日0点】"
   }
  ]
 }
