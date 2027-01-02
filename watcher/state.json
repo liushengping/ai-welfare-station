@@ -191,10 +191,40 @@
    "id": "小众软件论坛:946771afed9a",
    "link": "https://meta.appinn.net/t/topic/101020",
    "title": "〖开发者自荐〗VRMA Lab - 只需拖动滑杆，就能编辑 3D 角色动画，免费开源"
+  },
+  {
+   "_age": 0.006877734895833334,
+   "ai": {
+    "amount": "25-50美元额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Perplexity Computer"
+   },
+   "date": "Sat, 02 Jan 2027 13:12:35 +0000",
+   "date_str": "01-02 21:12",
+   "id": "linux.do-福利羊毛板块:bd7d2eea139c",
+   "link": "https://linux.do/t/topic/3469430",
+   "title": "Perplexity Computer验证GitHub送25–50美元额度"
   }
  ],
  "digest_date": "2027-01-02",
  "feed": [
+  {
+   "ai": {
+    "amount": "25-50美元额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Perplexity Computer"
+   },
+   "d": "01-02 21:12",
+   "link": "https://linux.do/t/topic/3469430",
+   "t": "2027-01-02 13:22:49",
+   "title": "Perplexity Computer验证GitHub送25–50美元额度"
+  },
   {
    "ai": {
     "amount": "1年免费",
@@ -1020,20 +1050,6 @@
    "link": "https://linux.do/t/topic/3458543",
    "t": "2026-12-31 07:49:21",
    "title": "pc 版豆包免费领麦当劳麦麦脆汁鸡（无需满减）"
-  },
-  {
-   "ai": {
-    "amount": "《蟹蟹寻宝奇遇》免费领取",
-    "deadline": "2027-01-01 23:59",
-    "start": "2026-12-31 00:00",
-    "urgent": false,
-    "value": 70,
-    "vendor": "Epic Games Store"
-   },
-   "d": "12-31 10:02",
-   "link": "https://meta.appinn.net/t/topic/100690",
-   "t": "2026-12-31 07:49:21",
-   "title": "Epic Games Store 免费领取《蟹蟹寻宝奇遇》2027-1-1截止"
   }
  ],
  "links": {
@@ -2933,6 +2949,9 @@
   "https://linux.do/t/topic/3469319": "1",
   "https://linux.do/t/topic/3469325": "1",
   "https://linux.do/t/topic/3469360": "1",
+  "https://linux.do/t/topic/3469430": "1",
+  "https://linux.do/t/topic/3469433": "1",
+  "https://linux.do/t/topic/3469458": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5800,6 +5819,7 @@
   "linux.do-最新:6d0feacfdd96": "醉了，被kiro 送中了",
   "linux.do-最新:6db3da98459d": "白嫖一年 第一次用上满血6.3a真的好强啊",
   "linux.do-最新:6dc0f2e3208a": "gpt plus好像把聊天合并额度了",
+  "linux.do-最新:6df1d297f967": "GPT网页免费版真的能用吗？",
   "linux.do-最新:6e2fc8880b69": "codex剩余额度在没使用情况下突然从33%降到12%",
   "linux.do-最新:6e34e4361027": "算力充足，今天开启算力下乡活动",
   "linux.do-最新:6e5c64ce0c42": "GPT plus额度对比Claude Pro",
@@ -6156,6 +6176,7 @@
   "linux.do-最新:c0a62d3d29f5": "关于免费pro hydrogen 额度消耗",
   "linux.do-最新:c0e0d44b9d6c": "hy4.1FLASH免费了，开始薅！！！",
   "linux.do-最新:c1249259bdd7": "谷歌承认因为需求过大，在黑五之前结束了黑五活动",
+  "linux.do-最新:c140a6dc524b": "求佬们的最新免费听歌软件分享",
   "linux.do-最新:c191ce735380": "有需要数据API调用的佬吗，可以给免费额度",
   "linux.do-最新:c1b81d7fc47f": "【旧闻但是】关于astra/neon订阅额度速度小时消耗的今日本地答案",
   "linux.do-最新:c1e6c09bd851": "gemini学生优惠活动是不是还在？",
@@ -7013,6 +7034,7 @@
   "linux.do-福利羊毛板块:b998ffb121fc": "昨夜用了大佬的喵萌邮箱，有感而发，于是连夜搓了一个邮局，用自建邮箱搓了几个muse,抽五个送了，可以长久持有，非日抛号，咋没人评论呢",
   "linux.do-福利羊毛板块:ba46a4d5389b": "给佬友谋福利",
   "linux.do-福利羊毛板块:bad7a92192b3": "跟风送几个muse号",
+  "linux.do-福利羊毛板块:bd7d2eea139c": "Perplexity Computer验证GitHub送25–50美元额度",
   "linux.do-福利羊毛板块:bdd2aa84a226": "请问现在还有免费薅gemini ultra的方法么",
   "linux.do-福利羊毛板块:be535924bb12": "2027.1.1 今日羊毛合集",
   "linux.do-福利羊毛板块:be88b4ae56c0": "今天发现之前免费订阅的Google AI Pro 12/18个月都掉了",

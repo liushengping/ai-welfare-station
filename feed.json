@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "25-50美元额度",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "Perplexity Computer"
+   },
+   "d": "01-02 21:12",
+   "link": "https://linux.do/t/topic/3469430",
+   "t": "2027-01-02 13:22:49",
+   "title": "Perplexity Computer验证GitHub送25–50美元额度"
+  },
+  {
+   "ai": {
     "amount": "1年免费",
     "deadline": "2028-01-02 00:00",
     "start": "2027-01-02 00:00",
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3458543",
    "t": "2026-12-31 07:49:21",
    "title": "pc 版豆包免费领麦当劳麦麦脆汁鸡（无需满减）"
-  },
-  {
-   "ai": {
-    "amount": "《蟹蟹寻宝奇遇》免费领取",
-    "deadline": "2027-01-01 23:59",
-    "start": "2026-12-31 00:00",
-    "urgent": false,
-    "value": 70,
-    "vendor": "Epic Games Store"
-   },
-   "d": "12-31 10:02",
-   "link": "https://meta.appinn.net/t/topic/100690",
-   "t": "2026-12-31 07:49:21",
-   "title": "Epic Games Store 免费领取《蟹蟹寻宝奇遇》2027-1-1截止"
   }
  ]
 }
