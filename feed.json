@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "OPUS5.6 ASTRA6.3",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "linux.do"
+   },
+   "d": "01-02 20:36",
+   "link": "https://linux.do/t/topic/3469325",
+   "t": "2027-01-02 12:39:01",
+   "title": "[绝不是广！]免费OPUS5.6 ASTRA6.3!!"
+  },
+  {
+   "ai": {
     "amount": "600×¥10 + 200×¥20",
     "deadline": null,
     "start": "2026-12-31 00:00",
@@ -825,20 +839,6 @@
    "link": "https://meta.appinn.net/t/topic/100730",
    "t": "2026-12-31 07:49:21",
    "title": "最近很火的3D日历，我搞了个免费DIY的，可以上传图片，正在支持多种版式~"
-  },
-  {
-   "ai": {
-    "amount": "Credit额度",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "Codex"
-   },
-   "d": "12-31 08:44",
-   "link": "https://linux.do/t/topic/3457989",
-   "t": "2026-12-31 00:51:41",
-   "title": "大家别忘了尽快把 Codex 的 Credit 用完 马上要过期了"
   }
  ]
 }

@@ -143,10 +143,40 @@
    "id": "linux.do-福利羊毛板块:3be88febf917",
    "link": "https://linux.do/t/topic/3468748",
    "title": "送200个【公益小助手】注册码，祝大家新年快乐！"
+  },
+  {
+   "_age": 0.0012544613078703704,
+   "ai": {
+    "amount": "OPUS5.6 ASTRA6.3",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "linux.do"
+   },
+   "date": "Sat, 02 Jan 2027 12:36:16 +0000",
+   "date_str": "01-02 20:36",
+   "id": "linux.do-福利羊毛板块:a24b95755f18",
+   "link": "https://linux.do/t/topic/3469325",
+   "title": "[绝不是广！]免费OPUS5.6 ASTRA6.3!!"
   }
  ],
  "digest_date": "2027-01-02",
  "feed": [
+  {
+   "ai": {
+    "amount": "OPUS5.6 ASTRA6.3",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "linux.do"
+   },
+   "d": "01-02 20:36",
+   "link": "https://linux.do/t/topic/3469325",
+   "t": "2027-01-02 12:39:01",
+   "title": "[绝不是广！]免费OPUS5.6 ASTRA6.3!!"
+  },
   {
    "ai": {
     "amount": "600×¥10 + 200×¥20",
@@ -972,20 +1002,6 @@
    "link": "https://meta.appinn.net/t/topic/100730",
    "t": "2026-12-31 07:49:21",
    "title": "最近很火的3D日历，我搞了个免费DIY的，可以上传图片，正在支持多种版式~"
-  },
-  {
-   "ai": {
-    "amount": "Credit额度",
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": 100,
-    "vendor": "Codex"
-   },
-   "d": "12-31 08:44",
-   "link": "https://linux.do/t/topic/3457989",
-   "t": "2026-12-31 00:51:41",
-   "title": "大家别忘了尽快把 Codex 的 Credit 用完 马上要过期了"
   }
  ],
  "links": {
@@ -2882,6 +2898,8 @@
   "https://linux.do/t/topic/3469086": "1",
   "https://linux.do/t/topic/3469097": "1",
   "https://linux.do/t/topic/3469281": "1",
+  "https://linux.do/t/topic/3469319": "1",
+  "https://linux.do/t/topic/3469325": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5745,6 +5763,7 @@
   "linux.do-最新:6c0d39b9adf1": "给 DeepSeek Harness 做了个零依赖「插件体检医生」+ 离线 git bisect 排障工具（已开源 / 0 Token 税）",
   "linux.do-最新:6c1079b2ee80": "英伟达羊毛？",
   "linux.do-最新:6cf4f97da6a0": "Claude Code 开启 Code Mode 一周实测：Token、速度、压缩与体感变化整理",
+  "linux.do-最新:6d0feacfdd96": "醉了，被kiro 送中了",
   "linux.do-最新:6db3da98459d": "白嫖一年 第一次用上满血6.3a真的好强啊",
   "linux.do-最新:6dc0f2e3208a": "gpt plus好像把聊天合并额度了",
   "linux.do-最新:6e2fc8880b69": "codex剩余额度在没使用情况下突然从33%降到12%",
@@ -6886,6 +6905,7 @@
   "linux.do-福利羊毛板块:a21e0f132441": "（已送出）有个家宽还有10来G流量，来个佬友帮测试下问题",
   "linux.do-福利羊毛板块:a22ed1d9608b": "Muse很强大，一步一步帮我申请到了甲骨文免费服务器",
   "linux.do-福利羊毛板块:a2348d8e075e": "谁闲着呢？快来帮我用用我的TOKEN，就到今天16:30到期，不到一小时到期还有80%没用，快一点用",
+  "linux.do-福利羊毛板块:a24b95755f18": "[绝不是广！]免费OPUS5.6 ASTRA6.3!!",
   "linux.do-福利羊毛板块:a2ae2915373e": "【续期提醒】Ascsonoway 免费ipv6服务器， 30天到了，记得续期",
   "linux.do-福利羊毛板块:a2bfff8c6f55": "【LV中转】双十一福利接着来：充值 8.8 折，GPT（不降智）0.08，免费额度也能领！",
   "linux.do-福利羊毛板块:a2da9d7002f9": "ZCode 又送3亿token了",
