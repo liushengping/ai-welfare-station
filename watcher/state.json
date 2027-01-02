@@ -261,6 +261,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "免费抽Claude Kyc认证/订阅/门户",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 50,
+    "vendor": "Claude"
+   },
+   "d": "01-03 00:02",
+   "link": "https://linux.do/t/topic/3470021",
+   "t": "2027-01-02 16:16:54",
+   "title": "【被 XX 举报了】来来来，继续，自费接着给 L站佬友 免费抽 Claude Kyc 认证、订阅 Kyc、门户 Kyc都可以验证，随机抽取～"
+  },
+  {
+   "ai": {
     "amount": "12个月pro",
     "deadline": null,
     "start": null,
@@ -1084,20 +1098,6 @@
    "link": "https://linux.do/t/topic/3459926",
    "t": "2026-12-31 07:49:21",
    "title": "元旦快乐，年末助力jy们加速摸鱼送1000刀6.3-astra(第二话)"
-  },
-  {
-   "ai": {
-    "amount": "鸡腿或者豆包额度",
-    "deadline": null,
-    "start": "2026-12-31 00:00",
-    "urgent": false,
-    "value": 100,
-    "vendor": "豆包"
-   },
-   "d": "12-31 14:11",
-   "link": "https://linux.do/t/topic/3459700",
-   "t": "2026-12-31 07:49:21",
-   "title": "豆包免费领鸡腿或者豆包额度"
   }
  ],
  "links": {
@@ -3012,6 +3012,7 @@
   "https://linux.do/t/topic/3469823": "1",
   "https://linux.do/t/topic/3469937": "1",
   "https://linux.do/t/topic/3469975": "1",
+  "https://linux.do/t/topic/3470021": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -6842,6 +6843,7 @@
   "linux.do-福利羊毛板块:69a5ca039c82": "圣诞&年末各AI厂商大促销与福利羊毛汇总，力度很大，不要错过！持续更新。(1月3日起福利陆续结束)",
   "linux.do-福利羊毛板块:69be62d85d9e": "b站免费大会员限时领取",
   "linux.do-福利羊毛板块:69fb6981abb1": "网易云音乐最高7天，我这显示是可以送出258天，佬们凭运气了",
+  "linux.do-福利羊毛板块:6a02a8fca6b1": "【被 XX 举报了】来来来，继续，自费接着给 L站佬友 免费抽 Claude Kyc 认证、订阅 Kyc、门户 Kyc都可以验证，随机抽取～",
   "linux.do-福利羊毛板块:6a78c4729af2": "【高级推广】Alpha Code｜Claude、GPT、Gemini三家额度通用，注册留言送5额度，有效反馈送10-20额度，深度体验送50额度",
   "linux.do-福利羊毛板块:6aad7781353a": "德国沃达丰 白嫖2个月 Google One ➕ YouTube Premium",
   "linux.do-福利羊毛板块:6af76bf96c8d": "领今日最大份羊毛-虾蹬联合国全球至尊版 1000份",

@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "免费抽Claude Kyc认证/订阅/门户",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 50,
+    "vendor": "Claude"
+   },
+   "d": "01-03 00:02",
+   "link": "https://linux.do/t/topic/3470021",
+   "t": "2027-01-02 16:16:54",
+   "title": "【被 XX 举报了】来来来，继续，自费接着给 L站佬友 免费抽 Claude Kyc 认证、订阅 Kyc、门户 Kyc都可以验证，随机抽取～"
+  },
+  {
+   "ai": {
     "amount": "12个月pro",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3459926",
    "t": "2026-12-31 07:49:21",
    "title": "元旦快乐，年末助力jy们加速摸鱼送1000刀6.3-astra(第二话)"
-  },
-  {
-   "ai": {
-    "amount": "鸡腿或者豆包额度",
-    "deadline": null,
-    "start": "2026-12-31 00:00",
-    "urgent": false,
-    "value": 100,
-    "vendor": "豆包"
-   },
-   "d": "12-31 14:11",
-   "link": "https://linux.do/t/topic/3459700",
-   "t": "2026-12-31 07:49:21",
-   "title": "豆包免费领鸡腿或者豆包额度"
   }
  ]
 }
