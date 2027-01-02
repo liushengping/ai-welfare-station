@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "200个公益小助手注册码",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "linux.do"
+   },
+   "d": "01-02 17:38",
+   "link": "https://linux.do/t/topic/3468748",
+   "t": "2027-01-02 09:48:21",
+   "title": "送200个【公益小助手】注册码，祝大家新年快乐！"
+  },
+  {
+   "ai": {
     "amount": "20G",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3457964",
    "t": "2026-12-31 00:37:01",
    "title": "黑五被清退的，Google AI Pro 前两月9.9活动又来了"
-  },
-  {
-   "ai": {
-    "amount": "token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 10,
-    "vendor": "linux.do"
-   },
-   "d": "12-31 06:17",
-   "link": "https://linux.do/t/topic/3457817",
-   "t": "2026-12-30 22:27:37",
-   "title": "codex auto review真的不扣额度吗"
   }
  ]
 }
