@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "1年免费",
+    "deadline": "2028-01-02 00:00",
+    "start": "2027-01-02 00:00",
+    "urgent": false,
+    "value": 95,
+    "vendor": "Google"
+   },
+   "d": "01-02 20:50",
+   "link": "https://linux.do/t/topic/3469360",
+   "t": "2027-01-02 12:54:08",
+   "title": "刚刷出 google pro 一年免费的学生认证套餐"
+  },
+  {
+   "ai": {
+    "amount": "免费开源",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 90,
+    "vendor": "VRMA Lab"
+   },
+   "d": "01-02 20:40",
+   "link": "https://meta.appinn.net/t/topic/101020",
+   "t": "2027-01-02 12:54:08",
+   "title": "〖开发者自荐〗VRMA Lab - 只需拖动滑杆，就能编辑 3D 角色动画，免费开源"
+  },
+  {
+   "ai": {
     "amount": "OPUS5.6 ASTRA6.3",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://meta.appinn.net/t/topic/100690",
    "t": "2026-12-31 07:49:21",
    "title": "Epic Games Store 免费领取《蟹蟹寻宝奇遇》2027-1-1截止"
-  },
-  {
-   "ai": {
-    "amount": "Anna's Quest免费领取",
-    "deadline": null,
-    "start": "2026-12-31 00:00",
-    "urgent": false,
-    "value": 65,
-    "vendor": "GOG"
-   },
-   "d": "12-31 09:55",
-   "link": "https://meta.appinn.net/t/topic/100687",
-   "t": "2026-12-31 07:49:21",
-   "title": "GOG 免费领取 Anna's Quest"
-  },
-  {
-   "ai": {
-    "amount": "免费DIY额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 40,
-    "vendor": "3D日历"
-   },
-   "d": "12-31 13:59",
-   "link": "https://meta.appinn.net/t/topic/100730",
-   "t": "2026-12-31 07:49:21",
-   "title": "最近很火的3D日历，我搞了个免费DIY的，可以上传图片，正在支持多种版式~"
   }
  ]
 }
