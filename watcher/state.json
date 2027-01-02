@@ -95,10 +95,40 @@
    "id": "linux.do-福利羊毛板块:9ea2a73dc2d0",
    "link": "https://linux.do/t/topic/3468068",
    "title": "报名MLH黑客松可以领取一个月premium、cursor pro和grokbot？"
+  },
+  {
+   "_age": 0.008916015208333333,
+   "ai": {
+    "amount": "5000万",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "智谱AI"
+   },
+   "date": "Sat, 02 Jan 2027 06:57:09 +0000",
+   "date_str": "01-02 14:57",
+   "id": "linux.do-最新:39066c5d149c",
+   "link": "https://linux.do/t/topic/3468133",
+   "title": "workbuddy ds hy4 glm三模型每号每天5000万免费额度"
   }
  ],
  "digest_date": "2027-01-02",
  "feed": [
+  {
+   "ai": {
+    "amount": "5000万",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "智谱AI"
+   },
+   "d": "01-02 14:57",
+   "link": "https://linux.do/t/topic/3468133",
+   "t": "2027-01-02 07:10:28",
+   "title": "workbuddy ds hy4 glm三模型每号每天5000万免费额度"
+  },
   {
    "ai": {
     "amount": "一个月premium、cursor pro和grokbot",
@@ -924,20 +954,6 @@
    "link": "https://meta.appinn.net/t/topic/100669",
    "t": "2026-12-30 19:50:51",
    "title": "【开发者自荐】Launch Readiness（在线，免费开源）：网站上线前，先看看别人拿到的是什么"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-31 01:44",
-   "link": "https://linux.do/t/topic/3457638",
-   "t": "2026-12-30 17:48:08",
-   "title": "「科学上网」Shadowrocket小火箭/clash 规则分享（claude，muse，tg推送，siri解锁）"
   }
  ],
  "links": {
@@ -2820,6 +2836,9 @@
   "https://linux.do/t/topic/3467896": "1",
   "https://linux.do/t/topic/3468068": "1",
   "https://linux.do/t/topic/3468118": "1",
+  "https://linux.do/t/topic/3468133": "1",
+  "https://linux.do/t/topic/3468138": "1",
+  "https://linux.do/t/topic/3468143": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5480,6 +5499,7 @@
   "linux.do-最新:37b48bd643c7": "muse互联会失去刷token机会？？",
   "linux.do-最新:37c8d8e704b6": "GPT plus额度不够用",
   "linux.do-最新:3832d7504a28": "Gemini和Antigravity的额度是分开的吗？",
+  "linux.do-最新:39066c5d149c": "workbuddy ds hy4 glm三模型每号每天5000万免费额度",
   "linux.do-最新:39d143755861": "成功拿下northwest免费域名，新年的第一个喜报",
   "linux.do-最新:3a36d4e4fb70": "claude 5.6上新送的pro重置卡 现在升级到max 还可以用不？",
   "linux.do-最新:3a4b6c87dc49": "今天北京时间凌晨5点，Codex将重置额度",
@@ -6177,6 +6197,7 @@
   "linux.do-最新:e2c59d662756": "求问：学生认证被杀了后只给 Plus 免费一年，Pro 要 $8.99/月，还有更便宜的路子吗？",
   "linux.do-最新:e307f69f5157": "PLUS 和 TEAM已经推送6.2 都来测测耐用不",
   "linux.do-最新:e32f0574cde2": "【开源推广】通过本地工具薅Web端AI的羊毛，AIHelper新增截图及多标签切换",
+  "linux.do-最新:e347edcb6a41": "实测曝光：Google AI 模式把仿冒站 bijiancn.com 当成必剪官网直接内联推送，抓包否认、道歉继续带野链、底层靠 Google AdSense 闭环变现",
   "linux.do-最新:e3c09da72adf": "got之前送的几万额度过期了？",
   "linux.do-最新:e439e9257ed5": "Google Gemini 客户端的额度是真多",
   "linux.do-最新:e44e764f0cce": "GPT额度重置了！",
@@ -6601,6 +6622,7 @@
   "linux.do-福利羊毛板块:646f212ea708": "白嫖号池 爱优腾 bili 等等",
   "linux.do-福利羊毛板块:6472fc70a964": "【富可敌国】【NewCodex】又来拉新了~注册+评论回复ID赠送3刀，加群再增3刀~新增GPT-6.2系列模型，欢迎体验~~",
   "linux.do-福利羊毛板块:647cf8bf9bee": "移动app灵犀送6元话费",
+  "linux.do-福利羊毛板块:649287cb5ba8": "免费美国手机号，据说可接码：whatsAPP、泡菜、telegram、chatGPT",
   "linux.do-福利羊毛板块:64cd843057bf": "GPT Business白嫖一月后领取积分",
   "linux.do-福利羊毛板块:65e8799aefc3": "新的一年,给大家送一个公益生图网站,adminpix.com",
   "linux.do-福利羊毛板块:662061bf9fad": "River AI 推出的开源多智能体编程工具 River Pilot 可以免费使用Kimi 3.1 Pro",

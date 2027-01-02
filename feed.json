@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "5000万",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 100,
+    "vendor": "智谱AI"
+   },
+   "d": "01-02 14:57",
+   "link": "https://linux.do/t/topic/3468133",
+   "t": "2027-01-02 07:10:28",
+   "title": "workbuddy ds hy4 glm三模型每号每天5000万免费额度"
+  },
+  {
+   "ai": {
     "amount": "一个月premium、cursor pro和grokbot",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://meta.appinn.net/t/topic/100669",
    "t": "2026-12-30 19:50:51",
    "title": "【开发者自荐】Launch Readiness（在线，免费开源）：网站上线前，先看看别人拿到的是什么"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-31 01:44",
-   "link": "https://linux.do/t/topic/3457638",
-   "t": "2026-12-30 17:48:08",
-   "title": "「科学上网」Shadowrocket小火箭/clash 规则分享（claude，muse，tg推送，siri解锁）"
   }
  ]
 }
