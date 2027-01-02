@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "2RD",
+    "deadline": null,
+    "start": "2027-01-01 00:00",
+    "urgent": false,
+    "value": 2,
+    "vendor": "RelayFor"
+   },
+   "d": "01-02 12:42",
+   "link": "https://linux.do/t/topic/3467718",
+   "t": "2027-01-02 04:46:36",
+   "title": "【RelayFor】更新了集成能力，元旦活动2RD（？"
+  },
+  {
+   "ai": {
     "amount": "长期半价4年",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3457528",
    "t": "2026-12-30 16:50:18",
    "title": "【抽奖】NexDevice云手机，真机上云！实测 Claude 注册到付款一条龙，抽 30 位佬友每人送 5 刀"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-31 00:03",
-   "link": "https://linux.do/t/topic/3457432",
-   "t": "2026-12-30 16:07:17",
-   "title": "求助：Google 账号挂了梯子，安全活动仍显示“中国/Windows”？"
   }
  ]
 }
