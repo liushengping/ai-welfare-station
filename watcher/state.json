@@ -111,10 +111,40 @@
    "id": "linux.do-最新:39066c5d149c",
    "link": "https://linux.do/t/topic/3468133",
    "title": "workbuddy ds hy4 glm三模型每号每天5000万免费额度"
+  },
+  {
+   "_age": 0.0029824972222222226,
+   "ai": {
+    "amount": "20G",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "115网盘"
+   },
+   "date": "Sat, 02 Jan 2027 08:17:14 +0000",
+   "date_str": "01-02 16:17",
+   "id": "linux.do-福利羊毛板块:da2591cfca80",
+   "link": "https://linux.do/t/topic/3468460",
+   "title": "115网盘免费领空间"
   }
  ],
  "digest_date": "2027-01-02",
  "feed": [
+  {
+   "ai": {
+    "amount": "20G",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 10,
+    "vendor": "115网盘"
+   },
+   "d": "01-02 16:17",
+   "link": "https://linux.do/t/topic/3468460",
+   "t": "2027-01-02 08:21:48",
+   "title": "115网盘免费领空间"
+  },
   {
    "ai": {
     "amount": "5000万",
@@ -940,20 +970,6 @@
    "link": "https://linux.do/t/topic/3457817",
    "t": "2026-12-30 22:27:37",
    "title": "codex auto review真的不扣额度吗"
-  },
-  {
-   "ai": {
-    "amount": "免费开源",
-    "deadline": null,
-    "start": "2026-12-31 00:00",
-    "urgent": false,
-    "value": 100,
-    "vendor": "Launch Readiness"
-   },
-   "d": "12-31 02:06",
-   "link": "https://meta.appinn.net/t/topic/100669",
-   "t": "2026-12-30 19:50:51",
-   "title": "【开发者自荐】Launch Readiness（在线，免费开源）：网站上线前，先看看别人拿到的是什么"
   }
  ],
  "links": {
@@ -2839,6 +2855,7 @@
   "https://linux.do/t/topic/3468133": "1",
   "https://linux.do/t/topic/3468138": "1",
   "https://linux.do/t/topic/3468143": "1",
+  "https://linux.do/t/topic/3468460": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -6986,6 +7003,7 @@
   "linux.do-福利羊毛板块:d915a73b3f4b": "【10:30 抢】继续送 gpt-astra",
   "linux.do-福利羊毛板块:d9cb33430fab": "麦当劳免费薯条，满15随单",
   "linux.do-福利羊毛板块:da07e6f5ebe4": "【key ruo公益站开闸】不画饼，不谈情怀，GPT-6.3 Astra 免费开玩！",
+  "linux.do-福利羊毛板块:da2591cfca80": "115网盘免费领空间",
   "linux.do-福利羊毛板块:da35c2e9c046": "Zlibrary可领取半个月会员",
   "linux.do-福利羊毛板块:da81ef73387b": "「佬友们检查收件箱」大模型竞技场Arena API平台上线，赠送 50 刀，可用Fable 5.2/Gemini 4 Carbon/6.1 Sol!",
   "linux.do-福利羊毛板块:dac3d61fd682": "阿里云ECS免费试用个人300元可用3个月",
