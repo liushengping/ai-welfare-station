@@ -1,7 +1,98 @@
 {
- "digest": [],
+ "digest": [
+  {
+   "_age": 0.00807800349537037,
+   "ai": {
+    "amount": "长期半价4年",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "gemini"
+   },
+   "date": "Sat, 02 Jan 2027 04:20:11 +0000",
+   "date_str": "01-02 12:20",
+   "id": "linux.do-最新:cad1d133c30b",
+   "link": "https://linux.do/t/topic/3467659",
+   "title": "好像gemini学生优惠活动结束只是结束一个0刀12月的，长期半价4年的还在"
+  },
+  {
+   "_age": 0.0455159186574074,
+   "ai": {
+    "amount": "免费联机MOD",
+    "deadline": null,
+    "start": "2027-01-02 00:00",
+    "urgent": false,
+    "value": 50,
+    "vendor": "GTA: VCS民间PC版"
+   },
+   "date": "Sat, 02 Jan 2027 03:26:16 GMT",
+   "date_str": "01-02 11:26",
+   "id": "IT之家:b43707abee6b",
+   "link": "https://www.ithome.com/1/050/890.htm",
+   "title": "叫上 5 个好友一起闯罪城，《GTA: VCS》民间 PC 版迎来免费联机 MOD"
+  },
+  {
+   "_age": 0.04908073361111111,
+   "ai": {
+    "amount": "Deep Drift Signal Below",
+    "deadline": null,
+    "start": "2027-01-02 00:00",
+    "urgent": false,
+    "value": 30,
+    "vendor": "Steam"
+   },
+   "date": "Sat, 02 Jan 2027 03:21:08 GMT",
+   "date_str": "01-02 11:21",
+   "id": "IT之家:234a045a0621",
+   "link": "https://www.ithome.com/1/050/888.htm",
+   "title": "Steam 喜加一：深海动作冒险游戏《Deep Drift Signal Below》转付费前免费领"
+  }
+ ],
  "digest_date": "2027-01-02",
  "feed": [
+  {
+   "ai": {
+    "amount": "长期半价4年",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "gemini"
+   },
+   "d": "01-02 12:20",
+   "link": "https://linux.do/t/topic/3467659",
+   "t": "2027-01-02 04:32:12",
+   "title": "好像gemini学生优惠活动结束只是结束一个0刀12月的，长期半价4年的还在"
+  },
+  {
+   "ai": {
+    "amount": "免费联机MOD",
+    "deadline": null,
+    "start": "2027-01-02 00:00",
+    "urgent": false,
+    "value": 50,
+    "vendor": "GTA: VCS民间PC版"
+   },
+   "d": "01-02 11:26",
+   "link": "https://www.ithome.com/1/050/890.htm",
+   "t": "2027-01-02 04:32:12",
+   "title": "叫上 5 个好友一起闯罪城，《GTA: VCS》民间 PC 版迎来免费联机 MOD"
+  },
+  {
+   "ai": {
+    "amount": "Deep Drift Signal Below",
+    "deadline": null,
+    "start": "2027-01-02 00:00",
+    "urgent": false,
+    "value": 30,
+    "vendor": "Steam"
+   },
+   "d": "01-02 11:21",
+   "link": "https://www.ithome.com/1/050/888.htm",
+   "t": "2027-01-02 04:32:12",
+   "title": "Steam 喜加一：深海动作冒险游戏《Deep Drift Signal Below》转付费前免费领"
+  },
   {
    "ai": {
     "amount": "免费验证Kyc",
@@ -799,48 +890,6 @@
    "link": "https://linux.do/t/topic/3457432",
    "t": "2026-12-30 16:07:17",
    "title": "求助：Google 账号挂了梯子，安全活动仍显示“中国/Windows”？"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-31 00:03",
-   "link": "https://linux.do/t/topic/3457430",
-   "t": "2026-12-30 16:07:17",
-   "title": "Claude 新号直接升订阅，和免费用几天再升区别大吗？"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 23:58",
-   "link": "https://linux.do/t/topic/3457419",
-   "t": "2026-12-30 16:07:17",
-   "title": "【求教】谷歌号被送中了咋办"
-  },
-  {
-   "ai": {
-    "amount": "充值最高加送 10%",
-    "deadline": "2027-01-01 23:59",
-    "start": "2027-01-01 00:00",
-    "urgent": true,
-    "value": 10,
-    "vendor": "淘淘AI"
-   },
-   "d": "12-30 23:48",
-   "link": "https://linux.do/t/topic/3457391",
-   "t": "2026-12-30 15:52:58",
-   "title": "【富可敌国】🎉 淘淘AI 2027 元旦双重好礼｜充值最高加送 10%，商家服务费降至 10%！"
   }
  ],
  "links": {
@@ -2711,6 +2760,10 @@
   "https://linux.do/t/topic/3467018": "1",
   "https://linux.do/t/topic/3467039": "1",
   "https://linux.do/t/topic/3467040": "1",
+  "https://linux.do/t/topic/3467565": "1",
+  "https://linux.do/t/topic/3467654": "1",
+  "https://linux.do/t/topic/3467659": "1",
+  "https://linux.do/t/topic/3467670": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -3023,6 +3076,7 @@
   "https://t.me/+3g8dwLNUwE1kZDgx": "1",
   "https://t.me/+B3cgJUBg05U3Yjc1": "1",
   "https://t.me/+CIEfQOK_x_ZhNjc1": "1",
+  "https://t.me/+JjGS_-kTgh45ZTdk": "1",
   "https://t.me/+PJ2kk5PsevUxMTc1": "1",
   "https://t.me/+PqtxS2kKSyRmMTc8": "1",
   "https://t.me/+RH6Dovo1_2owNTY1": "1",
@@ -4048,6 +4102,8 @@
   "https://www.ithome.com/1/050/867.htm": "1",
   "https://www.ithome.com/1/050/868.htm": "1",
   "https://www.ithome.com/1/050/873.htm": "1",
+  "https://www.ithome.com/1/050/888.htm": "1",
+  "https://www.ithome.com/1/050/890.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -4231,6 +4287,7 @@
   "IT之家:230c335b5861": "卡普空《识质存在》游戏免费 DLC 上线，新增《洛克人》联动内容",
   "IT之家:23173fef83eb": "1299 → 978 元：华为 FreeClip 2 耳夹耳机京东国补后终破千元",
   "IT之家:231ece10a618": "10:00~10:15 速抢限时不限量红包：京东红包今日全员再加码",
+  "IT之家:234a045a0621": "Steam 喜加一：深海动作冒险游戏《Deep Drift Signal Below》转付费前免费领",
   "IT之家:234f58be1d5c": "Anthropic 宣布额度免费重置：Pro、Max、Ultra 和 Team 用户可领，Claude 支持更多 MCP Apps 扩展",
   "IT之家:23884d0d3683": "苹果为 AppleTV 推送 tvOS 27.0 正式版系统更新：全新播客应用、Apple Music 新增高解析度无损音频",
   "IT之家:2423b7f8f75d": "2027 款吉利缤越超能版上市：Flyme Auto 2 智能座舱，限时先享价 5.98 万元起",
@@ -4800,6 +4857,7 @@
   "IT之家:b3b15b410ea3": "比亚迪大唐首次 OTA 开启推送：新增生态智能体服务、路面预瞄等功能",
   "IT之家:b3d51bfa08e7": "全新吉利银河 E5 上市：全域 800V+6C 峰值倍率，限时先享价 9.78 万-13.78 万元",
   "IT之家:b420ad8a54aa": "《GTA 6》带火主机需求：PS5 Pro 日本卖断货，索尼开启抽签购买活动",
+  "IT之家:b43707abee6b": "叫上 5 个好友一起闯罪城，《GTA: VCS》民间 PC 版迎来免费联机 MOD",
   "IT之家:b43a1c32d0f6": "河南：加力促进汽车消费，开展新能源汽车下乡活动",
   "IT之家:b43f6b929bc9": "微信鸿蒙版 App 获 8.0.22.44 邀测升级：接入 A2A 能力，支持语音唤醒小艺发送消息",
   "IT之家:b5001f92f040": "开发者为 Windows Phone 带来“快速分享”功能，支持向 PC、安卓设备发送文件",
@@ -5123,6 +5181,7 @@
   "TG-白嫖分享社:a96032a6a4bb": "山茶花の机场频道｜免费机场推荐",
   "TG-白嫖分享社:b604da8223b6": "白嫖分享社 | 综合类白嫖资源",
   "TG-白嫖分享社:bb1fda0cd2a2": "https://freetier.wasmer.app/",
+  "TG-白嫖分享社:c461e5909414": "不是白嫖，这叫借鉴（备用）",
   "TG-白嫖分享社:d5b1a990147b": "🖼 🧠 100 美元即可免费访问人工智能模型的 API",
   "TG-白嫖分享社:d83b0088e1ec": "https://free.upscaler.video/zh/",
   "TG-白嫖分享社:dd74ca9be05a": "（或发送至邮箱：freewealthbiz@proton.me",
@@ -5774,6 +5833,7 @@
   "linux.do-最新:a3379b613134": "Modal 绑不了卡，顺便求推荐支持 SSH / CLI 的 24G 免费算力",
   "linux.do-最新:a3425558a51e": "如果大家有无限token(astra)会拿来做什么 想象力不足了。。",
   "linux.do-最新:a387b8e7ee2d": "claude pro周额度真多啊",
+  "linux.do-最新:a38e76e80a28": "「新人报到，喜欢玩免费服务器和 工具」",
   "linux.do-最新:a3e26276f32e": "12team暂时拉闸，hubspot新公告：部分通过“AI 增长套餐”促销活动注册的客户尚未收到 ChatGPT Business 的兑换邮件",
   "linux.do-最新:a4137050d6a6": "我的muse被封了有没有什么方法解封310亿额度的",
   "linux.do-最新:a42dcfac6be1": "O/网页版UI改了，是不是快要合并额度了",
@@ -5953,6 +6013,7 @@
   "linux.do-最新:ca7ded5d679e": "【展示】cloudflare-saas-stack 这个免费Agent SaaS 模版怎样用 - 我制作一个应用看看",
   "linux.do-最新:ca98ec44bd89": "各位佬，Azure学生优惠是每年都能白嫖吗？",
   "linux.do-最新:ca991bac6ca4": "实测，Gemini桌面端任务模式5小时额度仅仅是周额度的5%",
+  "linux.do-最新:cad1d133c30b": "好像gemini学生优惠活动结束只是结束一个0刀12月的，长期半价4年的还在",
   "linux.do-最新:cb11c2cc4bf1": "大家出差住宿标准多少啊，贴钱住宿只能多薅点羊毛了",
   "linux.do-最新:cb1c5ca36f64": "用Dot让OAI爆了277亿token 6.3 astra的金币",
   "linux.do-最新:cbfffb97e2b9": "muse额度刷不满了怎么办？有两次佬友帮忙刷，多个只刷成功一个",
@@ -6028,6 +6089,7 @@
   "linux.do-最新:dd117c4b239d": "【免费蹬】再次开放注册，超高速200tps。支持大肥鱼1214，glm5.4，kimi3.1",
   "linux.do-最新:dd1634a67cfa": "Vircs（NodeMach）顶级美西家宽 元旦活动",
   "linux.do-最新:dd198fbb0b8c": "华为云薅羊毛薅到羊都跑了，积分中心下线无了",
+  "linux.do-最新:dda24de7733c": "今天 GPT 额度重置了吗？",
   "linux.do-最新:ddd2bf705cdb": "Claude Desktop MCP占用token巨大？",
   "linux.do-最新:de08d4b7daf8": "美区账户冲了100刀，结果风控72小时，黑五活动都过了，还能买啥",
   "linux.do-最新:de306f33cdc2": "请教一下LINUX DO Credit要什么条件才可以进入？",
@@ -6578,6 +6640,7 @@
   "linux.do-福利羊毛板块:8107f3ebcdf3": "【须绑卡】NameOcean免费一年VPS，1核1G带root、SSH、20T流量",
   "linux.do-福利羊毛板块:8127fd38860f": "grok bot 两周免费邀请试用",
   "linux.do-福利羊毛板块:8175bf58dfeb": "URnetwork免费领每日30G家宽(貌似会跳？)，速度是真的顶啊",
+  "linux.do-福利羊毛板块:81bd3643ffdb": "送两个蔚来收纳箱",
   "linux.do-福利羊毛板块:81fe857fed90": "【RelayFor】再发50个拼手气额度红包",
   "linux.do-福利羊毛板块:8252198ce764": "【富可敌国】PQH｜CCMAX 0注入现签 1.75x，可蒸馏、可溯源、能给管理｜支持 Fable 5.2｜新用户留 ID 送 $3",
   "linux.do-福利羊毛板块:826039819478": "豆包工作入职礼——1000额度（直接领）+瑞幸咖啡券（需拉新）",

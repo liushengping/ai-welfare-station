@@ -2,6 +2,48 @@
  "items": [
   {
    "ai": {
+    "amount": "长期半价4年",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 70,
+    "vendor": "gemini"
+   },
+   "d": "01-02 12:20",
+   "link": "https://linux.do/t/topic/3467659",
+   "t": "2027-01-02 04:32:12",
+   "title": "好像gemini学生优惠活动结束只是结束一个0刀12月的，长期半价4年的还在"
+  },
+  {
+   "ai": {
+    "amount": "免费联机MOD",
+    "deadline": null,
+    "start": "2027-01-02 00:00",
+    "urgent": false,
+    "value": 50,
+    "vendor": "GTA: VCS民间PC版"
+   },
+   "d": "01-02 11:26",
+   "link": "https://www.ithome.com/1/050/890.htm",
+   "t": "2027-01-02 04:32:12",
+   "title": "叫上 5 个好友一起闯罪城，《GTA: VCS》民间 PC 版迎来免费联机 MOD"
+  },
+  {
+   "ai": {
+    "amount": "Deep Drift Signal Below",
+    "deadline": null,
+    "start": "2027-01-02 00:00",
+    "urgent": false,
+    "value": 30,
+    "vendor": "Steam"
+   },
+   "d": "01-02 11:21",
+   "link": "https://www.ithome.com/1/050/888.htm",
+   "t": "2027-01-02 04:32:12",
+   "title": "Steam 喜加一：深海动作冒险游戏《Deep Drift Signal Below》转付费前免费领"
+  },
+  {
+   "ai": {
     "amount": "免费验证Kyc",
     "deadline": null,
     "start": null,
@@ -797,48 +839,6 @@
    "link": "https://linux.do/t/topic/3457432",
    "t": "2026-12-30 16:07:17",
    "title": "求助：Google 账号挂了梯子，安全活动仍显示“中国/Windows”？"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-31 00:03",
-   "link": "https://linux.do/t/topic/3457430",
-   "t": "2026-12-30 16:07:17",
-   "title": "Claude 新号直接升订阅，和免费用几天再升区别大吗？"
-  },
-  {
-   "ai": {
-    "amount": null,
-    "deadline": null,
-    "start": null,
-    "urgent": true,
-    "value": null,
-    "vendor": null
-   },
-   "d": "12-30 23:58",
-   "link": "https://linux.do/t/topic/3457419",
-   "t": "2026-12-30 16:07:17",
-   "title": "【求教】谷歌号被送中了咋办"
-  },
-  {
-   "ai": {
-    "amount": "充值最高加送 10%",
-    "deadline": "2027-01-01 23:59",
-    "start": "2027-01-01 00:00",
-    "urgent": true,
-    "value": 10,
-    "vendor": "淘淘AI"
-   },
-   "d": "12-30 23:48",
-   "link": "https://linux.do/t/topic/3457391",
-   "t": "2026-12-30 15:52:58",
-   "title": "【富可敌国】🎉 淘淘AI 2027 元旦双重好礼｜充值最高加送 10%，商家服务费降至 10%！"
   }
  ]
 }
