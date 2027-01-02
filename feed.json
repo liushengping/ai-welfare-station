@@ -2,6 +2,20 @@
  "items": [
   {
    "ai": {
+    "amount": "600×¥10 + 200×¥20",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": true,
+    "value": 80,
+    "vendor": "火山方舟, Kimi, Seedance"
+   },
+   "d": "01-02 19:31",
+   "link": "https://linux.do/t/topic/3469097",
+   "t": "2027-01-02 11:55:24",
+   "title": "【富可敌国】跨年不收摊，直接降价送永久额度！火山方舟 DS 5折 / Kimi 75折 / Seedance 8折｜600×¥10 + 200×¥20 实测加精礼"
+  },
+  {
+   "ai": {
     "amount": "200个公益小助手注册码",
     "deadline": null,
     "start": null,
@@ -825,20 +839,6 @@
    "link": "https://linux.do/t/topic/3457989",
    "t": "2026-12-31 00:51:41",
    "title": "大家别忘了尽快把 Codex 的 Credit 用完 马上要过期了"
-  },
-  {
-   "ai": {
-    "amount": "AI Pro 前两月9.9活动",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 95,
-    "vendor": "Google"
-   },
-   "d": "12-31 08:34",
-   "link": "https://linux.do/t/topic/3457964",
-   "t": "2026-12-31 00:37:01",
-   "title": "黑五被清退的，Google AI Pro 前两月9.9活动又来了"
   }
  ]
 }

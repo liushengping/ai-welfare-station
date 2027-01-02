@@ -149,6 +149,20 @@
  "feed": [
   {
    "ai": {
+    "amount": "600×¥10 + 200×¥20",
+    "deadline": null,
+    "start": "2026-12-31 00:00",
+    "urgent": true,
+    "value": 80,
+    "vendor": "火山方舟, Kimi, Seedance"
+   },
+   "d": "01-02 19:31",
+   "link": "https://linux.do/t/topic/3469097",
+   "t": "2027-01-02 11:55:24",
+   "title": "【富可敌国】跨年不收摊，直接降价送永久额度！火山方舟 DS 5折 / Kimi 75折 / Seedance 8折｜600×¥10 + 200×¥20 实测加精礼"
+  },
+  {
+   "ai": {
     "amount": "200个公益小助手注册码",
     "deadline": null,
     "start": null,
@@ -972,20 +986,6 @@
    "link": "https://linux.do/t/topic/3457989",
    "t": "2026-12-31 00:51:41",
    "title": "大家别忘了尽快把 Codex 的 Credit 用完 马上要过期了"
-  },
-  {
-   "ai": {
-    "amount": "AI Pro 前两月9.9活动",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 95,
-    "vendor": "Google"
-   },
-   "d": "12-31 08:34",
-   "link": "https://linux.do/t/topic/3457964",
-   "t": "2026-12-31 00:37:01",
-   "title": "黑五被清退的，Google AI Pro 前两月9.9活动又来了"
   }
  ],
  "links": {
@@ -2879,6 +2879,8 @@
   "https://linux.do/t/topic/3468648": "1",
   "https://linux.do/t/topic/3468716": "1",
   "https://linux.do/t/topic/3468748": "1",
+  "https://linux.do/t/topic/3469086": "1",
+  "https://linux.do/t/topic/3469097": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5622,6 +5624,7 @@
   "linux.do-最新:4c37ebdaa149": "魔搭的服务器大家都领了吗？据说这个月底活动就结束了，没有领的快去领吧",
   "linux.do-最新:4c620f7196a2": "有额度没事干",
   "linux.do-最新:4c9e73f7c04f": "悲报，Google送中了",
+  "linux.do-最新:4d0f985694d9": "Gemini的PRO订阅羊毛都没有了吗",
   "linux.do-最新:4d5a4d6eeecf": "【水】mistral刚才开了2席位的team，50刀，里面vibe额度是600刀，api额度60刀，应该是两人共有这么多，我的评价是不如两个pro 额度一样 还更便宜，只许30刀",
   "linux.do-最新:4d6a19c55172": "【消息推送 For 小米VoIP】有没有用小米的佬，来帮忙测试一下原生来电通知？",
   "linux.do-最新:4d95215aa581": "Gemini team标准版额度刷新到底是像个人订阅那样使用后开始倒计时七天还是用完冷却七天",
@@ -6525,6 +6528,7 @@
   "linux.do-福利羊毛板块:34d962c311c8": "免费送一个云悠洛杉矶4837ISP-TCVM - Mini NTT伪家宽",
   "linux.do-福利羊毛板块:352ca9e28b30": "deepseek api176元额度发不出来(已结束)",
   "linux.do-福利羊毛板块:3553d5dc8310": "【富可敌国】君の星辰 元旦充值活动已上线，充值88折~！",
+  "linux.do-福利羊毛板块:355e7ca47555": "【富可敌国】跨年不收摊，直接降价送永久额度！火山方舟 DS 5折 / Kimi 75折 / Seedance 8折｜600×¥10 + 200×¥20 实测加精礼",
   "linux.do-福利羊毛板块:356404c98ef5": "已经薅了4个了 实测白嫖 Northwest 首年免费 .com 域名 + 美区虚拟号（Muse & 手搓双方案避坑）",
   "linux.do-福利羊毛板块:35a94fad4a79": "【已结束】赠送一个价值$200的Pascal max兑换码，16:00前过期",
   "linux.do-福利羊毛板块:35c5d97c75c0": "假如blg夺冠，b站138送一年大会员年卡",
