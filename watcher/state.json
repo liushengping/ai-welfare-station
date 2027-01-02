@@ -207,10 +207,54 @@
    "id": "linux.do-福利羊毛板块:bd7d2eea139c",
    "link": "https://linux.do/t/topic/3469430",
    "title": "Perplexity Computer验证GitHub送25–50美元额度"
+  },
+  {
+   "_age": 0.0005863011689814815,
+   "ai": {
+    "amount": "一个月免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "grok bot"
+   },
+   "date": "Sat, 02 Jan 2027 13:36:02 +0000",
+   "date_str": "01-02 21:36",
+   "id": "linux.do-福利羊毛板块:eb76652c426d",
+   "link": "https://linux.do/t/topic/3469509",
+   "title": "grok bot 一个月免费试用"
   }
  ],
  "digest_date": "2027-01-02",
  "feed": [
+  {
+   "ai": {
+    "amount": "3个免费Kyc",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 90,
+    "vendor": "Claude Kyc"
+   },
+   "d": "01-02 21:31",
+   "link": "https://linux.do/t/topic/3469496",
+   "t": "2027-01-02 13:37:24",
+   "title": "【Claude Kyc】再给佬友上3个名额、免费验证Kcy、订阅Kyc、门户验证、继续3个免费Kyc，随机抽取！"
+  },
+  {
+   "ai": {
+    "amount": "一个月免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "grok bot"
+   },
+   "d": "01-02 21:36",
+   "link": "https://linux.do/t/topic/3469509",
+   "t": "2027-01-02 13:37:24",
+   "title": "grok bot 一个月免费试用"
+  },
   {
    "ai": {
     "amount": "25-50美元额度",
@@ -1022,34 +1066,6 @@
    "link": "https://linux.do/t/topic/3458742",
    "t": "2026-12-31 07:49:21",
    "title": "[12月31]午间福利deepseek用不完了给有需要的佬友蹬"
-  },
-  {
-   "ai": {
-    "amount": "Token",
-    "deadline": null,
-    "start": "2026-12-31 00:00",
-    "urgent": false,
-    "value": 100,
-    "vendor": "AMD"
-   },
-   "d": "12-31 11:02",
-   "link": "https://linux.do/t/topic/3458705",
-   "t": "2026-12-31 07:49:21",
-   "title": "AMD白嫖Token"
-  },
-  {
-   "ai": {
-    "amount": "麦当劳麦麦脆汁鸡",
-    "deadline": null,
-    "start": "2026-12-31 00:00",
-    "urgent": false,
-    "value": 100,
-    "vendor": "豆包"
-   },
-   "d": "12-31 10:41",
-   "link": "https://linux.do/t/topic/3458543",
-   "t": "2026-12-31 07:49:21",
-   "title": "pc 版豆包免费领麦当劳麦麦脆汁鸡（无需满减）"
   }
  ],
  "links": {
@@ -2952,6 +2968,9 @@
   "https://linux.do/t/topic/3469430": "1",
   "https://linux.do/t/topic/3469433": "1",
   "https://linux.do/t/topic/3469458": "1",
+  "https://linux.do/t/topic/3469496": "1",
+  "https://linux.do/t/topic/3469507": "1",
+  "https://linux.do/t/topic/3469509": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -5756,6 +5775,7 @@
   "linux.do-最新:5b8295c662cf": "年终TOKEN总结，1000亿+啦",
   "linux.do-最新:5b9b2d765caf": "求gemini的羊毛",
   "linux.do-最新:5bbdbe2bb4dc": "分享两个拿AI水的小项目 (ur节点注册机 + opencode 免费模型反向代理)",
+  "linux.do-最新:5be767156e98": "哪里有免费的大模型用于测试",
   "linux.do-最新:5c885bfe5378": "不知道怎么用的额度让GPT自己发挥",
   "linux.do-最新:5ca74d796364": "ChatGPT赠送的62500额度你们用了吗？",
   "linux.do-最新:5ca97f1c0ffa": "Google Antigravity 免费版也开放云端 Remote Agents 了，合上电脑也能挂着跑",
@@ -6540,6 +6560,7 @@
   "linux.do-福利羊毛板块:1ea807a60de2": "圣诞快乐 福利第二波 到12点拉闸 0.01倍率 deepseek 12.14 可破限",
   "linux.do-福利羊毛板块:1fa631c0f812": "免费3天豪华绿钻会员卡 7张",
   "linux.do-福利羊毛板块:1fa823d40373": "Grok 免费试用 14 天",
+  "linux.do-福利羊毛板块:200dd836a195": "【Claude Kyc】再给佬友上3个名额、免费验证Kcy、订阅Kyc、门户验证、继续3个免费Kyc，随机抽取！",
   "linux.do-福利羊毛板块:2057b25babe1": "免费向量化ai搜索每月10美金",
   "linux.do-福利羊毛板块:20b859d5724b": "200$ Devin 额度｜连 ChatGPT 就送，免绑卡，1月3日截止！",
   "linux.do-福利羊毛板块:2142da03027e": "[已领完] 18张免费升杯券,直接复制就行",
@@ -7181,6 +7202,7 @@
   "linux.do-福利羊毛板块:e9ef88de7cfa": "美团免费升杯券*18张",
   "linux.do-福利羊毛板块:ea4440f1150d": "送177个muse 回馈一下各位L站佬的帮助（可以关注一下，随时补）",
   "linux.do-福利羊毛板块:eb7193e6bc68": "AMD玩具羊毛级别免费API和云GPU",
+  "linux.do-福利羊毛板块:eb76652c426d": "grok bot 一个月免费试用",
   "linux.do-福利羊毛板块:eb832c32ba62": "送50个谷歌账号 几个月前买的",
   "linux.do-福利羊毛板块:ec064def8812": "【已无】送几张GLM的编程体验卡",
   "linux.do-福利羊毛板块:ec0b9aad4920": "【富可敌国】SAIL API 元旦抽奖｜新老回帖抽 10 位送 $10（每百楼加 2 位）｜全员充送 5% 最后一天｜新客首登+回帖领 $6",

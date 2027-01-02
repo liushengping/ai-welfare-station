@@ -2,6 +2,34 @@
  "items": [
   {
    "ai": {
+    "amount": "3个免费Kyc",
+    "deadline": null,
+    "start": null,
+    "urgent": true,
+    "value": 90,
+    "vendor": "Claude Kyc"
+   },
+   "d": "01-02 21:31",
+   "link": "https://linux.do/t/topic/3469496",
+   "t": "2027-01-02 13:37:24",
+   "title": "【Claude Kyc】再给佬友上3个名额、免费验证Kcy、订阅Kyc、门户验证、继续3个免费Kyc，随机抽取！"
+  },
+  {
+   "ai": {
+    "amount": "一个月免费试用",
+    "deadline": null,
+    "start": null,
+    "urgent": false,
+    "value": 80,
+    "vendor": "grok bot"
+   },
+   "d": "01-02 21:36",
+   "link": "https://linux.do/t/topic/3469509",
+   "t": "2027-01-02 13:37:24",
+   "title": "grok bot 一个月免费试用"
+  },
+  {
+   "ai": {
     "amount": "25-50美元额度",
     "deadline": null,
     "start": null,
@@ -811,34 +839,6 @@
    "link": "https://linux.do/t/topic/3458742",
    "t": "2026-12-31 07:49:21",
    "title": "[12月31]午间福利deepseek用不完了给有需要的佬友蹬"
-  },
-  {
-   "ai": {
-    "amount": "Token",
-    "deadline": null,
-    "start": "2026-12-31 00:00",
-    "urgent": false,
-    "value": 100,
-    "vendor": "AMD"
-   },
-   "d": "12-31 11:02",
-   "link": "https://linux.do/t/topic/3458705",
-   "t": "2026-12-31 07:49:21",
-   "title": "AMD白嫖Token"
-  },
-  {
-   "ai": {
-    "amount": "麦当劳麦麦脆汁鸡",
-    "deadline": null,
-    "start": "2026-12-31 00:00",
-    "urgent": false,
-    "value": 100,
-    "vendor": "豆包"
-   },
-   "d": "12-31 10:41",
-   "link": "https://linux.do/t/topic/3458543",
-   "t": "2026-12-31 07:49:21",
-   "title": "pc 版豆包免费领麦当劳麦麦脆汁鸡（无需满减）"
   }
  ]
 }
