@@ -1,119 +1,6 @@
 {
- "digest": [
-  {
-   "_age": 0.09595687304398148,
-   "ai": {
-    "amount": "2000积分",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 90,
-    "vendor": "智谱"
-   },
-   "date": "Fri, 01 Jan 2027 02:54:56 +0000",
-   "date_str": "01-01 10:54",
-   "id": "linux.do-福利羊毛板块:ad9069206cd4",
-   "link": "https://linux.do/t/topic/3463658",
-   "title": "智谱 免费 7天2000 积分，可用 GLM-5.4模型"
-  },
-  {
-   "_age": 0.040308723854166666,
-   "ai": {
-    "amount": "1000额度",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "adaptionlabs"
-   },
-   "date": "Fri, 01 Jan 2027 04:15:04 +0000",
-   "date_str": "01-01 12:15",
-   "id": "linux.do-福利羊毛板块:41f68f415865",
-   "link": "https://linux.do/t/topic/3463984",
-   "title": "送一批adaptionlabs的key1000额度"
-  },
-  {
-   "_age": 0.010161500949074073,
-   "ai": {
-    "amount": "每日赠送免费额度",
-    "deadline": "2027-01-14 23:59",
-    "start": "2026-12-31 00:00",
-    "urgent": false,
-    "value": 10,
-    "vendor": "WorkBuddy"
-   },
-   "date": "Fri, 01 Jan 2027 06:24:18 +0000",
-   "date_str": "01-01 14:24",
-   "id": "linux.do-福利羊毛板块:8950af121c37",
-   "link": "https://linux.do/t/topic/3464375",
-   "title": "WorkBuddy 国内版12月31日–1月14日每日赠送免费额度"
-  },
-  {
-   "_age": 0.00902663329861111,
-   "ai": {
-    "amount": "1个月免费",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "Gemini AI"
-   },
-   "date": "Fri, 01 Jan 2027 06:54:30 +0000",
-   "date_str": "01-01 14:54",
-   "id": "linux.do-福利羊毛板块:f63c85f38dfa",
-   "link": "https://linux.do/t/topic/3464463",
-   "title": "刷出来一个月免费的 Gemini AI Pro"
-  },
-  {
-   "_age": 0.009666678217592593,
-   "ai": {
-    "amount": "88折",
-    "deadline": null,
-    "start": "2027-01-01 00:00",
-    "urgent": false,
-    "value": 88,
-    "vendor": "君の星辰"
-   },
-   "date": "Fri, 01 Jan 2027 07:36:33 +0000",
-   "date_str": "01-01 15:36",
-   "id": "linux.do-福利羊毛板块:3553d5dc8310",
-   "link": "https://linux.do/t/topic/3464614",
-   "title": "【富可敌国】君の星辰 元旦充值活动已上线，充值88折~！"
-  },
-  {
-   "_age": 0.007982699386574074,
-   "ai": {
-    "amount": "0.3美元体验金+1000万Token",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 80,
-    "vendor": "9key Token交易市场"
-   },
-   "date": "Fri, 01 Jan 2027 13:22:06 +0000",
-   "date_str": "01-01 21:22",
-   "id": "linux.do-福利羊毛板块:89138340dca0",
-   "link": "https://linux.do/t/topic/3465837",
-   "title": "【欢迎薅羊毛】9key Token交易市场，新用户注册即送0.3美元体验金！另送1000万Token！！平台自费验真，欢迎货比三家！"
-  },
-  {
-   "_age": 0.08857297751157407,
-   "ai": {
-    "amount": "每天1000万API",
-    "deadline": null,
-    "start": null,
-    "urgent": false,
-    "value": 70,
-    "vendor": "毛子站"
-   },
-   "date": "Fri, 01 Jan 2027 11:26:03 +0000",
-   "date_str": "01-01 19:26",
-   "id": "linux.do-福利羊毛板块:603cdcf6dceb",
-   "link": "https://linux.do/t/topic/3465436",
-   "title": "【免费API】还是毛子的站，每天1000万，只有GPT-6.3 Astra、6.2 Astra、6.2 Sol、6.1 Sol，google账号直登，感兴趣的佬可以看"
-  }
- ],
- "digest_date": "2027-01-01",
+ "digest": [],
+ "digest_date": "2027-01-02",
  "feed": [
   {
    "ai": {
@@ -2821,6 +2708,9 @@
   "https://linux.do/t/topic/3466810": "1",
   "https://linux.do/t/topic/3466911": "1",
   "https://linux.do/t/topic/3466992": "1",
+  "https://linux.do/t/topic/3467018": "1",
+  "https://linux.do/t/topic/3467039": "1",
+  "https://linux.do/t/topic/3467040": "1",
   "https://market.aliyun.com": "1",
   "https://meta.appinn.net/t/topic/100017": "1",
   "https://meta.appinn.net/t/topic/100068": "1",
@@ -4155,6 +4045,8 @@
   "https://www.ithome.com/1/050/771.htm": "1",
   "https://www.ithome.com/1/050/813.htm": "1",
   "https://www.ithome.com/1/050/850.htm": "1",
+  "https://www.ithome.com/1/050/867.htm": "1",
+  "https://www.ithome.com/1/050/868.htm": "1",
   "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed": "1",
   "https://www.qianwenai.com": "1",
   "https://www.siliconflow.cn": "1",
@@ -4520,6 +4412,7 @@
   "IT之家:51a7e1687c0c": "Gucci 将纽约时代广场时装秀制作为空间视频，可在苹果 Vision Pro 上免费观看",
   "IT之家:51f2ff6275ca": "任天堂推出两款免费 Switch 游戏《你好，碧姬公主！》《你好，路易吉！》，面向儿童用户",
   "IT之家:523186061892": "长城魏牌高山 8 HEV 上市：号称“不用充电的智能豪华四驱 MPV”，限时权益价 25.98 万元起",
+  "IT之家:528ecdc2f0b8": "继格力、小米之后，美的宣布家用空调提供 10 年免费包修、整机配件人工全免",
   "IT之家:5334c8d83774": "华为鸿蒙 HarmonyOS 7 小艺 AI 快捷栏功能上线时间公布，预计 10 月底分批推送",
   "IT之家:5375145f8478": "最高 6% 返现：苹果启动 Apple Card 拉新活动，首年最多可拿 1000 美元",
   "IT之家:54266506e13e": "微信 AI 功能密集测试：图片发送界面新增“AI 处理”，支持美化、修改与信息提取",
@@ -5147,6 +5040,7 @@
   "IT之家:f45f182f32a6": "长安启源 Q06 增推 602 越享+ 版：升级座椅通风加热 + 50W 无线充电，限时权益价 13.59 万元",
   "IT之家:f46402a5454f": "限时权益价 11.78 万元，广汽丰田铂智 3X 星云限量版车型上市",
   "IT之家:f4b349f6e63a": "《艾希：续》制作人确认不会跳票，上市后计划推出免费 DLC",
+  "IT之家:f4b9f49b9644": "GOG 喜加一：点击式冒险解谜游戏《Anna's Quest》免费领",
   "IT之家:f4e99c5a0d03": "北京现代艾尼氪 V 车型上市：轿跑溜背造型，限时权益价 9.99 万元起",
   "IT之家:f5116141fe1b": "Anthropic 为 Claude 上线“限时免费额度重置”功能，每位用户仅可使用一次",
   "IT之家:f56bfc558cc8": "小米汽车推出北方八省冬季服务保障：含免费冬季专项检查、更换冬季胎免工时费等",
@@ -5305,6 +5199,7 @@
   "linux.do-最新:1170ff2392af": "DOT信息推送没翻墙手机疑问",
   "linux.do-最新:11a379fa7b04": "办万事达借记卡小羊毛",
   "linux.do-最新:1209dfabcb7e": "Vercel token pass 偶现漏思考链，输出循环",
+  "linux.do-最新:120b224a39ba": "朋友送了一台Linux开发板，大家都在用它做什么。",
   "linux.do-最新:120bf27e9aba": "圣诞节GPT难道没有任何重置/优惠活动的宣发？😨",
   "linux.do-最新:121360c62ffb": "不知道是不是我的错觉，Tibo这几天重置后 额度特别不耐用了",
   "linux.do-最新:12332fe81466": "【自荐】自己撸了个 Vibe Coding 网页游戏聚合站 NorGamer，收录 3,000+ 款 AI 搓出来的免费小游戏，摸鱼即点即玩",
@@ -5582,6 +5477,7 @@
   "linux.do-最新:53c9c3e45f2e": "格鲁吉亚免费 eSIM正确打开方式，附带解决国内接不到TG码的问题",
   "linux.do-最新:53ee55ad59fa": "实测最新GPT plus、team额度",
   "linux.do-最新:554cebb270c3": "实测反重力砍额度",
+  "linux.do-最新:55a7f0e91b65": "求助credit相关",
   "linux.do-最新:55dc2cb529fe": "现在gpt pro100领不了api额度了吗",
   "linux.do-最新:563869e96121": "佬们觉得GPT6.2Sol/Astra哪个推理等级用起来最舒服？额度消耗快吗？",
   "linux.do-最新:564a2873c081": "gemini team 羊毛被封号",
@@ -6894,6 +6790,7 @@
   "linux.do-福利羊毛板块:caaf379498d5": "【富可敌国 | 抽奖】 Adal AI 试运营，纯血官渠，注册就送 $2，福利抽奖，1 * $200，2 * $100，3 * $20",
   "linux.do-福利羊毛板块:cab9ecf385a1": "NBAPI公益站正式接入LinuxDO登录 新用户送10$(很抗用) 不定时发放兑换码福利(不开放充值！纯福利！)",
   "linux.do-福利羊毛板块:cabf2c222bc1": "新平台Adaption 薅 $1000 额度，可用GLM-5.2、DeepSeek V4.1 Flash、Qwen 397B",
+  "linux.do-福利羊毛板块:cb14f8ea1fee": "115又能免费领空间",
   "linux.do-福利羊毛板块:cb7cd5d40e15": "【富可敌国】【TPSRouter】庆祝 6.3astra 上线！「Astra专享」分组仅 0.1x！｜白嫖 6 刀 API 额度｜抽 3 台 4 核 8G 独立 KVM",
   "linux.do-福利羊毛板块:cbb24f067907": "[6张]美团免费升杯劵18张",
   "linux.do-福利羊毛板块:cc009f3b7243": "【富可敌国】Gemini 4 Argon / Carbon / Hydrogen / Neon 稳定调用，GPT / Claude / Grok 等也能用，支持企业开票，新用户评论送 ¥3",
